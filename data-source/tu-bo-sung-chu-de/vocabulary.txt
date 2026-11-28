@@ -37,6 +37,36 @@ TÀ,斜め (ななめ),chéo/ xiên|銀行は駅の斜め前にあります。|N
 ĐỘT ĐƯƠNG,突き当たり (つきあたり),cuối đường/ chỗ đường cụt|この道の突き当たりを右に曲がってください。|Đến cuối con đường này thì rẽ phải.
 THỦ TIỀN,手前 (てまえ),phía trước/ phía bên này|駅の手前の信号で止めてください。|Hãy dừng ở cột đèn ngay trước nhà ga.
 PHƯƠNG HƯỚNG,方向 (ほうこう),phương hướng/ hướng|駅はどちらの方向ですか。|Nhà ga ở hướng nào?
+HƯỚNG,向かい (むかい),đối diện/ phía trước mặt|駅の向かいに銀行があります。|Đối diện nhà ga có ngân hàng.
+HƯỚNG TRẮC,向かい側 (むかいがわ),phía đối diện/ bên kia|道の向かい側にコンビニがあります。|Bên kia đường có cửa hàng tiện lợi.
+,そば,bên cạnh/ gần|駅のそばに住んでいます。|Tôi sống gần nhà ga.
+BIỂU TRẮC,表側 (おもてがわ),mặt trước/ phía mặt trước|カードの表側に名前があります。|Tên ở mặt trước tấm thẻ.
+LÝ TRẮC,裏側 (うらがわ),mặt sau/ phía sau|建物の裏側に駐車場があります。|Bãi đỗ xe ở phía sau tòa nhà.
+CHÂN THƯỢNG,真上 (まうえ),ngay phía trên/ thẳng phía trên|私の部屋の真上に猫が住んでいます。|Ngay phía trên phòng tôi có một con mèo sống.
+CHÂN HẠ,真下 (ました),ngay phía dưới/ thẳng phía dưới|橋の真下を船が通りました。|Con thuyền đi qua ngay bên dưới cây cầu.
+CHÂN HẬU,真後ろ (まうしろ),ngay phía sau/ ngay sau lưng|私の真後ろに先生が立っていました。|Thầy giáo đứng ngay sau lưng tôi.
+CHÂN HOÀNH,真横 (まよこ),ngay bên cạnh/ sát bên|駅の真横にホテルがあります。|Ngay sát nhà ga có khách sạn.
+CHÂN CHÍNH DIỆN,真正面 (ましょうめん),ngay chính diện/ thẳng phía trước|家の真正面に公園があります。|Ngay trước mặt nhà có công viên.
+TIỀN HẬU,前後 (ぜんご),trước và sau/ khoảng|車の前後をよく見てください。|Hãy nhìn kỹ phía trước và phía sau xe.
+TẢ HỮU,左右 (さゆう),trái và phải/ hai bên|道を渡るときは左右をよく見ましょう。|Khi qua đường hãy nhìn kỹ hai bên.
+THƯỢNG HẠ,上下 (じょうげ),trên và dưới/ lên xuống|この箱は上下を逆にしないでください。|Đừng lật ngược trên dưới chiếc hộp này.
+TIỀN PHƯƠNG,前方 (ぜんぽう),phía trước (văn viết)|前方に大きな山が見えます。|Phía trước có thể nhìn thấy một ngọn núi lớn.
+HẬU PHƯƠNG,後方 (こうほう),phía sau (văn viết)|後方の席は空いています。|Những ghế phía sau đang trống.
+HỮU THỦ,右手 (みぎて),bên tay phải/ phía bên phải|右手に海が見えます。|Bên tay phải có thể nhìn thấy biển.
+TẢ THỦ,左手 (ひだりて),bên tay trái/ phía bên trái|左手に郵便局があります。|Bên tay trái có bưu điện.
+ĐÔNG TRẮC,東側 (ひがしがわ),phía đông|駅の東側は静かです。|Phía đông nhà ga yên tĩnh.
+TÂY TRẮC,西側 (にしがわ),phía tây|西側の窓から夕日が見えます。|Từ cửa sổ phía tây có thể ngắm hoàng hôn.
+NAM TRẮC,南側 (みなみがわ),phía nam|南側の部屋は明るいです。|Phòng phía nam sáng sủa.
+BẮC TRẮC,北側 (きたがわ),phía bắc|北側の部屋は冬寒いです。|Phòng phía bắc mùa đông lạnh.
+PHƯƠNG GIÁC,方角 (ほうがく),phương hướng/ hướng (đông tây nam bắc)|駅はどの方角ですか。|Nhà ga ở hướng nào?
+HƯỚNG,向き (むき),hướng/ chiều|この部屋は南向きです。|Căn phòng này quay hướng nam.
+TRUNG ƯƠNG,中央 (ちゅうおう),trung tâm/ chính giữa|部屋の中央にテーブルがあります。|Ở chính giữa phòng có cái bàn.
+ĐOAN,端 (はし),mép/ rìa/ đầu (mút)|道の端を歩いてください。|Hãy đi ở mép đường.
+TIÊN ĐẦU,先頭 (せんとう),đầu hàng/ người đi đầu|列の先頭に並びました。|Tôi đã xếp ở đầu hàng.
+,こちら,phía này/ đằng này|出口はこちらです。|Lối ra ở phía này.
+,そちら,phía đó/ đằng đó|そちらに座ってください。|Mời ngồi ở chỗ đó.
+,あちら,phía kia/ đằng kia|トイレはあちらです。|Nhà vệ sinh ở đằng kia.
+,どちら,phía nào/ đằng nào|駅はどちらですか。|Nhà ga ở phía nào?
 # ── Bốn mùa ──
 HẠ HƯU,夏休み (なつやすみ),kỳ nghỉ hè|夏休みに国へ帰ります。|Kỳ nghỉ hè tôi sẽ về nước.
 ĐÔNG HƯU,冬休み (ふゆやすみ),kỳ nghỉ đông|冬休みはスキーに行きたいです。|Kỳ nghỉ đông tôi muốn đi trượt tuyết.

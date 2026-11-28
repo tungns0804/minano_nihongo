@@ -233,4 +233,13 @@ export const TOPIC_CATALOG: readonly TopicCatalogEntry[] = [
     wordCount: 148,
     sourceCount: 26,
   },
+  {
+    id: 'tu-chi-huong',
+    japanese: '位置を表す言葉',
+    vietnamese: 'Từ chỉ hướng & vị trí',
+    description: 'Trước/sau, trái/phải, trên/dưới, mặt trước/mặt sau, bên cạnh, đối diện… — xếp từng cặp đối nhau liền nhau để dễ nhớ và dễ phân biệt.',
+    icon: '↔️',
+    wordCount: 68,
+    sourceCount: 11,
+  },
 ];

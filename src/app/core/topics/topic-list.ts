@@ -1,7 +1,7 @@
 import type { TopicDef } from './topic.model';
 
 /**
- * HAI MƯƠI LĂM CHỦ ĐỀ TỪ VỰNG — nguồn khai bằng tay DUY NHẤT của tab "Chủ đề".
+ * HAI MƯƠI SÁU CHỦ ĐỀ TỪ VỰNG — nguồn khai bằng tay DUY NHẤT của tab "Chủ đề".
  *
  * ── Chọn chủ đề theo cái gì ───────────────────────────────────────────────
  * Theo những mảng đề tài mà đề N3 quay đi quay lại: phần 文字・語彙 hỏi từ trong
@@ -647,6 +647,45 @@ export const TOPIC_DEFS: readonly TopicDef[] = [
       // Cảm xúc, dáng vẻ (từ láy)
       'にこにこ', 'どきどき', 'わくわく', 'いらいら', 'がっかり', 'びっくり', 'ほっと',
       'ぺらぺら', 'ぶらぶら', 'ふらふら',
+    ],
+  },
+  {
+    id: 'tu-chi-huong',
+    japanese: '位置を表す言葉',
+    vietnamese: 'Từ chỉ hướng & vị trí',
+    description: 'Trước/sau, trái/phải, trên/dưới, mặt trước/mặt sau, bên cạnh, đối diện… — xếp từng cặp đối nhau liền nhau để dễ nhớ và dễ phân biệt.',
+    icon: '↔️',
+    // Từng cặp đối nghĩa liền nhau như hai chủ đề tự/tha động từ, để một lượt 10/20 câu
+    // không tách đôi một cặp. Khác "Phương hướng & vị trí": chỉ có từ chỉ vị trí,
+    // không có động từ rẽ / đi hay tên địa điểm.
+    words: [
+      '前', '後ろ',
+      '右', '左',
+      '上', '下',
+      '中', '外',
+      '内側', '外側',
+      '表', '裏',
+      '表側', '裏側',
+      '右側', '左側',
+      '右手', '左手',
+      '前方', '後方',
+      '手前', '向こう',
+      '東', '西',
+      '南', '北',
+      '東側', '西側',
+      '南側', '北側',
+      '真上', '真下',
+      '真正面', '真後ろ',
+      'こちら', 'あちら',
+      // Bộ ba / từ ghép hai hướng
+      'そちら', 'どちら',
+      '前後', '左右', '上下',
+      // Bên cạnh, đối diện
+      '隣', '横', 'そば', '真横', '向かい', '向かい側', '反対側', '正面', '斜め',
+      // Giữa, xung quanh, góc, mép
+      '真ん中', '中央', '間', '周り', '奥', '隅', '角', '端', '突き当たり', '先頭', '底',
+      // Gần xa, hướng
+      '近く', '遠く', 'まっすぐ', '方向', '方角', '向き', '方',
     ],
   },
 ];
