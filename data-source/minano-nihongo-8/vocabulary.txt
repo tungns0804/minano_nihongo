@@ -1,27 +1,27 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 10-12 (các dòng đánh số bài 8).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-TĨNH,静か (しずか),yên tĩnh
-HỮU DANH,有名 (ゆうめい),nổi tiếng
+TĨNH,静か (しずか),yên tĩnh|図書館は静かです。|Thư viện yên tĩnh.
+HỮU DANH,有名 (ゆうめい),nổi tiếng|京都は有名な町です。|Kyoto là thành phố nổi tiếng.
 THÂN THIẾT,親切 (しんせつ),tốt bụng, thân thiện|ここの人はみんな親切です。|Mọi người ở đây đều tốt bụng.
 NGUYÊN KHÍ,元気 (げんき),khỏe|お元気ですか。|Bạn có khỏe không?
-HẠ,暇 (ひま),rảnh rỗi
-TIỆN LỢI,便利 (べんり),tiện lợi
+HẠ,暇 (ひま),rảnh rỗi|今日は暇です。|Hôm nay tôi rảnh.
+TIỆN LỢI,便利 (べんり),tiện lợi|このパソコンは便利です。|Cái máy tính này tiện lợi.
 ĐẠI,大きい (おおきい),lớn, to|東京は大きい町です。|Tokyo là một thành phố lớn.
 TIỂU,小さい (ちいさい),bé, nhỏ|これは小さいかばんです。|Đây là cái cặp nhỏ.
 TÂN,新しい (あたらしい),mới|新しい靴を買いました。|Tôi đã mua giày mới.
 CỔ,古い (ふるい),cũ|これは古いお寺です。|Đây là ngôi chùa cổ.
-ÁC,悪い (わるい),xấu
+ÁC,悪い (わるい),xấu|今日は天気が悪いです。|Hôm nay thời tiết xấu.
 THỬ,暑い (あつい),nóng|今日は暑いです。|Hôm nay trời nóng.
-NHIỆT,熱い (あつい),nóng
+NHIỆT,熱い (あつい),nóng|このお茶は熱いです。|Trà này nóng.
 HÀN,寒い (さむい),lạnh, rét|北海道の冬は寒いです。|Mùa đông ở Hokkaido lạnh.
-LÃNH,冷たい (つめたい),lạnh, buốt
-NAN,難しい (むずかしい),khó
-DỊ,易しい (やさしい),dễ
+LÃNH,冷たい (つめたい),lạnh, buốt|冷たい水が飲みたいです。|Tôi muốn uống nước lạnh.
+NAN,難しい (むずかしい),khó|日本語は難しいですか。|Tiếng Nhật có khó không?
+DỊ,易しい (やさしい),dễ|この問題は易しいです。|Câu hỏi này dễ.
 CAO,高い (たかい),đắt, cao|このかばんは高いです。|Cái cặp này đắt.
 AN,安い (やすい),rẻ|この店は安いです。|Cửa hàng này rẻ.
 ĐÊ,低い (ひくい),thấp|この山は低いです。|Ngọn núi này thấp.
-MANG,忙しい (いそがしい),bận
+MANG,忙しい (いそがしい),bận|今週はとても忙しいです。|Tuần này tôi rất bận.
 LẠC/ NHẠC,楽しい (たのしい),vui|日本の生活は楽しいです。|Cuộc sống ở Nhật vui.
 BẠCH,白い (しろい),trắng|白いシャツを着ています。|Tôi đang mặc áo sơ mi trắng.
 HẮC,黒い (くろい),Đen|黒い車が好きです。|Tôi thích ô tô màu đen.
@@ -35,4 +35,4 @@ XA,車 (くるま),xe ô tô|これは新しい車です。|Đây là chiếc ô
 SỞ,所 (ところ),nơi, chỗ|奈良は静かな所です。|Nara là một nơi yên tĩnh.
 LIÊU,寮 (りょう),kí túc xá|寮の部屋は狭いです。|Phòng ký túc xá chật.
 MIỄN CƯỜNG,勉強 (べんきょう),học|日本語の勉強はどうですか。|Việc học tiếng Nhật thế nào?
-SINH HOẠT,生活 (せいかつ),cuộc sống, sinh hoạt
+SINH HOẠT,生活 (せいかつ),cuộc sống, sinh hoạt|日本の生活はどうですか。|Cuộc sống ở Nhật thế nào?

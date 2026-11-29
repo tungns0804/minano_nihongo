@@ -1,20 +1,20 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 25-26 (các dòng đánh số bài 18).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-TẨY,洗います (あらいます),Rửa
-ĐÀN/ ĐẠN,弾きます (ひきます),Chơi (nhạc cụ)
+TẨY,洗います (あらいます),Rửa|ご飯を食べる前に、手を洗います。|Trước khi ăn cơm tôi rửa tay.
+ĐÀN/ ĐẠN,弾きます (ひきます),Chơi (nhạc cụ)|ピアノを弾くことができます。|Tôi có thể chơi piano.
 CA,歌います (うたいます),Hát|カラオケで歌います。|Tôi hát ở karaoke.
 TẬP,集めます (あつめます),Sưu tầm, thu thập|趣味は切手を集めることです。|Sở thích của tôi là sưu tầm tem.
-SẢ,捨てます (すてます),Vứt, bỏ đi
-HOÁN,換えます (かえます),Đổi
+SẢ,捨てます (すてます),Vứt, bỏ đi|ここにごみを捨てないでください。|Đừng vứt rác ở đây.
+HOÁN,換えます (かえます),Đổi|円をドルに換えます。|Tôi đổi yên sang đô la.
 VẬN CHUYỂN,運転します (うんてんします),Lái|車を運転することができます。|Tôi có thể lái ô tô.
 DỰ ƯỚC,予約します (よやくします),Đặt chỗ, đặt trước|レストランを予約します。|Tôi đặt chỗ ở nhà hàng.
 KIẾN HỌC,見学します (けんがくします),Thăm quan với mục đích học tập|工場を見学します。|Tôi tham quan nhà máy.
-QUỐC TẾ,国際～ (こくさい～),~ Quốc tế
+QUỐC TẾ,国際～ (こくさい～),~ Quốc tế|国際電話をかけます。|Tôi gọi điện thoại quốc tế.
 HIỆN KIM,現金 (げんきん),Tiền mặt|現金で払います。|Tôi trả bằng tiền mặt.
 THÚ VỊ,趣味 (しゅみ),Sở thích, thú vui|私の趣味は写真を撮ることです。|Sở thích của tôi là chụp ảnh.
-NHẬT KÝ,日記 (にっき),Nhật ký
-KỲ,お祈り (おいのり),Việc cầu nguyện
+NHẬT KÝ,日記 (にっき),Nhật ký|毎晩日記を書きます。|Tối nào tôi cũng viết nhật ký.
+KỲ,お祈り (おいのり),Việc cầu nguyện|寝る前にお祈りをします。|Tôi cầu nguyện trước khi ngủ.
 KHOA TRƯỜNG,課長 (かちょう),Tổ trưởng|課長はもう帰りました。|Tổ trưởng đã về rồi.
 BỘ TRƯỞNG,部長 (ぶちょう),Trưởng phòng|部長に書類を出します。|Tôi nộp giấy tờ cho trưởng phòng.
 XÃ TRƯỞNG,社長 (しゃちょう),Giám đốc|社長は今会議中です。|Giám đốc bây giờ đang họp.

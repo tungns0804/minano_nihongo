@@ -1,16 +1,17 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 7-9 (các dòng đánh số bài 6).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-THỰC,食べる (たべる),ăn
-ẨM,飲む (のむ),uống
-HẤP,吸う (すう),hút
-KIẾN,見る (みる),xem, nhìn, trông
-VĂN,聞く (きく),nghe
-ĐỘC,読む (よむ),đọc
-THƯ,書く (かく),viết, vẽ
+# Ngoại lệ: bản scan in "撮りる (とりる)" — không có động từ đó; sửa thành 撮る (とる) (2026-11-29).
+THỰC,食べる (たべる),ăn|朝ご飯にパンを食べる。|Bữa sáng tôi ăn bánh mì.
+ẨM,飲む (のむ),uống|毎朝コーヒーを飲む。|Sáng nào tôi cũng uống cà phê.
+HẤP,吸う (すう),hút|父はたばこを吸う。|Bố tôi hút thuốc lá.
+KIẾN,見る (みる),xem, nhìn, trông|夜、テレビを見る。|Buổi tối tôi xem tivi.
+VĂN,聞く (きく),nghe|毎日音楽を聞く。|Ngày nào tôi cũng nghe nhạc.
+ĐỘC,読む (よむ),đọc|電車の中で本を読む。|Tôi đọc sách trên tàu.
+THƯ,書く (かく),viết, vẽ|友達に手紙を書く。|Tôi viết thư cho bạn.
 MÃI,買う (かう),mua|スーパーで野菜を買う。|Tôi mua rau ở siêu thị.
-TOÁT,撮りる (とりる),chụp
-HỘI,会う (あう),gặp
+TOÁT,撮る (とる),chụp|公園で写真を撮る。|Tôi chụp ảnh ở công viên.
+HỘI,会う (あう),gặp|駅で友達に会う。|Tôi gặp bạn ở nhà ga.
 TRIỀU,朝ごはん (あさごはん),cơm sáng|朝ごはんを食べません。|Tôi không ăn sáng.
 TRÚ,昼ごはん (ひるごはん),cơm trưa|いっしょに昼ごはんを食べませんか。|Cùng ăn trưa nhé?
 VÃN,晩ごはん (ばんごはん),cơm tối|晩ごはんは何を食べますか。|Bữa tối bạn ăn gì?
@@ -25,11 +26,11 @@ HỒNG TRÀ,紅茶 (こうちゃ),trà đen|紅茶に牛乳を入れます。|T�
 NGƯU NHŨ,牛乳 (ぎゅうにゅう),sữa bò|毎朝牛乳を飲みます。|Sáng nào tôi cũng uống sữa.
 TỬU,お酒 (おさけ),rượu, rượu sake|お酒を飲みません。|Tôi không uống rượu.
 ẢNH HỌA,映画 (えいが),phim, điện ảnh|日曜日に映画を見ます。|Chủ nhật tôi xem phim.
-THỦ CHỈ,手紙 (てがみ),thư
+THỦ CHỈ,手紙 (てがみ),thư|家族に手紙を書きます。|Tôi viết thư cho gia đình.
 TẢ CHÂN,写真 (しゃしん),ảnh|公園で写真を撮ります。|Tôi chụp ảnh ở công viên.
 ĐIẾM,店 (みせ),cửa hàng, tiệm|あの店で靴を買いました。|Tôi đã mua giày ở cửa hàng kia.
 ĐÌNH,庭 (にわ),vườn|庭で写真を撮ります。|Tôi chụp ảnh trong vườn.
 TÚC ĐỀ,宿題 (しゅくだい),bài tập về nhà|今晩宿題をします。|Tối nay tôi làm bài tập về nhà.
 HOA KIẾN,お花見 (おはなみ),việc ngắm hoa anh đào|週末、公園でお花見をします。|Cuối tuần tôi đi ngắm hoa anh đào ở công viên.
-HÀ,何 (なに),cái gì, gì
+HÀ,何 (なに),cái gì, gì|日曜日、何をしますか。|Chủ nhật bạn làm gì?
 THỜI THỜI,時々 (ときどき),thỉnh thoảng|時々図書館へ行きます。|Thỉnh thoảng tôi đi thư viện.

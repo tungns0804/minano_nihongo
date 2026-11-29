@@ -1,11 +1,11 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 1-2 (các dòng đánh số bài 1).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-TƯ,私 (わたし),Tôi
-TƯ ĐẠT,私達 (わたしたち),Chúng tôi, chúng ta
-NHÂN,あの人 (あのひと),Người kia, người đó
-PHƯƠNG,あの方 (あのかた),Vị kia
-GIAI,皆さん (みなさん),Các anh chị, các ông bà, các bạn, quý vị
+TƯ,私 (わたし),Tôi|私はベトナム人です。|Tôi là người Việt Nam.
+TƯ ĐẠT,私達 (わたしたち),Chúng tôi, chúng ta|私達は学生です。|Chúng tôi là sinh viên.
+NHÂN,あの人 (あのひと),Người kia, người đó|あの人はだれですか。|Người kia là ai vậy?
+PHƯƠNG,あの方 (あのかた),Vị kia|あの方はどなたですか。|Vị kia là ai ạ?
+GIAI,皆さん (みなさん),Các anh chị, các ông bà, các bạn, quý vị|皆さん、おはようございます。|Chào buổi sáng mọi người.
 TIÊN SINH,先生 (せんせい),Thầy/ cô|山田先生は日本語の先生です。|Thầy Yamada là giáo viên tiếng Nhật.
 GIÁO SƯ,教師 (きょうし),Giáo viên|母は小学校の教師です。|Mẹ tôi là giáo viên tiểu học.
 HỌC SINH,学生 (がくせい),Học sinh, sinh viên|私は学生です。|Tôi là sinh viên.
@@ -18,5 +18,5 @@ NGHIÊN CỨU GIẢ,研究者 (けんきゅうしゃ),Nhà nghiên cứu|ワッ�
 BỆNH VIỆN,病院 (びょういん),Bệnh viện|病院は駅の近くにあります。|Bệnh viện ở gần nhà ga.
 ĐIỆN KHÍ,電気 (でんき),Điện, Đèn điện|電気をつけてください。|Hãy bật đèn lên.
 HÀ TUẾ,何歳 (なんさい),Mấy tuổi, bao nhiêu tuổi|お子さんは何歳ですか。|Con anh chị mấy tuổi rồi?
-TRUNG QUỐC,中国 (ちゅうごく),Trung Quốc
-NHẬT BẢN,日本 (にほん),Nhật Bản
+TRUNG QUỐC,中国 (ちゅうごく),Trung Quốc|ワンさんは中国の医者です。|Anh Vương là bác sĩ người Trung Quốc.
+NHẬT BẢN,日本 (にほん),Nhật Bản|山田さんは日本人です。|Anh Yamada là người Nhật.

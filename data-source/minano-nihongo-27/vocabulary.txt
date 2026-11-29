@@ -11,10 +11,10 @@ TỰ,飼います (かいます),nuôi|猫を飼います。|Tôi nuôi mèo.
 KIẾN,建てます (たてます),xây/ xây dựng|家を建てます。|Tôi xây nhà.
 ĐẠO TẨU,道を走ります (みちをはしります),chạy trên đường|車が道を走ります。|Ô tô chạy trên đường.
 HƯU THỦ,休みを取ります (やすみをとります),xin nghỉ/ nghỉ phép|明日休みを取ります。|Ngày mai tôi xin nghỉ.
-SƠN/SAN KIẾN,山が見えます (やまがみえます),có thể nhìn thấy núi|窓から山が見えます。
-ÂM VĂN,音が聞こえます (おとがきこえます),có thể nghe thấy âm thanh|遠くで音が聞こえます。
-KHÔNG CẢNG,空港ができます (くうこうができます),sân bay được hoàn thành|町に新しい空港ができました。
-GIÁO THẤT KHAI,教室を開きます (きょうしつをひらきます),mở lớp học|日本語の教室を開きます。
+SƠN/SAN KIẾN,山が見えます (やまがみえます),có thể nhìn thấy núi|窓から山が見えます。|Từ cửa sổ có thể nhìn thấy núi.
+ÂM VĂN,音が聞こえます (おとがきこえます),có thể nghe thấy âm thanh|遠くで音が聞こえます。|Có thể nghe thấy âm thanh ở đằng xa.
+KHÔNG CẢNG,空港ができます (くうこうができます),sân bay được hoàn thành|町に新しい空港ができました。|Ở thành phố đã có sân bay mới.
+GIÁO THẤT KHAI,教室を開きます (きょうしつをひらきます),mở lớp học|日本語の教室を開きます。|Tôi mở lớp dạy tiếng Nhật.
 ĐIỂU,鳥 (とり),chim|空に鳥が飛んでいます。|Chim đang bay trên trời.
 THANH,声 (こえ),tiếng nói/ giọng nói|きれいな声ですね。|Giọng hay quá nhỉ.
 BA,波 (なみ),sóng|海で高い波があります。|Ở biển có sóng cao.
@@ -32,13 +32,13 @@ GIA,家 (いえ),nhà|新しい家を建てます。|Tôi xây nhà mới.
 TỬ CUNG,子供たち (こどもたち),trẻ em/ trẻ con/ con cái|公園で子供たちが遊んでいます。|Bọn trẻ đang chơi trong công viên.
 ĐẠI HẢO,大好き (だいすき),rất thích/ thích lắm|私は猫が大好きです。|Tôi rất thích mèo.
 MẠN HỌA,漫画 (まんが),truyện tranh/ manga|休みの日に漫画を読みます。|Ngày nghỉ tôi đọc truyện tranh.
-CHỦ NHÂN CÔNG,主人公 (しゅじんこう),nhân vật chính|この映画の主人公はかっこいいです。
-HÌNH,形 (かたち),hình/ dạng/ hình dạng|このチョコレートは星の形をしています。
+CHỦ NHÂN CÔNG,主人公 (しゅじんこう),nhân vật chính|この映画の主人公はかっこいいです。|Nhân vật chính của bộ phim này rất ngầu.
+HÌNH,形 (かたち),hình/ dạng/ hình dạng|このチョコレートは星の形をしています。|Thanh sô-cô-la này có hình ngôi sao.
 BẤT TƯ NGHỊ,不思議 (ふしぎ),kỳ lạ/ khó tin/ bí ẩn|この話はとても不思議です。|Câu chuyện này thật kỳ lạ.
 LỆ,例えば (たとえば),ví dụ như/ chẳng hạn/ ví dụ|例えば、この問題を見てください。|Ví dụ như, hãy xem bài này.
 PHÓ,付けます (つけます),lắp/ gắn/ ghép thêm/ đặt tên|ノートに名前を付けます。|Tôi ghi tên vào vở.
 TỰ DO,自由に (じゆうに),tự do/ tuỳ thích/ thoải mái|ここで自由に写真を撮ることができます。|Ở đây có thể chụp ảnh thoải mái.
 KHÔNG,空 (そら),bầu trời/ trời|今日の空は青くてきれいです。|Bầu trời hôm nay xanh và đẹp.
-PHI,飛びます (とびます),bay|鳥が空を飛んでいます。
+PHI,飛びます (とびます),bay|鳥が空を飛んでいます。|Chim đang bay trên trời.
 TỰ PHÂN,自分 (じぶん),bản thân/ mình/ tự mình|自分一人でやります。|Tôi tự làm một mình.
 TƯƠNG LAI,将来 (しょうらい),tương lai|将来、医者になりたいです。|Trong tương lai tôi muốn trở thành bác sĩ.

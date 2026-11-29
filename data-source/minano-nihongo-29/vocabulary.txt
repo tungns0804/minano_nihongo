@@ -30,16 +30,16 @@ CHI,枝 (えだ),cành cây|木の枝が折れそうです。|Cành cây sắp g
 DỊCH VIÊN,駅員 (えきいん),nhân viên nhà ga|駅員に道を尋ねます。|Tôi hỏi đường nhân viên nhà ga.
 BIÊN,この辺 (このへん),xung quanh đây/ gần đây|この辺は静かです。|Khu này yên tĩnh.
 TIÊN,お先にどうぞ (おさきにどうぞ),Xin mời anh/chị đi trước.|エレベーターで「お先にどうぞ」と言います。|Trong thang máy, người ta nói "Mời anh đi trước".
-KIM ĐIỆN XA,今の電車 (いまのでんしゃ),đoàn tàu vừa rồi|今の電車に忘れ物をしました。
+KIM ĐIỆN XA,今の電車 (いまのでんしゃ),đoàn tàu vừa rồi|今の電車に忘れ物をしました。|Tôi đã để quên đồ trên chuyến tàu vừa rồi.
 VONG VẬT,忘れ物 (わすれもの),vật để quên|電車の中に忘れ物をしました。|Tôi đã để quên đồ trên tàu.
 GIÁC,覚えていません (おぼえていません),Tôi không nhớ.|その人の名前は覚えていません。|Tôi không nhớ tên người đó.
 VÕNG BẰNG,網棚 (あみだな),giá lưới/ giá để hành lý (trên tàu)|網棚に荷物を置きます。|Tôi để hành lý lên giá lưới.
 XÁC,確か (たしか),nếu không lầm thì|確か来週だったと思います。|Nếu tôi nhớ không nhầm thì là tuần sau.
-TỨ CỐC,四ツ谷 (よつや),tên một nhà ga ở Tokyo|四ツ谷駅で降ります。
+TỨ CỐC,四ツ谷 (よつや),tên một nhà ga ở Tokyo|四ツ谷駅で降ります。|Tôi xuống ở ga Yotsuya.
 ĐỊA CHẤN,地震 (じしん),động đất|ゆうべ大きな地震がありました。|Tối qua đã có một trận động đất lớn.
 BÍCH,壁 (かべ),bức tường|壁に絵を掛けます。|Tôi treo tranh lên tường.
-CHÂM,針 (はり),kim đồng hồ|時計の針が止まっています。
-CHỈ,指します (さします),chỉ/ trỏ|時計の針が12時を指しています。
+CHÂM,針 (はり),kim đồng hồ|時計の針が止まっています。|Kim đồng hồ đang đứng yên.
+CHỈ,指します (さします),chỉ/ trỏ|時計の針が12時を指しています。|Kim đồng hồ đang chỉ 12 giờ.
 DỊCH TIỀN,駅前 (えきまえ),khu vực trước nhà ga|駅前で友達と待ち合わせます。|Tôi hẹn gặp bạn ở trước nhà ga.
 ĐẢO,倒れます (たおれます),đổ/ ngã|地震で本棚が倒れました。|Giá sách bị đổ vì động đất.
 TÂY,西 (にし),tây/ phía tây|太陽は西に沈みます。|Mặt trời lặn ở phía tây.

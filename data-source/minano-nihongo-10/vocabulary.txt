@@ -8,7 +8,7 @@ NỮ TỬ,女の子 (おんなのこ),cô con gái|あの女の子は私の妹�
 KHUYỂN,犬 (いぬ),chó|庭に犬がいます。|Trong vườn có con chó.
 MIÊU,猫 (ねこ),Mèo|いすの上に猫がいます。|Trên ghế có con mèo.
 MỘC,木 (き),cây, gỗ|家の前に大きい木があります。|Trước nhà có một cái cây to.
-VẬT,物 (もの),vật, đồ vật
+VẬT,物 (もの),vật, đồ vật|机の上にいろいろな物があります。|Trên bàn có nhiều đồ vật.
 ĐIỆN TRÌ,電池 (でんち),Pin|時計の電池が切れました。|Pin đồng hồ hết rồi.
 TƯƠNG,箱 (はこ),hộp|箱の中に何がありますか。|Trong hộp có gì vậy?
 LÃNH TÀNG KHỐ,冷蔵庫 (れいぞうこ),tủ lạnh|冷蔵庫に牛乳があります。|Trong tủ lạnh có sữa.

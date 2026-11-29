@@ -3,22 +3,22 @@
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
 GIÁC,覚えます (おぼえます),Nhớ|毎日新しい言葉を覚えます。|Mỗi ngày tôi nhớ từ mới.
 VONG,忘れます (わすれます),Quên|宿題を忘れないでください。|Đừng quên bài tập về nhà.
-XUẤT,レポートを出します (レポートをだします),Nộp bản báo cáo
+XUẤT,レポートを出します (レポートをだします),Nộp bản báo cáo|金曜日までにレポートを出さなければなりません。|Phải nộp báo cáo trước thứ sáu.
 PHẤT,払います (はらいます),Trả tiền|お金を払わなければなりません。|Tôi phải trả tiền.
 PHẢN,返します (かえします),Trả lại|図書館に本を返します。|Tôi trả sách cho thư viện.
-XUẤT,出かけます (でかけます),Ra ngoài
-THOÁT,脱ぎます (ぬぎます),Cởi
-TRÌ HÀNH,持って行きます (もっていきます),Mang đi, mang theo
-TRÌ LAI,持って来ます (もってきます),Mang đến
+XUẤT,出かけます (でかけます),Ra ngoài|今晩は出かけないでください。|Tối nay đừng ra ngoài.
+THOÁT,脱ぎます (ぬぎます),Cởi|ここで靴を脱いでください。|Hãy cởi giày ở đây.
+TRÌ HÀNH,持って行きます (もっていきます),Mang đi, mang theo|傘を持って行ってください。|Hãy mang theo ô.
+TRÌ LAI,持って来ます (もってきます),Mang đến|あしたパスポートを持って来てください。|Ngày mai hãy mang hộ chiếu đến.
 TÂM PHỐI,心配します (しんぱいします),Lo lắng|母はいつも私のことを心配しています。|Mẹ lúc nào cũng lo lắng cho tôi.
 TÀN NGHIỆP,残業します (ざんぎょうします),Làm thêm, làm quá giờ|今日は８時まで残業します。|Hôm nay tôi làm thêm đến 8 giờ.
 XUẤT TRƯƠNG,出張します (しゅっちょうします),Đi công tác|来週大阪へ出張します。|Tuần sau tôi đi công tác Osaka.
 DƯỢC ẨM,薬を飲みます (くすりをのみます),Uống thuốc|ご飯を食べてから、薬を飲みます。|Ăn cơm xong tôi uống thuốc.
-PHONG LỮ NHẬP,お風呂に入ります (おふろにはいります),Tắm bồn, vào bồn tắm
-ĐẠI THIẾT,大切 (たいせつ),Quan trọng, quý giá
+PHONG LỮ NHẬP,お風呂に入ります (おふろにはいります),Tắm bồn, vào bồn tắm|熱があるときは、お風呂に入らないでください。|Khi bị sốt thì đừng tắm bồn.
+ĐẠI THIẾT,大切 (たいせつ),Quan trọng, quý giá|これは大切な書類です。|Đây là giấy tờ quan trọng.
 ĐẠI TRƯỢNG PHU,大丈夫 (だいじょうぶ),Không sao, không có vấn đề gì|大丈夫ですか。|Bạn có sao không?
 NGUY,危ない (あぶない),Nguy hiểm|危ないですから、ここで遊ばないでください。|Nguy hiểm lắm nên đừng chơi ở đây.
-VẤN ĐỀ,問題 (もんだい),Vấn đề
+VẤN ĐỀ,問題 (もんだい),Vấn đề|この問題は難しいです。|Câu hỏi này khó.
 ĐÁP,答え (こたえ),Câu trả lời|答えを書いてください。|Hãy viết câu trả lời.
 CẤM YÊN,禁煙 (きんえん),Cấm hút thuốc|ここは禁煙です。|Ở đây cấm hút thuốc.
 KIỆN KHANG BẢO HIỂM CHỨNG,健康保険証 (けんこうほけんしょう),Thẻ bảo hiểm y tế|病院へ健康保険証を持って行ってください。|Hãy mang theo thẻ bảo hiểm y tế đến bệnh viện.

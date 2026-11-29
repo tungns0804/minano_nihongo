@@ -9,17 +9,17 @@
 # Dòng bắt đầu bằng # là ghi chú, sẽ bị bỏ qua.
 MẠI,売れます (うれます),bán chạy/ được bán|このパンはよく売れます。|Loại bánh mì này bán rất chạy.
 DŨNG,踊ります (おどります),nhảy/ khiêu vũ|みんなで踊ります。|Mọi người cùng nhảy.
-TUYỂN,選びます (えらびます),chọn/ lựa chọn|好きなのを選びます。
-VI,違います (ちがいます),khác/ không đúng|意見が違います。
+TUYỂN,選びます (えらびます),chọn/ lựa chọn|好きなのを選びます。|Tôi chọn cái mình thích.
+VI,違います (ちがいます),khác/ không đúng|意見が違います。|Ý kiến khác nhau.
 ĐẠI HỌC THÔNG,大学に通います (だいがくにかよいます),đi đi về về trường đại học|毎日大学に通います。|Ngày nào tôi cũng đi học đại học.
 NHIỆT TÂM,熱心 (ねっしん),nhiệt tâm/ nhiệt tình/ hết lòng|彼は仕事に熱心です。|Anh ấy rất nhiệt tình với công việc.
 ƯU,優しい (やさしい),tình cảm/ hiền lành|先生はとても優しいです。|Thầy giáo rất hiền.
 VĨ,偉い (えらい),vĩ đại/ đáng kính/ đáng khâm phục|彼は偉い人です。|Ông ấy là một người đáng kính.
-TẬP QUÁN,習慣 (しゅうかん),tập quán/ thói quen|朝の習慣があります。
+TẬP QUÁN,習慣 (しゅうかん),tập quán/ thói quen|朝の習慣があります。|Tôi có thói quen buổi sáng.
 KINH NGHIỆM,経験 (けいけん),kinh nghiệm|仕事の経験があります。|Tôi có kinh nghiệm làm việc.
 LỰC,力 (ちから),sức lực/ năng lực|力があります。|Anh ấy khỏe.
 NHÂN KHÍ,人気 (にんき),sự hâm mộ/ sự nổi tiếng|この歌手は人気があります。|Ca sĩ này được nhiều người hâm mộ.
-HÌNH,形 (かたち),hình/ hình dáng|きれいな形ですね。
+HÌNH,形 (かたち),hình/ hình dáng|きれいな形ですね。|Hình dáng đẹp nhỉ.
 SẮC,色 (いろ),màu/ màu sắc|好きな色は何ですか。|Màu bạn thích là màu gì?
 VỊ,味 (あじ),vị/ mùi vị|このスープは良い味です。|Món súp này có vị ngon.
 PHẨM VẬT,品物 (しなもの),hàng hóa/ mặt hàng|品物を見ます。|Tôi xem hàng.
@@ -34,12 +34,12 @@ TỨC TỬ,息子 (むすこ),con trai|私の息子は大学生です。|Con tra
 TỨC TỬ,息子さん (むすこさん),con trai (của người khác)|息子さんはおいくつですか。|Con trai anh chị bao nhiêu tuổi rồi?
 NƯƠNG,娘 (むすめ),con gái|娘は学校へ行きます。|Con gái tôi đi học.
 NƯƠNG,娘さん (むすめさん),con gái (của người khác)|娘さんは元気がいいですね。|Con gái anh chị khỏe khoắn quá nhỉ.
-TỰ PHÂN,自分 (じぶん),bản thân/ mình|自分で考えます。
-TƯƠNG LAI,将来 (しょうらい),tương lai|将来の夢を語ります。
+TỰ PHÂN,自分 (じぶん),bản thân/ mình|自分で考えます。|Tôi tự suy nghĩ.
+TƯƠNG LAI,将来 (しょうらい),tương lai|将来の夢を語ります。|Tôi kể về ước mơ tương lai.
 NGUYỆN,ちょっとお願いがあるんですが (ちょっとおねがいがあるんですが),Tôi có chút việc muốn nhờ anh chị.|ちょっとお願いがあるんですが、いいですか。|Tôi có chút việc muốn nhờ, có được không?
-HỘI THOẠI,会話 (かいわ),hội thoại|日本語の会話を練習します。
-TRI,お知らせ (おしらせ),thông báo|掲示板のお知らせを見ます。
+HỘI THOẠI,会話 (かいわ),hội thoại|日本語の会話を練習します。|Tôi luyện hội thoại tiếng Nhật.
+TRI,お知らせ (おしらせ),thông báo|掲示板のお知らせを見ます。|Tôi xem thông báo trên bảng tin.
 NHẬT,日にち (ひにち),ngày|会議の日にちを決めます。|Chúng tôi quyết định ngày họp.
-THỔ,土 (ど),thứ bảy|毎週土曜日に休みます。
+THỔ,土 (ど),thứ bảy|毎週土曜日に休みます。|Thứ bảy hằng tuần tôi nghỉ.
 THỂ DỤC QUÁN,体育館 (たいいくかん),nhà tập/ nhà thi đấu thể thao|体育館で運動をします。|Tôi tập thể dục ở nhà thi đấu.
 VÔ LIỆU,無料 (むりょう),miễn phí|このサービスは無料です。|Dịch vụ này miễn phí.

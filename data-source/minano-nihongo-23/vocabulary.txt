@@ -1,19 +1,19 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 29-30 (các dòng đánh số bài 23).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-TIÊN SINH VĂN,先生に聞きます (せんせいにききます),Hỏi giáo viên
-HỒI,回します (まわします),Vặn, xoay
-DẪN,引きます (ひきます),Kéo
+TIÊN SINH VĂN,先生に聞きます (せんせいにききます),Hỏi giáo viên|分からないときは、先生に聞きます。|Khi không hiểu tôi hỏi giáo viên.
+HỒI,回します (まわします),Vặn, xoay|このつまみを回すと、音が大きくなります。|Vặn núm này thì âm thanh to lên.
+DẪN,引きます (ひきます),Kéo|このレバーを引くと、水が出ます。|Kéo cần này thì nước chảy ra.
 BIẾN,変えます (かえます),Đổi|このボタンを押すと、温度を変えることができます。|Bấm nút này thì có thể đổi nhiệt độ.
-XÚC,ドアに触ります (ドアにさわります),Sờ vào cửa/ chạm vào cửa
+XÚC,ドアに触ります (ドアにさわります),Sờ vào cửa/ chạm vào cửa|ドアに触らないでください。|Đừng chạm vào cửa.
 ĐIẾU XUẤT,お釣りが出ます (おつりがでます),Tiền thừa (đi) ra|このボタンを押すと、お釣りが出ます。|Bấm nút này thì tiền thừa sẽ ra.
 THỜI KẾ ĐỘNG,時計が動きます (とけいがうごきます),Đồng hồ chạy/ đồng hồ chuyển động|電池を入れると、時計が動きます。|Cho pin vào thì đồng hồ chạy.
 ĐẠO BỘ,道を歩きます (みちをあるきます),Đi bộ trên đường|夜、一人で道を歩くと危ないです。|Ban đêm đi bộ trên đường một mình thì nguy hiểm.
 KIỀU ĐỘ,橋を渡ります (はしをわたります),(Đi) qua cầu|橋を渡ると、右に公園があります。|Qua cầu là có công viên bên phải.
-XA KHÍ,車に気をつけます (くるまにきをつけます),Chú ý ô tô/ cẩn thận với ô tô
+XA KHÍ,車に気をつけます (くるまにきをつけます),Chú ý ô tô/ cẩn thận với ô tô|道を渡るとき、車に気をつけてください。|Khi qua đường hãy cẩn thận với ô tô.
 DẪN VIỆT,引っ越しします (ひっこしします),Chuyển nhà|来月、新しいアパートに引っ越しします。|Tháng sau tôi chuyển đến căn hộ mới.
 ĐIỆN KHÍ ỐC,電気屋 (でんきや),Cửa hàng đồ điện|電気屋でテレビを買いました。|Tôi đã mua tivi ở cửa hàng đồ điện.
-ÂM,音 (おと),Âm thanh
+ÂM,音 (おと),Âm thanh|変な音がします。|Có tiếng động lạ.
 CƠ GIỚI,機械 (きかい),Máy, máy móc|この機械の使い方を教えてください。|Hãy chỉ tôi cách dùng cái máy này.
 CỐ CHƯỚNG,故障 (こしょう),Hỏng|コピー機が故障しています。|Máy photo bị hỏng.
 ĐẠO,道 (みち),Đường|この道をまっすぐ行ってください。|Hãy đi thẳng con đường này.

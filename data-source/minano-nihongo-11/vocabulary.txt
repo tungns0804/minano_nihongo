@@ -1,9 +1,9 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 14-16 (các dòng đánh số bài 11).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-TỬ CUNG,子供がいます (こどもがいます),có con
-NHẬT BẢN,日本にいます (にほんにいます),ở Nhật
-HỘI XÃ HƯU,会社を休みます (かいしゃをやすみます),nghỉ làm việc
+TỬ CUNG,子供がいます (こどもがいます),có con|私は子供がいます。|Tôi có con.
+NHẬT BẢN,日本にいます (にほんにいます),ở Nhật|兄は日本にいます。|Anh trai tôi ở Nhật.
+HỘI XÃ HƯU,会社を休みます (かいしゃをやすみます),nghỉ làm việc|風邪で会社を休みます。|Tôi nghỉ làm vì bị cảm.
 NHÂN,１人 (ひとり),một người|１人で旅行に行きました。|Tôi đã đi du lịch một mình.
 NHÂN,２人 (ふたり),hai người|２人で映画を見ました。|Hai người đã cùng xem phim.
 NHÂN,～人 (～にん),～ người|このクラスに学生が２０人います。|Lớp này có 20 sinh viên.
@@ -14,8 +14,8 @@ THIẾT THỦ,切手 (きって),tem|80円の切手を5枚ください。|Cho t�
 PHONG ĐỒNG,封筒 (ふうとう),phong bì|封筒に手紙を入れます。|Tôi cho thư vào phong bì.
 TỐC ĐẠT,速達 (そくたつ),gửi nhanh|この手紙を速達でお願いします。|Cho tôi gửi lá thư này bằng chuyển phát nhanh.
 THƯ LƯU,書留 (かきとめ),gửi bảo đảm|大切な書類を書留で送りました。|Tôi đã gửi giấy tờ quan trọng bằng thư bảo đảm.
-HÀNG KHÔNG TIỆN,航空便 (こうくうびん),gửi bằng đường hàng không
-THUYỀN TIỆN,船便 (ふなびん),gửi bằng đường biển
+HÀNG KHÔNG TIỆN,航空便 (こうくうびん),gửi bằng đường hàng không|この荷物を航空便でお願いします。|Cho tôi gửi kiện hàng này bằng đường hàng không.
+THUYỀN TIỆN,船便 (ふなびん),gửi bằng đường biển|船便は安いですが、時間がかかります。|Gửi đường biển rẻ nhưng mất thời gian.
 LƯỠNG THÂN,両親 (りょうしん),bố mẹ|両親は国にいます。|Bố mẹ tôi ở trong nước.
 HUYNH ĐỆ,兄弟 (きょうだい),anh chị em|兄弟は何人いますか。|Bạn có mấy anh chị em?
 HUYNH,兄 (あに),anh trai|兄は東京にいます。|Anh trai tôi ở Tokyo.

@@ -8,16 +8,16 @@
 # Dùng dấu | chứ không thêm dấu phẩy, để cột nghĩa vẫn chứa được dấu phẩy.
 # Dòng bắt đầu bằng # là ghi chú, sẽ bị bỏ qua.
 HÀ VẬT GIỚI,荷物が届きます (にもつがとどきます),hành lý được gửi đến|国から荷物が届きました。|Bưu kiện từ quê nhà đã đến.
-THÍ HỢP XUẤT,試合に出ます (しあいにでます),tham gia trận đấu/ ra sân thi đấu|来週の試合に出ます。
-ĐẢ,ワープロを打ちます (ワープロをうちます),đánh máy chữ/ gõ máy chữ|速くワープロを打てるようになりました。
+THÍ HỢP XUẤT,試合に出ます (しあいにでます),tham gia trận đấu/ ra sân thi đấu|来週の試合に出ます。|Tuần sau tôi ra sân thi đấu.
+ĐẢ,ワープロを打ちます (ワープロをうちます),đánh máy chữ/ gõ máy chữ|速くワープロを打てるようになりました。|Tôi đã có thể gõ máy chữ nhanh.
 TRỮ KIM,貯金します (ちょきんします),tiết kiệm tiền/ để dành tiền|車を買うために貯金しています。|Tôi đang tiết kiệm tiền để mua ô tô.
 THÁI,太ります (ふとります),béo lên/ tăng cân|運動しないと太りますよ。|Không vận động là béo lên đấy.
-THÌ QUÁ,7時を過ぎます (7じをすぎます),quá 7 giờ/ qua 7 giờ|もう7時を過ぎました。
-TẬP QUÁN QUÁN,習慣に慣れます (しゅうかんになれます),làm quen với tập quán|日本の習慣に慣れましたか。
+THÌ QUÁ,7時を過ぎます (7じをすぎます),quá 7 giờ/ qua 7 giờ|もう7時を過ぎました。|Đã quá 7 giờ rồi.
+TẬP QUÁN QUÁN,習慣に慣れます (しゅうかんになれます),làm quen với tập quán|日本の習慣に慣れましたか。|Bạn đã quen với tập quán của Nhật chưa?
 NGẠNH,硬い (かたい),cứng|このパンは硬くて食べにくいです。|Bánh mì này cứng nên khó ăn.
 NHUYỄN,軟らかい (やわらかい),mềm|軟らかいベッドで寝たいです。|Tôi muốn ngủ trên chiếc giường êm.
 CÔNG TRƯỜNG,工場 (こうじょう),nhà máy/ phân xưởng|父は自動車の工場で働いています。|Bố tôi làm việc ở nhà máy ô tô.
-KIỆN KHANG,健康 (けんこう),sức khỏe|健康のために毎日歩いています。
+KIỆN KHANG,健康 (けんこう),sức khỏe|健康のために毎日歩いています。|Vì sức khỏe, ngày nào tôi cũng đi bộ.
 KIẾM ĐẠO,剣道 (けんどう),kiếm đạo|大学で剣道を始めました。|Tôi đã bắt đầu tập kiếm đạo ở trường đại học.
 MỖI CHU,毎週 (まいしゅう),hàng tuần|毎週日曜日にプールへ行きます。|Chủ nhật hằng tuần tôi đi bể bơi.
 MỖI NGUYỆT,毎月 (まいつき),hàng tháng|毎月少しずつ貯金します。|Hằng tháng tôi tiết kiệm một ít tiền.
@@ -26,14 +26,14 @@ TẤT,必ず (かならず),nhất định/ chắc chắn|必ず連絡してく�
 TUYỆT ĐỐI,絶対に (ぜったいに),tuyệt đối/ nhất định|絶対に忘れないようにします。|Tôi sẽ cố tuyệt đối không quên.
 THƯỢNG THỦ,上手に (じょうずに),giỏi/ khéo|日本語が上手に話せるようになりたいです。|Tôi muốn có thể nói tiếng Nhật giỏi.
 KHÁCH DẠNG,お客様 (おきゃくさま),quý khách/ khách hàng|お客様がいらっしゃいました。|Khách hàng đã đến rồi.
-ĐẶC BIỆT,特別 (とくべつ),đặc biệt|特別な料理を作りました。
+ĐẶC BIỆT,特別 (とくべつ),đặc biệt|特別な料理を作りました。|Tôi đã nấu một món ăn đặc biệt.
 THỦY VỊNH,水泳 (すいえい),bơi/ môn bơi|水泳を習っています。|Tôi đang học bơi.
 KHÍ TRÌ,気持ち (きもち),cảm giác/ tâm trạng|天気がいいと気持ちがいいです。|Trời đẹp thì thấy dễ chịu.
 THỪA VẬT,乗り物 (のりもの),phương tiện đi lại|この町は乗り物が便利です。|Thị trấn này phương tiện đi lại thuận tiện.
 LỊCH SỬ,歴史 (れきし),lịch sử|日本の歴史を勉強しています。|Tôi đang học lịch sử Nhật Bản.
-THẾ KỶ,世紀 (せいき),thế kỷ|21世紀に入りました。
+THẾ KỶ,世紀 (せいき),thế kỷ|21世紀に入りました。|Đã bước sang thế kỷ 21.
 VIỄN,遠く (とおく),xa/ ở xa|遠くに富士山が見えます。|Có thể nhìn thấy núi Phú Sĩ ở đằng xa.
 KHÍ XA,汽車 (きしゃ),tàu hỏa chạy bằng hơi nước|昔は汽車で旅行しました。|Ngày xưa người ta đi du lịch bằng tàu hơi nước.
 KHÍ THUYỀN,汽船 (きせん),thuyền chạy bằng hơi nước|汽船で島へ渡りました。|Tôi đã sang đảo bằng thuyền hơi nước.
-VẬN,運びます (はこびます),mang/ chở/ vận chuyển|重い荷物を運びます。
-PHI,飛びます (とびます),bay|鳥が空を飛んでいます。
+VẬN,運びます (はこびます),mang/ chở/ vận chuyển|重い荷物を運びます。|Tôi mang hành lý nặng.
+PHI,飛びます (とびます),bay|鳥が空を飛んでいます。|Chim đang bay trên trời.

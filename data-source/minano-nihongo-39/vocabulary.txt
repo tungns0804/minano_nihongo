@@ -15,14 +15,14 @@ NHỤC THIÊU,肉が焼けます (にくがやけます),thịt được nướn
 TỬ,死にます (しにます),chết|事故で人が死にました。|Đã có người chết vì tai nạn.
 AN TÂM,安心します (あんしんします),yên tâm|家族が元気だと聞いて安心しました。|Nghe tin gia đình khỏe mạnh, tôi yên tâm.
 TRÌ KHẮC,遅刻します (ちこくします),đến chậm/ đến muộn|電車が遅れて、遅刻しました。|Tàu đến muộn nên tôi bị trễ.
-TẢO THOÁI,早退します (そうたいします),về sớm/ ra sớm|気分が悪くて早退しました。
+TẢO THOÁI,早退します (そうたいします),về sớm/ ra sớm|気分が悪くて早退しました。|Tôi thấy khó chịu nên đã về sớm.
 LY HÔN,離婚します (りこんします),ly dị/ ly hôn|二人は去年離婚しました。|Hai người đã ly hôn năm ngoái.
-PHỨC TẠP,複雑 (ふくざつ),phức tạp|話が複雑で分かりません。
-TÀ MA,邪魔 (じゃま),cản trở/ choán chỗ|この箱が邪魔で通れません。
-Ô,汚い (きたない),bẩn|手が汚いので、洗ってください。
+PHỨC TẠP,複雑 (ふくざつ),phức tạp|話が複雑で分かりません。|Câu chuyện phức tạp nên tôi không hiểu.
+TÀ MA,邪魔 (じゃま),cản trở/ choán chỗ|この箱が邪魔で通れません。|Cái hộp này choán chỗ nên không đi qua được.
+Ô,汚い (きたない),bẩn|手が汚いので、洗ってください。|Tay bẩn nên hãy rửa đi.
 BI,悲しい (かなしい),buồn/ đau thương|悲しいニュースを聞きました。|Tôi đã nghe một tin buồn.
 SỈ,恥ずかしい (はずかしい),xấu hổ/ thẹn|間違えて恥ずかしかったです。|Tôi nhầm nên thấy xấu hổ.
-ĐỊA CHẤN,地震 (じしん),động đất|地震で電車が止まりました。
+ĐỊA CHẤN,地震 (じしん),động đất|地震で電車が止まりました。|Tàu điện đã dừng vì động đất.
 ĐÀI PHONG,台風 (たいふう),bão|台風が来て、旅行に行けませんでした。|Bão đến nên tôi đã không thể đi du lịch.
 HỎA SỰ,火事 (かじ),hỏa hoạn/ cháy|火事でビルが焼けました。|Tòa nhà bị cháy vì hỏa hoạn.
 SỰ CỐ,事故 (じこ),tai nạn/ sự cố|事故があって、道が込んでいます。|Có tai nạn nên đường đông.
@@ -31,12 +31,12 @@ KIẾN HỢP,お見合い (おみあい),xem mặt/ làm mối|お見合いで�
 HÃN,汗 (あせ),mồ hôi|暑くて汗をかきました。|Trời nóng nên tôi đổ mồ hôi.
 ĐẠI THẾ,大勢 (おおぜい),nhiều người|会場に大勢の人が集まりました。|Rất nhiều người đã tập trung ở hội trường.
 BÌ DẠNG,お疲れ様でした (おつかれさまでした),Anh/chị đã vất vả rồi.|今日もお疲れ様でした。|Hôm nay anh chị cũng vất vả rồi.
-TỨ,伺います (うかがいます),xin đến thăm/ đến thăm|明日3時にお宅へ伺います。
+TỨ,伺います (うかがいます),xin đến thăm/ đến thăm|明日3時にお宅へ伺います。|Ngày mai 3 giờ tôi xin đến thăm nhà anh.
 ĐỒ TRUNG,途中で (とちゅうで),giữa đường/ dọc đường|学校へ行く途中で友達に会いました。|Trên đường đến trường tôi gặp bạn.
 TỊNH,並びます (ならびます),xếp hàng|切符を買うために並びました。|Tôi đã xếp hàng để mua vé.
 ĐẠI NHÂN,大人 (おとな),người lớn|大人は千円、子どもは五百円です。|Người lớn một nghìn yên, trẻ em năm trăm yên.
 DƯƠNG PHỤC,洋服 (ようふく),quần áo kiểu Tây Âu|洋服を着て出かけます。|Tôi mặc quần áo kiểu Âu rồi ra ngoài.
-TÂY DƯƠNG HÓA,西洋化します (せいようかします),Tây Âu hóa|生活が西洋化しました。
+TÂY DƯƠNG HÓA,西洋化します (せいようかします),Tây Âu hóa|生活が西洋化しました。|Cuộc sống đã Tây Âu hóa.
 HỢP,合います (あいます),vừa/ hợp|この靴は足に合いません。|Đôi giày này không vừa chân tôi.
 KIM,今では (いまでは),bây giờ thì|今では日本の生活に慣れました。|Bây giờ thì tôi đã quen với cuộc sống ở Nhật.
-THÀNH NHÂN THỨC,成人式 (せいじんしき),Lễ thành nhân|成人式に着物を着ました。
+THÀNH NHÂN THỨC,成人式 (せいじんしき),Lễ thành nhân|成人式に着物を着ました。|Tôi đã mặc kimono trong lễ thành nhân.

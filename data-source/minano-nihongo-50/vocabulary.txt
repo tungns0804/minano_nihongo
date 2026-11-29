@@ -24,19 +24,19 @@ TỐI SƠ,最初に (さいしょに),đầu tiên/ trước hết|最初に自�
 TỐI HẬU,最後に (さいごに),cuối cùng|最後にお礼を申し上げます。|Cuối cùng, tôi xin gửi lời cảm ơn.
 CHỈ KIM,只今 (ただいま),bây giờ/ vừa mới|只今、社長は席を外しております。|Hiện giờ giám đốc không có ở chỗ ngồi.
 KHẨN TRƯƠNG,緊張します (きんちょうします),căng thẳng/ hồi hộp|発表の前は緊張します。|Trước khi phát biểu tôi thấy hồi hộp.
-PHÓNG TỐNG,放送します (ほうそうします),phát thanh/ phát sóng|試合はテレビで放送されます。
-TOÁT,ビデオに撮ります (ビデオにとります),thu video/ ghi hình|式をビデオに撮りました。
-THƯỞNG KIM,賞金 (しょうきん),tiền thưởng|賞金をいただきました。
-TỰ NHIÊN,自然 (しぜん),tự nhiên/ thiên nhiên|自然が豊かな所です。
-TƯỢNG,像 (ぞう),tượng/ pho tượng|公園に大きい像があります。
-MỘNG,夢がかないます (ゆめがかないます),ước mơ thành hiện thực|やっと夢がかないました。
-HIỆP LỰC,協力します (きょうりょくします),hợp tác/ chung sức|みんなで協力しました。
-TÂM,心から (こころから),từ đáy lòng/ chân thành|心からお礼を申し上げます。
+PHÓNG TỐNG,放送します (ほうそうします),phát thanh/ phát sóng|試合はテレビで放送されます。|Trận đấu được phát sóng trên tivi.
+TOÁT,ビデオに撮ります (ビデオにとります),thu video/ ghi hình|式をビデオに撮りました。|Tôi đã quay video buổi lễ.
+THƯỞNG KIM,賞金 (しょうきん),tiền thưởng|賞金をいただきました。|Tôi đã nhận được tiền thưởng.
+TỰ NHIÊN,自然 (しぜん),tự nhiên/ thiên nhiên|自然が豊かな所です。|Đó là nơi có thiên nhiên phong phú.
+TƯỢNG,像 (ぞう),tượng/ pho tượng|公園に大きい像があります。|Trong công viên có một bức tượng lớn.
+MỘNG,夢がかないます (ゆめがかないます),ước mơ thành hiện thực|やっと夢がかないました。|Cuối cùng ước mơ đã thành hiện thực.
+HIỆP LỰC,協力します (きょうりょくします),hợp tác/ chung sức|みんなで協力しました。|Mọi người đã cùng chung sức.
+TÂM,心から (こころから),từ đáy lòng/ chân thành|心からお礼を申し上げます。|Tôi xin chân thành cảm ơn.
 CẢM TẠ,感謝します (かんしゃします),cảm ơn/ biết ơn|皆様に感謝しております。|Tôi xin cảm ơn mọi người.
 LỄ,お礼 (おれい),lời cảm ơn/ sự cảm ơn|お礼の手紙を書きました。|Tôi đã viết thư cảm ơn.
 BÁI KHẢI,拝啓 (はいけい),Kính gửi (mở đầu thư)|手紙は「拝啓」で始めます。|Lá thư bắt đầu bằng "Kính gửi".
 NGUYÊN KHÍ,お元気でいらっしゃいますか (おげんきでいらっしゃいますか),Anh/chị có khỏe không ạ?|皆様、お元気でいらっしゃいますか。|Mọi người có khỏe không ạ?
 MÊ HOẶC,迷惑をかけます (めいわくをかけます),làm phiền|ご迷惑をかけて申し訳ありません。|Thành thật xin lỗi vì đã làm phiền.
-SINH,生かします (いかします),tận dụng/ phát huy|日本で習ったことを国で生かしたいです。
-THÀNH,お城 (おしろ),lâu đài/ thành|お城を見に行きました。
+SINH,生かします (いかします),tận dụng/ phát huy|日本で習ったことを国で生かしたいです。|Tôi muốn áp dụng những gì đã học ở Nhật vào đất nước mình.
+THÀNH,お城 (おしろ),lâu đài/ thành|お城を見に行きました。|Tôi đã đi xem lâu đài.
 KÍNH CỤ,敬具 (けいぐ),Kính thư (kết thúc thư)|手紙の最後に「敬具」と書きます。|Cuối thư viết "Kính thư".

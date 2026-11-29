@@ -1,10 +1,10 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 31 (các dòng đánh số bài 25).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-KHẢO,考えます (かんがえます),nghĩ, suy nghĩ
-DỊCH TRƯỚC,駅に着きます (えきにつきます),đến ga
+KHẢO,考えます (かんがえます),nghĩ, suy nghĩ|もう一度よく考えます。|Tôi sẽ suy nghĩ kỹ lại một lần nữa.
+DỊCH TRƯỚC,駅に着きます (えきにつきます),đến ga|駅に着いたら、電話してください。|Đến ga thì hãy gọi điện cho tôi.
 LƯU HỌC,留学します (りゅうがくします),du học|お金があったら、日本へ留学します。|Nếu có tiền tôi sẽ đi du học Nhật.
-NIÊN THỦ,年を取ります (としをとります),thêm tuổi
+NIÊN THỦ,年を取ります (としをとります),thêm tuổi|年を取っても、働きたいです。|Dù có già đi tôi vẫn muốn làm việc.
 ĐIỀN XÁ,田舎 (いなか),quê, nông thôn|夏休みは田舎へ帰ります。|Kỳ nghỉ hè tôi về quê.
 ĐẠI SỨ QUÁN,大使館 (たいしかん),đại sứ quán|ビザのことで大使館へ行きました。|Tôi đã đến đại sứ quán vì chuyện visa.
 ỨC,億 (おく),một trăm triệu|宝くじで１億円当たったら、家を買います。|Nếu trúng xổ số 100 triệu yên, tôi sẽ mua nhà.

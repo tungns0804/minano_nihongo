@@ -380,7 +380,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  'おしゃべり|': {
+  'お喋り|おしゃべり': {
     file: 'Women Chatting (30463239711).jpg',
     author: 'Michael Coghlan from Adelaide, Australia',
     license: 'CC BY-SA 2.0',
@@ -531,7 +531,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY-SA 3.0',
     licenseUrl: 'http://creativecommons.org/licenses/by-sa/3.0/',
   },
-  'ごちそう|': {
+  'ご馳走|ごちそう': {
     file: 'Georgian Feast (7).jpg',
     author: 'rugbyxm',
     license: 'CC BY 2.0',
@@ -739,7 +739,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     author: 'U.S. Army JMRC by Spc. Donovon Lynch',
     license: 'Public domain',
   },
-  'ける|': {
+  '蹴る|ける': {
     file: 'Football in Bloomington, Indiana, 1995.jpg',
     author: 'Rick Dikeman',
     license: 'CC BY-SA 3.0',
@@ -827,7 +827,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/4.0',
   },
-  'おごる|': {
+  '奢る|おごる': {
     file: 'Pay the bill.jpg',
     author: 'Benreis',
     license: 'CC BY 3.0',
@@ -999,7 +999,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY 3.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/3.0',
   },
-  'はやる|': {
+  '流行る|はやる': {
     file: '2015-05-02 a baobing restaurant at Yongkang Street, Taipei.jpg',
     author: 'Sun Taro',
     license: 'CC BY-SA 2.0',
@@ -1087,19 +1087,19 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  'こぼれる|': {
+  '零れる|こぼれる': {
     file: 'Badam milk spilled.jpg',
     author: 'DEEPAN RAJA .M',
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  'こぼす|': {
+  '零す|こぼす': {
     file: 'Coffee beans spilling out of a cup.jpg',
     author: 'Christoph',
     license: 'CC0',
     licenseUrl: 'http://creativecommons.org/publicdomain/zero/1.0/deed.en',
   },
-  'ふく|': {
+  '拭く|ふく': {
     file: 'Students wiping windows at the end of the semester in Baozhong Junior High School 2014-06-13.jpg',
     author: '褒忠國中 雲端網',
     license: 'CC BY 2.0',
@@ -1162,14 +1162,14 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC0',
     licenseUrl: 'http://creativecommons.org/publicdomain/zero/1.0/deed.en',
   },
-  'むける|': {
+  '剥ける|むける': {
     file: 'Banane-A-05 cropped.jpg',
     author: 'Priwo',
     license: 'Public domain',
   },
   // Mimikara N3 — Bài 5 (201–250). Chưa có ảnh: 片づけ, 急ぎ, 迎え — Commons không có ảnh
   // nào đúng nghĩa mà không mang bối cảnh nhạy cảm.
-  'むく|': {
+  '剥く|むく': {
     file: 'Man peels an apple with a knife while sitting at a table with a typewriter and a cup of coffee in a vintage setting.jpg',
     author: 'Shixart1985',
     license: 'CC BY 2.0',
@@ -1542,19 +1542,19 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  'うらやましい|': {
+  '羨ましい|うらやましい': {
     file: 'Jealousy by Edvard Munch - Städel - Frankfurt am Main - Germany 2017.jpg',
     author: 'Edvard Munch',
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  'かゆい|': {
+  '痒い|かゆい': {
     file: 'Itch.jpg',
     author: 'Orrling and Tomer S',
     license: 'CC BY-SA 3.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
   },
-  'おとなしい|': {
+  '大人しい|おとなしい': {
     file: 'Two children engaged in creative drawing and reading at a sunlit table.jpg',
     author: 'Shixart1985',
     license: 'CC BY 2.0',
@@ -1663,7 +1663,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY-SA 3.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
   },
-  'おしゃれな|': {
+  'お洒落な|おしゃれな': {
     file: 'Street fashion 2019 .jpg',
     author: 'Ines 2019',
     license: 'CC BY-SA 4.0',
@@ -1675,7 +1675,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  'むだな|': {
+  '無駄な|むだな': {
     file: 'Food waste in a blue waste container.jpg',
     author: 'Nick Saltmarsh',
     license: 'CC BY 2.0',
@@ -1759,7 +1759,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY 2.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
   },
-  'おじぎ|': {
+  'お辞儀|おじぎ': {
     file: 'Japanese-women-standing-at-the-gate-bowing-1962-391749598100.jpg',
     author: 'Unknown photographer',
     license: 'Public domain',
@@ -1834,7 +1834,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     author: 'Bernard Spragg. NZ from Christchurch, New Zealand',
     license: 'Public domain',
   },
-  'うわさ|': {
+  '噂|うわさ': {
     file: 'Child whispering.jpg',
     author: 'Alfredo Castilla',
     license: 'CC BY-SA 2.0',
@@ -2142,7 +2142,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY 2.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
   },
-  'つかむ|': {
+  '掴む|つかむ': {
     file: 'White tailed eagle raftsund square crop.jpg',
     author: 'Christoph Müller (http://www.christophmueller.org)',
     license: 'CC BY 4.0',
@@ -2309,7 +2309,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  'めくる|': {
+  '捲る|めくる': {
     file: 'Antique book page turning.jpg',
     author: 'Pics_Pd',
     license: 'CC0',
@@ -2744,7 +2744,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  'かっこいい|': {
+  '格好いい|かっこいい': {
     file: 'Porsche 911 No 1000000, 70 Years Porsche Sports Car, Berlin (1X7A3888).jpg',
     author: 'Matti Blume',
     license: 'CC BY-SA 4.0',
@@ -2779,7 +2779,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY 2.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
   },
-  'まぶしい|': {
+  '眩しい|まぶしい': {
     file: 'Chappellet Sunset Sun Glare 3 (3845639235).jpg',
     author: 'Total Wine & More',
     license: 'CC BY 2.0',
@@ -2803,7 +2803,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  'すごい|': {
+  '凄い|すごい': {
     file: 'Bratislava New Year Fireworks.jpg',
     author: 'Ondrejk',
     license: 'Public domain',
@@ -2851,7 +2851,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
   },
   // Mimikara N3 — Bài 13 (601–650): ảnh cho 12/50 từ.
-  'いっぱい|': {
+  '一杯|いっぱい': {
     file: 'Cheetah glass full.png',
     author: 'User Malickfan86 on en.wikipedia',
     license: 'CC BY 2.5',
@@ -3194,7 +3194,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY-SA 4.0',
     licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0',
   },
-  'つなぐ|': {
+  '繋ぐ|つなぐ': {
     file: 'Woman holding hands with little girl on the Como lakefront.jpg',
     author: 'Daniel Case',
     license: 'CC BY-SA 3.0',
@@ -3223,7 +3223,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC BY 2.0',
     licenseUrl: 'https://creativecommons.org/licenses/by/2.0',
   },
-  'そろえる|': {
+  '揃える|そろえる': {
     file: 'Genkan-M9774.jpg',
     author: 'Fg2',
     license: 'Public domain',
@@ -3240,7 +3240,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     license: 'CC0',
     licenseUrl: 'http://creativecommons.org/publicdomain/zero/1.0/deed.en',
   },
-  'ためる|': {
+  '溜める|ためる': {
     file: 'Colorful-plastic-chicken-piggy-bank-indonesia.jpg',
     author: 'Undeka 11',
     license: 'CC BY-SA 4.0',
@@ -3453,7 +3453,7 @@ export const VOCAB_IMAGES: Readonly<Record<string, VocabImageSource>> = {
     author: 'Unknown author',
     license: 'Public domain',
   },
-  'ゆでる|': {
+  '茹でる|ゆでる': {
     file: '2020-04-27 12 10 35 Nine Medium Grade A Chicken Eggs from Hillandale Farms boiling in a pot of water in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg',
     author: 'Famartin',
     license: 'CC BY-SA 4.0',

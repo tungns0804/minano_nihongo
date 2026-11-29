@@ -1,12 +1,12 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 3-5 (các dòng đánh số bài 4).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-KHỞI,起きます (おきます),Dậy, thức dậy
-TẨM,寝ます (ねます),Ngủ, đi ngủ
+KHỞI,起きます (おきます),Dậy, thức dậy|毎朝６時に起きます。|Sáng nào tôi cũng dậy lúc 6 giờ.
+TẨM,寝ます (ねます),Ngủ, đi ngủ|毎晩１１時に寝ます。|Tối nào tôi cũng đi ngủ lúc 11 giờ.
 ĐỘNG,働きます (はたらきます),Làm việc|毎日９時から５時まで働きます。|Ngày nào tôi cũng làm việc từ 9 giờ đến 5 giờ.
-HƯU,休みます (やすみます),Nghỉ, nghỉ ngơi
+HƯU,休みます (やすみます),Nghỉ, nghỉ ngơi|日曜日は休みます。|Chủ nhật tôi nghỉ.
 MIỄN CƯỜNG,勉強します (べんきょうします),Học|毎晩日本語を勉強します。|Tối nào tôi cũng học tiếng Nhật.
-CHUNG,終わります (おわります),Hết, kết thúc, xong
+CHUNG,終わります (おわります),Hết, kết thúc, xong|仕事は５時に終わります。|Công việc kết thúc lúc 5 giờ.
 NGÂN HÀNH,銀行 (ぎんこう),Ngân hàng|銀行は３時までです。|Ngân hàng mở đến 3 giờ.
 BƯU TIỆN CỤC,郵便局 (ゆうびんきょく),Bưu điện|郵便局は何時からですか。|Bưu điện mở từ mấy giờ?
 ĐỒ THƯ QUÁN,図書館 (としょかん),Thư viện|図書館は何時までですか。|Thư viện mở đến mấy giờ?
@@ -23,7 +23,7 @@ VÃN,晩 (ばん),Buổi tối, tối|晩ご飯は７時に食べます。|Tôi 
 DẠ,夜 (よる),Buổi tối, khuya|夜１１時に寝ます。|Tôi đi ngủ lúc 11 giờ đêm.
 KIM VÃN,今晩 (こんばん),Tối nay|今晩勉強します。|Tối nay tôi học bài.
 HƯU,休み (やすみ),Nghỉ, nghỉ phép, ngày nghỉ|銀行の休みは土曜日と日曜日です。|Ngân hàng nghỉ thứ bảy và chủ nhật.
-TRÚ HƯU,昼休み (ひるやすみ),Nghỉ trưa
+TRÚ HƯU,昼休み (ひるやすみ),Nghỉ trưa|昼休みは１２時から１時までです。|Giờ nghỉ trưa từ 12 giờ đến 1 giờ.
 MỖI TRIỀU,毎朝 (まいあさ),Hàng sáng, mỗi sáng|毎朝コーヒーを飲みます。|Sáng nào tôi cũng uống cà phê.
 MỖI VÃN,毎晩 (まいばん),Hàng tối, mỗi tối|毎晩１１時に寝ます。|Tối nào tôi cũng ngủ lúc 11 giờ.
 MỖI NHẬT,毎日 (まいにち),Hàng ngày, mỗi ngày|毎日勉強します。|Ngày nào tôi cũng học.

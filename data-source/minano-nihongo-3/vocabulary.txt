@@ -9,9 +9,9 @@ THỤ PHÓ,受付 (うけつけ),bộ phận tiếp tân, phòng thường trự
 BỘ ỐC,部屋 (へや),căn phòng|私の部屋は２階です。|Phòng tôi ở tầng 2.
 THỦ TẨY,お手洗い (おてあらい),nhà vệ sinh, phòng vệ sinh, toa-lét|すみません、お手洗いはどこですか。|Xin lỗi, nhà vệ sinh ở đâu ạ?
 GIAI ĐOẠN,階段 (かいだん),Cầu thang|階段はあそこです。|Cầu thang ở đằng kia.
-QUỐC,お国 (おくに),đất nước
+QUỐC,お国 (おくに),đất nước|お国はどちらですか。|Đất nước anh là ở đâu?
 HỘI XÃ,会社 (かいしゃ),công ty|会社はどこですか。|Công ty ở đâu?
-ĐIỆN THOẠI,電話 (でんわ),máy điện thoại, điện thoại
+ĐIỆN THOẠI,電話 (でんわ),máy điện thoại, điện thoại|電話はどこですか。|Điện thoại ở đâu?
 NGOA,靴 (くつ),giầy|この靴はいくらですか。|Đôi giày này bao nhiêu tiền?
 MẠI TRƯỜNG,売り場 (うりば),quầy bán (trong một cửa hàng bách hóa)|靴の売り場は何階ですか。|Quầy bán giày ở tầng mấy?
 HÀ GIAI,何階 (なんがい),tầng mấy|ワインの売り場は何階ですか。|Quầy rượu vang ở tầng mấy?

@@ -14,14 +14,14 @@ XÁC,確かめます (たしかめます),xác nhận/ kiểm tra lại|予約�
 HỢP,サイズが合います (サイズがあいます),vừa kích thước/ hợp cỡ|サイズが合うかどうか着てみます。|Tôi mặc thử xem có vừa cỡ không.
 XUẤT PHÁT,出発します (しゅっぱつします),xuất phát/ khởi hành|何時に出発するか聞いてみます。|Tôi thử hỏi mấy giờ xuất phát.
 ĐÁO TRƯỚC,到着します (とうちゃくします),đến/ đến nơi|飛行機は3時に到着します。|Máy bay hạ cánh lúc 3 giờ.
-TÚY,酔います (よいます),say|少し酔いました。
+TÚY,酔います (よいます),say|少し酔いました。|Tôi hơi say.
 NGUY HIỂM,危険 (きけん),nguy hiểm|ここは危険ですから、入らないでください。|Ở đây nguy hiểm nên đừng vào.
-TẤT YẾU,必要 (ひつよう),cần thiết|何が必要か教えてください。
-VŨ TRỤ,宇宙 (うちゅう),vũ trụ|宇宙から地球を見てみたいです。
-ĐỊA CẦU,地球 (ちきゅう),trái đất|地球は丸いです。
-VONG NIÊN HỘI,忘年会 (ぼうねんかい),tiệc tất niên|12月に忘年会があります。
-TÂN NIÊN HỘI,新年会 (しんねんかい),tiệc tân niên|新年会に出席します。
-NHỊ THỨ HỘI,二次会 (にじかい),tiệc tăng hai/ bữa tiệc thứ hai|二次会に行きませんか。
+TẤT YẾU,必要 (ひつよう),cần thiết|何が必要か教えてください。|Hãy cho tôi biết cần những gì.
+VŨ TRỤ,宇宙 (うちゅう),vũ trụ|宇宙から地球を見てみたいです。|Tôi muốn thử nhìn trái đất từ vũ trụ.
+ĐỊA CẦU,地球 (ちきゅう),trái đất|地球は丸いです。|Trái đất hình tròn.
+VONG NIÊN HỘI,忘年会 (ぼうねんかい),tiệc tất niên|12月に忘年会があります。|Tháng 12 có tiệc tất niên.
+TÂN NIÊN HỘI,新年会 (しんねんかい),tiệc tân niên|新年会に出席します。|Tôi dự tiệc tân niên.
+NHỊ THỨ HỘI,二次会 (にじかい),tiệc tăng hai/ bữa tiệc thứ hai|二次会に行きませんか。|Đi tăng hai không?
 ĐẠI HỘI,大会 (たいかい),đại hội/ cuộc thi|マラソン大会に出ました。|Tôi đã tham gia cuộc thi marathon.
 BIỂU,表 (おもて),mặt trước/ phía trước|紙の表に名前を書きます。|Tôi viết tên vào mặt trước tờ giấy.
 LÝ,裏 (うら),mặt sau/ phía sau|裏に住所を書いてください。|Hãy viết địa chỉ ở mặt sau.
@@ -37,13 +37,13 @@ TUYẾT TẾ,雪祭り (ゆきまつり),Lễ hội tuyết|札幌の雪祭り�
 THÀNH TÍCH,成績 (せいせき),kết quả/ thành tích|試験の成績がよかったです。|Kết quả bài thi tốt.
 DẠNG TỬ,様子 (ようす),vẻ/ tình hình|外の様子を見てきます。|Tôi ra xem tình hình bên ngoài.
 SỰ KIỆN,事件 (じけん),vụ án/ vụ việc|大きい事件が起きました。|Đã xảy ra một vụ án lớn.
-BỘC ĐẠN,爆弾 (ばくだん),bom|爆弾が見つかりました。
-TÍCH,積みます (つみます),xếp lên/ chất hàng lên|トラックに荷物を積みます。
+BỘC ĐẠN,爆弾 (ばくだん),bom|爆弾が見つかりました。|Người ta đã tìm thấy một quả bom.
+TÍCH,積みます (つみます),xếp lên/ chất hàng lên|トラックに荷物を積みます。|Tôi chất hành lý lên xe tải.
 VẬN CHUYỂN THỦ,運転手 (うんてんしゅ),tài xế|タクシーの運転手に聞いてみます。|Tôi thử hỏi tài xế taxi.
 LY,離れた (はなれた),xa/ cách xa|駅から離れた所に住んでいます。|Tôi sống ở chỗ cách xa nhà ga.
 CẤP,急に (きゅうに),đột nhiên/ gấp|急に雨が降ってきました。|Trời đột nhiên đổ mưa.
 ĐỘNG,動かします (うごかします),làm dịch chuyển/ khởi động|机を動かしてもいいですか。|Tôi dịch cái bàn đi có được không?
-NHẤT SINH HUYỀN MỆNH,一生懸命 (いっしょうけんめい),hết sức/ chăm chỉ|一生懸命勉強しました。
+NHẤT SINH HUYỀN MỆNH,一生懸命 (いっしょうけんめい),hết sức/ chăm chỉ|一生懸命勉強しました。|Tôi đã học hết sức chăm chỉ.
 PHẠM NHÂN,犯人 (はんにん),thủ phạm|犯人はまだ見つかりません。|Thủ phạm vẫn chưa được tìm thấy.
 THỦ NHẬP,手に入れます (てにいれます),có được/ lấy được|珍しい切手を手に入れました。|Tôi đã có được một con tem hiếm.
 KIM,今でも (いまでも),ngay cả bây giờ|今でもよく覚えています。|Đến bây giờ tôi vẫn nhớ rõ.

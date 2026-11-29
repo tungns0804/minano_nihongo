@@ -7,33 +7,33 @@
 #   ĐÀO,逃げます (にげます),chạy trốn/ bỏ chạy|犯人は逃げました。
 # Dùng dấu | chứ không thêm dấu phẩy, để cột nghĩa vẫn chứa được dấu phẩy.
 # Dòng bắt đầu bằng # là ghi chú, sẽ bị bỏ qua.
-KIẾN,見ます (みます),xem/ nhìn|資料を見ます。
-CHÂN,診ます (みます),khám/ khám bệnh|医者が病人を診ます。
-THÁM,探します (さがします),tìm/ tìm kiếm/ tìm cái mình cần|鍵を探します。
-SƯU,捜します (さがします),tìm/ tìm kiếm/ tìm cái bị mất|警察が犯人を捜します。
+KIẾN,見ます (みます),xem/ nhìn|資料を見ます。|Tôi xem tài liệu.
+CHÂN,診ます (みます),khám/ khám bệnh|医者が病人を診ます。|Bác sĩ khám cho bệnh nhân.
+THÁM,探します (さがします),tìm/ tìm kiếm/ tìm cái mình cần|鍵を探します。|Tôi tìm chìa khóa.
+SƯU,捜します (さがします),tìm/ tìm kiếm/ tìm cái bị mất|警察が犯人を捜します。|Cảnh sát truy tìm thủ phạm.
 THỜI GIAN TRÌ,時間に遅れます (じかんにおくれます),muộn giờ/ trễ giờ/ đến muộn|会議の時間に遅れます。|Tôi đến muộn giờ họp.
-THAM GIA,参加します (さんかします),tham gia/ tham dự|パーティーに参加します。
+THAM GIA,参加します (さんかします),tham gia/ tham dự|パーティーに参加します。|Tôi tham gia bữa tiệc.
 THÂN VÀO,申し込みます (もうしこみます),đăng ký/ nộp đơn|大会に申し込みます。|Tôi đăng ký tham gia đại hội.
 ĐÔ HỢP,都合がいい (つごうがいい),tiện/ thuận tiện/ có thời gian|明日、都合がいいですか。|Ngày mai bạn có tiện không?
 ĐÔ HỢP ÁC,都合が悪い (つごうがわるい),không tiện/ bận/ vướng việc|その日は都合が悪いです。|Hôm đó tôi không tiện.
 KHÍ PHÂN,気分がいい (きぶんがいい),thấy khỏe/ thấy dễ chịu/ tâm trạng tốt|今日は気分がいいです。|Hôm nay tôi thấy dễ chịu.
 KHÍ PHÂN ÁC,気分が悪い (きぶんがわるい),thấy khó chịu/ thấy mệt/ tâm trạng tệ|少し気分が悪いです。|Tôi thấy hơi khó chịu.
-TÂN VĂN XÃ,新聞社 (しんぶんしゃ),toà soạn báo/ công ty báo chí|新聞社で働いています。
+TÂN VĂN XÃ,新聞社 (しんぶんしゃ),toà soạn báo/ công ty báo chí|新聞社で働いています。|Tôi đang làm việc ở tòa soạn báo.
 NHU ĐẠO,柔道 (じゅうどう),judo/ nhu đạo|柔道を習います。|Tôi học judo.
 VẬN ĐỘNG HỘI,運動会 (うんどうかい),hội thao/ đại hội thể thao|学校で運動会があります。|Ở trường có hội thao.
 TRƯỜNG SỞ,場所 (ばしょ),địa điểm/ nơi/ chỗ|約束の場所に行きます。|Tôi đến địa điểm đã hẹn.
 TRỰC TIẾP,直接 (ちょくせつ),trực tiếp|社長と直接話します。|Tôi nói chuyện trực tiếp với giám đốc.
 HÀ,何でも (なんでも),cái gì cũng/ bất cứ thứ gì|何でも食べられます。|Tôi ăn được mọi thứ.
 HÀ VẬT PHIẾN PHÓ,荷物が片付きます (にもつがかたづきます),đồ đạc được dọn gọn/ đồ đạc được sắp xếp ngăn nắp|荷物が片付きました。|Đồ đạc đã được dọn gọn gàng.
-XUẤT,出します (だします),đổ rác/ vứt rác/ mang rác đi đổ|毎朝ごみを出します。
-NHIÊN,燃えます (もえます),cháy/ rác cháy được|ごみが燃えます。
-NGUYỆT THỦY KIM,月・水・金 (げつ・すい・きん),thứ hai - thứ tư - thứ sáu|ごみは月・水・金に出します。
-TRÍ TRƯỜNG,置き場 (おきば),nơi để/ chỗ để/ bãi để|自転車の置き場はここです。
+XUẤT,出します (だします),đổ rác/ vứt rác/ mang rác đi đổ|毎朝ごみを出します。|Sáng nào tôi cũng đổ rác.
+NHIÊN,燃えます (もえます),cháy/ rác cháy được|ごみが燃えます。|Rác cháy.
+NGUYỆT THỦY KIM,月・水・金 (げつ・すい・きん),thứ hai - thứ tư - thứ sáu|ごみは月・水・金に出します。|Rác đổ vào thứ hai, thứ tư và thứ sáu.
+TRÍ TRƯỜNG,置き場 (おきば),nơi để/ chỗ để/ bãi để|自転車の置き場はここです。|Chỗ để xe đạp ở đây.
 HOÀNH,横 (よこ),bên cạnh/ cạnh|駅の横にスーパーがあります。|Bên cạnh nhà ga có siêu thị.
-BÌNH,瓶 (びん),chai/ cái chai/ lọ|空の瓶を捨てます。
-PHỮU,缶 (かん),lon/ cái lon/ hộp thiếc|空き缶をリサイクルします。
+BÌNH,瓶 (びん),chai/ cái chai/ lọ|空の瓶を捨てます。|Tôi vứt chai rỗng.
+PHỮU,缶 (かん),lon/ cái lon/ hộp thiếc|空き缶をリサイクルします。|Tôi tái chế vỏ lon.
 THANG,お湯 (おゆ),nước nóng/ nước sôi|お湯を沸かします。|Tôi đun nước sôi.
-HỘI XÃ,～会社 (～かいしゃ),công ty ~|トヨタ会社で働いています。
+HỘI XÃ,～会社 (～かいしゃ),công ty ~|トヨタ会社で働いています。|Tôi đang làm việc ở công ty Toyota.
 LIÊN LẠC,連絡します (れんらくします),liên lạc/ liên hệ|すぐに連絡します。|Tôi sẽ liên lạc ngay.
 KHỐN,困ったなあ (こまったなあ),Khổ quá!/ Làm thế nào đây!/ Biết làm sao bây giờ!|道に迷って、困ったなあ。|Lạc đường rồi, biết làm sao bây giờ.
 ĐIỆN TỬ,電子メール (でんしメール),thư điện tử/ email|電子メールを送ります。|Tôi gửi email.

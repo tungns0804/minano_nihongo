@@ -1,13 +1,13 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 27 (các dòng đánh số bài 20).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-YẾU,ビザが要ります (ビザがいります),Cần thị thực (visa)
-ĐIỀU,調べます (しらべます),Tìm hiểu, điều tra, xem
+YẾU,ビザが要ります (ビザがいります),Cần thị thực (visa)|日本へ行くとき、ビザが要る？|Đi Nhật có cần visa không?
+ĐIỀU,調べます (しらべます),Tìm hiểu, điều tra, xem|辞書で言葉の意味を調べる。|Tôi tra nghĩa của từ bằng từ điển.
 TRỰC,直します (なおします),Sửa, chữa|壊れたいすを直します。|Tôi sửa cái ghế bị hỏng.
 TU LÝ,修理します (しゅうりします),Sửa chữa, tu sửa|自転車を修理しました。|Tôi đã sửa xe đạp.
-ĐIỆN THOẠI,電話します (でんわします),Gọi điện thoại
-BỘC,僕 (ぼく),Tớ
-QUÂN,君 (きみ),Cậu, bạn
+ĐIỆN THOẠI,電話します (でんわします),Gọi điện thoại|あとで電話する。|Lát nữa tôi gọi điện.
+BỘC,僕 (ぼく),Tớ|僕は学生だ。|Tớ là sinh viên.
+QUÂN,君 (きみ),Cậu, bạn|君はどこへ行くの？|Cậu đi đâu đấy?
 VẬT GIÁ,物価 (ぶっか),Giá cả, mức giá, vật giá|東京は物価が高い。|Ở Tokyo vật giá đắt đỏ.
 TRƯỚC VẬT,着物 (きもの),Kimono|着物を着たことがありますか。|Bạn đã từng mặc kimono chưa?
 THỦY,始め (はじめ),Ban đầu, đầu tiên|来月の始めに国へ帰る。|Đầu tháng sau tôi về nước.

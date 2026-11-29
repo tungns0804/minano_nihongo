@@ -21,7 +21,7 @@ import { join, dirname, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { fillMissingHanViet, loadCharHanViet } from './han-viet-compose.mjs';
-import { c, log } from './script-utils.mjs';
+import { c, log, toFileUrl } from './script-utils.mjs';
 import { parseTranslation } from './translation-core.mjs';
 import {
   parseConversation,
@@ -46,6 +46,28 @@ const VOCAB_EXTENSIONS = new Set(['.txt', '.csv', '.tsv']);
  * bộ phần 総まとめ N3, vì sách đó không chú âm. Xem `han-viet-compose.mjs`.
  */
 const charHanViet = await loadCharHanViet(ROOT);
+
+/**
+ * Chữ Hán hiển thị cho từ mà kho ghi bằng kana (むく → 剥く) — xem `kana-kanji.ts`.
+ * `usedKanaKanji` gom các khoá đã khớp để cuối lượt chạy bắt khoá gõ sai.
+ */
+const { KANA_KANJI } = await import(toFileUrl(join(ROOT, 'src/app/core/lessons/kana-kanji.ts')));
+const usedKanaKanji = new Set();
+
+/**
+ * Đổi chữ hiển thị SAU khi parser đã băm id, nên id (khoá ★, lịch ôn) không đổi. Cách
+ * đọc là chuỗi kana gốc: phát âm dùng lại file cũ, bài gõ vẫn nhận kana.
+ */
+function applyKanaKanji(words) {
+  for (const word of words) {
+    const kanji = KANA_KANJI[word.japanese];
+    if (!kanji) continue;
+    usedKanaKanji.add(word.japanese);
+    word.reading = word.reading || word.japanese;
+    word.japanese = kanji[0];
+    word.hanViet = word.hanViet || kanji[1];
+  }
+}
 
 const args = new Set(process.argv.slice(2));
 const CLEAN = args.has('--clean');
@@ -422,6 +444,7 @@ function buildLesson(folderName, grammarIndex) {
     kind === 'vocabulary'
       ? fillMissingHanViet(items, charHanViet)
       : { filled: 0, missing: [] };
+  if (kind === 'vocabulary') applyKanaKanji(items);
 
   log(`${c.bold}${folderName}${c.reset} ${c.dim}(${source.files.join(', ')})${c.reset}`);
   log(
@@ -591,6 +614,14 @@ function main() {
   };
 
   const total = index.lessons.reduce((sum, l) => sum + l.itemCount, 0);
+
+  const unusedKanji = Object.keys(KANA_KANJI).filter((key) => !usedKanaKanji.has(key));
+  if (unusedKanji.length > 0) {
+    fail(
+      `KANA_KANJI co ${unusedKanji.length} khoa khong khop tu nao trong kho: ${unusedKanji.join(' ')}\n` +
+        '      Khoa phai viet DUNG NHU trong data-source/ (kana).',
+    );
+  }
 
   if (CHECK_ONLY) {
     log(`${c.dim}--check: chi kiem tra, khong ghi file.${c.reset}`);

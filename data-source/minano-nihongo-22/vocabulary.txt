@@ -5,7 +5,7 @@ TRƯỚC,シャツを着ます (シャツをきます),Mặc áo sơ mi|白い�
 NGOA,靴をはきます (くつをはきます),mang giầy|玄関で靴をはきます。|Tôi đi giày ở lối vào.
 MẠO TỬ,帽子をかぶります (ぼうしをかぶります),Đội mũ|帽子をかぶっている人はだれですか。|Người đang đội mũ là ai vậy?
 NHÃN KÍNH,眼鏡をかけます (めがねをかけます),Đeo kính|眼鏡をかけている人が先生です。|Người đang đeo kính là thầy giáo.
-SINH,生まれます (うまれます),Sinh ra
+SINH,生まれます (うまれます),Sinh ra|私は１９９８年に生まれました。|Tôi sinh năm 1998.
 MẠO TỬ,帽子 (ぼうし),Mũ|これは父にもらった帽子です。|Đây là cái mũ bố tặng tôi.
 NHÃN KÍNH,眼鏡 (めがね),Kính|新しい眼鏡を買いました。|Tôi đã mua kính mới.
 GIA NHẦM,家賃 (やちん),Tiền thuê nhà|このアパートは家賃が安いです。|Căn hộ này tiền thuê nhà rẻ.

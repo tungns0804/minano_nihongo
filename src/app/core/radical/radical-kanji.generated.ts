@@ -838,7 +838,7 @@ export const RADICAL_KANJI: readonly RadicalKanjiSeed[] = [
   ['郊', 'GIAO', '交+阝', 'GIAO ẤP', 'N2', [['郊外', 'こうがい', 'ngoại ô']]],
   ['緊', 'KHẨN', '臣+又+糸', 'THẦN HỰU MỊCH', 'N2', [['緊張します', 'きんちょうします', 'căng thẳng/ hồi hộp']]],
   ['放', 'PHÓNG', '方+攵', 'PHƯƠNG PHỘC', 'N2', [['放送します', 'ほうそうします', 'phát thanh/ phát sóng']]],
-  ['撮', 'TOÁT', '扌+最', 'THỦ TỐI', 'N2', [['撮りる', 'とりる', 'chụp']]],
+  ['撮', 'TOÁT', '扌+最', 'THỦ TỐI', 'N2', [['撮る', 'とる', 'chụp']]],
   ['像', 'TƯỢNG', '亻+象', 'NHÂN TƯỢNG', 'N2', [['像', 'ぞう', 'tượng/ pho tượng']]],
   ['協', 'HIỆP', '十+力+力+力', 'THẬP LỰC LỰC LỰC', 'N2', [['協力します', 'きょうりょくします', 'hợp tác/ chung sức']]],
   ['啓', 'KHẢI', '戸+攵+口', 'HỘ PHỘC KHẨU', 'N2', [['拝啓', 'はいけい', 'Kính gửi (mở đầu thư)']]],

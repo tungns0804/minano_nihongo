@@ -13,7 +13,7 @@ NHƯỢC,弱い (よわい),Yếu|私はお酒に弱いです。|Tôi uống rư
 ĐIỀU TỬ,調子がわるい (ちょうしがわるい),Trong tình trạng xấu|パソコンの調子がわるいです。|Máy tính đang trục trặc.
 ĐIỀU TỬ,調子 (ちょうし),Tình trạng, trạng thái|最近、体の調子はどうですか。|Dạo này sức khỏe bạn thế nào?
 TƯƠNG PHÁC,相撲 (すもう),Vật Sumo|テレビで相撲を見たことがあります。|Tôi đã từng xem Sumo trên tivi.
-TRÀ,お茶 (おちゃ),Trà đạo
+TRÀ,お茶 (おちゃ),Trà đạo|お茶を習ったことがあります。|Tôi đã từng học trà đạo.
 NHẬT,日 (ひ),Ngày|いつか日本へ行く日が来ます。|Rồi sẽ đến ngày tôi đi Nhật.
 CAN BỘI,乾杯 (かんぱい),Nâng cốc!/cạn chén|皆さん、乾杯！|Mọi người ơi, cạn chén!
 THỰC,実は (じつは),Thật ra là/ sự tình là|実は、明日は都合が悪いんです。|Thật ra thì ngày mai tôi không tiện.

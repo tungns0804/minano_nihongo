@@ -24,57 +24,57 @@
 # ～によって (mẫu ngữ pháp, không viết bằng chữ Hán) và のし袋 (熨斗 là 表外).
 # Hai chiều luyện Nhật→Hán Việt và Hán Việt→Nhật bỏ qua đúng mấy dòng đó;
 # `filterWords` trong lesson-detail.ts lo phần này.
-BAO,包みます (つつみます),gói|プレゼントをきれいな紙で包みます。
+BAO,包みます (つつみます),gói|プレゼントをきれいな紙で包みます。|Tôi gói quà bằng giấy đẹp.
 PHÍ,沸かします (わかします),đun sôi|お茶を飲むために、お湯を沸かします。|Tôi đun nước sôi để uống trà.
-HỖN,混ぜます (まぜます),trộn|材料をよく混ぜてください。
-KẾ TOÁN,計算します (けいさんします),tính/ tính toán|算盤は計算するのに使います。
-TỊNH,並びます (ならびます),xếp hàng|切符を買うために並んでいます。
-TRƯỢNG PHU,丈夫 (じょうぶ),chắc chắn|この袋は丈夫で、荷物を入れるのに便利です。
-,アパート,phòng trọ|大学の近くのアパートに住んでいます。
-BIỆN HỘ SĨ,弁護士 (べんごし),luật sư|弁護士になるために、法律を勉強しています。
-ÂM NHẠC GIA,音楽家 (おんがくか),nhạc sĩ/ người hoạt động trong lĩnh vực âm nhạc|ベートーベンは有名な音楽家です。
-TỬ CUNG,子供たち (こどもたち),những đứa trẻ/ bọn trẻ|子供たちのために公園を作りました。
+HỖN,混ぜます (まぜます),trộn|材料をよく混ぜてください。|Hãy trộn đều nguyên liệu.
+KẾ TOÁN,計算します (けいさんします),tính/ tính toán|算盤は計算するのに使います。|Bàn tính được dùng để tính toán.
+TỊNH,並びます (ならびます),xếp hàng|切符を買うために並んでいます。|Tôi đang xếp hàng để mua vé.
+TRƯỢNG PHU,丈夫 (じょうぶ),chắc chắn|この袋は丈夫で、荷物を入れるのに便利です。|Cái túi này chắc, tiện để đựng hành lý.
+,アパート,phòng trọ|大学の近くのアパートに住んでいます。|Tôi sống ở phòng trọ gần trường đại học.
+BIỆN HỘ SĨ,弁護士 (べんごし),luật sư|弁護士になるために、法律を勉強しています。|Tôi đang học luật để trở thành luật sư.
+ÂM NHẠC GIA,音楽家 (おんがくか),nhạc sĩ/ người hoạt động trong lĩnh vực âm nhạc|ベートーベンは有名な音楽家です。|Beethoven là một nhạc sĩ nổi tiếng.
+TỬ CUNG,子供たち (こどもたち),những đứa trẻ/ bọn trẻ|子供たちのために公園を作りました。|Người ta đã làm công viên cho bọn trẻ.
 TỰ NHIÊN,自然 (しぜん),tự nhiên|自然を守るために、何ができますか。|Chúng ta có thể làm gì để bảo vệ thiên nhiên?
-GIÁO DỤC,教育 (きょういく),giáo dục|子どもの教育のためにお金をためています。
-VĂN HÓA,文化 (ぶんか),văn hóa|日本の文化を知るために、お茶を習っています。
-XÃ HỘI,社会 (しゃかい),xã hội|大学を出て、社会に出ます。
-CHÍNH TRỊ,政治 (せいじ),chính trị|新聞で政治のニュースを読みます。
-PHÁP LUẬT,法律 (ほうりつ),pháp luật|法律を守らなければなりません。
-CHIẾN TRANH,戦争 (せんそう),chiến tranh|戦争のない世界にしたいです。
-BÌNH HÒA,平和 (へいわ),hòa bình|平和のために働いています。
-MỤC ĐÍCH,目的 (もくてき),mục đích|旅行の目的は何ですか。
-LUẬN VĂN,論文 (ろんぶん),luận văn|論文を書くために、資料を集めています。
-LẠC,楽しみ (たのしみ),niềm vui|旅行は私の楽しみです。
-,ミキサー,máy xay|ミキサーはジュースを作るのに使います。
-DƯỢC PHỮU,薬缶 (やかん),ấm đun nước|薬缶でお湯を沸かします。
-CÁI,蓋 (ふた),nắp|鍋の蓋を取ってください。
-THUYÊN BẠT,栓抜き (せんぬき),cái bật nắp chai|栓抜きはびんを開けるのに使います。
-PHỮU THIẾT,缶切り (かんきり),cái mở nắp hộp|缶切りで缶詰を開けます。
-PHỮU CẬT,缶詰 (かんづめ),đồ hộp/ thực phẩm đóng hộp|旅行に缶詰を持って行きます。
-ĐẠI,のし袋 (のしぶくろ),phong bì dùng để bỏ tiền mừng|結婚のお祝いはのし袋に入れます。
-PHONG LỮ PHU,風呂敷 (ふろしき),khăn vuông để gói đồ kiểu Nhật|風呂敷は物を包むのに使います。
-TOÁN BÀN,算盤 (そろばん),bàn tính|算盤で計算します。
-THỂ ÔN KẾ,体温計 (たいおんけい),nhiệt kế|熱があるので、体温計を借りました。
-TÀI LIỆU,材料 (ざいりょう),nguyên liệu|カレーの材料を買いに行きます。
-,ある～,một ～ nọ|ある日、山で犬を見つけました。
-NHẤT SINH HUYỀN MỆNH,一生懸命 (いっしょうけんめい),chăm chỉ/ gắng hết sức|将来のために一生懸命働いています。
-HÀ CỐ,何故 (なぜ),tại sao|何故日本語を勉強しているんですか。
-VỊ,どの位 (どのくらい),bao nhiêu|駅までどの位かかりますか。
-QUỐC LIÊN,国連 (こくれん),Liên Hợp Quốc|国連で働くために、英語を勉強しています。
-,エリーゼのために,Dành cho Elise/ tên một bản nhạc|「エリーゼのために」はベートーベンの曲です。
-,ベートーベン,Beethoven/ nhà soạn nhạc người Đức (1770-1827)|ベートーベンはドイツの音楽家です。
-,こどもニュース,Bản tin thiếu nhi/ chương trình tin tức giả định|こどもニュースは子供たちのための番組です。
-XUẤT,ボーナスが出ます (ボーナスがでます),có thưởng/ được thưởng|今年もボーナスが出ました。
+GIÁO DỤC,教育 (きょういく),giáo dục|子どもの教育のためにお金をためています。|Tôi đang để dành tiền cho việc học của con.
+VĂN HÓA,文化 (ぶんか),văn hóa|日本の文化を知るために、お茶を習っています。|Tôi học trà đạo để hiểu văn hóa Nhật Bản.
+XÃ HỘI,社会 (しゃかい),xã hội|大学を出て、社会に出ます。|Ra trường đại học là bước vào xã hội.
+CHÍNH TRỊ,政治 (せいじ),chính trị|新聞で政治のニュースを読みます。|Tôi đọc tin chính trị trên báo.
+PHÁP LUẬT,法律 (ほうりつ),pháp luật|法律を守らなければなりません。|Phải tuân thủ pháp luật.
+CHIẾN TRANH,戦争 (せんそう),chiến tranh|戦争のない世界にしたいです。|Tôi muốn một thế giới không có chiến tranh.
+BÌNH HÒA,平和 (へいわ),hòa bình|平和のために働いています。|Tôi làm việc vì hòa bình.
+MỤC ĐÍCH,目的 (もくてき),mục đích|旅行の目的は何ですか。|Mục đích chuyến du lịch là gì?
+LUẬN VĂN,論文 (ろんぶん),luận văn|論文を書くために、資料を集めています。|Tôi đang thu thập tài liệu để viết luận văn.
+LẠC,楽しみ (たのしみ),niềm vui|旅行は私の楽しみです。|Du lịch là niềm vui của tôi.
+,ミキサー,máy xay|ミキサーはジュースを作るのに使います。|Máy xay được dùng để làm nước ép.
+DƯỢC PHỮU,薬缶 (やかん),ấm đun nước|薬缶でお湯を沸かします。|Tôi đun nước bằng ấm.
+CÁI,蓋 (ふた),nắp|鍋の蓋を取ってください。|Hãy mở nắp nồi ra.
+THUYÊN BẠT,栓抜き (せんぬき),cái bật nắp chai|栓抜きはびんを開けるのに使います。|Cái mở nắp chai được dùng để mở chai.
+PHỮU THIẾT,缶切り (かんきり),cái mở nắp hộp|缶切りで缶詰を開けます。|Tôi mở đồ hộp bằng cái mở hộp.
+PHỮU CẬT,缶詰 (かんづめ),đồ hộp/ thực phẩm đóng hộp|旅行に缶詰を持って行きます。|Tôi mang đồ hộp đi du lịch.
+ĐẠI,のし袋 (のしぶくろ),phong bì dùng để bỏ tiền mừng|結婚のお祝いはのし袋に入れます。|Tiền mừng cưới thì cho vào phong bì mừng.
+PHONG LỮ PHU,風呂敷 (ふろしき),khăn vuông để gói đồ kiểu Nhật|風呂敷は物を包むのに使います。|Khăn furoshiki được dùng để gói đồ.
+TOÁN BÀN,算盤 (そろばん),bàn tính|算盤で計算します。|Tôi tính toán bằng bàn tính.
+THỂ ÔN KẾ,体温計 (たいおんけい),nhiệt kế|熱があるので、体温計を借りました。|Tôi bị sốt nên đã mượn nhiệt kế.
+TÀI LIỆU,材料 (ざいりょう),nguyên liệu|カレーの材料を買いに行きます。|Tôi đi mua nguyên liệu nấu cà ri.
+,ある～,một ～ nọ|ある日、山で犬を見つけました。|Một ngày nọ, tôi tìm thấy một con chó trên núi.
+NHẤT SINH HUYỀN MỆNH,一生懸命 (いっしょうけんめい),chăm chỉ/ gắng hết sức|将来のために一生懸命働いています。|Tôi đang làm việc chăm chỉ vì tương lai.
+HÀ CỐ,何故 (なぜ),tại sao|何故日本語を勉強しているんですか。|Tại sao bạn học tiếng Nhật?
+VỊ,どの位 (どのくらい),bao nhiêu|駅までどの位かかりますか。|Đến nhà ga mất bao lâu?
+QUỐC LIÊN,国連 (こくれん),Liên Hợp Quốc|国連で働くために、英語を勉強しています。|Tôi đang học tiếng Anh để làm việc ở Liên Hợp Quốc.
+,エリーゼのために,Dành cho Elise/ tên một bản nhạc|「エリーゼのために」はベートーベンの曲です。|"Dành cho Elise" là một bản nhạc của Beethoven.
+,ベートーベン,Beethoven/ nhà soạn nhạc người Đức (1770-1827)|ベートーベンはドイツの音楽家です。|Beethoven là nhạc sĩ người Đức.
+,こどもニュース,Bản tin thiếu nhi/ chương trình tin tức giả định|こどもニュースは子供たちのための番組です。|"Bản tin thiếu nhi" là chương trình dành cho trẻ em.
+XUẤT,ボーナスが出ます (ボーナスがでます),có thưởng/ được thưởng|今年もボーナスが出ました。|Năm nay cũng có thưởng.
 BÁN PHÂN,半分 (はんぶん),một nửa|ボーナスの半分を貯金します。|Tôi tiết kiệm một nửa tiền thưởng.
-,ローン,khoản vay ngân hàng|ローンで車を買いました。
-MIẾN,カップ麺 (カップめん),mì ly/ mì ăn liền để trong ly dùng một lần|お湯を沸かして、カップ麺を作ります。
-THẾ GIỚI SƠ,世界初 (せかいはつ),đầu tiên trên thế giới|これは世界初のカップ麺です。
-,～によって,bởi ～|カップ麺は安藤百福によって作られました。
-ĐÔN,丼 (どんぶり),bát tô lớn|丼にご飯を入れます。
-MIẾN,麺 (めん),mì sợi|丼の麺にお湯を注ぎます。
-QUẢNG,広めます (ひろめます),phổ cập/ nhân rộng/ mở rộng|日本の文化を世界に広めたいです。
-THỊ TRƯỜNG ĐIỀU TRA,市場調査 (しじょうちょうさ),điều tra thị trường|新しい商品のために市場調査をします。
+,ローン,khoản vay ngân hàng|ローンで車を買いました。|Tôi đã mua ô tô bằng tiền vay.
+MIẾN,カップ麺 (カップめん),mì ly/ mì ăn liền để trong ly dùng một lần|お湯を沸かして、カップ麺を作ります。|Tôi đun nước sôi để làm mì ly.
+THẾ GIỚI SƠ,世界初 (せかいはつ),đầu tiên trên thế giới|これは世界初のカップ麺です。|Đây là mì ly đầu tiên trên thế giới.
+,～によって,bởi ～|カップ麺は安藤百福によって作られました。|Mì ly được tạo ra bởi Ando Momofuku.
+ĐÔN,丼 (どんぶり),bát tô lớn|丼にご飯を入れます。|Tôi cho cơm vào bát tô.
+MIẾN,麺 (めん),mì sợi|丼の麺にお湯を注ぎます。|Tôi rót nước sôi vào mì trong bát tô.
+QUẢNG,広めます (ひろめます),phổ cập/ nhân rộng/ mở rộng|日本の文化を世界に広めたいです。|Tôi muốn phổ biến văn hóa Nhật Bản ra thế giới.
+THỊ TRƯỜNG ĐIỀU TRA,市場調査 (しじょうちょうさ),điều tra thị trường|新しい商品のために市場調査をします。|Tôi điều tra thị trường cho sản phẩm mới.
 CÁT,割ります (わります),bẻ ra/ chia nhỏ ra|麺を半分に割って、丼に入れます。|Bẻ đôi mì rồi cho vào bát.
-CHÚ,注ぎます (そそぎます),đổ vào|カップにお湯を注ぎます。
-,チキンラーメン,Chikin Ramen/ tên của một loại mì ăn liền|チキンラーメンは世界初のインスタントラーメンです。
-AN ĐẰNG BÁCH PHÚC,安藤百福 (あんどうももふく),Ando Momofuku/ nhà kinh doanh, nhà phát minh người Nhật (1910-2007)|安藤百福はカップ麺を発明しました。
+CHÚ,注ぎます (そそぎます),đổ vào|カップにお湯を注ぎます。|Tôi rót nước sôi vào cốc.
+,チキンラーメン,Chikin Ramen/ tên của một loại mì ăn liền|チキンラーメンは世界初のインスタントラーメンです。|Chikin Ramen là loại mì ăn liền đầu tiên trên thế giới.
+AN ĐẰNG BÁCH PHÚC,安藤百福 (あんどうももふく),Ando Momofuku/ nhà kinh doanh, nhà phát minh người Nhật (1910-2007)|安藤百福はカップ麺を発明しました。|Ando Momofuku đã phát minh ra mì ly.

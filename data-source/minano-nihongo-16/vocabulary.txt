@@ -4,20 +4,20 @@
 ĐIỆN XA THỪA,電車に乗ります (でんしゃにのります),Lên tàu/ đi tàu|駅で電車に乗ります。|Tôi lên tàu ở nhà ga.
 ĐIỆN XA GIÁNG/HÀNG,電車を降ります (でんしゃをおります),Xuống tàu|京都で電車を降ります。|Tôi xuống tàu ở Kyoto.
 THỪA HOÁN,乗り換えます (のりかえます),Chuyển, đổi (tàu)|新宿で電車を乗り換えます。|Tôi đổi tàu ở Shinjuku.
-DỤC,浴びます (あびます),Tắm vòi hoa sen
+DỤC,浴びます (あびます),Tắm vòi hoa sen|朝、シャワーを浴びます。|Buổi sáng tôi tắm vòi sen.
 NHẬP,入れます (いれます),Cho vào, bỏ vào|カードを入れてください。|Hãy cho thẻ vào.
 XUẤT,出します (だします),Lấy ra, rút (tiền)|銀行でお金を出します。|Tôi rút tiền ở ngân hàng.
-ĐẠI HỌC NHẬP,大学に入ります (だいがくにはいります),Vào đại học/ nhập học đại học
-ĐẠI HỌC XUẤT,大学を出ます (だいがくをでます),Ra trường/ tốt nghiệp đại học
+ĐẠI HỌC NHẬP,大学に入ります (だいがくにはいります),Vào đại học/ nhập học đại học|来年大学に入ります。|Năm sau tôi vào đại học.
+ĐẠI HỌC XUẤT,大学を出ます (だいがくをでます),Ra trường/ tốt nghiệp đại học|大学を出て、銀行に入りました。|Ra trường xong tôi vào làm ở ngân hàng.
 HỘI XÃ,会社をやめます (かいしゃをやめます),Thôi việc/ bỏ việc (ở công ty)|来月、会社をやめます。|Tháng sau tôi sẽ thôi việc ở công ty.
-ÁP,押します (おします),Bấm, ấn (nút)
+ÁP,押します (おします),Bấm, ấn (nút)|このボタンを押してください。|Hãy bấm nút này.
 NHƯỢC,若い (わかい),Trẻ|母は若く見えます。|Mẹ tôi trông trẻ.
 TRƯỜNG,長い (ながい),Dài|この川は長いです。|Con sông này dài.
 ĐOẢN,短い (みじかい),Ngắn|夏休みは短いです。|Kỳ nghỉ hè ngắn.
 MINH,明るい (あかるい),Sáng|この部屋は明るいです。|Căn phòng này sáng sủa.
 ÁM,暗い (くらい),Tối|夜の公園は暗いです。|Công viên ban đêm tối.
 BỐI CAO,背が高い (せがたかい),Cao|兄は背が高いです。|Anh trai tôi cao.
-ĐẦU,頭がいい (あたまがいい),Thông minh
+ĐẦU,頭がいい (あたまがいい),Thông minh|あの学生は頭がいいです。|Sinh viên đó thông minh.
 THỂ,体 (からだ),Người, cơ thể|体に気をつけてください。|Hãy giữ gìn sức khỏe.
 ĐẦU,頭 (あたま),Đầu|頭が痛いです。|Tôi đau đầu.
 PHÁT,髪 (かみ),Tóc|妹は髪が長いです。|Em gái tôi tóc dài.
@@ -31,8 +31,8 @@ LỤC,緑 (みどり),Màu xanh lá cây|この町は緑が多いです。|Thị
 TỰ,お寺 (おてら),Chùa|京都には古いお寺がたくさんあります。|Ở Kyoto có rất nhiều ngôi chùa cổ.
 THẦN XÃ,神社 (じんじゃ),Đền thờ đạo thần|お正月に神社へ行きます。|Ngày Tết tôi đi đền thờ.
 LƯU HỌC SINH,留学生 (りゅうがくせい),du học sinh|このクラスには留学生が多いです。|Lớp này có nhiều du học sinh.
-DẪN XUẤT,お引き出しですか (おひきだしですか),Anh/ chị rút tiền ạ?
+DẪN XUẤT,お引き出しですか (おひきだしですか),Anh/ chị rút tiền ạ?|お引き出しですか。|Quý khách rút tiền ạ?
 ÁM CHỨNG PHIÊN HIỆU,暗証番号 (あんしょうばんごう),Mật khẩu|暗証番号を押してください。|Hãy bấm mật khẩu.
 THỨ,次に (つぎに),Tiếp theo|次に暗証番号を押します。|Tiếp theo bấm mật khẩu.
 KIM NGẠCH,金額 (きんがく),Số tiền, khoản tiền|金額を確認してください。|Hãy kiểm tra số tiền.
-XÁC NHẬN,確認 (かくにん),Sự xác nhận, sự kiểm tra
+XÁC NHẬN,確認 (かくにん),Sự xác nhận, sự kiểm tra|金額を確認してください。|Hãy kiểm tra số tiền.

@@ -22,28 +22,28 @@ NHIỆT TỤC,熱が続きます (ねつがつづきます),sốt kéo dài/ v�
 LÃNH,冷やします (ひやします),làm lạnh/ ướp lạnh|冷蔵庫でビールを冷やします。|Tôi ướp lạnh bia trong tủ lạnh.
 TÂM PHỐI,心配 (しんぱい),lo lắng|息子のことが心配です。|Tôi lo cho con trai.
 THẬP PHÂN,十分 (じゅうぶん),đủ/ đầy đủ|時間は十分あります。|Còn đủ thời gian.
-KHÔNG,空 (そら),bầu trời|空が青くてきれいです。
+KHÔNG,空 (そら),bầu trời|空が青くてきれいです。|Bầu trời xanh và đẹp.
 THÁI DƯƠNG,太陽 (たいよう),mặt trời|太陽が出てきました。|Mặt trời đã ló ra.
 TINH,星 (ほし),sao/ ngôi sao|今夜は星がよく見えます。|Tối nay nhìn thấy sao rất rõ.
-NGUYỆT,月 (つき),trăng/ mặt trăng|月が明るい夜です。
+NGUYỆT,月 (つき),trăng/ mặt trăng|月が明るい夜です。|Đó là một đêm trăng sáng.
 PHONG,風 (かぜ),gió|冷たい風が入ってきます。|Gió lạnh lùa vào.
 BẮC,北 (きた),bắc/ phía bắc|北の空が暗くなりました。|Bầu trời phía bắc đã tối lại.
 NAM,南 (みなみ),nam/ phía nam|南の島へ旅行したいです。|Tôi muốn đi du lịch đến hòn đảo phía nam.
-TÂY,西 (にし),tây/ phía tây|西の方から雲が来ます。
+TÂY,西 (にし),tây/ phía tây|西の方から雲が来ます。|Mây kéo đến từ phía tây.
 ĐÔNG,東 (ひがし),đông/ phía đông|東の空が明るくなりました。|Bầu trời phía đông đã sáng lên.
 THỦY ĐẠO,水道 (すいどう),nước máy|水道の水が出ません。|Vòi nước máy không có nước.
 KIM DẠ,今夜 (こんや),tối nay/ đêm nay|今夜はうちで食事します。|Tối nay tôi ăn cơm ở nhà.
 TỊCH PHƯƠNG,夕方 (ゆうがた),chiều tối|夕方までに帰ります。|Tôi sẽ về trước chiều tối.
 TRÌ,遅く (おそく),muộn/ khuya|昨夜は遅くまで働きました。|Tối qua tôi làm việc đến khuya.
-NGUYÊN KHÍ,元気 (げんき),khỏe/ khỏe mạnh|祖母はとても元気です。
+NGUYÊN KHÍ,元気 (げんき),khỏe/ khỏe mạnh|祖母はとても元気です。|Bà tôi rất khỏe.
 VỊ,胃 (い),dạ dày|胃の調子が悪いです。|Dạ dày tôi không được khỏe.
 ĐỘNG,働きすぎ (はたらきすぎ),làm việc quá sức|働きすぎで体を壊しました。|Tôi đã sinh bệnh vì làm việc quá sức.
 VÔ LÝ,無理をします (むりをします),làm quá sức/ làm điều quá khả năng|病気のときは無理をしないほうがいいです。|Khi ốm thì không nên làm quá sức.
-TINH CHIẾM,星占い (ほしうらない),bói sao/ chiêm tinh|星占いを信じますか。
-MẪU NGƯU TỌA,牡牛座 (おうしざ),chòm sao Kim Ngưu|私は牡牛座です。
+TINH CHIẾM,星占い (ほしうらない),bói sao/ chiêm tinh|星占いを信じますか。|Bạn có tin bói sao không?
+MẪU NGƯU TỌA,牡牛座 (おうしざ),chòm sao Kim Ngưu|私は牡牛座です。|Tôi thuộc cung Kim Ngưu.
 KHỐN,困ります (こまります),rắc rối/ khó xử/ gặp khó|道が分からなくて困りました。|Không biết đường nên tôi đã gặp khó khăn.
 BẢO,宝くじ (たからくじ),xổ số|宝くじが当たったら、家を買います。|Nếu trúng xổ số tôi sẽ mua nhà.
 KIỆN KHANG,健康 (けんこう),sức khỏe/ khỏe mạnh|健康に気をつけてください。|Hãy giữ gìn sức khỏe.
-LUYẾN ÁI,恋愛 (れんあい),tình yêu|恋愛の話をしました。
+LUYẾN ÁI,恋愛 (れんあい),tình yêu|恋愛の話をしました。|Chúng tôi đã nói chuyện về tình yêu.
 LUYẾN NHÂN,恋人 (こいびと),người yêu|恋人と映画を見に行きます。|Tôi đi xem phim với người yêu.
 KIM TRÌ,お金持ち (おかねもち),người giàu có|お金持ちになりたいです。|Tôi muốn trở thành người giàu có.

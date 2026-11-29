@@ -14,10 +14,10 @@ TRỊ ĐOẠN HẠ,値段が下がります (ねだんがさがります),giá g
 NỮU THIẾT,紐が切れます (ひもがきれます),sợi dây bị đứt|荷物の紐が切れそうです。|Sợi dây buộc hành lý có vẻ sắp đứt.
 THỦ,ボタンが取れます (ボタンがとれます),cái cúc bị tuột|シャツのボタンが取れそうです。|Cúc áo sơ mi sắp bị tuột.
 HÀ VẬT LẠC,荷物が落ちます (にもつがおちます),hành lý bị rơi|棚から荷物が落ちそうです。|Hành lý trên giá có vẻ sắp rơi.
-TRƯỢNG PHU,丈夫 (じょうぶ),chắc/ bền|この靴は丈夫そうです。
+TRƯỢNG PHU,丈夫 (じょうぶ),chắc/ bền|この靴は丈夫そうです。|Đôi giày này trông có vẻ bền.
 BIẾN,変 (へん),lạ/ kỳ quặc|変な音がします。|Có tiếng động lạ.
 HẠNH,幸せ (しあわせ),hạnh phúc|二人は幸せそうです。|Hai người trông có vẻ hạnh phúc.
-HỎA,火 (ひ),lửa|火が消えそうです。
+HỎA,火 (ひ),lửa|火が消えそうです。|Lửa sắp tắt.
 NOÃN PHÒNG,暖房 (だんぼう),lò sưởi/ thiết bị làm ấm|寒いので暖房をつけます。|Trời lạnh nên tôi bật lò sưởi.
 LÃNH PHÒNG,冷房 (れいぼう),máy lạnh/ thiết bị làm mát|冷房が効きすぎています。|Máy lạnh để lạnh quá.
 KIM,今にも (いまにも),sắp/ chỉ chực|今にも雨が降りそうです。|Trời có vẻ sắp mưa đến nơi.

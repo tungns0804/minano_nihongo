@@ -8,10 +8,10 @@
 # Dùng dấu | chứ không thêm dấu phẩy, để cột nghĩa vẫn chứa được dấu phẩy.
 # Dòng bắt đầu bằng # là ghi chú, sẽ bị bỏ qua.
 HỘI XÃ CẦN,会社に勤めます (かいしゃにつとめます),làm việc ở công ty|兄は自動車の会社に勤めています。|Anh trai tôi làm việc ở công ty ô tô.
-HƯU,休みます (やすみます),nghỉ/ ngủ|母はもう休みました。
-Ỷ TỬ QUẢI,椅子に掛けます (いすにかけます),ngồi ghế|どうぞ、椅子にお掛けください。
-QUÁ,過ごします (すごします),trải qua/ trải nghiệm|休みは家族と過ごしました。
-NGÂN HÀNG KÝ,銀行に寄ります (ぎんこうによります),ghé qua ngân hàng|帰りに銀行に寄ります。
+HƯU,休みます (やすみます),nghỉ/ ngủ|母はもう休みました。|Mẹ tôi đã đi ngủ rồi.
+Ỷ TỬ QUẢI,椅子に掛けます (いすにかけます),ngồi ghế|どうぞ、椅子にお掛けください。|Xin mời ngồi ghế.
+QUÁ,過ごします (すごします),trải qua/ trải nghiệm|休みは家族と過ごしました。|Kỳ nghỉ tôi đã ở bên gia đình.
+NGÂN HÀNG KÝ,銀行に寄ります (ぎんこうによります),ghé qua ngân hàng|帰りに銀行に寄ります。|Trên đường về tôi ghé ngân hàng.
 TRIỆU THƯỢNG,召し上がります (めしあがります),ăn/ uống (kính ngữ)|何を召し上がりますか。|Anh dùng món gì ạ?
 LÃM,ご覧になります (ごらんになります),xem/ nhìn (kính ngữ)|この写真をご覧になりましたか。|Anh đã xem bức ảnh này chưa ạ?
 TỒN,ご存じです (ごぞんじです),biết (kính ngữ)|社長の電話番号をご存じですか。|Anh có biết số điện thoại của giám đốc không ạ?
@@ -27,11 +27,11 @@ TRUYỀN,よろしくお伝えください (よろしくおつたえください
 THẤT LỄ,失礼いたします (しつれいいたします),Tôi xin phép.|では、失礼いたします。|Vậy tôi xin phép.
 GIẢNG SƯ,講師 (こうし),giảng viên/ giáo viên|大学の講師をしていらっしゃいます。|Thầy đang làm giảng viên đại học.
 TÁC PHẨM,作品 (さくひん),tác phẩm|この作品はすばらしいです。|Tác phẩm này thật tuyệt vời.
-THỤ THƯỞNG,受賞します (じゅしょうします),nhận giải thưởng|先生の小説が賞を受賞しました。
-THẾ GIỚI ĐÍCH,世界的に (せかいてきに),tầm cỡ thế giới|世界的に有名な音楽家です。
-TÁC GIA,作家 (さっか),nhà văn|有名な作家にお会いしました。
+THỤ THƯỞNG,受賞します (じゅしょうします),nhận giải thưởng|先生の小説が賞を受賞しました。|Tiểu thuyết của thầy đã nhận giải thưởng.
+THẾ GIỚI ĐÍCH,世界的に (せかいてきに),tầm cỡ thế giới|世界的に有名な音楽家です。|Đó là một nhạc sĩ nổi tiếng thế giới.
+TÁC GIA,作家 (さっか),nhà văn|有名な作家にお会いしました。|Tôi đã được gặp một nhà văn nổi tiếng.
 TRƯỜNG NAM,長男 (ちょうなん),trưởng nam/ con trai cả|長男は今年大学に入りました。|Con trai cả của tôi năm nay đã vào đại học.
-CHƯỚNG HẠI,障害 (しょうがい),khuyết tật|障害がある人を助ける仕事です。
+CHƯỚNG HẠI,障害 (しょうがい),khuyết tật|障害がある人を助ける仕事です。|Đó là công việc giúp đỡ người khuyết tật.
 TRÌ,お持ちです (おもちです),có (kính ngữ)|保険証をお持ちですか。|Anh có mang theo thẻ bảo hiểm không ạ?
-TÁC KHÚC,作曲 (さっきょく),sáng tác nhạc|若いときにこの曲を作曲されました。
-HOẠT ĐỘNG,活動 (かつどう),hoạt động|音楽の活動を続けていらっしゃいます。
+TÁC KHÚC,作曲 (さっきょく),sáng tác nhạc|若いときにこの曲を作曲されました。|Ông đã sáng tác bản nhạc này khi còn trẻ.
+HOẠT ĐỘNG,活動 (かつどう),hoạt động|音楽の活動を続けていらっしゃいます。|Ông vẫn tiếp tục hoạt động âm nhạc.

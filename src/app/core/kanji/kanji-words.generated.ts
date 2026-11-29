@@ -4298,7 +4298,7 @@ export const KANJI_SEEDS: readonly KanjiSeed[] = [
     ['放送します', 'ほうそうします', 'PHÓNG TỐNG', 'phát thanh/ phát sóng', 'N4'],
   ]],
   ['撮', 'TOÁT', '', 'N2', [
-    ['撮りる', 'とりる', 'TOÁT', 'chụp', 'N5'],
+    ['撮る', 'とる', 'TOÁT', 'chụp', 'N5'],
     ['撮ります', 'とります', '', 'chụp (ảnh)', 'N5'],
     ['ビデオに撮ります', 'ビデオにとります', 'TOÁT', 'thu video/ ghi hình', 'N4'],
   ]],

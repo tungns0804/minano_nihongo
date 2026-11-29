@@ -1,7 +1,7 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 16-18 (các dòng đánh số bài 12).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-GIẢN ĐƠN,簡単 (かんたん),Đơn giản, dễ
+GIẢN ĐƠN,簡単 (かんたん),Đơn giản, dễ|この問題は簡単です。|Câu hỏi này đơn giản.
 CẬN,近い (ちかい),Gần|駅は家から近いです。|Nhà ga gần nhà tôi.
 VIỄN,遠い (とおい),Xa|会社は家から遠いです。|Công ty xa nhà tôi.
 TỐC,速い (はやい),Nhanh|新幹線はとても速いです。|Tàu Shinkansen rất nhanh.
@@ -9,7 +9,7 @@ TẢO,早い (はやい),sớm|朝は早いほうがいいです。|Buổi sáng
 TRÌ,遅い (おそい),Chậm, muộn|バスは電車より遅いです。|Xe buýt chậm hơn tàu điện.
 NHÂN ĐA,人が多い (ひとがおおい),Nhiều người|東京は人が多いです。|Tokyo đông người.
 NHÂN THIỂU,人が少ない (ひとがすくない),Ít người|朝の公園は人が少ないです。|Buổi sáng công viên ít người.
-ÔN,温かい (あたたかい),ấm áp
+ÔN,温かい (あたたかい),ấm áp|温かいスープを飲みました。|Tôi đã ăn súp nóng.
 NOÃN,暖かい (あたたかい),ấm áp|今日は暖かいですね。|Hôm nay trời ấm nhỉ.
 LƯƠNG,涼しい (すずしい),Mát mẻ|ここは夏でも涼しいです。|Ở đây mùa hè cũng mát mẻ.
 CAM,甘い (あまい),Ngọt|このケーキはとても甘いです。|Cái bánh này rất ngọt.
@@ -37,4 +37,4 @@ HỒNG DIỆP,紅葉 (もみじ),Lá đỏ|秋は紅葉がきれいです。|Mù
 SƠ,初めて (はじめて),Lần đầu tiên|初めて富士山に登りました。|Lần đầu tiên tôi leo núi Phú Sĩ.
 QUY,お帰りなさい。 (おかえりなさい),Anh/Chị đã về đấy à.|お帰りなさい。今日はどうでしたか。|Anh về rồi à. Hôm nay thế nào?
 BÌ,疲れる (つかれる),Mệt mỏi|今日は仕事が多くて疲れました。|Hôm nay nhiều việc nên tôi mệt.
-HƯƠNG CẢNG,香港 (ホンコン),Hồng kông
+HƯƠNG CẢNG,香港 (ホンコン),Hồng kông|香港は東京より暑いです。|Hồng Kông nóng hơn Tokyo.

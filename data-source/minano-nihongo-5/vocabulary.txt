@@ -1,9 +1,9 @@
 # Định dạng mỗi dòng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT
 # Nguồn: "TỪ VỰNG N5.pdf" — trang 5-7 (các dòng đánh số bài 5).
 # Giữ nguyên âm Hán Việt, cách đọc và nghĩa như trong bản scan, không sửa theo nguồn khác.
-HÀNH,行きます (いきます),đi
-LAI,来ます (きます),đến
-QUY,帰ります (かえります),về
+HÀNH,行きます (いきます),đi|あした京都へ行きます。|Ngày mai tôi đi Kyoto.
+LAI,来ます (きます),đến|去年日本へ来ました。|Năm ngoái tôi đã đến Nhật.
+QUY,帰ります (かえります),về|７時にうちへ帰ります。|Tôi về nhà lúc 7 giờ.
 HỌC HIỆU,学校 (がっこう),trường học|バスで学校へ行きます。|Tôi đến trường bằng xe buýt.
 DỊCH,駅 (えき),ga, nhà ga|駅まで歩いて１０分です。|Đi bộ đến ga mất 10 phút.
 PHI HÀNH CƠ,飛行機 (ひこうき),máy bay|飛行機で国へ帰ります。|Tôi về nước bằng máy bay.
@@ -13,7 +13,7 @@ THUYỀN,船 (ふね),thuyền, tàu thủy|船で島へ行きます。|Tôi đi
 TÂN CAN TUYẾN,新幹線 (しんかんせん),tàu Shinkansen|新幹線で大阪へ行きます。|Tôi đi Osaka bằng tàu Shinkansen.
 TỰ CHUYỂN XA,自転車 (じてんしゃ),xe đạp|自転車で学校へ行きます。|Tôi đến trường bằng xe đạp.
 BỘ,歩いて (あるいて),đi bộ|歩いて家へ帰ります。|Tôi đi bộ về nhà.
-NHÂN,人 (ひと),người
+NHÂN,人 (ひと),người|あの人は先生です。|Người kia là giáo viên.
 HỮU ĐẠT,友達 (ともだち),bạn, bạn bè|友達と京都へ行きます。|Tôi đi Kyoto với bạn.
 BỈ,彼 (かれ),anh ấy, bạn trai|彼と映画を見に行きます。|Tôi đi xem phim với bạn trai.
 BỈ NỮ,彼女 (かのじょ),chị ấy, bạn gái|彼女は日本人です。|Cô ấy là người Nhật.
@@ -27,21 +27,21 @@ KIM NGUYỆT,今月 (こんげつ),tháng này|今月は休みが多いです。
 LAI NGUYỆT,来月 (らいげつ),tháng sau|来月、国へ帰ります。|Tháng sau tôi về nước.
 KHU NIÊN,去年 (きょねん),năm ngoái|去年、結婚しました。|Năm ngoái tôi đã kết hôn.
 LAI NIÊN,来年 (らいねん),năm sau|来年、アメリカへ行きます。|Năm sau tôi sẽ đi Mỹ.
-HÀ NGUYỆT,何月 (なんがつ),tháng mấy
-NHẬT,１日 (ついたち),ngày mồng 1
-NHẬT,２日 (ふつか),ngày mồng 2, 2 ngày
-NHẬT,３日 (みっか),ngày mồng 3, 3 ngày
-NHẬT,４日 (よっか),ngày mồng 4, 4 ngày
-NHẬT,５日 (いつか),ngày mồng 5, 5 ngày
-NHẬT,６日 (むいか),ngày mồng 6, 6 ngày
-NHẬT,７日 (なのか),ngày mồng 7, 7 ngày
-NHẬT,８日 (ようか),ngày mồng 8, 8 ngày
-NHẬT,９日 (ここのか),ngày mồng 9, 9 ngày
-NHẬT,１０日 (とおか),ngày mồng 10, 10 ngày
-NHẬT,１４日 (じゅうよっか),ngày 14, 14 ngày
-NHẬT,２０日 (はつか),ngày 20, 20 ngày
-NHẬT,２４日 (にじゅうよっか),ngày 24, 24 ngày
-HÀ NHẬT,何日 (なんにち),ngày mấy, mấy ngày, bao nhiêu ngày
+HÀ NGUYỆT,何月 (なんがつ),tháng mấy|誕生日は何月ですか。|Sinh nhật bạn là tháng mấy?
+NHẬT,１日 (ついたち),ngày mồng 1|４月１日に日本へ来ました。|Tôi đã đến Nhật vào ngày 1 tháng 4.
+NHẬT,２日 (ふつか),ngày mồng 2, 2 ngày|２日に友達が来ます。|Ngày mồng 2 bạn tôi sẽ đến.
+NHẬT,３日 (みっか),ngày mồng 3, 3 ngày|３日に国へ帰ります。|Ngày mồng 3 tôi về nước.
+NHẬT,４日 (よっか),ngày mồng 4, 4 ngày|４日は休みです。|Ngày mồng 4 là ngày nghỉ.
+NHẬT,５日 (いつか),ngày mồng 5, 5 ngày|５日に大阪へ行きます。|Ngày mồng 5 tôi đi Osaka.
+NHẬT,６日 (むいか),ngày mồng 6, 6 ngày|６日に試験があります。|Ngày mồng 6 có kỳ thi.
+NHẬT,７日 (なのか),ngày mồng 7, 7 ngày|７月７日は七夕です。|Ngày 7 tháng 7 là lễ Thất tịch.
+NHẬT,８日 (ようか),ngày mồng 8, 8 ngày|８日に京都へ行きました。|Ngày mồng 8 tôi đã đi Kyoto.
+NHẬT,９日 (ここのか),ngày mồng 9, 9 ngày|９日は日曜日です。|Ngày mồng 9 là chủ nhật.
+NHẬT,１０日 (とおか),ngày mồng 10, 10 ngày|１０日に給料をもらいます。|Ngày mồng 10 tôi nhận lương.
+NHẬT,１４日 (じゅうよっか),ngày 14, 14 ngày|２月１４日はバレンタインデーです。|Ngày 14 tháng 2 là ngày Valentine.
+NHẬT,２０日 (はつか),ngày 20, 20 ngày|２０日に引っ越しします。|Ngày 20 tôi chuyển nhà.
+NHẬT,２４日 (にじゅうよっか),ngày 24, 24 ngày|１２月２４日はクリスマスイブです。|Ngày 24 tháng 12 là đêm Giáng sinh.
+HÀ NHẬT,何日 (なんにち),ngày mấy, mấy ngày, bao nhiêu ngày|今日は何日ですか。|Hôm nay là ngày mấy?
 ĐẢN SINH NHẬT,誕生日 (たんじょうび),sinh nhật|誕生日はいつですか。|Sinh nhật bạn là khi nào?
 PHỔ THÔNG,普通 (ふつう),tàu thường (dừng cả ở các ga lẻ)|この駅は普通しか止まりません。|Ga này chỉ có tàu thường dừng.
 CẤP HÀNH,急行 (きゅうこう),tàu tốc hành|急行で行けば、早く着きます。|Đi tàu tốc hành thì sẽ đến sớm.
