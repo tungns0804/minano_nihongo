@@ -701,8 +701,9 @@ export const TOPIC_DEFS: readonly TopicDef[] = [
  * Khoá là từ ĐÚNG NHƯ trong kho (kana); giá trị là [chữ Hán, âm Hán Việt]. Cách đọc lấy
  * lại chính chuỗi kana đó, nên phát âm vẫn dùng file mp3 cũ.
  *
- * Chỉ ghi những từ mà dạng chữ Hán là cách viết thông dụng. Từ thường viết kana dù có
- * chữ Hán hiếm/ateji (とても, ちょっと, やはり, ほとんど, ぶつかる…) và từ láy giữ kana.
+ * Mục đích là luyện thi: nhận ra từ khi đề in chữ Hán. Vì vậy chỉ ghi chữ Hán mà sách
+ * báo còn dùng. Từ chỉ có chữ Hán hiếm, cổ hoặc mượn âm — không đề nào in —
+ * (とても 迚も, しっかり 確り, きっと 屹度, ちょっと 一寸, ぶつかる…) và từ láy giữ kana.
  */
 export const TOPIC_KANJI: Readonly<Record<string, readonly [japanese: string, hanViet: string]>> = {
   // Động từ (Mimikara N3)
@@ -729,4 +730,25 @@ export const TOPIC_KANJI: Readonly<Record<string, readonly [japanese: string, ha
   'たいてい': ['大抵', 'ĐẠI ĐỂ'],
   'ついに': ['遂に', 'TOẠI'],
   'いっぱい': ['一杯', 'NHẤT BÔI'],
+  // Thường in kana nhưng chữ Hán vẫn hay gặp trong sách báo — hiện chữ Hán để người
+  // học quen mặt chữ, phòng khi đề thi in chữ Hán (người học yêu cầu 2026-11-29).
+  'あまり': ['余り', 'DƯ'],
+  'たくさん': ['沢山', 'TRẠCH SƠN'],
+  'すごく': ['凄く', 'THÊ'],
+  'ほとんど': ['殆ど', 'ĐÃI'],
+  'なかなか': ['中々', 'TRUNG TRUNG'],
+  'まず': ['先ず', 'TIÊN'],
+  'また': ['又', 'HỰU'],
+  'よく': ['良く', 'LƯƠNG'],
+  'まだ': ['未だ', 'VỊ'],
+  'いつも': ['何時も', 'HÀ THỜI'],
+  'たまに': ['偶に', 'NGẪU'],
+  'すぐに': ['直ぐに', 'TRỰC'],
+  'もうすぐ': ['もう直ぐ', 'TRỰC'],
+  'まっすぐ': ['真っ直ぐ', 'CHÂN TRỰC'],
+  'そば': ['側', 'TRẮC'],
+  'いらいら': ['苛々', 'HÀ HÀ'],
+  'やはり': ['矢張り', 'THỈ TRƯƠNG'],
+  'やっぱり': ['矢っ張り', 'THỈ TRƯƠNG'],
+  'ただ': ['只', 'CHỈ'],
 };
