@@ -9,6 +9,8 @@ import {
 } from './practice.model';
 import { GrammarExampleRef } from '../lessons/vocabulary.model';
 import { acceptedAnswersOf } from './answer-check';
+import { limitAttempts } from './vocabulary-questions';
+import { shuffle } from '../utils/random';
 
 /**
  * Dựng câu hỏi cho bài NGỮ PHÁP: hiện một câu ở thứ tiếng này, người học viết lại
@@ -17,8 +19,10 @@ import { acceptedAnswersOf } from './answer-check';
  *
  * Kế thừa hai quyết định của bài hội thoại, vì cùng là dịch cả câu:
  *
- * 1. KHÔNG có chế độ trắc nghiệm. Bốn câu dài bày ra để chọn thì đọc lướt là ra đáp
- *    án mà chẳng phải nhớ mẫu ngữ pháp nào.
+ * 1. Mặc định là GÕ đáp án — viết lại cả câu theo mẫu mới thật sự luyện ngữ pháp.
+ *    Trắc nghiệm là lựa chọn thêm để ôn nhanh: đáp án nhiễu lấy từ câu ví dụ của
+ *    CÙNG mẫu trước (khác nhau ở nội dung, nên phải đọc hiểu cả câu chứ không chỉ
+ *    nhận ra mẫu), rồi mới tới các mẫu khác trong bài (xem `grammarChoices`).
  * 2. So khớp BỎ QUA dấu câu. Thiếu một dấu 。 không có nghĩa là dùng sai ngữ pháp.
  *
  * Khác bài hội thoại một điểm: chiều Nhật → Việt CÓ tách các cách dịch tương đương
@@ -32,12 +36,19 @@ import { acceptedAnswersOf } from './answer-check';
 export function buildGrammarQuestions(
   pool: readonly GrammarExampleRef[],
   config: PracticeConfig,
+  /** Mọi câu ví dụ của bài — nguồn đáp án nhiễu cho trắc nghiệm. Mặc định là `pool`. */
+  allExamples: readonly GrammarExampleRef[] = pool,
 ): PracticeQuestion[] {
   const toJapanese = config.direction === 'vi-jp';
+  const answerOf = (ref: GrammarExampleRef) =>
+    toJapanese ? ref.example.japanese : ref.example.vietnamese;
 
-  return pool.map(({ example, point, usage }) => {
+  return pool.map((ref) => {
+    const { example, point, usage } = ref;
     const prompt = toJapanese ? example.vietnamese : example.japanese;
-    const correctAnswer = toJapanese ? example.japanese : example.vietnamese;
+    const correctAnswer = answerOf(ref);
+    const choices =
+      config.answerMode === 'choice' ? grammarChoices(ref, allExamples, answerOf) : [];
 
     const lines: RecapItem[] = [
       recapJp('grammar.recap.pattern', point.title),
@@ -75,9 +86,41 @@ export function buildGrammarQuestions(
         : 'practice.answerPrompt.sentenceVietnamese') as MessageKey,
       ignorePunctuation: true,
       isSentence: true,
-      maxWrongAttempts: Math.max(1, config.maxWrongAttempts),
+      choices,
+      maxWrongAttempts: limitAttempts(config.maxWrongAttempts, config.answerMode, choices.length),
     });
   });
+}
+
+const CHOICE_COUNT = 4;
+
+/**
+ * Bốn đáp án: câu đúng + ba câu nhiễu. Ưu tiên câu của CÙNG mẫu ngữ pháp (cùng hình
+ * dạng, khác nội dung — phải hiểu câu mới chọn đúng), thiếu thì lấy mẫu khác trong
+ * bài. Bỏ câu trùng chữ với đáp án để không có hai lựa chọn giống hệt nhau.
+ * Bài quá ít câu (dưới hai lựa chọn) thì trả mảng rỗng — câu đó tự về chế độ gõ.
+ */
+function grammarChoices(
+  ref: GrammarExampleRef,
+  allExamples: readonly GrammarExampleRef[],
+  answerOf: (ref: GrammarExampleRef) => string,
+): string[] {
+  const key = (text: string) => text.replace(/[\s。、.,!?！？]/g, '').toLowerCase();
+  const correct = answerOf(ref);
+  const used = new Set([key(correct)]);
+  const others = allExamples.filter((other) => other.example.id !== ref.example.id);
+  const samePoint = shuffle(others.filter((other) => other.point.id === ref.point.id));
+  const otherPoints = shuffle(others.filter((other) => other.point.id !== ref.point.id));
+
+  const distractors: string[] = [];
+  for (const other of [...samePoint, ...otherPoints]) {
+    if (distractors.length >= CHOICE_COUNT - 1) break;
+    const text = answerOf(other);
+    if (!text || used.has(key(text))) continue;
+    used.add(key(text));
+    distractors.push(text);
+  }
+  return distractors.length === 0 ? [] : shuffle([correct, ...distractors]);
 }
 
 /** Gợi ý gọn một dòng: tên mẫu, kèm công thức đầu tiên nếu có. */

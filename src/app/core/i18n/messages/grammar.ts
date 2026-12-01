@@ -46,9 +46,9 @@ export const GRAMMAR_MESSAGES = {
     vi: 'Tắt đi để tự nhớ ra mẫu phải dùng.',
     ja: 'オフにすると、使う文型を自分で思い出す必要があります。',
   },
-  'grammar.typingOnly': {
-    vi: 'Bài ngữ pháp chỉ có gõ đáp án. Chọn trong bốn câu dài thì đọc lướt là ra, không còn là viết theo mẫu nữa.',
-    ja: '文法レッスンは入力解答のみです。長文を4択にすると、文型を使わずに見比べるだけで当たってしまいます。',
+  'grammar.answerMode.hint': {
+    vi: 'Gõ đáp án: viết lại cả câu theo mẫu — nhớ lâu nhất. Trắc nghiệm: chọn 1 trong 4 câu cùng bài — ôn nhanh khi đã quen mẫu.',
+    ja: '入力：文型どおりに文全体を書く（一番定着する）。4択：同じレッスンの4文から選ぶ（文型に慣れたら素早く復習）。',
   },
   'grammar.star': { vi: 'Đánh dấu câu này là chưa nhớ', ja: 'この文を未習得にする' },
   'grammar.recap.pattern': { vi: 'Mẫu ngữ pháp', ja: '文型' },

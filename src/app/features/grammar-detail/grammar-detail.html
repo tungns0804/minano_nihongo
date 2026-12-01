@@ -258,7 +258,29 @@
                 </button>
               }
             </div>
-            <span class="hint"><app-t key="grammar.typingOnly" block /></span>
+          </div>
+
+          <div class="field">
+            <span class="label">{{ t('lesson.answerMode') }}</span>
+            <div class="options">
+              <button
+                type="button"
+                class="option"
+                [class.is-active]="answerMode() === 'typing'"
+                (click)="setAnswerMode('typing')"
+              >
+                {{ t('lesson.answerMode.typing') }}
+              </button>
+              <button
+                type="button"
+                class="option"
+                [class.is-active]="answerMode() === 'choice'"
+                (click)="setAnswerMode('choice')"
+              >
+                {{ t('lesson.answerMode.choice') }}
+              </button>
+            </div>
+            <span class="hint"><app-t key="grammar.answerMode.hint" block /></span>
           </div>
 
         <ng-container ngProjectAs="[setupAdvanced]">
@@ -309,15 +331,19 @@
                    Việt → Nhật thì đáp án là kana nên tuỳ chọn này vô nghĩa. -->
               <label
                 class="checkbox"
-                [class.is-disabled]="currentDirection().id !== 'jp-vi'"
+                [class.is-disabled]="currentDirection().id !== 'jp-vi' || answerMode() !== 'typing'"
                 [title]="
-                  currentDirection().id === 'jp-vi' ? '' : t('grammar.option.diacriticsDisabled')
+                  answerMode() !== 'typing'
+                    ? t('lesson.option.typingOnly')
+                    : currentDirection().id === 'jp-vi'
+                      ? ''
+                      : t('grammar.option.diacriticsDisabled')
                 "
               >
                 <input
                   type="checkbox"
-                  [checked]="ignoreDiacritics() && currentDirection().id === 'jp-vi'"
-                  [disabled]="currentDirection().id !== 'jp-vi'"
+                  [checked]="ignoreDiacritics() && currentDirection().id === 'jp-vi' && answerMode() === 'typing'"
+                  [disabled]="currentDirection().id !== 'jp-vi' || answerMode() !== 'typing'"
                   (change)="toggleIgnoreDiacritics($event)"
                 />
                 <span>
@@ -339,7 +365,7 @@
                 [params]="{
                   count: plannedQuestionCount(),
                   mode: modeShort(),
-                  answer: t('lesson.plan.typing'),
+                  answer: t(answerMode() === 'choice' ? 'lesson.plan.choice' : 'lesson.plan.typing'),
                   max: maxWrongAttempts
                 }"
               />

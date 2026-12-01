@@ -5,6 +5,7 @@ import {
   Lesson,
   VerbEntry,
   VocabularyWord,
+  flattenGrammarExamples,
 } from '../lessons/vocabulary.model';
 import { shuffle } from '../utils/random';
 import type { TranslationLineRef } from '../translation/translation.model';
@@ -62,7 +63,11 @@ export function buildQuestions(
       questions = buildConversationQuestions(pool.lines, config);
       break;
     case 'grammar':
-      questions = buildGrammarQuestions(pool.examples, config);
+      questions = buildGrammarQuestions(
+        pool.examples,
+        config,
+        flattenGrammarExamples(lesson.grammarPoints),
+      );
       break;
     case 'translation':
       questions = buildTranslationQuestions(

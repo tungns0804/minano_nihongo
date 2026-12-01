@@ -4,6 +4,7 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 
 import { T } from '../../core/i18n/t';
 import {
+  AnswerMode,
   directionInfo,
   DIRECTIONS,
   LIMIT_CHOICES,
@@ -67,6 +68,8 @@ export class GrammarDetail extends PracticeScreen {
 
   // --- Thiết lập riêng của bài ngữ pháp ---
   readonly direction = signal<PracticeDirection>('vi-jp');
+  /** Gõ cả câu là luyện thật; trắc nghiệm để ôn nhanh khi đã quen mẫu. */
+  readonly answerMode = signal<Extract<AnswerMode, 'choice' | 'typing'>>('typing');
 
   /** Id các mẫu ngữ pháp được đem ra hỏi. Mặc định là tất cả, đặt lại mỗi lần đổi bài. */
   readonly selectedPointIds = signal<string[]>([]);
@@ -160,6 +163,10 @@ export class GrammarDetail extends PracticeScreen {
     this.direction.set(direction);
   }
 
+  setAnswerMode(mode: 'choice' | 'typing'): void {
+    this.answerMode.set(mode);
+  }
+
   isPointSelected(pointId: string): boolean {
     return this.selectedPointIds().includes(pointId);
   }
@@ -212,6 +219,7 @@ export class GrammarDetail extends PracticeScreen {
       shuffle: this.shuffleQuestions(),
       ignoreDiacritics: this.ignoreDiacritics(),
       direction: this.direction(),
+      answerMode: this.answerMode(),
       showGrammarHint: this.showHint(),
     });
 
