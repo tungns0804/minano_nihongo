@@ -149,11 +149,7 @@
                     }
 
                     @if (point.explanation.length > 0) {
-                      <div class="stack stack-sm">
-                        @for (paragraph of point.explanation; track $index) {
-                          <p class="explain">{{ paragraph }}</p>
-                        }
-                      </div>
+                      <app-ideas class="explain" [items]="point.explanation" />
                     }
 
                     @for (table of point.tables; track $index) {
@@ -192,11 +188,7 @@
                       <div class="notice notice-warning">
                         <div class="stack" style="gap: 6px; width: 100%">
                           <strong>{{ t('grammar.notes') }}</strong>
-                          <ul class="note-list">
-                            @for (note of point.notes; track $index) {
-                              <li>{{ note }}</li>
-                            }
-                          </ul>
+                          <app-ideas class="notice-ideas" [items]="point.notes" />
                         </div>
                       </div>
                     }
@@ -211,7 +203,7 @@
                                 <span class="n4-wrong-mark" aria-hidden="true">✗</span>
                                 <app-ruby [text]="wrong.japanese" [written]="true" [furigana]="showFurigana()" />
                               </p>
-                              <p class="small muted">{{ wrong.note }}</p>
+                              <app-ideas class="small muted" [items]="wrong.note" single="plain" />
                             </li>
                           }
                         </ul>
@@ -228,7 +220,7 @@
                           }
                         </h4>
                         @if (usage.detail) {
-                          <p class="muted small">{{ usage.detail }}</p>
+                          <app-ideas class="muted small" [items]="usage.detail" single="plain" />
                         }
                         <ul class="n4-example-list">
                           @for (example of usage.examples; track $index; let index = $index) {

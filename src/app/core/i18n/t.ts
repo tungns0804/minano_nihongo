@@ -7,6 +7,7 @@ import {
   input,
 } from '@angular/core';
 
+import { emphasize, splitIdeas } from '../utils/split-ideas';
 import { LanguageStore, MessageParams } from './language-store';
 import { LANGUAGES, MESSAGES, MessageKey } from './messages';
 
@@ -34,7 +35,7 @@ import { LANGUAGES, MESSAGES, MessageKey } from './messages';
         class="t-variant"
         [class.is-visible]="variant.visible"
         [attr.aria-hidden]="variant.visible ? null : 'true'"
-        >{{ variant.text }}</span
+        >@if (variant.ideas.length > 1) {@for (idea of variant.ideas; track $index) {<span class="t-idea">@for (part of idea; track $index) {<span [class]="'tp-' + part.kind">{{ part.text }}</span>}</span>}} @else {<ng-container>{{ variant.text }}</ng-container>}</span
       >
     }
   `,
@@ -58,6 +59,35 @@ import { LANGUAGES, MESSAGES, MessageKey } from './messages';
     .t-variant.is-visible {
       visibility: visible;
     }
+
+    /* Đoạn khối có nhiều ý (xem splitIdeas): mỗi ý một dòng, có chấm đầu dòng. */
+    .t-idea {
+      position: relative;
+      display: block;
+      padding-left: 1.1em;
+    }
+
+    .t-idea + .t-idea {
+      margin-top: 0.3em;
+    }
+
+    .t-idea::before {
+      content: '';
+      position: absolute;
+      left: 0.15em;
+      top: calc(0.75em - 2.5px);
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: currentColor;
+      opacity: 0.7;
+    }
+
+    /* Câu dẫn và từ viết HOA trong đoạn hướng dẫn: đậm hơn phần lời còn lại. */
+    .tp-lead,
+    .tp-strong {
+      font-weight: 700;
+    }
   `,
   host: { '[class.t-block]': 'block()' },
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -72,7 +102,10 @@ export class T {
    * from/to là tên các thể động từ. Mỗi bản dịch dùng tham số của đúng ngôn ngữ đó.
    */
   readonly paramKeys = input<Record<string, MessageKey>>({});
-  /** Bật khi dùng cho đoạn văn (khối) thay vì chữ nằm trong dòng. Viết `block` là đủ. */
+  /**
+   * Bật khi dùng cho đoạn văn (khối) thay vì chữ nằm trong dòng. Viết `block` là đủ.
+   * Đoạn khối có nhiều ý thì mỗi ý xuống một dòng có chấm đầu dòng (`splitIdeas`).
+   */
   readonly block = input(false, { transform: booleanAttribute });
 
   readonly variants = computed(() => {
@@ -86,10 +119,13 @@ export class T {
       for (const [name, paramKey] of Object.entries(paramKeys)) {
         resolved[name] = MESSAGES[paramKey][lang];
       }
+      const text = interpolate(MESSAGES[key][lang], resolved);
       return {
         lang,
         visible: lang === current,
-        text: interpolate(MESSAGES[key][lang], resolved),
+        text,
+        // Chỉ đoạn khối mới tách ý: chữ trong dòng (nhãn nút, tiêu đề cột) giữ nguyên.
+        ideas: this.block() ? splitIdeas(text).map(emphasize) : [],
       };
     });
   });

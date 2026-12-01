@@ -21,6 +21,7 @@ import { buildQuestions } from '../../core/practice/build-questions';
 import { PATH, idOfSlug } from '../../core/paths';
 import { PracticeScreen } from '../../core/screens/practice-screen';
 import { LessonStore } from '../../core/lessons/lesson-store';
+import { IdeaList } from '../../shared/idea-list';
 import { StarButton } from '../../shared/star-button';
 import { PracticeSetup } from '../../shared/practice-setup';
 import { LessonPager } from '../../shared/lesson-pager';
@@ -43,7 +44,7 @@ import { LessonPager } from '../../shared/lesson-pager';
  */
 @Component({
   selector: 'app-grammar-detail',
-  imports: [LessonPager, PracticeSetup, RouterLink, StarButton, T],
+  imports: [IdeaList, LessonPager, PracticeSetup, RouterLink, StarButton, T],
   templateUrl: './grammar-detail.html',
   styleUrl: './grammar-detail.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

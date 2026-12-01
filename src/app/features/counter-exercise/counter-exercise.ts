@@ -17,6 +17,7 @@ import { buildCounterQuestions } from '../../core/practice/counter-questions';
 import { LIMIT_CHOICES, practiceConfig } from '../../core/practice/practice.model';
 import { PracticeScreen } from '../../core/screens/practice-screen';
 import { checkedOf } from '../../core/utils/dom-events';
+import { IdeaList } from '../../shared/idea-list';
 import { PracticeSetup } from '../../shared/practice-setup';
 import { SearchBox } from '../../shared/search-box';
 import { StarButton } from '../../shared/star-button';
@@ -50,7 +51,7 @@ interface GroupSection {
  */
 @Component({
   selector: 'app-counter-exercise',
-  imports: [PracticeSetup, RouterLink, SearchBox, StarButton, T],
+  imports: [IdeaList, PracticeSetup, RouterLink, SearchBox, StarButton, T],
   templateUrl: './counter-exercise.html',
   styleUrl: './counter-exercise.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

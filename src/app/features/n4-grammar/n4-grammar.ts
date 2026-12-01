@@ -48,6 +48,7 @@ import { ReviewStore } from '../../core/review/review-store';
 import { PracticeScreen } from '../../core/screens/practice-screen';
 import { kanaText, writtenText } from '../../core/translation/markup';
 import { checkedOf } from '../../core/utils/dom-events';
+import { IdeaList } from '../../shared/idea-list';
 import { RubyText } from '../../shared/ruby-text';
 import { SearchBox } from '../../shared/search-box';
 import { StarButton } from '../../shared/star-button';
@@ -160,7 +161,7 @@ function haystackOf(section: N4Section): string {
  */
 @Component({
   selector: 'app-n4-grammar',
-  imports: [PracticeSetup, RubyText, SearchBox, StarButton, T],
+  imports: [IdeaList, PracticeSetup, RubyText, SearchBox, StarButton, T],
   templateUrl: './n4-grammar.html',
   styleUrl: './n4-grammar.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

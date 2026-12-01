@@ -372,7 +372,7 @@
                       @if (item.structure) {
                         <p class="grammar-note-structure jp">{{ item.structure }}</p>
                       }
-                      <p class="grammar-note-text">{{ item.note }}</p>
+                      <app-ideas class="grammar-note-text" [items]="item.note" single="plain" />
                     </li>
                   }
                 </ul>

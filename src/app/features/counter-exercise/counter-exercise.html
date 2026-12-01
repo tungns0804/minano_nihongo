@@ -266,11 +266,7 @@
               <span class="badge">{{ t('exercise.counter.items', { count: section.items.length }) }}</span>
             </summary>
 
-            <ul class="note-list explain small group-notes">
-              @for (note of section.group.notes; track $index) {
-                <li>{{ note }}</li>
-              }
-            </ul>
+            <app-ideas class="explain small group-notes" [items]="section.group.notes" />
 
             <div class="scroll-x">
               <table class="word-table counter-table">

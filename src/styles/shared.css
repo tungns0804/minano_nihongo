@@ -410,6 +410,18 @@
   line-height: 1.7;
 }
 
+/* Phần Giải thích: lời giảng nhạt một bậc để câu dẫn, chữ Nhật và từ nhấn (đậm,
+   màu chữ chính) nổi lên — đọc lướt chỉ cần nhìn chỗ đậm. */
+app-ideas.explain {
+  --ideas-text: var(--text-muted);
+}
+
+/* Gạch đầu dòng trong khung Lưu ý lấy màu chữ của khung, không lấy màu nhấn. */
+.notice-ideas {
+  --ideas-bullet: currentColor;
+  --ideas-strong: currentColor;
+}
+
 .note-list {
   margin: 0;
   padding-left: 20px;

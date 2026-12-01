@@ -27,6 +27,7 @@ import { StrokePathStore } from '../../core/strokes/stroke-path-store';
 import { plainText } from '../../core/translation/markup';
 import { valueOf } from '../../core/utils/dom-events';
 import { shuffle } from '../../core/utils/random';
+import { IdeaList } from '../../shared/idea-list';
 import { ChunkOrder } from '../../shared/chunk-order';
 import { RubyText } from '../../shared/ruby-text';
 import { StarButton } from '../../shared/star-button';
@@ -38,7 +39,7 @@ const WIDE_CHOICE_LENGTH = 14;
 
 @Component({
   selector: 'app-practice',
-  imports: [ChunkOrder, RubyText, StarButton, StrokeCanvas, T, VocabPhoto],
+  imports: [IdeaList, ChunkOrder, RubyText, StarButton, StrokeCanvas, T, VocabPhoto],
   templateUrl: './practice.html',
   styleUrl: './practice.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

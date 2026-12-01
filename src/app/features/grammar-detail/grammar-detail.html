@@ -75,7 +75,7 @@
               <div class="stack" style="gap: 4px">
                 <h2 class="jp point-title">{{ point.title }}</h2>
                 @if (point.summary) {
-                  <p class="muted">{{ point.summary }}</p>
+                  <app-ideas class="muted" [items]="point.summary" single="plain" />
                 }
               </div>
             </div>
@@ -98,11 +98,7 @@
             @if (point.explanation.length > 0) {
               <div class="field">
                 <span class="label">{{ t('grammar.explanation') }}</span>
-                <div class="stack stack-sm">
-                  @for (paragraph of point.explanation; track $index) {
-                    <p class="explain">{{ paragraph }}</p>
-                  }
-                </div>
+                <app-ideas class="explain" [items]="point.explanation" />
               </div>
             }
 
@@ -144,11 +140,7 @@
               <div class="notice notice-warning">
                 <div class="stack" style="gap: 6px; width: 100%">
                   <strong>{{ t('grammar.notes') }}</strong>
-                  <ul class="note-list">
-                    @for (note of point.notes; track $index) {
-                      <li>{{ note }}</li>
-                    }
-                  </ul>
+                  <app-ideas class="notice-ideas" [items]="point.notes" />
                 </div>
               </div>
             }
@@ -160,7 +152,7 @@
                   <div class="usage">
                     <h3 class="usage-title">{{ usage.title }}</h3>
                     @if (usage.detail) {
-                      <p class="muted small">{{ usage.detail }}</p>
+                      <app-ideas class="muted small" [items]="usage.detail" single="plain" />
                     }
                     <ul class="example-list">
                       @for (example of usage.examples; track example.id) {
