@@ -27,7 +27,7 @@ việc quên.
 
 ## Đặt file ở đâu trong `core/`
 
-`core/` chia theo **mảng nghiệp vụ**: `lessons/`, `practice/`, `review/`, `n3/`,
+`core/` chia theo **mảng nghiệp vụ**: `lessons/`, `practice/`, `review/`,
 `kanji/`, `radical/`, `strokes/`, `topics/`, `audio/`… Model, store và hàm xử lý
 của một mảng nằm chung thư mục của mảng đó — `review.model.ts` và
 `review-store.ts` ở cạnh nhau trong `review/`, không phải một bên `models/` một

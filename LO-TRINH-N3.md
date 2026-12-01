@@ -1,9 +1,7 @@
 # Lộ trình thi đỗ JLPT N3 — 05/09/2026 → 10/12/2026
 
-> **Tài liệu này là bản phân tích.** Bảng kiểm soát *sống* nằm trong ứng dụng, tab
-> **Tiến độ N3** (`/tien-do-n3`): tích một buổi học ở đó thì phần trăm và nhịp học mỗi ngày
-> tự tính lại. Dữ liệu lộ trình là `src/app/core/n3/n3-syllabus.ts`; toán tính tiến
-> độ là `src/app/core/n3/n3.model.ts`; `npm run verify:n3` soát tính toàn vẹn.
+> **Tài liệu này là bản phân tích.** Ứng dụng từng có tab **Tiến độ N3** dựa trên lộ trình này;
+> tab đó đã được gỡ bỏ, phần dưới đây giữ lại để tham khảo khi tự học.
 >
 > Mọi số liệu về đề thi trong tài liệu này chép từ **trang 6–7 của bốn quyển
 > 日本語総まとめ N3** trong `C:\Users\Admin\Downloads\Japanese\N3`. Chỗ nào không có

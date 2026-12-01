@@ -129,22 +129,6 @@
       </section>
     }
 
-    <!-- ── Tiến độ N3: một dòng tóm tắt, chi tiết ở trang /tien-do-n3 ─────────────── -->
-    <a class="card n3-strip" [routerLink]="PATH.n3">
-      <app-icon name="target" />
-      <span class="n3-strip-text">
-        <strong>{{ t('app.nav.n3') }} · {{ n3Percent() }}%</strong>
-        <span class="small muted">
-          @if (n3Active()) {
-            {{ t('today.n3.daysLeft', { days: n3DaysLeft() }) }} ·
-          }
-          {{ t(n3StateKey(), n3StateParams()) }}
-        </span>
-      </span>
-      <span class="today-bar n3-strip-bar" aria-hidden="true"><span [style.width.%]="n3Percent()"></span></span>
-      <span class="lesson-go" aria-hidden="true">→</span>
-    </a>
-
     <!-- ── Bốn kỹ năng: lối tắt tới các nhóm còn lại của menu ─────────────────── -->
     <section class="stack">
       <h2 class="section-title">{{ t('today.skills.title') }}</h2>

@@ -11,7 +11,7 @@
  */
 
 import type { PracticeConfig, QuestionStatus } from '../practice/practice.model';
-import type { DayNumber } from '../n3/n3.model';
+import type { DayNumber } from '../activity/day';
 import {
   isGrammarBookId,
   isMeaningMode,

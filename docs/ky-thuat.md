@@ -28,7 +28,6 @@ scripts/
   verify-drawing.mjs             Kiểm tra dữ liệu nét + cách chấm chữ viết tay
   generate-audio.mjs             Sinh public/audio/vocab/*.mp3 bằng edge-tts
   edge-tts-batch.py              Bộ đọc chạy nền của generate-audio.mjs (Python)
-  verify-n3.mjs                  Kiểm lộ trình N3: khớp mục lục sách, lịch phủ kín, nhịp học
   verify-n4-grammar.mjs          Kiểm mọi sách ngữ pháp: cú pháp câu, chỗ trống, mảnh câu, id
   verify-i18n.mjs                Kiểm từ điển giao diện: đủ hai thứ tiếng, không trùng khoá
   verify-streak.mjs              Kiểm cách tính chuỗi ngày học
@@ -108,11 +107,6 @@ src/app/
       vocabulary-parser.ts       Bản TypeScript của vocab-core.mjs
       level-filter.ts            Nút lọc cấp độ dùng chung cho các tab danh sách
       lesson-search.ts           Tìm bài / mục theo từ khoá, bỏ dấu tiếng Việt
-    n3/
-      n3.model.ts                Kiểu + toán thuần: rải mục vào lịch, tính phần trăm và nhịp
-      n3-syllabus.ts             259 buổi học (mục lục bốn quyển 総まとめ + phần bổ trợ trong app) + bốn giai đoạn
-      n3-progress-store.ts       Dấu "đã học xong" của từng buổi trong lộ trình N3
-      n3-auto-tick.ts            Tự tích buổi N3 khi bài của buổi đó vừa được học hết trong app
     practice/
       practice.model.ts          Kiểu dữ liệu phiên luyện tập và câu hỏi
       practice-session-store.ts  Chạy phiên và chấm điểm

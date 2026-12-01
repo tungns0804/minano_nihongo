@@ -340,50 +340,6 @@
   overflow-wrap: anywhere;
 }
 
-/* --- Tiến độ N3: một dải bấm được ----------------------------------------------- */
-.n3-strip {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-3);
-  padding: 14px 18px;
-  color: var(--text);
-  transition: border-color var(--dur) var(--ease);
-}
-
-.n3-strip:hover {
-  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
-  text-decoration: none;
-}
-
-.n3-strip > app-icon {
-  color: var(--accent);
-  font-size: 1.2rem;
-}
-
-.n3-strip-text {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  min-width: 0;
-}
-
-.n3-strip-bar {
-  flex: 1;
-  min-width: 60px;
-  max-width: 280px;
-  margin-left: auto;
-}
-
-@media (max-width: 520px) {
-  .n3-strip-bar {
-    display: none;
-  }
-
-  .n3-strip-text {
-    flex: 1;
-  }
-}
-
 .section-title {
   font-size: var(--fs-lg);
 }

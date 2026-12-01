@@ -1,6 +1,6 @@
 import { Injectable, signal } from '@angular/core';
 
-import { todayDay } from '../n3/n3.model';
+import { todayDay } from './day';
 import { readJson, writeJson } from '../services/local-storage';
 import { LessonPractice, PracticeHistory, recordSession, sanitizeHistory } from './practice-history.model';
 

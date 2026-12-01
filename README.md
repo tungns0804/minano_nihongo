@@ -18,7 +18,7 @@ Các nguồn trong cùng một kỹ năng là **hàng tab con** ở đầu trang
 
 | Nhóm | Tab con | Đường dẫn |
 | --- | --- | --- |
-| **Hôm nay** | Hôm nay · Ôn tập · Tiến độ N3 | `/` · `/on-tap` · `/tien-do-n3` |
+| **Hôm nay** | Hôm nay · Ôn tập | `/` · `/on-tap` |
 | **Từ vựng** | Minano · Theo chủ đề | `/tu-vung` · `/tu-vung/chu-de` |
 | **Ngữ pháp** | Minano · vnjpclub | `/ngu-phap` · `/ngu-phap/vnjpclub` |
 | **Kanji** | Kanji · Bộ thủ | `/kanji` · `/kanji/bo-thu` |

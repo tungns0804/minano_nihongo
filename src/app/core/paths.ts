@@ -1,6 +1,6 @@
 // Chỉ `import type` từ ngoài vào: file này nằm trong gói tải ĐẦU (menu, breadcrumb,
 // route đều cần nó), và một import giá trị từ vocabulary.model kéo cả file đó vào gói
-// đầu theo. Nó cũng được `scripts/verify-paths.mjs` và `verify-n3.mjs` nạp thẳng bằng
+// đầu theo. Nó cũng được `scripts/verify-paths.mjs` nạp thẳng bằng
 // --experimental-strip-types, nên không được đụng tới Angular.
 import type { LessonKind } from './lessons/vocabulary.model';
 
@@ -37,7 +37,6 @@ import type { LessonKind } from './lessons/vocabulary.model';
 export const PATH = {
   today: '/',
   review: '/on-tap',
-  n3: '/tien-do-n3',
 
   vocab: '/tu-vung',
   topics: '/tu-vung/chu-de',
@@ -283,8 +282,6 @@ export function legacyPathTarget(path: string, kindKey?: string): string | null 
       return id ? lessonPath('radical', id) : PATH.radicals;
     case 'review':
       return id ? null : PATH.review;
-    case 'n3':
-      return id ? null : PATH.n3;
     case 'import':
       return id ? null : PATH.importLesson;
     case 'practice':

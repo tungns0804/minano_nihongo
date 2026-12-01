@@ -1,6 +1,6 @@
 import { Injectable, computed, signal } from '@angular/core';
 
-import { todayDay } from '../n3/n3.model';
+import { todayDay } from '../activity/day';
 import {
   AreaSummary,
   MASTERED_STAGE,
@@ -37,8 +37,7 @@ const SETTINGS_KEY = 'jp-practice:review-settings';
  * không phải biết gì về lịch ôn. Phần tính lịch nằm ở `review/review.model.ts`, ở
  * đây chỉ giữ dữ liệu, lưu xuống localStorage và tổng hợp cho trang Ôn tập.
  *
- * Cùng họ với `N3ProgressStore`: một khoá localStorage, một signal, ghi lại sau mỗi
- * lần đổi, và báo khi ghi thất bại.
+ * Một khoá localStorage, một signal, ghi lại sau mỗi lần đổi, và báo khi ghi thất bại.
  */
 @Injectable({ providedIn: 'root' })
 export class ReviewStore {
@@ -46,7 +45,7 @@ export class ReviewStore {
     unpackCards(readJson<unknown>(STORAGE_KEY, {})),
   );
 
-  /** Lần ghi gần nhất có thất bại không — xem ghi chú cùng tên ở `N3ProgressStore`. */
+  /** Lần ghi gần nhất có thất bại không (ẩn danh, hết dung lượng) — để trang Ôn tập báo cho người học. */
   private readonly persistFailedRef = signal(false);
   readonly persistFailed = this.persistFailedRef.asReadonly();
 

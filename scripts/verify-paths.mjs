@@ -135,7 +135,6 @@ const LEGACY_PAGES = {
   '/exercise': PATH.exercises,
   '/radical': PATH.radicals,
   '/review': PATH.review,
-  '/n3': PATH.n3,
   '/practice': PATH.session,
   '/result': PATH.result,
   '/import': PATH.importLesson,

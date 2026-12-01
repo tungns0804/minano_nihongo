@@ -21,8 +21,6 @@ export const SHELL_MESSAGES = {
   'app.nav.review': { vi: 'Ôn tập', ja: '復習' },
   'app.nav.translate': { vi: 'Luyện dịch', ja: '翻訳練習' },
   'app.nav.exercise': { vi: 'Bài tập bổ trợ', ja: '補助練習' },
-  // Trang đo tiến độ, không phải nội dung — tên nói thẳng cái đích ("thi N3").
-  'app.nav.n3': { vi: 'Tiến độ N3', ja: 'N3 進捗' },
   'app.nav.kanji': { vi: 'Kanji', ja: '漢字' },
   'app.nav.radical': { vi: 'Bộ thủ', ja: '部首' },
   'app.nav.import': { vi: 'Nạp bài mới', ja: 'レッスン追加' },
@@ -154,7 +152,6 @@ export const SHELL_MESSAGES = {
     vi: 'Không đọc được danh sách bài học (public/lessons/index.json). Hãy chạy "npm run generate" để sinh dữ liệu từ thư mục data-source/.',
     ja: 'レッスン一覧（public/lessons/index.json）を読み込めません。"npm run generate" を実行して data-source/ からデータを生成してください。',
   },
-  'route.n3': { vi: 'Tiến độ thi N3', ja: 'N3 合格までの進捗' },
   'route.vocab': { vi: 'Từ vựng minano', ja: '皆の日本語 単語' },
   'route.import': { vi: 'Nạp bài học mới', ja: 'レッスン追加' },
   'route.lesson': { vi: 'Chi tiết bài học', ja: 'レッスン詳細' },

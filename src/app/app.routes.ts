@@ -37,11 +37,6 @@ export const routes: Routes = [
   },
   // Tab "Tiến độ N3" là khu ĐO ĐẠC chứ không phải khu nội dung: nó nói về toàn bộ các
   // khu kia, cộng thêm ba quyển 総まとめ chưa nạp vào app mà vẫn phải học trên sách.
-  {
-    path: r(PATH.n3),
-    title: 'route.n3',
-    loadComponent: () => import('./features/n3-progress/n3-progress').then((m) => m.N3Progress),
-  },
 
   // ── Từ vựng ───────────────────────────────────────────────────────────────
   {

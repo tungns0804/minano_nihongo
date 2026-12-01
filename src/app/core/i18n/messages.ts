@@ -27,7 +27,6 @@ import { KANJI_MESSAGES } from './messages/kanji';
 import { RADICAL_MESSAGES } from './messages/radical';
 import { PRACTICE_MESSAGES } from './messages/practice';
 import { IMPORT_MESSAGES } from './messages/import';
-import { N3_MESSAGES } from './messages/n3';
 import { REVIEW_MESSAGES } from './messages/review';
 
 export const LANGUAGES = ['vi', 'ja'] as const;
@@ -59,7 +58,6 @@ export const MESSAGE_PARTS = [
   RADICAL_MESSAGES,
   PRACTICE_MESSAGES,
   IMPORT_MESSAGES,
-  N3_MESSAGES,
   REVIEW_MESSAGES,
 ] as const;
 
@@ -77,7 +75,6 @@ export const MESSAGES = {
   ...RADICAL_MESSAGES,
   ...PRACTICE_MESSAGES,
   ...IMPORT_MESSAGES,
-  ...N3_MESSAGES,
   ...REVIEW_MESSAGES,
 };
 

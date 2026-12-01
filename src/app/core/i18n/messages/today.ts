@@ -9,7 +9,6 @@ export const TODAY_MESSAGES = {
     ja: '連続記録をキープし、期限の項目を復習してから続きを学びましょう。',
   },
   'today.continue.title': { vi: 'Học tiếp', ja: '続きから' },
-  'today.n3.daysLeft': { vi: 'Còn {days} ngày tới kỳ thi', ja: '試験まであと{days}日' },
   'today.skills.title': { vi: 'Học theo kỹ năng', ja: 'スキル別に学ぶ' },
   'today.skill.vocab.desc': {
     vi: '50 bài minano, bài N3 và 20 chủ đề hay ra thi',
@@ -64,10 +63,7 @@ export const TODAY_MESSAGES = {
   'plan.goal.detail': { vi: 'Đã làm {answered} câu', ja: '{answered}問 解答済み' },
   'plan.review': { vi: 'Ôn {count} mục đến hạn', ja: '期限の{count}項目を復習' },
   'plan.review.done': { vi: 'Đã ôn hết mục đến hạn', ja: '期限の項目はすべて復習済み' },
-  'plan.n3': { vi: 'Tích {count} buổi lộ trình N3', ja: 'N3ロードマップを{count}単位' },
-  'plan.n3.detail': { vi: 'Hôm nay đã tích {done} buổi', ja: '今日 {done}単位 完了' },
   'plan.allDone': { vi: 'Xong kế hoạch hôm nay — hẹn gặp lại ngày mai! 🎉', ja: '今日のプラン完了！また明日 🎉' },
   'plan.go.learn': { vi: 'Học tiếp', ja: '続きを学ぶ' },
   'plan.go.review': { vi: 'Ôn ngay', ja: '今すぐ復習' },
-  'plan.go.n3': { vi: 'Mở lộ trình', ja: 'ロードマップへ' },
 } as const satisfies Record<string, Entry>;

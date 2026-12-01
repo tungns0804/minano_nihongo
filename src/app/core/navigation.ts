@@ -43,7 +43,6 @@ export const NAV_GROUPS: readonly NavGroup[] = [
     pages: [
       { path: PATH.today, labelKey: 'app.nav.today' },
       { path: PATH.review, labelKey: 'app.nav.review' },
-      { path: PATH.n3, labelKey: 'app.nav.n3' },
     ],
   },
   {
