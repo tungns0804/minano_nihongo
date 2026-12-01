@@ -1,12 +1,27 @@
-import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 
 import { ActivityStore } from '../../core/activity/activity-store';
 import { GOAL_CHOICES } from '../../core/activity/activity.model';
+import { PracticeHistoryStore } from '../../core/activity/practice-history-store';
+import {
+  DailyTask,
+  PathLesson,
+  StudyLevel,
+  STUDY_LEVELS,
+  buildDailyPlan,
+  buildStages,
+  currentStageIndex,
+  minutesLeft,
+  nextLesson,
+} from '../../core/activity/study-plan';
+import { LessonStore } from '../../core/lessons/lesson-store';
+import { levelOf } from '../../core/lessons/vocabulary.model';
 import { LanguageStore } from '../../core/i18n/language-store';
+import { T } from '../../core/i18n/t';
 import { MESSAGES, type MessageKey } from '../../core/i18n/messages';
 import { NAV_GROUPS, NavGroupId } from '../../core/navigation';
-import { PATH } from '../../core/paths';
+import { PATH, lessonPath } from '../../core/paths';
 import { ReviewStore } from '../../core/review/review-store';
 import { RecentStore } from '../../core/services/recent-store';
 import { Icon, type IconName } from '../../shared/icon';
@@ -15,14 +30,26 @@ import { Icon, type IconName } from '../../shared/icon';
 interface PlanItem {
   id: string;
   icon: IconName;
-  titleKey: MessageKey;
-  titleParams: Record<string, number>;
+  title: string;
   detail: string;
   percent: number;
   done: boolean;
   path: string;
   actionKey: MessageKey;
 }
+
+/** Phần bổ trợ của từng chặng — đường dẫn đi kèm, không tính vào phần trăm. */
+const STAGE_EXTRAS: Record<StudyLevel, readonly { path: string; labelKey: MessageKey }[]> = {
+  N5: [{ path: PATH.kanji, labelKey: 'path.extra.kanji' }],
+  N4: [
+    { path: PATH.n4grammar, labelKey: 'app.sub.n4grammar' },
+    { path: PATH.taisaku, labelKey: 'path.extra.taisaku' },
+  ],
+  N3: [
+    { path: PATH.n3grammar, labelKey: 'app.sub.n3grammar' },
+    { path: PATH.kanjiOnKun, labelKey: 'app.sub.kanjiOnKun' },
+  ],
+};
 
 /** Bốn kỹ năng ở cuối trang — mọi nhóm của menu trừ chính trang Hôm nay. */
 const SKILL_DESC: Record<Exclude<NavGroupId, 'today'>, MessageKey> = {
@@ -35,9 +62,10 @@ const SKILL_DESC: Record<Exclude<NavGroupId, 'today'>, MessageKey> = {
 /**
  * Trang Hôm nay — trang mở đầu của ứng dụng.
  *
- * Trên cùng là CHUỖI NGÀY HỌC và KẾ HOẠCH HÔM NAY: hai việc (đủ số câu mục tiêu, ôn hết
- * mục đến hạn), mỗi việc một thanh tiến độ và một nút đi
- * làm ngay. Chuỗi là động lực quay lại mỗi ngày; kế hoạch trả lời "hôm nay làm gì".
+ * Trên cùng là CHUỖI NGÀY HỌC và KẾ HOẠCH HÔM NAY: tối đa ba việc CỤ THỂ — ôn mục đến
+ * hạn (có trần mỗi ngày), một bài kế tiếp trong lộ trình, luyện lại một bài cũ — mỗi
+ * việc có tên bài, số phút ước tính và một nút đi làm ngay. Dưới đó là LỘ TRÌNH
+ * N5 → N4 → N3 tính từ tiến độ thật (xem `core/activity/study-plan.ts`). Chuỗi là động lực quay lại mỗi ngày; kế hoạch trả lời "hôm nay làm gì".
  *
  * Trước đây mở app là thấy ngay danh sách 59 bài từ vựng, còn việc nên làm mỗi ngày
  * (ôn các mục đến hạn, học tiếp bài đang dở) nằm rải ở nhiều
@@ -49,7 +77,7 @@ const SKILL_DESC: Record<Exclude<NavGroupId, 'today'>, MessageKey> = {
  */
 @Component({
   selector: 'app-today',
-  imports: [RouterLink, Icon],
+  imports: [RouterLink, Icon, T],
   templateUrl: './today.html',
   styleUrl: './today.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -59,6 +87,8 @@ export class Today {
   private readonly lang = inject(LanguageStore);
   private readonly review = inject(ReviewStore);
   private readonly recentStore = inject(RecentStore);
+  private readonly lessonStore = inject(LessonStore);
+  private readonly history = inject(PracticeHistoryStore);
   protected readonly activity = inject(ActivityStore);
   protected readonly goalChoices = GOAL_CHOICES;
 
@@ -97,35 +127,136 @@ export class Today {
     })),
   );
 
-  /** Các việc của hôm nay. */
-  protected readonly plan = computed(() => {
-    const due = this.dueTotal();
-    const items: PlanItem[] = [
-      {
-        id: 'goal',
-        icon: 'target',
-        titleKey: 'plan.goal' as MessageKey,
-        titleParams: { goal: this.goal() },
-        detail: this.t('plan.goal.detail', { answered: this.answered() }),
-        percent: this.goalPercent(),
-        done: this.activity.today().met,
-        path: this.recentStore.entries()[0]?.path ?? PATH.vocab,
-        actionKey: 'plan.go.learn' as MessageKey,
-      },
-      {
-        id: 'review',
-        icon: 'repeat',
-        titleKey: (due > 0 ? 'plan.review' : 'plan.review.done') as MessageKey,
-        titleParams: { count: due },
-        detail: '',
-        percent: due > 0 ? 0 : 100,
-        done: due === 0,
-        path: PATH.review,
-        actionKey: 'plan.go.review' as MessageKey,
-      },
-    ];
-    return items;
+  // ── Lộ trình N5 → N4 → N3 ───────────────────────────────────────────────
+
+  /** Bài 皆の日本語 / 耳から N3 có số thứ tự — các bài mà lộ trình đếm. */
+  private readonly pathLessons = computed<PathLesson[]>(() =>
+    this.lessonStore.summaries().flatMap((summary) => {
+      const level = levelOf(summary);
+      if (
+        (summary.kind !== 'vocabulary' && summary.kind !== 'grammar') ||
+        typeof summary.lessonNumber !== 'number' ||
+        !level ||
+        !STUDY_LEVELS.includes(level as StudyLevel)
+      ) {
+        return [];
+      }
+      return [
+        {
+          id: summary.id,
+          name: summary.name,
+          path: lessonPath(summary.kind, summary.id),
+          kind: summary.kind,
+          lessonNumber: summary.lessonNumber,
+          level: level as StudyLevel,
+          itemCount: summary.itemCount,
+        },
+      ];
+    }),
+  );
+
+  protected readonly stages = computed(() => {
+    const progress = this.review.progressBySource();
+    void this.history.history();
+    return buildStages(
+      this.pathLessons(),
+      (id) => progress.get(id)?.tracked ?? 0,
+      (id) => this.history.of(id),
+    );
   });
+  protected readonly stageIndex = computed(() => currentStageIndex(this.stages()));
+  protected readonly next = computed(() =>
+    nextLesson(this.stages(), this.recentStore.entries()[0]?.path ?? null),
+  );
+  protected readonly stageExtras = STAGE_EXTRAS;
+
+  protected paceKey(level: StudyLevel): MessageKey {
+    return `path.pace.${level}`;
+  }
+
+  /** "≈ 3 tuần" / "≈ 5 ngày" theo nhịp đề xuất. */
+  protected timeLeftText(days: number): string {
+    return days >= 7
+      ? this.t('path.weeksLeft', { count: Math.ceil(days / 7) })
+      : this.t('path.daysLeft', { count: days });
+  }
+
+  // ── Kế hoạch hôm nay ────────────────────────────────────────────────────
+
+  private readonly tasks = computed<DailyTask[]>(() =>
+    buildDailyPlan({
+      today: this.history.today(),
+      due: this.dueTotal(),
+      next: this.next(),
+      stages: this.stages(),
+    }),
+  );
+  /** Phút còn lại của những việc chưa xong. */
+  protected readonly minutesLeft = computed(() => minutesLeft(this.tasks()));
+
+  protected readonly plan = computed<PlanItem[]>(() =>
+    this.tasks().map((task): PlanItem => {
+      switch (task.kind) {
+        case 'review':
+          return {
+            id: 'review',
+            icon: 'repeat',
+            title: task.done
+              ? this.t('plan.review.done')
+              : this.t('plan.review', { count: task.count }),
+            detail: task.done
+              ? ''
+              : task.rest > 0
+                ? this.t('plan.review.detailRest', { minutes: task.minutes, rest: task.rest })
+                : this.t('plan.minutes', { minutes: task.minutes }),
+            percent: task.done ? 100 : 0,
+            done: task.done,
+            path: PATH.review,
+            actionKey: 'plan.go.review',
+          };
+        case 'lesson': {
+          const { lesson } = task;
+          const counted = lesson.kind === 'vocabulary';
+          return {
+            id: 'lesson',
+            icon: 'book',
+            title: this.t(
+              task.done ? 'plan.lesson.done' : lesson.state === 'started' ? 'plan.lesson.continue' : 'plan.lesson.new',
+              { name: lesson.name },
+            ),
+            detail: counted
+              ? this.t('plan.lesson.detailWords', {
+                  learned: lesson.learned,
+                  total: lesson.itemCount,
+                  minutes: task.minutes,
+                })
+              : this.t('plan.lesson.detail', { minutes: task.minutes }),
+            percent: task.done
+              ? 100
+              : counted && lesson.itemCount > 0
+                ? Math.round((lesson.learned / lesson.itemCount) * 100)
+                : 0,
+            done: task.done,
+            path: lesson.path,
+            actionKey: lesson.state === 'started' ? 'plan.go.learn' : 'plan.go.start',
+          };
+        }
+        case 'refresh':
+          return {
+            id: 'refresh',
+            icon: 'layers',
+            title: this.t(task.done ? 'plan.refresh.done' : 'plan.refresh', { name: task.lesson.name }),
+            detail: task.done
+              ? ''
+              : this.t('plan.refresh.detail', { days: task.daysAgo, minutes: task.minutes }),
+            percent: task.done ? 100 : 0,
+            done: task.done,
+            path: task.lesson.path,
+            actionKey: 'plan.go.refresh',
+          };
+      }
+    }),
+  );
 
   protected readonly planDone = computed(() => this.plan().every((item) => item.done));
 
@@ -149,5 +280,7 @@ export class Today {
   constructor() {
     this.review.refreshDay();
     this.activity.refreshDay();
+    this.history.refreshDay();
+    void this.lessonStore.loadIndex();
   }
 }

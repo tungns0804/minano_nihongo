@@ -54,6 +54,9 @@
           <h2 class="today-card-title">
             <app-icon name="calendar" />
             {{ t('plan.title') }}
+            @if (minutesLeft() > 0) {
+              <span class="plan-minutes">{{ t('plan.minutesLeft', { minutes: minutesLeft() }) }}</span>
+            }
           </h2>
 
           @if (planDone()) {
@@ -71,7 +74,7 @@
                   }
                 </span>
                 <div class="plan-main">
-                  <span class="plan-title">{{ t(item.titleKey, item.titleParams) }}</span>
+                  <span class="plan-title">{{ item.title }}</span>
                   @if (item.detail) {
                     <span class="plan-detail">{{ item.detail }}</span>
                   }
@@ -110,6 +113,65 @@
         </div>
       </section>
     </div>
+
+    <!-- ── Lộ trình N5 → N4 → N3: tính từ bài đã luyện thật, không từ ngày thi ── -->
+    <section class="stack">
+      <div class="path-head">
+        <h2 class="section-title">{{ t('path.title') }}</h2>
+        <p class="small muted">{{ t('path.subtitle') }}</p>
+      </div>
+      <ol class="path-stages">
+        @for (stage of stages(); track stage.level; let i = $index) {
+          <li
+            class="card path-stage"
+            [class.is-current]="i === stageIndex()"
+            [class.is-done]="stage.total > 0 && stage.done === stage.total"
+          >
+            <div class="path-stage-head">
+              <span class="path-level">{{ stage.level }}</span>
+              <span class="path-state">
+                @if (stage.total > 0 && stage.done === stage.total) {
+                  {{ t('path.state.done') }}
+                } @else if (i === stageIndex()) {
+                  {{ t('path.state.current') }}
+                } @else if (i < stageIndex()) {
+                  {{ t('path.state.open') }}
+                } @else {
+                  {{ t('path.state.later') }}
+                }
+              </span>
+            </div>
+            <div class="path-count">
+              <strong>{{ stage.done }}</strong>/{{ stage.total }}
+              <span class="small muted">{{ t('path.lessons') }}</span>
+            </div>
+            <span class="today-bar" aria-hidden="true">
+              <span [style.width.%]="stage.total ? (stage.done / stage.total) * 100 : 0"></span>
+            </span>
+            @if (stage.done < stage.total) {
+              <p class="small muted path-pace">
+                {{ t(paceKey(stage.level)) }} · {{ timeLeftText(stage.daysLeft) }}
+              </p>
+            }
+            @if (i === stageIndex() && next(); as lesson) {
+              <a class="path-next" [routerLink]="lesson.path">
+                <span class="small muted">{{ t('path.next') }}</span>
+                <strong class="jp">{{ lesson.name }}</strong>
+              </a>
+            }
+            <div class="path-extras">
+              <span class="small muted">{{ t('path.extras') }}</span>
+              @for (extra of stageExtras[stage.level]; track extra.path) {
+                <a class="badge" [routerLink]="extra.path">{{ t(extra.labelKey) }}</a>
+              }
+            </div>
+          </li>
+        }
+      </ol>
+      <p class="hint">
+        <app-t key="path.note" block />
+      </p>
+    </section>
 
     <!-- ── Học tiếp ─────────────────────────────────────────────────────────── -->
     @if (recent().length > 0) {

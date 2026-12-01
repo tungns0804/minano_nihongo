@@ -359,3 +359,120 @@
   color: var(--accent);
   font-size: 1.2rem;
 }
+
+/* --- Kế hoạch: số phút còn lại cạnh tiêu đề ------------------------------------ */
+.plan-minutes {
+  margin-left: auto;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* --- Lộ trình N5 → N4 → N3 ----------------------------------------------------
+   Ba chặng cạnh nhau; chặng đang học viền màu nhấn và có "Bài kế tiếp", chặng sau
+   nhạt đi — mắt đi thẳng tới chỗ cần làm. */
+.path-head p {
+  margin: 2px 0 0;
+}
+
+.path-stages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--sp-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.path-stage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding: 16px 18px;
+}
+
+.path-stage:not(.is-current):not(.is-done) {
+  opacity: 0.72;
+}
+
+.path-stage.is-current {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.path-stage-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+
+.path-level {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  font-weight: 800;
+}
+
+.path-state {
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+}
+
+.path-stage.is-current .path-state {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.path-stage.is-done .path-state {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.path-count {
+  font-variant-numeric: tabular-nums;
+}
+
+.path-count strong {
+  font-size: var(--fs-2xl);
+}
+
+.path-pace {
+  margin: 0;
+}
+
+.path-next {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+.path-next:hover {
+  text-decoration: none;
+  background: color-mix(in srgb, var(--accent) 18%, var(--bg-elevated));
+}
+
+.path-extras {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: var(--sp-1);
+}
+
+.path-extras .badge:hover {
+  text-decoration: none;
+  border-color: var(--accent);
+}
