@@ -61,6 +61,7 @@ Tất cả các trường đều tuỳ chọn.
 | `id` | Chỉ dùng khi cần giữ id cũ sau khi đổi tên thư mục (xem quy tắc 3). |
 | `lesson` | Bài số mấy. Không khai thì lấy cụm số cuối trong tên thư mục. |
 | `level` | Cấp độ JLPT: `N5`, `N4` hoặc `N3`. Xem mục dưới. |
+| `listed` | `false` thì bài không hiện trong danh sách Từ vựng — chỉ làm nguồn từ cho chủ đề (ví dụ `tu-bo-sung-pho-tu`). Mặc định là hiện. |
 
 ### `level` — bắt buộc với bài 日本語総まとめ
 

@@ -14,6 +14,7 @@
  * `meta.json` để chỉ định id/tên hiển thị:
  *   { "id": "minano-nihongo-33", "name": "Minna no Nihongo - Bài 33" }
  * Không có meta.json thì id = tên thư mục (đã slug hoá), tên = tên thư mục viết hoa đầu từ.
+ * `"listed": false` giữ bài làm nguồn cho chủ đề nhưng không đưa vào index.json.
  */
 
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, statSync } from 'node:fs';
@@ -509,6 +510,10 @@ function buildLesson(folderName, grammarIndex) {
     folderName,
     // Thứ tự hiển thị: meta.order nếu có, còn lại xếp sau và sắp theo tên thư mục.
     order: typeof meta.order === 'number' ? meta.order : Number.MAX_SAFE_INTEGER,
+    // "listed": false — bài chỉ làm nguồn từ cho chủ đề (xem generate-topics.mjs), không
+    // đứng thành một thẻ trong danh sách Từ vựng: một kho phó từ rời rạc không phải
+    // "bài" của cấp nào, đặt vào lưới N4 chỉ làm lạc lộ trình.
+    listed: meta.listed !== false,
     lesson: {
       id,
       lessonNumber,
@@ -600,7 +605,7 @@ function main() {
 
   const index = {
     generatedAt: new Date().toISOString(),
-    lessons: built.map(({ lesson, fileName }) => ({
+    lessons: built.filter(({ listed }) => listed).map(({ lesson, fileName }) => ({
       id: lesson.id,
       name: lesson.name,
       description: lesson.description,
