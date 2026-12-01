@@ -84,7 +84,7 @@
               <div class="stack" style="gap: 4px">
                 <h2 class="jp point-title">{{ point.title }}</h2>
                 @if (point.summary) {
-                  <app-ideas class="muted" [items]="point.summary" single="plain" />
+                  <app-ideas class="muted" [items]="point.summary" single="plain" [furigana]="showFurigana()" />
                 }
               </div>
             </div>
@@ -107,7 +107,7 @@
             @if (point.explanation.length > 0) {
               <div class="field">
                 <span class="label">{{ t('grammar.explanation') }}</span>
-                <app-ideas class="explain" [items]="point.explanation" />
+                <app-ideas class="explain" [items]="point.explanation" [furigana]="showFurigana()" />
               </div>
             }
 
@@ -133,7 +133,7 @@
                           @for (row of table.rows; track $index) {
                             <tr>
                               @for (cell of row; track $index) {
-                                <td class="jp">{{ cell }}</td>
+                                <td class="jp"><app-ruby [text]="cell" [furigana]="showFurigana()" /></td>
                               }
                             </tr>
                           }
@@ -149,7 +149,7 @@
               <div class="notice notice-warning">
                 <div class="stack" style="gap: 6px; width: 100%">
                   <strong>{{ t('grammar.notes') }}</strong>
-                  <app-ideas class="notice-ideas" [items]="point.notes" />
+                  <app-ideas class="notice-ideas" [items]="point.notes" [furigana]="showFurigana()" />
                 </div>
               </div>
             }
@@ -161,7 +161,7 @@
                   <div class="usage">
                     <h3 class="usage-title">{{ usage.title }}</h3>
                     @if (usage.detail) {
-                      <app-ideas class="muted small" [items]="usage.detail" single="plain" />
+                      <app-ideas class="muted small" [items]="usage.detail" single="plain" [furigana]="showFurigana()" />
                     }
                     <ul class="example-list">
                       @for (example of usage.examples; track example.id) {

@@ -5,24 +5,24 @@
       "summary": "Cả một câu có thể đứng trước danh từ để bổ nghĩa cho nó.",
       "structures": ["Mệnh đề ở thể thông thường ＋ N"],
       "explanation": [
-        "Đây là một trong những điểm khác biệt lớn nhất giữa tiếng Nhật và tiếng Việt. Tiếng Việt nói 'người đi Kyoto' với phần bổ nghĩa ĐỨNG SAU; tiếng Nhật nói 「きょうとへ いく ひと」 với phần bổ nghĩa ĐỨNG TRƯỚC.",
+        "Đây là một trong những điểm khác biệt lớn nhất giữa tiếng Nhật và tiếng Việt. Tiếng Việt nói 'người đi Kyoto' với phần bổ nghĩa ĐỨNG SAU; tiếng Nhật nói 「{京都|きょうと}へ {行|い}く {人|ひと}」 với phần bổ nghĩa ĐỨNG TRƯỚC.",
         "Mệnh đề bổ nghĩa luôn ở THỂ THÔNG THƯỜNG, dù cả câu vẫn lịch sự.",
-        "Tính từ な giữ な trước danh từ (「しんせつな ひと」); danh từ thì nối bằng の (「６５さいの ひと」)."
+        "Tính từ な giữ な trước danh từ (「{親切|しんせつ}な {人|ひと}」); danh từ thì nối bằng の (「６５{歳|さい}の {人|ひと}」)."
       ],
       "tables": [
         {
           "caption": "Bốn thể của mệnh đề bổ nghĩa",
           "headers": ["Thể", "Cụm", "Nghĩa"],
           "rows": [
-            ["Hiện tại khẳng định", "きょうとへ いく ひと", "người đi Kyoto"],
-            ["Hiện tại phủ định", "きょうとへ いかない ひと", "người không đi Kyoto"],
-            ["Quá khứ khẳng định", "きょうとへ いった ひと", "người đã đi Kyoto"],
-            ["Quá khứ phủ định", "きょうとへ いかなかった ひと", "người đã không đi Kyoto"]
+            ["Hiện tại khẳng định", "{京都|きょうと}へ {行|い}く {人|ひと}", "người đi Kyoto"],
+            ["Hiện tại phủ định", "{京都|きょうと}へ {行|い}かない {人|ひと}", "người không đi Kyoto"],
+            ["Quá khứ khẳng định", "{京都|きょうと}へ {行|い}った {人|ひと}", "người đã đi Kyoto"],
+            ["Quá khứ phủ định", "{京都|きょうと}へ {行|い}かなかった {人|ひと}", "người đã không đi Kyoto"]
           ]
         }
       ],
       "notes": [
-        "Chủ ngữ TRONG mệnh đề bổ nghĩa dùng が chứ không dùng は. Nói 「ミラーさんが つくった ケーキ」 chứ không nói 「ミラーさんは つくった ケーキ」.",
+        "Chủ ngữ TRONG mệnh đề bổ nghĩa dùng が chứ không dùng は. Nói 「ミラーさんが {作|つく}った ケーキ」 chứ không nói 「ミラーさんは {作|つく}った ケーキ」.",
         "Tính từ い và cụm N の đã học từ bài 2 và bài 8 cũng chính là mệnh đề bổ nghĩa ở dạng đơn giản nhất."
       ],
       "usages": [
@@ -111,9 +111,9 @@
           "caption": "Biến câu thành cụm bổ nghĩa",
           "headers": ["Câu gốc", "Cụm bổ nghĩa"],
           "rows": [
-            ["ミラーさんが ケーキを つくりました", "ミラーさんが つくった ケーキ"],
-            ["わたしは きょうとに すんで います", "わたしが すんで いる きょうと"],
-            ["きのう ともだちに あいました", "きのう あった ともだち"]
+            ["ミラーさんが ケーキを {作|つく}りました", "ミラーさんが {作|つく}った ケーキ"],
+            ["{私|わたし}は {京都|きょうと}に {住|す}んで います", "{私|わたし}が {住|す}んで いる {京都|きょうと}"],
+            ["{昨日|きのう} {友達|ともだち}に {会|あ}いました", "{昨日|きのう} {会|あ}った {友達|ともだち}"]
           ]
         }
       ],

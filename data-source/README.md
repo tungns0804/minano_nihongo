@@ -248,7 +248,7 @@ cách dùng lại có nhiều câu ví dụ.
           "detail": "Muốn người nghe giải thích lý do.",
           "examples": [
             {
-              "japanese": "どうして おくれたんですか。",
+              "japanese": "どうして {遅|おく}れたんですか。",
               "vietnamese": "Tại sao bạn lại đến muộn vậy?",
               "note": "Ghi chú tuỳ chọn cho riêng câu này."
             }
@@ -270,7 +270,7 @@ cách dùng lại có nhiều câu ví dụ.
 | `points[].tables` | | Bảng biến đổi. Mỗi dòng phải đủ số ô bằng số `headers`. |
 | `points[].usages[].title` | ✔ | Tên cách dùng. |
 | `points[].usages[].detail` | | Giải thích thêm cho cách dùng đó. |
-| `usages[].examples[].japanese` | ✔ | Câu tiếng Nhật. Cũng là khoá sinh id, xem bên dưới. |
+| `usages[].examples[].japanese` | ✔ | Câu tiếng Nhật, viết kèm chữ Hán theo cú pháp furigana `{漢字|かんじ}` (xem bên dưới). Phần kana của nó là khoá sinh id. |
 | `usages[].examples[].vietnamese` | ✔ | Bản dịch tiếng Việt. |
 | `usages[].examples[].reading` | | Cách đọc cả câu bằng kana, khi câu có kanji khó. |
 | `usages[].examples[].note` | | Ghi chú ngắn cho riêng câu, ví dụ câu hỏi mà nó đang trả lời. |
@@ -278,8 +278,14 @@ cách dùng lại có nhiều câu ví dụ.
 Mọi trường dạng danh sách (`structures`, `explanation`, `notes`) viết được cả bằng một
 chuỗi đơn lẻ khi chỉ có một dòng.
 
-- **Id câu ví dụ băm từ RIÊNG câu tiếng Nhật**, giống bài hội thoại: sửa lại bản dịch
-  tiếng Việt cho sát nghĩa hơn thì dấu ★ của câu đó không mất. Đổi câu tiếng Nhật thì mất.
+- **Chữ Hán viết kèm furigana**: `{飲|の}みすぎました` — cùng cú pháp với khu Luyện dịch
+  (`src/app/core/translation/markup.ts`). Trang hiện chữ Hán có furigana (tắt được), luyện
+  tập chấm đúng cả khi gõ chữ Hán, gõ toàn kana hay gõ lẫn. Giữ khoảng trắng giữa các
+  cụm như sách 皆の日本語. Câu trích 「…」 trong `explanation`/`notes`/`summary`/`detail` và
+  ô của `tables` cũng viết được như vậy; chữ ngoài 「」 thì không.
+- **Id câu ví dụ băm từ PHẦN KANA của câu tiếng Nhật** (bỏ chữ Hán, giữ cách đọc), giống
+  bài hội thoại: sửa bản dịch tiếng Việt, hay thêm chữ Hán mà giữ nguyên từng chữ kana và
+  khoảng trắng, thì dấu ★ của câu đó không mất. Đổi phần kana thì mất.
 - Hai câu tiếng Nhật giống hệt nhau trong cùng một bài sẽ bị loại bớt kèm cảnh báo.
 - Dấu `/` trong bản dịch tiếng Việt tách các **cách dịch tương đương**: gõ đúng một
   trong số đó là được tính đúng ở chiều Nhật → Việt. Vì vậy **đừng dùng `/` với nghĩa

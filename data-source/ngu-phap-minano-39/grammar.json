@@ -15,14 +15,14 @@
           "caption": "Các nhóm hay đứng ở vế sau",
           "headers": ["Nhóm", "Ví dụ ở vế sau"],
           "rows": [
-            ["Cảm xúc", "びっくりしました, あんしんしました, さびしいです, うれしいです"],
-            ["Khả năng và trạng thái", "できません, わかりません, まにあいません"],
-            ["Sự việc ngoài ý muốn", "おくれました, こまりました, つかれました"]
+            ["Cảm xúc", "びっくりしました, {安心|あんしん}しました, {寂|さび}しいです, {嬉|うれ}しいです"],
+            ["Khả năng và trạng thái", "できません, わかりません, {間|ま}に{合|あ}いません"],
+            ["Sự việc ngoài ý muốn", "{遅|おく}れました, {困|こま}りました, {疲|つか}れました"]
           ]
         }
       ],
       "notes": [
-        "Câu 「あぶなくて、きかいに さわらないで ください」 là SAI vì vế sau là lời nhờ vả. Phải nói 「あぶないですから、きかいに さわらないで ください」."
+        "Câu 「{危|あぶ}なくて、{機械|きかい}に {触|さわ}らないで ください」 là SAI vì vế sau là lời nhờ vả. Phải nói 「{危|あぶ}ないですから、{機械|きかい}に {触|さわ}らないで ください」."
       ],
       "usages": [
         {
@@ -81,9 +81,9 @@
           "caption": "Ba cách nối",
           "headers": ["Loại", "Cách nối", "Ví dụ"],
           "rows": [
-            ["Tính từ い", "Bỏ い ＋ くて", "さむい → さむくて"],
-            ["Tính từ な", "Thêm で", "ふくざつ → ふくざつで"],
-            ["Danh từ", "Thêm で", "じしん → じしんで"]
+            ["Tính từ い", "Bỏ い ＋ くて", "{寒|さむ}い → {寒|さむ}くて"],
+            ["Tính từ な", "Thêm で", "{複雑|ふくざつ} → {複雑|ふくざつ}で"],
+            ["Danh từ", "Thêm で", "{地震|じしん} → {地震|じしん}で"]
           ]
         }
       ],
@@ -136,7 +136,7 @@
         "N ＋ な ＋ ので、～"
       ],
       "explanation": [
-        "Phần trước ので ở thể thông thường. Riêng tính từ な và danh từ phải thêm な chứ không phải だ: 「べんりなので」, 「やすみなので」.",
+        "Phần trước ので ở thể thông thường. Riêng tính từ な và danh từ phải thêm な chứ không phải だ: 「{便利|べんり}なので」, 「{休|やす}みなので」.",
         "ので trình bày quan hệ nhân quả như một sự thật khách quan, nên nghe nhẹ nhàng và lễ độ hơn から. Vì vậy nó rất hợp khi xin phép, khi nêu lý do với người trên.",
         "から nhấn vào lý do CHỦ QUAN của người nói, nên nghe mạnh hơn và có thể mang sắc thái biện hộ."
       ],

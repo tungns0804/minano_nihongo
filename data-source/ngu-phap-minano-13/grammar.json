@@ -14,16 +14,16 @@
           "caption": "Cách chia ほしい",
           "headers": ["Thể", "Câu"],
           "rows": [
-            ["Hiện tại khẳng định", "ほしいです"],
-            ["Hiện tại phủ định", "ほしくないです"],
-            ["Quá khứ khẳng định", "ほしかったです"],
-            ["Quá khứ phủ định", "ほしくなかったです"]
+            ["Hiện tại khẳng định", "{欲|ほ}しいです"],
+            ["Hiện tại phủ định", "{欲|ほ}しくないです"],
+            ["Quá khứ khẳng định", "{欲|ほ}しかったです"],
+            ["Quá khứ phủ định", "{欲|ほ}しくなかったです"]
           ]
         }
       ],
       "notes": [
-        "Chỉ dùng cho ngôi thứ nhất (わたし), hoặc ngôi thứ hai trong câu hỏi. Không nói 「田中さんは 車が ほしいです」— ý muốn của người thứ ba phải nói cách khác (ví dụ ～ほしがって います), mẫu này nằm ngoài 50 bài của giáo trình.",
-        "Không dùng ほしいですか để mời người trên. Hỏi thầy cô 「コーヒーが ほしいですか」 là bất lịch sự; hãy nói 「コーヒーは いかがですか」."
+        "Chỉ dùng cho ngôi thứ nhất (わたし), hoặc ngôi thứ hai trong câu hỏi. Không nói 「田中さんは 車が {欲|ほ}しいです」— ý muốn của người thứ ba phải nói cách khác (ví dụ ～ほしがって います), mẫu này nằm ngoài 50 bài của giáo trình.",
+        "Không dùng ほしいですか để mời người trên. Hỏi thầy cô 「コーヒーが {欲|ほ}しいですか」 là bất lịch sự; hãy nói 「コーヒーは いかがですか」."
       ],
       "usages": [
         {
@@ -67,34 +67,34 @@
       "structures": ["V（bỏ ます）＋ たいです", "N を V たいです → N が V たいです"],
       "explanation": [
         "Bỏ ます của động từ rồi thêm たい. Sau khi thêm たい, cả cụm biến thành tính từ đuôi い và chia theo tính từ い.",
-        "Trợ từ を của tân ngữ có thể đổi thành が: 「てんぷらを たべたいです」 và 「てんぷらが たべたいです」 đều đúng. Các trợ từ khác (へ, に, で…) thì giữ nguyên."
+        "Trợ từ を của tân ngữ có thể đổi thành が: 「てんぷらを {食|た}べたいです」 và 「てんぷらが {食|た}べたいです」 đều đúng. Các trợ từ khác (へ, に, で…) thì giữ nguyên."
       ],
       "tables": [
         {
           "caption": "Cách lập thể たい",
           "headers": ["Thể ます", "Thể たい"],
           "rows": [
-            ["のみます", "のみたいです"],
-            ["たべます", "たべたいです"],
-            ["いきます", "いきたいです"],
+            ["{飲|の}みます", "{飲|の}みたいです"],
+            ["{食|た}べます", "{食|た}べたいです"],
+            ["{行|い}きます", "{行|い}きたいです"],
             ["します", "したいです"],
-            ["きます", "きたいです"]
+            ["{来|き}ます", "{来|き}たいです"]
           ]
         },
         {
           "caption": "Cách chia ～たい",
           "headers": ["Thể", "Câu"],
           "rows": [
-            ["Hiện tại khẳng định", "いきたいです"],
-            ["Hiện tại phủ định", "いきたくないです"],
-            ["Quá khứ khẳng định", "いきたかったです"],
-            ["Quá khứ phủ định", "いきたくなかったです"]
+            ["Hiện tại khẳng định", "{行|い}きたいです"],
+            ["Hiện tại phủ định", "{行|い}きたくないです"],
+            ["Quá khứ khẳng định", "{行|い}きたかったです"],
+            ["Quá khứ phủ định", "{行|い}きたくなかったです"]
           ]
         }
       ],
       "notes": [
         "Giống ほしいです, ～たいです chỉ dùng cho ý muốn của bản thân. Ý muốn của người thứ ba phải nói cách khác (ví dụ ～たがって います), mẫu này nằm ngoài 50 bài của giáo trình.",
-        "Không dùng ～たいですか để rủ rê hay mời mọc. Rủ ai đó đi ăn phải nói 「いっしょに ひるごはんを たべませんか」 chứ không nói 「たべたいですか」.",
+        "Không dùng ～たいですか để rủ rê hay mời mọc. Rủ ai đó đi ăn phải nói 「{一緒|いっしょ}に {昼|ひる}ご{飯|はん}を {食|た}べませんか」 chứ không nói 「{食|た}べたいですか」.",
         "～たいです là muốn TỰ MÌNH làm. Muốn NGƯỜI KHÁC làm gì đó thì tiếng Nhật dùng ～てほしい／～てもらいたい, nhưng mẫu đó không thuộc bài 13."
       ],
       "usages": [
@@ -160,21 +160,21 @@
       ],
       "explanation": [
         "へ chỉ nơi đến, còn に đứng ngay trước động từ di chuyển để chỉ mục đích. Trật tự cố định: [nơi đến] へ [mục đích] に いきます.",
-        "Danh từ đứng trước に phải là danh từ mang tính động tác: かいもの、しょくじ、さんぽ、べんきょう、けっこんしき、おまつり… Không nói 「ほんに いきます」."
+        "Danh từ đứng trước に phải là danh từ mang tính động tác: かいもの、しょくじ、さんぽ、べんきょう、けっこんしき、おまつり… Không nói 「{本|ほん}に {行|い}きます」."
       ],
       "tables": [
         {
           "caption": "Hai cách nêu mục đích",
           "headers": ["Dạng", "Ví dụ"],
           "rows": [
-            ["V thể ます ＋ に", "たべます → たべに いきます"],
-            ["N（động tác）＋ に", "かいもの → かいものに いきます"],
-            ["N を V ＋ に", "インドりょうりを たべに いきます"]
+            ["V thể ます ＋ に", "{食|た}べます → {食|た}べに {行|い}きます"],
+            ["N（động tác）＋ に", "{買|か}い{物|もの} → {買|か}い{物|もの}に {行|い}きます"],
+            ["N を V ＋ に", "インド{料理|りょうり}を {食|た}べに {行|い}きます"]
           ]
         }
       ],
       "notes": [
-        "Với động từ nhóm 3 dạng 「N します」, có thể rút gọn: 「べんきょうしに いきます」 hoặc 「べんきょうに いきます」 đều được."
+        "Với động từ nhóm 3 dạng 「N します」, có thể rút gọn: 「{勉強|べんきょう}しに {行|い}きます」 hoặc 「{勉強|べんきょう}に {行|い}きます」 đều được."
       ],
       "usages": [
         {
@@ -236,14 +236,14 @@
           "caption": "Cặp trợ từ đối nhau",
           "headers": ["Vào", "Ra"],
           "rows": [
-            ["きっさてんに はいります", "きっさてんを でます"],
-            ["へやに はいります", "へやを でます"],
-            ["だいがくに はいります", "だいがくを でます"]
+            ["{喫茶店|きっさてん}に {入|はい}ります", "{喫茶店|きっさてん}を {出|で}ます"],
+            ["{部屋|へや}に {入|はい}ります", "{部屋|へや}を {出|で}ます"],
+            ["{大学|だいがく}に {入|はい}ります", "{大学|だいがく}を {出|で}ます"]
           ]
         }
       ],
       "notes": [
-        "Cùng kiểu này còn có 「でんしゃに のります」（lên tàu）／「でんしゃを おります」（xuống tàu）, sẽ học kỹ ở bài sau."
+        "Cùng kiểu này còn có 「{電車|でんしゃ}に {乗|の}ります」（lên tàu）／「{電車|でんしゃ}を {降|お}ります」（xuống tàu）, sẽ học kỹ ở bài sau."
       ],
       "usages": [
         {
@@ -289,10 +289,10 @@
           "caption": "So sánh cách hỏi",
           "headers": ["Câu hỏi", "Ý", "Cách trả lời"],
           "rows": [
-            ["どこへ いきましたか。", "Đi đâu?", "きょうとへ いきました。"],
-            ["どこか いきましたか。", "Có đi đâu không?", "はい、いきました。／ いいえ、どこも。"],
-            ["なにを たべましたか。", "Ăn gì?", "すしを たべました。"],
-            ["なにか たべましたか。", "Có ăn gì không?", "はい、たべました。"]
+            ["どこへ {行|い}きましたか。", "Đi đâu?", "{京都|きょうと}へ {行|い}きました。"],
+            ["どこか {行|い}きましたか。", "Có đi đâu không?", "はい、{行|い}きました。／ いいえ、どこも。"],
+            ["{何|なに}を {食|た}べましたか。", "Ăn gì?", "すしを {食|た}べました。"],
+            ["{何|なに}か {食|た}べましたか。", "Có ăn gì không?", "はい、{食|た}べました。"]
           ]
         }
       ],
@@ -341,11 +341,11 @@
       "summary": "Mẫu hội thoại trong quán ăn: người phục vụ hỏi khách gọi món gì.",
       "structures": ["ご注文は。→ N を おねがいします。"],
       "explanation": [
-        "「ご注文は。」 là cách nói tắt của 「ご注文は なんですか」. Bỏ lửng phần sau nghe lịch sự và tự nhiên hơn.",
+        "「ご注文は。」 là cách nói tắt của 「ご注文は {何|なん}ですか」. Bỏ lửng phần sau nghe lịch sự và tự nhiên hơn.",
         "ご là tiếp đầu ngữ lịch sự gắn vào danh từ gốc Hán: ご注文、ご家族、ご意見."
       ],
       "notes": [
-        "Khi gọi món, dùng 「～を おねがいします」 hoặc 「～を ください」."
+        "Khi gọi món, dùng 「～を お{願|ねが}いします」 hoặc 「～を ください」."
       ],
       "usages": [
         {

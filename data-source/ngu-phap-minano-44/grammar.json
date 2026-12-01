@@ -93,8 +93,8 @@
           "caption": "So sánh với なります (bài 19)",
           "headers": ["Câu", "Sắc thái"],
           "rows": [
-            ["へやが きれいに なりました", "Căn phòng đã trở nên sạch — biến đổi tự nhiên"],
-            ["へやを きれいに しました", "Tôi đã dọn sạch căn phòng — có người làm"]
+            ["{部屋|へや}が きれいに なりました", "Căn phòng đã trở nên sạch — biến đổi tự nhiên"],
+            ["{部屋|へや}を きれいに しました", "Tôi đã dọn sạch căn phòng — có người làm"]
           ]
         }
       ],

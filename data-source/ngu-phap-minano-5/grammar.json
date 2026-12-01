@@ -14,9 +14,9 @@
           "caption": "Chọn động từ nào",
           "headers": ["Động từ", "Điểm mấu chốt", "Ví dụ"],
           "rows": [
-            ["いきます", "Rời chỗ hiện tại", "がっこうへ いきます"],
-            ["きます", "Tiến về chỗ người nói", "にほんへ きました"],
-            ["かえります", "Về nơi mình thuộc về", "うちへ かえります"]
+            ["{行|い}きます", "Rời chỗ hiện tại", "{学校|がっこう}へ {行|い}きます"],
+            ["{来|き}ます", "Tiến về chỗ người nói", "{日本|にほん}へ {来|き}ました"],
+            ["{帰|かえ}ります", "Về nơi mình thuộc về", "うちへ {帰|かえ}ります"]
           ]
         }
       ],
@@ -65,8 +65,8 @@
       "structures": ["どこ［へ］も ＋ V phủ định"],
       "explanation": [
         "Từ nghi vấn ＋ も ＋ vị ngữ phủ định cho nghĩa 'chẳng ... cả': どこも (không đâu cả), だれも (không ai cả), なにも (không gì cả — gặp lại ở bài 6).",
-        "Trợ từ へ ở giữa thường được lược, nói 「どこも いきませんでした」 là tự nhiên nhất.",
-        "Vị ngữ BẮT BUỘC phải ở thể phủ định. Nói 「どこも いきました」 là sai."
+        "Trợ từ へ ở giữa thường được lược, nói 「どこも {行|い}きませんでした」 là tự nhiên nhất.",
+        "Vị ngữ BẮT BUỘC phải ở thể phủ định. Nói 「どこも {行|い}きました」 là sai."
       ],
       "usages": [
         {
@@ -101,10 +101,10 @@
       "structures": ["N（phương tiện）で いきます／きます／かえります", "なんで いきますか"],
       "explanation": [
         "で đứng sau tên phương tiện: でんしゃで, バスで, ひこうきで, じてんしゃで.",
-        "Riêng あるいて（đi bộ）KHÔNG có で. Nói 「あるいてで いきます」 là sai — あるいて đã là một thể của động từ 'đi bộ'."
+        "Riêng あるいて（đi bộ）KHÔNG có で. Nói 「{歩|ある}いてで {行|い}きます」 là sai — あるいて đã là một thể của động từ 'đi bộ'."
       ],
       "notes": [
-        "Câu hỏi 「なんで いきますか」 có thể bị hiểu nhầm thành 'tại sao đi'. Khi cần rõ nghĩa phương tiện thì hỏi 「なにで いきますか」."
+        "Câu hỏi 「{何|なん}で {行|い}きますか」 có thể bị hiểu nhầm thành 'tại sao đi'. Khi cần rõ nghĩa phương tiện thì hỏi 「{何|なに}で {行|い}きますか」."
       ],
       "usages": [
         {
@@ -138,7 +138,7 @@
       "structures": ["N（người）と V", "だれと V ますか"],
       "explanation": [
         "と ở đây khác với と nối danh từ đã học ở bài 4. Ở đây nó có nghĩa 'cùng với'.",
-        "Đi một mình thì nói 「ひとりで」, không dùng と."
+        "Đi một mình thì nói 「{一人|ひとり}で」, không dùng と."
       ],
       "usages": [
         {
@@ -171,7 +171,7 @@
       "summary": "Từ hỏi thời điểm, không đi kèm に.",
       "structures": ["いつ ＋ V ますか"],
       "explanation": [
-        "いつ tự nó đã là câu hỏi thời gian nên KHÔNG thêm に. Nói 「いつに いきますか」 là sai.",
+        "いつ tự nó đã là câu hỏi thời gian nên KHÔNG thêm に. Nói 「いつに {行|い}きますか」 là sai.",
         "Trả lời thì mới cần に nếu mốc thời gian có con số."
       ],
       "usages": [

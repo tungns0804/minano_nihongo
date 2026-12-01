@@ -6,7 +6,7 @@
       "structures": ["Thể thông thường ＋ と おもいます"],
       "explanation": [
         "Phần đứng trước と luôn ở THỂ THÔNG THƯỜNG, dù cả câu vẫn lịch sự nhờ おもいます ở cuối.",
-        "Riêng danh từ và tính từ な thì giữ nguyên だ trước と: 「にちようびだと おもいます」.",
+        "Riêng danh từ và tính từ な thì giữ nguyên だ trước と: 「{日曜日|にちようび}だと {思|おも}います」.",
         "Muốn nói phán đoán mang nghĩa phủ định thì để phần TRƯỚC と ở thể phủ định, chứ không phủ định おもいます."
       ],
       "tables": [
@@ -14,15 +14,15 @@
           "caption": "Dạng đứng trước と",
           "headers": ["Từ loại", "Ví dụ"],
           "rows": [
-            ["Động từ", "あめが ふると おもいます"],
-            ["Tính từ い", "たかいと おもいます"],
-            ["Tính từ な", "べんりだと おもいます"],
-            ["Danh từ", "やすみだと おもいます"]
+            ["Động từ", "{雨|あめ}が {降|ふ}ると {思|おも}います"],
+            ["Tính từ い", "{高|たか}いと {思|おも}います"],
+            ["Tính từ な", "{便利|べんり}だと {思|おも}います"],
+            ["Danh từ", "{休|やす}みだと {思|おも}います"]
           ]
         }
       ],
       "notes": [
-        "Hỏi ý kiến người khác thì dùng 「～に ついて どう おもいますか」. Không hỏi 「なにを おもいますか」."
+        "Hỏi ý kiến người khác thì dùng 「～に ついて どう {思|おも}いますか」. Không hỏi 「{何|なに}を {思|おも}いますか」."
       ],
       "usages": [
         {
@@ -46,7 +46,7 @@
         },
         {
           "title": "Bày tỏ ý kiến",
-          "detail": "Câu hỏi thường là 「どう おもいますか」.",
+          "detail": "Câu hỏi thường là 「どう {思|おも}いますか」.",
           "examples": [
             {
               "japanese": "{日本|にほん}の {物価|ぶっか}に ついて どう {思|おも}いますか。",
@@ -76,15 +76,15 @@
         "Trích trực tiếp giữ nguyên si lời nói, đặt trong ngoặc kép 「」.",
         "Trích gián tiếp đưa lời nói về thể thông thường, và phải đổi ngôi, đổi từ chỉ thời gian cho hợp với người đang thuật.",
         "Cả hai đều dùng と trước いいます.",
-        "Người được nói cho nghe đi với に: 「ちちに りゅうがくしたいと いいました」."
+        "Người được nói cho nghe đi với に: 「{父|ちち}に {留学|りゅうがく}したいと {言|い}いました」."
       ],
       "tables": [
         {
           "caption": "Hai kiểu trích dẫn",
           "headers": ["Kiểu", "Câu"],
           "rows": [
-            ["Trực tiếp", "ミラーさんは「あした やすみます」と いいました"],
-            ["Gián tiếp", "ミラーさんは あした やすむと いいました"]
+            ["Trực tiếp", "ミラーさんは「{明日|あした} {休|やす}みます」と {言|い}いました"],
+            ["Gián tiếp", "ミラーさんは {明日|あした} {休|やす}むと {言|い}いました"]
           ]
         }
       ],
@@ -130,7 +130,7 @@
       "structures": ["Thể thông thường ＋ でしょう？"],
       "explanation": [
         "でしょう ở đây đọc với ngữ điệu LÊN, mang nghĩa 'đúng không?', mong người nghe đồng ý.",
-        "Danh từ và tính từ な thì BỎ だ trước でしょう: 「やすみでしょう？」.",
+        "Danh từ và tính từ な thì BỎ だ trước でしょう: 「{休|やす}みでしょう？」.",
         "Khác với ね ở bài 4: ね chỉ chia sẻ cảm nhận, còn でしょう？ đòi người nghe xác nhận một thông tin cụ thể."
       ],
       "notes": [
@@ -200,8 +200,8 @@
           "caption": "に あります và で あります",
           "headers": ["Mẫu", "Chủ thể", "Ví dụ"],
           "rows": [
-            ["に あります", "Đồ vật tồn tại", "きょうしつに つくえが あります"],
-            ["で あります", "Sự kiện diễn ra", "きょうしつで かいぎが あります"]
+            ["に あります", "Đồ vật tồn tại", "{教室|きょうしつ}に {机|つくえ}が あります"],
+            ["で あります", "Sự kiện diễn ra", "{教室|きょうしつ}で {会議|かいぎ}が あります"]
           ]
         }
       ],

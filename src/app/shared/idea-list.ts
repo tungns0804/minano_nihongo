@@ -1,6 +1,7 @@
 import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
 
 import { emphasize, splitAllIdeas } from '../core/utils/split-ideas';
+import { RubyText } from './ruby-text';
 
 /**
  * Đoạn giải thích hiện thành gạch đầu dòng, MỖI Ý MỘT DÒNG.
@@ -17,21 +18,25 @@ import { emphasize, splitAllIdeas } from '../core/utils/split-ideas';
  * Trong mỗi ý, `emphasize` tô đậm câu dẫn ("Mẹo nhớ:"), chữ Nhật, từ viết HOA và
  * tô đỏ/xanh câu sai (×) / câu đúng (○); phần lời còn lại giữ màu của chỗ đặt.
  *
+ * Câu Nhật trích trong 「」 có thể viết kèm furigana `{車|くるま}` (cú pháp của khu Luyện
+ * dịch) — mẩu đó vẽ bằng `app-ruby`, bật/tắt theo `furigana`.
+ *
  * Màu và cỡ chữ lấy theo chỗ đặt, nên `class="muted small"` trên thẻ vẫn có tác dụng.
  * Chỗ đặt chỉnh được `--ideas-text`, `--ideas-strong`, `--ideas-bullet`.
  */
 @Component({
   selector: 'app-ideas',
+  imports: [RubyText],
   template: `
     @if (ideas().length === 1 && single() === 'plain') {
       <p class="ideas-plain">
-        @for (part of ideas()[0]; track $index) {<span [class]="'ip-' + part.kind">{{ part.text }}</span>}
+        @for (part of ideas()[0]; track $index) {<span [class]="'ip-' + part.kind">@if (part.ruby) {<app-ruby [text]="part.text" [furigana]="furigana()" />} @else {{{ part.text }}}</span>}
       </p>
     } @else if (ideas().length > 0) {
       <ul class="ideas">
         @for (idea of ideas(); track $index) {
           <li>
-            @for (part of idea; track $index) {<span [class]="'ip-' + part.kind">{{ part.text }}</span>}
+            @for (part of idea; track $index) {<span [class]="'ip-' + part.kind">@if (part.ruby) {<app-ruby [text]="part.text" [furigana]="furigana()" />} @else {{{ part.text }}}</span>}
           </li>
         }
       </ul>
@@ -121,10 +126,14 @@ import { emphasize, splitAllIdeas } from '../core/utils/split-ideas';
 export class IdeaList {
   readonly items = input.required<string | readonly string[] | null | undefined>();
   readonly single = input<'list' | 'plain'>('list');
+  /** Câu tiếng Nhật trích trong lời giải thích có thể viết kèm furigana ({車|くるま}). */
+  readonly furigana = input(true);
 
   protected readonly ideas = computed(() => {
     const items = this.items();
     if (!items) return [];
-    return splitAllIdeas(typeof items === 'string' ? [items] : items).map(emphasize);
+    return splitAllIdeas(typeof items === 'string' ? [items] : items).map((idea) =>
+      emphasize(idea).map((part) => ({ ...part, ruby: part.text.includes('{') })),
+    );
   });
 }

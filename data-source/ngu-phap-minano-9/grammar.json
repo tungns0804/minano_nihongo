@@ -7,7 +7,7 @@
       "explanation": [
         "あります ở bài này nghĩa là 'có' theo kiểu sở hữu, có sự kiện, chứ chưa phải nghĩa tồn tại ở một nơi — cái đó học ở bài 10.",
         "わかります nghĩa là 'hiểu, biết'. Vì nó tả một TRẠNG THÁI chứ không tả một hành động nên đối tượng đi với が chứ không đi với を.",
-        "Đây là điểm rất dễ sai: người học quen dùng を cho mọi tân ngữ, nên hay nói 「にほんごを わかります」."
+        "Đây là điểm rất dễ sai: người học quen dùng を cho mọi tân ngữ, nên hay nói 「{日本語|にほんご}を わかります」."
       ],
       "notes": [
         "Chỉ cần nhớ một nguyên tắc: hễ vị ngữ nói về trạng thái, năng lực, cảm xúc thì đối tượng đi với が."
@@ -65,7 +65,7 @@
         "Trong câu đầy đủ có hai phần: 「N は」 là người có tình cảm hay năng lực đó, 「N が」 là đối tượng."
       ],
       "notes": [
-        "じょうず KHÔNG dùng để khen chính mình, cũng ít dùng để khen người trên. Nói về mình thì dùng 「じょうずじゃ ありません」 hoặc 「できます」 (bài 18)."
+        "じょうず KHÔNG dùng để khen chính mình, cũng ít dùng để khen người trên. Nói về mình thì dùng 「{上手|じょうず}じゃ ありません」 hoặc 「できます」 (bài 18)."
       ],
       "usages": [
         {
@@ -125,9 +125,9 @@
           "rows": [
             ["よく", "Nhiều, thường xuyên", "Khẳng định"],
             ["だいたい", "Phần lớn", "Khẳng định"],
-            ["すこし", "Một chút", "Khẳng định"],
+            ["{少|すこ}し", "Một chút", "Khẳng định"],
             ["あまり", "Không ... lắm", "Phủ định"],
-            ["ぜんぜん", "Hoàn toàn không", "Phủ định"]
+            ["{全然|ぜんぜん}", "Hoàn toàn không", "Phủ định"]
           ]
         }
       ],
@@ -173,7 +173,7 @@
       "explanation": [
         "Trật tự chuẩn là LÝ DO trước, KẾT QUẢ sau — ngược với tiếng Việt vốn hay nói kết quả trước.",
         "Nhưng cũng được phép tách làm hai câu, đặt vế から xuống sau để bổ sung lý do.",
-        "Trước から là câu hoàn chỉnh ở thể lịch sự: 「じかんが ありませんから」."
+        "Trước から là câu hoàn chỉnh ở thể lịch sự: 「{時間|じかん}が ありませんから」."
       ],
       "usages": [
         {

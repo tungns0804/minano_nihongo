@@ -54,8 +54,8 @@
         "Trong hội thoại lễ độ, どちら thay cho どこ khi hỏi nước, hỏi công ty, hỏi nơi ở của người trên."
       ],
       "notes": [
-        "こちら còn dùng để giới thiệu người: 「こちらは ミラーさんです」 — trang trọng hơn 「この ひとは ミラーさんです」.",
-        "Hỏi tên nước, tên công ty, tên trường thì dùng どこ (lịch sự hơn là どちら) chứ KHÔNG dùng なん: 「がっこうは どこですか」, không nói 「がっこうは なんですか」."
+        "こちら còn dùng để giới thiệu người: 「こちらは ミラーさんです」 — trang trọng hơn 「この {人|ひと}は ミラーさんです」.",
+        "Hỏi tên nước, tên công ty, tên trường thì dùng どこ (lịch sự hơn là どちら) chứ KHÔNG dùng なん: 「{学校|がっこう}は どこですか」, không nói 「{学校|がっこう}は {何|なん}ですか」."
       ],
       "usages": [
         {
@@ -146,7 +146,7 @@
       "summary": "Một nghĩa nữa của の: N1 là nơi làm ra N2.",
       "structures": ["N（nước, hãng）の N（sản phẩm）"],
       "explanation": [
-        "Hỏi xuất xứ bằng 「どこの N ですか」 chứ không phải 「なんの N ですか」. なんの hỏi về nội dung, どこの hỏi về nơi làm ra.",
+        "Hỏi xuất xứ bằng 「どこの N ですか」 chứ không phải 「{何|なん}の N ですか」. なんの hỏi về nội dung, どこの hỏi về nơi làm ra.",
         "Trả lời có thể lược danh từ phía sau như đã học ở bài 2."
       ],
       "usages": [
@@ -221,7 +221,7 @@
       "structures": ["お ＋ N（của người nghe）"],
       "explanation": [
         "お gắn vào danh từ thuộc về người nghe: おくに, おなまえ, おしごと.",
-        "KHÔNG gắn お vào thứ của chính mình. Trả lời 「おくには どちらですか」 thì nói 「ベトナムです」 chứ không nói 「おくには ベトナムです」.",
+        "KHÔNG gắn お vào thứ của chính mình. Trả lời 「お{国|くに}は どちらですか」 thì nói 「ベトナムです」 chứ không nói 「お{国|くに}は ベトナムです」.",
         "Một số từ luôn đi kèm お bất kể của ai: おちゃ, おかね, おさけ."
       ],
       "usages": [

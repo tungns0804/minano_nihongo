@@ -6,9 +6,9 @@
       "structures": ["N（người khác）が わたしに N を くれます"],
       "explanation": [
         "Ở bài 7 đã học あげます (cho đi) và もらいます (nhận về). くれます là mảnh còn thiếu: người khác cho TÔI.",
-        "Không bao giờ nói 「ミラーさんは わたしに はなを あげました」. Khi người nhận là わたし thì bắt buộc dùng くれます.",
+        "Không bao giờ nói 「ミラーさんは {私|わたし}に {花|はな}を あげました」. Khi người nhận là わたし thì bắt buộc dùng くれます.",
         "Người nhận cũng có thể là người trong nhóm của tôi — gia đình tôi, công ty tôi — chứ không nhất thiết phải chính tôi.",
-        "Vì người nhận đã ngầm hiểu là わたし nên phần 「わたしに」 thường được lược bỏ."
+        "Vì người nhận đã ngầm hiểu là わたし nên phần 「{私|わたし}に」 thường được lược bỏ."
       ],
       "tables": [
         {
@@ -22,7 +22,7 @@
         }
       ],
       "notes": [
-        "もらいます và くれます nói cùng một sự việc nhưng đứng ở hai điểm nhìn: 「わたしは ミラーさんに もらいました」 lấy tôi làm chủ ngữ, còn 「ミラーさんが わたしに くれました」 lấy người cho làm chủ ngữ."
+        "もらいます và くれます nói cùng một sự việc nhưng đứng ở hai điểm nhìn: 「{私|わたし}は ミラーさんに もらいました」 lấy tôi làm chủ ngữ, còn 「ミラーさんが {私|わたし}に くれました」 lấy người cho làm chủ ngữ."
       ],
       "usages": [
         {
@@ -51,7 +51,7 @@
       "structures": ["わたしは N（người）に V て あげます"],
       "explanation": [
         "Ghép thể て với あげます để nói mình chủ động làm gì đó cho người khác.",
-        "Mẫu này mang sắc thái BAN ƠN, nên KHÔNG dùng trực tiếp với người trên. Nói với sếp 「にもつを もって あげましょうか」 là bất lịch sự.",
+        "Mẫu này mang sắc thái BAN ƠN, nên KHÔNG dùng trực tiếp với người trên. Nói với sếp 「{荷物|にもつ}を {持|も}って あげましょうか」 là bất lịch sự.",
         "Với người trên thì dùng 「～ましょうか」 ở bài 14, hoặc 「お～します」 ở bài 50."
       ],
       "notes": [
@@ -184,8 +184,8 @@
       "summary": "Đưa tân ngữ lên làm chủ đề, còn người làm thì đi với が.",
       "structures": ["N1（vật）は N2（người）が くれました"],
       "explanation": [
-        "Câu gốc là 「さとうさんが この ワインを くれました」. Khi cả hai người đang nói về chai rượu, nó được đưa lên làm chủ đề với は (như bài 17), còn người tặng giữ が.",
-        "Chủ đề đã rõ thì có thể lược luôn, chỉ còn 「さとうさんが くれました」."
+        "Câu gốc là 「{佐藤|さとう}さんが この ワインを くれました」. Khi cả hai người đang nói về chai rượu, nó được đưa lên làm chủ đề với は (như bài 17), còn người tặng giữ が.",
+        "Chủ đề đã rõ thì có thể lược luôn, chỉ còn 「{佐藤|さとう}さんが くれました」."
       ],
       "usages": [
         {

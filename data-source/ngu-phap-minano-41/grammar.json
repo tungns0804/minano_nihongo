@@ -14,7 +14,7 @@
           "caption": "Chọn theo người nhận",
           "headers": ["Người nhận", "Động từ"],
           "rows": [
-            ["Người trên", "さしあげます"],
+            ["Người trên", "{差|さ}し{上|あ}げます"],
             ["Người ngang hàng", "あげます"],
             ["Người dưới, con vật, cây cối", "やります"]
           ]

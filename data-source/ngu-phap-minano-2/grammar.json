@@ -71,8 +71,8 @@
       "summary": "Cũng chỉ gần xa nhưng phải đi kèm một danh từ ngay sau.",
       "structures": ["この N は ～です", "その N は ～です", "あの N は ～です"],
       "explanation": [
-        "この／その／あの KHÔNG đứng một mình được, luôn phải có danh từ theo sau. Nói 「この は ほんです」 là sai.",
-        "Dùng khi cần nói rõ vật đó là gì: 「これは わたしのです」 chỉ nói 'cái này của tôi', còn 「この ほんは わたしのです」 nói rõ là quyển sách."
+        "この／その／あの KHÔNG đứng một mình được, luôn phải có danh từ theo sau. Nói 「この は {本|ほん}です」 là sai.",
+        "Dùng khi cần nói rõ vật đó là gì: 「これは {私|わたし}のです」 chỉ nói 'cái này của tôi', còn 「この {本|ほん}は {私|わたし}のです」 nói rõ là quyển sách."
       ],
       "tables": [
         {
@@ -116,7 +116,7 @@
       "structures": ["はい、そうです。", "いいえ、ちがいます。", "いいえ、N です。（nói luôn điều đúng）"],
       "explanation": [
         "そう thay cho toàn bộ phần vị ngữ vừa được hỏi, nhờ vậy không phải nhắc lại cả câu dài.",
-        "Trả lời phủ định thì người Nhật hầu như KHÔNG dùng そう mà nói 「いいえ、ちがいます」, hoặc nói luôn điều đúng: 「いいえ、ボールペンです」.",
+        "Trả lời phủ định thì người Nhật hầu như KHÔNG dùng そう mà nói 「いいえ、{違|ちが}います」, hoặc nói luôn điều đúng: 「いいえ、ボールペンです」.",
         "「いいえ、そうじゃ ありません」 đúng ngữ pháp nhưng ít dùng, nghe cứng."
       ],
       "notes": [
@@ -196,8 +196,8 @@
       "summary": "の nối hai danh từ, và khi danh từ sau đã rõ thì được phép bỏ đi.",
       "structures": ["N1 の N2", "N1 の（lược bỏ N2）"],
       "explanation": [
-        "Ở bài 2, の mang hai nghĩa mới: N1 là chủ đề mà N2 nói về (「コンピューターの ざっし」— tạp chí về máy tính), và N1 là chủ sở hữu của N2 (「わたしの とけい」— đồng hồ của tôi).",
-        "Khi N2 đã rõ trong ngữ cảnh thì bỏ luôn N2, chỉ để lại 「N1 の」. Đây là chỗ hay lúng túng: 「わたしのです」 nghĩa là 'của tôi'.",
+        "Ở bài 2, の mang hai nghĩa mới: N1 là chủ đề mà N2 nói về (「コンピューターの {雑誌|ざっし}」— tạp chí về máy tính), và N1 là chủ sở hữu của N2 (「{私|わたし}の {時計|とけい}」— đồng hồ của tôi).",
+        "Khi N2 đã rõ trong ngữ cảnh thì bỏ luôn N2, chỉ để lại 「N1 の」. Đây là chỗ hay lúng túng: 「{私|わたし}のです」 nghĩa là 'của tôi'.",
         "Nhưng KHÔNG được lược danh từ chỉ người: 「あれは ミラーさんのです」 chỉ có nghĩa là đồ của anh Miller, không bao giờ có nghĩa 'người của anh Miller'."
       ],
       "tables": [
@@ -205,17 +205,17 @@
           "caption": "Các nghĩa của の đã học",
           "headers": ["Nghĩa", "Ví dụ", "Dịch"],
           "rows": [
-            ["Nơi trực thuộc", "IMCの しゃいん", "nhân viên công ty IMC"],
-            ["Nói về cái gì", "コンピューターの ざっし", "tạp chí về máy tính"],
-            ["Sở hữu", "わたしの とけい", "đồng hồ của tôi"],
-            ["Lược danh từ sau", "わたしの", "cái của tôi"]
+            ["Nơi trực thuộc", "IMCの {社員|しゃいん}", "nhân viên công ty IMC"],
+            ["Nói về cái gì", "コンピューターの {雑誌|ざっし}", "tạp chí về máy tính"],
+            ["Sở hữu", "{私|わたし}の {時計|とけい}", "đồng hồ của tôi"],
+            ["Lược danh từ sau", "{私|わたし}の", "cái của tôi"]
           ]
         }
       ],
       "usages": [
         {
           "title": "Nội dung — N2 nói về N1",
-          "detail": "Hỏi bằng 「なんの N ですか」.",
+          "detail": "Hỏi bằng 「{何|なん}の N ですか」.",
           "examples": [
             {
               "japanese": "これは コンピューターの {雑誌|ざっし}です。",
@@ -286,8 +286,8 @@
       "summary": "Thêm お vào trước một số danh từ để câu nói nhẹ nhàng, lịch sự hơn.",
       "structures": ["お ＋ N"],
       "explanation": [
-        "Ở bài 2, お làm cho lời nói mềm mại, lịch sự: 「おみやげ」, 「おさけ」. Bỏ お đi thì nghĩa không đổi, chỉ nghe kém lịch sự hơn.",
-        "Bài 3 học thêm cách dùng お để tỏ lòng kính trọng với người nghe: 「おくに」, 「おなまえ」."
+        "Ở bài 2, お làm cho lời nói mềm mại, lịch sự: 「お{土産|みやげ}」, 「お{酒|さけ}」. Bỏ お đi thì nghĩa không đổi, chỉ nghe kém lịch sự hơn.",
+        "Bài 3 học thêm cách dùng お để tỏ lòng kính trọng với người nghe: 「お{国|くに}」, 「お{名前|なまえ}」."
       ],
       "usages": [
         {

@@ -89,15 +89,15 @@
       "explanation": [
         "Ở bài 14, 「Vて います」 tả hành động ĐANG diễn ra. Ở bài này nó tả TRẠNG THÁI còn lại sau khi hành động đã kết thúc.",
         "Nhóm động từ mang nghĩa này thường là động từ chỉ sự thay đổi trạng thái: けっこんします, すみます, つとめます, しります, もちます.",
-        "Ví dụ 「けっこんして います」 không có nghĩa 'đang làm đám cưới' mà nghĩa là 'đã kết hôn và hiện vẫn đang có gia đình'."
+        "Ví dụ 「{結婚|けっこん}して います」 không có nghĩa 'đang làm đám cưới' mà nghĩa là 'đã kết hôn và hiện vẫn đang có gia đình'."
       ],
       "tables": [
         {
           "caption": "Hai nghĩa của Vて います",
           "headers": ["Nghĩa", "Loại động từ", "Ví dụ"],
           "rows": [
-            ["Đang diễn ra (bài 14)", "Động từ kéo dài", "ごはんを たべて います"],
-            ["Trạng thái còn lại (bài 15)", "Động từ đổi trạng thái", "けっこんして います"]
+            ["Đang diễn ra (bài 14)", "Động từ kéo dài", "ご{飯|はん}を {食|た}べて います"],
+            ["Trạng thái còn lại (bài 15)", "Động từ đổi trạng thái", "{結婚|けっこん}して います"]
           ]
         }
       ],
@@ -160,8 +160,8 @@
       "summary": "Cặp động từ bất đối xứng: khẳng định thì có て います, phủ định thì không.",
       "structures": ["しって います（biết）", "しりません（không biết）"],
       "explanation": [
-        "Khẳng định phải dùng 「しって います」 chứ không nói 「しります」.",
-        "Nhưng phủ định lại phải dùng 「しりません」 chứ KHÔNG nói 「しって いません」. Đây là ngoại lệ duy nhất kiểu này, phải nhớ riêng.",
+        "Khẳng định phải dùng 「{知|し}って います」 chứ không nói 「{知|し}ります」.",
+        "Nhưng phủ định lại phải dùng 「{知|し}りません」 chứ KHÔNG nói 「{知|し}って いません」. Đây là ngoại lệ duy nhất kiểu này, phải nhớ riêng.",
         "Lý do: 'biết' là trạng thái có được sau khi tiếp nhận thông tin, còn 'không biết' là chưa từng tiếp nhận nên không có trạng thái nào cả."
       ],
       "tables": [
@@ -169,9 +169,9 @@
           "caption": "So sánh với もちます",
           "headers": ["Động từ", "Khẳng định", "Phủ định"],
           "rows": [
-            ["しります", "しって います", "しりません"],
-            ["もちます", "もって います", "もって いません"],
-            ["すみます", "すんで います", "すんで いません"]
+            ["{知|し}ります", "{知|し}って います", "{知|し}りません"],
+            ["{持|も}ちます", "{持|も}って います", "{持|も}って いません"],
+            ["{住|す}みます", "{住|す}んで います", "{住|す}んで いません"]
           ]
         }
       ],
@@ -203,7 +203,7 @@
       "structures": ["N を して います"],
       "explanation": [
         "Dùng khi hỏi và trả lời về nghề nghiệp một cách tự nhiên hơn 「N です」.",
-        "Câu hỏi thường gặp: 「おしごとは なんですか」 hoặc 「なんの しごとを して いますか」."
+        "Câu hỏi thường gặp: 「お{仕事|しごと}は {何|なん}ですか」 hoặc 「{何|なん}の {仕事|しごと}を して いますか」."
       ],
       "usages": [
         {
@@ -228,10 +228,10 @@
       "structures": ["N（nơi chốn）に はいります／すわります／のります", "N1（nơi chốn）に N2 を とめます／かきます"],
       "explanation": [
         "Với はいります, すわります, のります (bài 16), のぼります, つきます, に đánh dấu nơi chủ thể ở lại sau khi làm xong: vào phòng thì ở trong phòng, ngồi ghế thì ở trên ghế.",
-        "Với とめます, かきます, おきます…, に đánh dấu nơi đồ vật nằm lại sau hành động: 「ここに くるまを とめて ください」 — xe sẽ đỗ ở đây."
+        "Với とめます, かきます, おきます…, に đánh dấu nơi đồ vật nằm lại sau hành động: 「ここに {車|くるま}を {止|と}めて ください」 — xe sẽ đỗ ở đây."
       ],
       "notes": [
-        "Đừng nhầm với で (bài 6): で là nơi hành động DIỄN RA, に là nơi kết quả của hành động Ở LẠI. 「こうえんで しゃしんを とります」 nhưng 「ここに なまえを かきます」."
+        "Đừng nhầm với で (bài 6): で là nơi hành động DIỄN RA, に là nơi kết quả của hành động Ở LẠI. 「{公園|こうえん}で {写真|しゃしん}を {撮|と}ります」 nhưng 「ここに {名前|なまえ}を {書|か}きます」."
       ],
       "usages": [
         {

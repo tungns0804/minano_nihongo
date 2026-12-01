@@ -13,7 +13,7 @@
           "caption": "So với ～たら いいです (bài 26)",
           "headers": ["Cách nói", "Sắc thái"],
           "rows": [
-            ["～た ほうが いいです", "Khuyên nhủ, cảnh báo — không làm thì không ổn"],
+            ["～た {方|ほう}が いいです", "Khuyên nhủ, cảnh báo — không làm thì không ổn"],
             ["～たら いいです", "Đề xuất, gợi ý — không làm cũng không sao"]
           ]
         }
@@ -169,8 +169,8 @@
       "summary": "Từ bổ nghĩa đứng SAU なにか, どこか rồi mới tới danh từ.",
       "structures": ["なにか Aな／Aい こと", "どこか Aい ところ"],
       "explanation": [
-        "Tiếng Nhật không nói 「しんぱいな なにか」 mà nói 「なにか しんぱいな こと」: なにか đứng trước, tính từ bổ nghĩa cho một danh từ đứng sau (こと, もの, ところ…).",
-        "Tương tự: 「どこか いい ところ」, 「だれか しんせつな ひと」."
+        "Tiếng Nhật không nói 「{心配|しんぱい}な {何|なに}か」 mà nói 「{何|なに}か {心配|しんぱい}な こと」: なにか đứng trước, tính từ bổ nghĩa cho một danh từ đứng sau (こと, もの, ところ…).",
+        "Tương tự: 「どこか いい ところ」, 「だれか {親切|しんせつ}な {人|ひと}」."
       ],
       "usages": [
         {

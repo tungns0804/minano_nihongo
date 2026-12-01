@@ -58,15 +58,15 @@
           "caption": "Cùng một nội dung, ba cách nói",
           "headers": ["Câu", "Sắc thái"],
           "rows": [
-            ["あねは たくさん たべましたが、ふとりません", "Chỉ nêu sự thật"],
-            ["あねは たくさん たべても、ふとりません", "Dù có ăn nhiều thì vẫn vậy"],
-            ["あねは たくさん たべるのに、ふとりません", "Ăn nhiều thế mà vẫn không béo — thấy lạ"]
+            ["{姉|あね}は たくさん {食|た}べましたが、{太|ふと}りません", "Chỉ nêu sự thật"],
+            ["{姉|あね}は たくさん {食|た}べても、{太|ふと}りません", "Dù có ăn nhiều thì vẫn vậy"],
+            ["{姉|あね}は たくさん {食|た}べるのに、{太|ふと}りません", "Ăn nhiều thế mà vẫn không béo — thấy lạ"]
           ]
         }
       ],
       "notes": [
         "Danh từ nối bằng な chứ không phải の: ○にちようびなのに, ×にちようびののに.",
-        "のに chỉ nói về việc ĐÃ xảy ra hoặc chắc chắn đúng. Giả định chưa xảy ra thì dùng ても: 「あした あめが ふっても、サッカーを します」, không nói 「あした あめが ふるのに、…」."
+        "のに chỉ nói về việc ĐÃ xảy ra hoặc chắc chắn đúng. Giả định chưa xảy ra thì dùng ても: 「{明日|あした} {雨|あめ}が {降|ふ}っても、サッカーを します」, không nói 「{明日|あした} {雨|あめ}が {降|ふ}るのに、…」."
       ],
       "usages": [
         {

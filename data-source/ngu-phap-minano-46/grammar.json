@@ -13,9 +13,9 @@
           "caption": "Ba mốc thời gian và phó từ đi kèm",
           "headers": ["Dạng", "Nghĩa", "Phó từ hay dùng"],
           "rows": [
-            ["V る ところです", "Chuẩn bị làm", "これから、いまから、ちょうど いまから"],
+            ["V る ところです", "Chuẩn bị làm", "これから、{今|いま}から、ちょうど {今|いま}から"],
             ["V て いる ところです", "Đang làm", "いま"],
-            ["V た ところです", "Vừa mới xong", "さっき、たった いま"]
+            ["V た ところです", "Vừa mới xong", "さっき、たった {今|いま}"]
           ]
         }
       ],
@@ -120,7 +120,7 @@
         "はず là danh từ nên Aな nối bằng な, N nối bằng の."
       ],
       "notes": [
-        "Không dùng はずです để nói ý định của mình: muốn nói 'tôi định đi' thì dùng つもりです (bài 31), không nói 「いく はずです」."
+        "Không dùng はずです để nói ý định của mình: muốn nói 'tôi định đi' thì dùng つもりです (bài 31), không nói 「{行|い}く はずです」."
       ],
       "usages": [
         {

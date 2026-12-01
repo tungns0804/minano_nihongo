@@ -7,16 +7,16 @@
       "explanation": [
         "は là trợ từ đánh dấu CHỦ ĐỀ của câu — thứ mà cả câu đang nói về. Viết bằng chữ は nhưng đọc là 「わ」. Đây là chỗ sai hay gặp nhất của người mới học.",
         "です đứng cuối câu, gắn vào danh từ để tạo vị ngữ và đồng thời thể hiện thái độ lịch sự của người nói với người nghe.",
-        "Chủ đề đã rõ trong ngữ cảnh thì thường được lược bỏ. Tự giới thiệu chỉ cần nói 「ミラーです」 chứ không nhất thiết phải 「わたしは ミラーです」."
+        "Chủ đề đã rõ trong ngữ cảnh thì thường được lược bỏ. Tự giới thiệu chỉ cần nói 「ミラーです」 chứ không nhất thiết phải 「{私|わたし}は ミラーです」."
       ],
       "tables": [
         {
           "caption": "です chia theo thể",
           "headers": ["Thể", "Câu"],
           "rows": [
-            ["Khẳng định", "がくせいです"],
-            ["Phủ định", "がくせいじゃ ありません"],
-            ["Nghi vấn", "がくせいですか"]
+            ["Khẳng định", "{学生|がくせい}です"],
+            ["Phủ định", "{学生|がくせい}じゃ ありません"],
+            ["Nghi vấn", "{学生|がくせい}ですか"]
           ]
         }
       ],
@@ -120,8 +120,8 @@
           "caption": "Hai kiểu câu hỏi",
           "headers": ["Kiểu", "Ví dụ", "Cách trả lời"],
           "rows": [
-            ["Hỏi đúng hay sai", "ミラーさんは かいしゃいんですか。", "はい、かいしゃいんです。"],
-            ["Hỏi bằng từ nghi vấn", "あの ひとは だれですか。", "ミラーさんです。"]
+            ["Hỏi đúng hay sai", "ミラーさんは {会社員|かいしゃいん}ですか。", "はい、{会社員|かいしゃいん}です。"],
+            ["Hỏi bằng từ nghi vấn", "あの {人|ひと}は だれですか。", "ミラーさんです。"]
           ]
         }
       ],
@@ -173,7 +173,7 @@
       "summary": "Nói rằng điều vừa nêu cũng đúng với một đối tượng khác.",
       "structures": ["N1 は ～です。N2 も ～です。"],
       "explanation": [
-        "も THAY THẾ chỗ của は chứ không đứng thêm vào. Nói 「グプタさんはも かいしゃいんです」 là sai.",
+        "も THAY THẾ chỗ của は chứ không đứng thêm vào. Nói 「グプタさんはも {会社員|かいしゃいん}です」 là sai.",
         "Chỉ dùng も khi phần vị ngữ giống hệt câu trước. Khác vị ngữ thì quay lại dùng は."
       ],
       "usages": [
@@ -203,7 +203,7 @@
       "summary": "Nối hai danh từ: N1 bổ nghĩa cho N2 đứng sau.",
       "structures": ["N1 の N2"],
       "explanation": [
-        "Trật tự ngược với tiếng Việt: tiếng Việt nói 'nhân viên công ty IMC' còn tiếng Nhật nói 「IMCの しゃいん」 — phần bổ nghĩa đứng TRƯỚC.",
+        "Trật tự ngược với tiếng Việt: tiếng Việt nói 'nhân viên công ty IMC' còn tiếng Nhật nói 「IMCの {社員|しゃいん}」 — phần bổ nghĩa đứng TRƯỚC.",
         "Ở bài 1, N1 cho biết N2 THUỘC VỀ đâu: công ty, trường học, bệnh viện. Các nghĩa khác của の (nội dung, sở hữu, xuất xứ) học tiếp ở bài 2 và bài 3."
       ],
       "tables": [
@@ -211,9 +211,9 @@
           "caption": "の trong bài 1",
           "headers": ["Nghĩa", "Ví dụ"],
           "rows": [
-            ["Nơi trực thuộc", "IMCの しゃいん"],
-            ["Nơi công tác", "さくらだいがくの せんせい"],
-            ["Bệnh viện", "こうべびょういんの いしゃ"]
+            ["Nơi trực thuộc", "IMCの {社員|しゃいん}"],
+            ["Nơi công tác", "さくら{大学|だいがく}の {先生|せんせい}"],
+            ["Bệnh viện", "{神戸病院|こうべびょういん}の {医者|いしゃ}"]
           ]
         }
       ],
@@ -244,7 +244,7 @@
       "structures": ["Tên ＋ さん", "Tên bé gái ＋ ちゃん", "Tên bé trai ＋ くん"],
       "explanation": [
         "さん gắn sau họ hoặc tên của người nghe và người thứ ba, không phân biệt nam nữ, không phân biệt tuổi.",
-        "Tuyệt đối KHÔNG gắn さん vào tên chính mình. 「わたしは ミラーさんです」 là lỗi nặng, nghe như tự đề cao mình.",
+        "Tuyệt đối KHÔNG gắn さん vào tên chính mình. 「{私|わたし}は ミラーさんです」 là lỗi nặng, nghe như tự đề cao mình.",
         "Với trẻ em thì dùng ちゃん cho bé gái và くん cho bé trai, mang sắc thái thân mật."
       ],
       "notes": [

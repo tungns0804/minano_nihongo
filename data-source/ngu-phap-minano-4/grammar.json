@@ -68,7 +68,7 @@
       ],
       "explanation": [
         "Tiếng Nhật chỉ có HAI thì: thì không quá khứ (dùng cho cả hiện tại, tương lai và thói quen) và thì quá khứ.",
-        "Vì vậy 「いきます」 vừa có nghĩa 'tôi đi' vừa có nghĩa 'tôi sẽ đi'. Muốn rõ thời điểm thì thêm trạng từ thời gian.",
+        "Vì vậy 「{行|い}きます」 vừa có nghĩa 'tôi đi' vừa có nghĩa 'tôi sẽ đi'. Muốn rõ thời điểm thì thêm trạng từ thời gian.",
         "Đuôi ます luôn giữ thái độ lịch sự với người nghe, dùng an toàn trong mọi tình huống."
       ],
       "tables": [
@@ -76,8 +76,8 @@
           "caption": "Bảng chia đầy đủ",
           "headers": ["", "Khẳng định", "Phủ định"],
           "rows": [
-            ["Hiện tại và tương lai", "おきます", "おきません"],
-            ["Quá khứ", "おきました", "おきませんでした"]
+            ["Hiện tại và tương lai", "{起|お}きます", "{起|お}きません"],
+            ["Quá khứ", "{起|お}きました", "{起|お}きませんでした"]
           ]
         }
       ],
@@ -132,23 +132,23 @@
       "summary": "Trợ từ に đánh dấu thời điểm xảy ra hành động.",
       "structures": ["N（thời gian có con số）に V"],
       "explanation": [
-        "Chỉ những mốc thời gian CÓ CON SỐ mới đi với に: 「６じに」, 「１がつ１にちに」, 「２００５ねんに」.",
+        "Chỉ những mốc thời gian CÓ CON SỐ mới đi với に: 「６じに」, 「１{月|がつ}１{日|にち}に」, 「２００５{年|ねん}に」.",
         "Những từ chỉ thời gian không có con số thì KHÔNG dùng に: きょう, あした, きのう, けさ, こんばん, まいあさ, いま.",
-        "Thứ trong tuần và あさ, ひる, ばん, よる thì tùy: 「にちようび［に］ いきます」, 「よる［に］ べんきょうします」 đều được; có に nghe nhấn vào thời điểm đó hơn."
+        "Thứ trong tuần và あさ, ひる, ばん, よる thì tùy: 「{日曜日|にちようび}［に］ {行|い}きます」, 「{夜|よる}［に］ {勉強|べんきょう}します」 đều được; có に nghe nhấn vào thời điểm đó hơn."
       ],
       "tables": [
         {
           "caption": "Có に hay không",
           "headers": ["Dùng に", "Không dùng に", "Tùy chọn"],
           "rows": [
-            ["７じに", "きょう", "にちようび"],
-            ["１２がつ２５にちに", "あした", "どようび"],
-            ["２０２０ねんに", "まいあさ", "しゅうまつ"]
+            ["７じに", "{今日|きょう}", "{日曜日|にちようび}"],
+            ["１２{月|がつ}２５{日|にち}に", "{明日|あした}", "{土曜日|どようび}"],
+            ["２０２０{年|ねん}に", "{毎朝|まいあさ}", "{週末|しゅうまつ}"]
           ]
         }
       ],
       "notes": [
-        "Sai hay gặp nhất: nói 「あしたに いきます」. あした không có con số nên không được thêm に."
+        "Sai hay gặp nhất: nói 「{明日|あした}に {行|い}きます」. あした không có con số nên không được thêm に."
       ],
       "usages": [
         {

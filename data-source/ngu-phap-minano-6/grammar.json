@@ -58,7 +58,7 @@
       "structures": ["N（môn thể thao, trò chơi, công việc）を します"],
       "explanation": [
         "します là động từ vạn năng: ghép với danh từ chỉ hoạt động là ra ngay một hành động cụ thể.",
-        "Một số danh từ gốc Hán ghép thẳng với します thành một động từ: 「べんきょうします」, 「けんきゅうします」. Còn しごと, しゅくだい, かいもの thì dùng đủ を: 「しごとを します」, 「しゅくだいを します」."
+        "Một số danh từ gốc Hán ghép thẳng với します thành một động từ: 「{勉強|べんきょう}します」, 「{研究|けんきゅう}します」. Còn しごと, しゅくだい, かいもの thì dùng đủ を: 「{仕事|しごと}を します」, 「{宿題|しゅくだい}を します」."
       ],
       "tables": [
         {
@@ -67,7 +67,7 @@
           "rows": [
             ["Thể thao", "サッカーを します"],
             ["Trò chơi", "トランプを します"],
-            ["Việc phải làm", "しゅくだいを します"],
+            ["Việc phải làm", "{宿題|しゅくだい}を します"],
             ["Sự kiện", "パーティーを します"]
           ]
         }
@@ -129,16 +129,16 @@
       "structures": ["N（nơi chốn）で V"],
       "explanation": [
         "で đánh dấu SÂN KHẤU của hành động — nơi hành động xảy ra.",
-        "Đừng nhầm với へ (đích đến của việc di chuyển) hay に (nơi tồn tại, học ở bài 10). 「としょかんへ いきます」 là đi tới thư viện, còn 「としょかんで よみます」 là đọc tại thư viện."
+        "Đừng nhầm với へ (đích đến của việc di chuyển) hay に (nơi tồn tại, học ở bài 10). 「{図書館|としょかん}へ {行|い}きます」 là đi tới thư viện, còn 「{図書館|としょかん}で {読|よ}みます」 là đọc tại thư viện."
       ],
       "tables": [
         {
           "caption": "Ba trợ từ nơi chốn dễ nhầm",
           "headers": ["Trợ từ", "Vai trò", "Ví dụ"],
           "rows": [
-            ["へ", "Đích đến của di chuyển", "スーパーへ いきます"],
-            ["で", "Nơi hành động xảy ra", "スーパーで かいます"],
-            ["で", "Phương tiện đi lại", "バスで いきます"]
+            ["へ", "Đích đến của di chuyển", "スーパーへ {行|い}きます"],
+            ["で", "Nơi hành động xảy ra", "スーパーで {買|か}います"],
+            ["で", "Phương tiện đi lại", "バスで {行|い}きます"]
           ]
         }
       ],

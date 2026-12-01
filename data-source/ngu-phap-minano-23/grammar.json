@@ -19,23 +19,23 @@
           "caption": "Cách nối với とき",
           "headers": ["Loại", "Cách nối", "Ví dụ"],
           "rows": [
-            ["Động từ", "Thể thông thường", "つかう とき"],
-            ["Tính từ い", "Giữ nguyên", "わかい とき"],
-            ["Tính từ な", "Thêm な", "ひまな とき"],
-            ["Danh từ", "Thêm の", "こどもの とき"]
+            ["Động từ", "Thể thông thường", "{使|つか}う とき"],
+            ["Tính từ い", "Giữ nguyên", "{若|わか}い とき"],
+            ["Tính từ な", "Thêm な", "{暇|ひま}な とき"],
+            ["Danh từ", "Thêm の", "{子|こ}どもの とき"]
           ]
         },
         {
           "caption": "Thể từ điển hay thể た trước とき",
           "headers": ["Dạng", "Quan hệ thời gian", "Ví dụ"],
           "rows": [
-            ["V る とき", "Việc ở vế sau xảy ra TRƯỚC", "うちへ かえる とき、ケーキを かいます"],
-            ["V た とき", "Việc ở vế sau xảy ra SAU", "うちへ かえった とき、「ただいま」と いいます"]
+            ["V る とき", "Việc ở vế sau xảy ra TRƯỚC", "うちへ {帰|かえ}る とき、ケーキを {買|か}います"],
+            ["V た とき", "Việc ở vế sau xảy ra SAU", "うちへ {帰|かえ}った とき、「ただいま」と {言|い}います"]
           ]
         }
       ],
       "notes": [
-        "Bảng thứ hai là điểm khó nhất của bài. 「かえる とき」 là lúc còn trên đường về — mua bánh giữa đường. 「かえった とき」 là lúc đã về tới nơi — về đến nhà rồi mới nói."
+        "Bảng thứ hai là điểm khó nhất của bài. 「{帰|かえ}る とき」 là lúc còn trên đường về — mua bánh giữa đường. 「{帰|かえ}った とき」 là lúc đã về tới nơi — về đến nhà rồi mới nói."
       ],
       "usages": [
         {
@@ -82,7 +82,7 @@
       "structures": ["V thể từ điển ＋ と、～", "V ない ＋ と、～"],
       "explanation": [
         "と diễn tả quan hệ tất yếu, luôn đúng: quy luật tự nhiên, cách vận hành máy móc, chỉ đường.",
-        "Vế sau KHÔNG được chứa ý chí của người nói. Không nói 「ボタンを おすと、きっぷを かって ください」 — vì vế sau là lời nhờ vả.",
+        "Vế sau KHÔNG được chứa ý chí của người nói. Không nói 「ボタンを {押|お}すと、{切符|きっぷ}を {買|か}って ください」 — vì vế sau là lời nhờ vả.",
         "Vế sau cũng không dùng được lời mời, lời rủ, lời cho phép. Đây là ràng buộc quan trọng nhất của mẫu này."
       ],
       "notes": [
@@ -145,7 +145,7 @@
       "explanation": [
         "は đánh dấu chủ đề của CẢ CÂU, nên nó không chui vào trong một mệnh đề phụ được.",
         "Chủ ngữ của mệnh đề bổ nghĩa (bài 22), của mệnh đề とき và của mệnh đề と đều dùng が.",
-        "Đây là lý do vì sao câu 「わたしが すんで いる まちは しずかです」 dùng が ở đầu nhưng dùng は ở giữa."
+        "Đây là lý do vì sao câu 「{私|わたし}が {住|す}んで いる {町|まち}は {静|しず}かです」 dùng が ở đầu nhưng dùng は ở giữa."
       ],
       "usages": [
         {

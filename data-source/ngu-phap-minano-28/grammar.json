@@ -69,7 +69,7 @@
       "structures": ["V thể ngắn ＋ し", "Aい thể ngắn ＋ し", "Aな だ ＋ し", "N だ ＋ し"],
       "explanation": [
         "Các vế nối bằng し phải cùng chiều: toàn điểm tốt hoặc toàn điểm xấu, không trộn lẫn.",
-        "Hay dùng kèm も để nhấn: 「はなしも おもしろいし、えも きれいです」.",
+        "Hay dùng kèm も để nhấn: 「{話|はなし}も {面白|おもしろ}いし、{絵|え}も きれいです」.",
         "それに đặt trước vế cuối để ý tăng dần thêm một bậc."
       ],
       "tables": [
@@ -77,10 +77,10 @@
           "caption": "Cách nối",
           "headers": ["Loại từ", "Nối với し"],
           "rows": [
-            ["V", "たべる し / たべた し"],
-            ["Aい", "あつい し"],
-            ["Aな", "ひまだ し"],
-            ["N", "がくせいだ し"]
+            ["V", "{食|た}べる し / {食|た}べた し"],
+            ["Aい", "{暑|あつ}い し"],
+            ["Aな", "{暇|ひま}だ し"],
+            ["N", "{学生|がくせい}だ し"]
           ]
         }
       ],

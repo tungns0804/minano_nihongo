@@ -13,9 +13,9 @@
           "caption": "Ba nghĩa của で đã học",
           "headers": ["Nghĩa", "Ví dụ"],
           "rows": [
-            ["Phương tiện đi lại (bài 5)", "でんしゃで いきます"],
-            ["Nơi hành động xảy ra (bài 6)", "としょかんで よみます"],
-            ["Công cụ, ngôn ngữ (bài 7)", "はしで たべます"]
+            ["Phương tiện đi lại (bài 5)", "{電車|でんしゃ}で {行|い}きます"],
+            ["Nơi hành động xảy ra (bài 6)", "{図書館|としょかん}で {読|よ}みます"],
+            ["Công cụ, ngôn ngữ (bài 7)", "{箸|はし}で {食|た}べます"]
           ]
         }
       ],

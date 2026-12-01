@@ -7,16 +7,16 @@
       "explanation": [
         "Tính từ い kết thúc bằng い và tự nó biến đổi đuôi khi chia: おおきい → おおきくない.",
         "Tính từ な không tự biến đổi, mà mượn です／じゃ ありません để chia — giống hệt danh từ ở bài 1. Chữ な chỉ xuất hiện khi nó bổ nghĩa cho danh từ.",
-        "Trong từ điển và trong giáo trình, tính từ な thường được ghi kèm な trong ngoặc: 「しんせつ［な］」."
+        "Trong từ điển và trong giáo trình, tính từ な thường được ghi kèm な trong ngoặc: 「{親切|しんせつ}［な］」."
       ],
       "tables": [
         {
           "caption": "Bảng chia hai loại tính từ",
           "headers": ["Thể", "Tính từ い（おおきい）", "Tính từ な（しんせつ）"],
           "rows": [
-            ["Khẳng định", "おおきいです", "しんせつです"],
-            ["Phủ định", "おおきくないです", "しんせつじゃ ありません"],
-            ["Nghi vấn", "おおきいですか", "しんせつですか"]
+            ["Khẳng định", "{大|おお}きいです", "{親切|しんせつ}です"],
+            ["Phủ định", "{大|おお}きくないです", "{親切|しんせつ}じゃ ありません"],
+            ["Nghi vấn", "{大|おお}きいですか", "{親切|しんせつ}ですか"]
           ]
         }
       ],
@@ -54,8 +54,8 @@
       "summary": "Tính từ đứng TRƯỚC danh từ, ngược trật tự với tiếng Việt.",
       "structures": ["Aい ＋ N", "Aな ＋ な ＋ N"],
       "explanation": [
-        "Tính từ い giữ nguyên đuôi い rồi ghép thẳng vào danh từ: 「おおきい まち」.",
-        "Tính từ な phải thêm な vào giữa: 「しんせつな ひと」. Đây chính là lý do người ta gọi nó là tính từ な.",
+        "Tính từ い giữ nguyên đuôi い rồi ghép thẳng vào danh từ: 「{大|おお}きい {町|まち}」.",
+        "Tính từ な phải thêm な vào giữa: 「{親切|しんせつ}な {人|ひと}」. Đây chính là lý do người ta gọi nó là tính từ な.",
         "Tiếng Việt nói 'thành phố lớn' còn tiếng Nhật nói 'lớn thành phố'. Đảo trật tự này là bước đầu tiên phải quen."
       ],
       "usages": [
@@ -89,7 +89,7 @@
       "structures": ["とても ＋ A です（khẳng định）", "あまり ＋ A phủ định"],
       "explanation": [
         "とても đứng trước tính từ trong câu khẳng định, nghĩa là 'rất'.",
-        "あまり BẮT BUỘC đi với vị ngữ phủ định, nghĩa là 'không ... lắm'. Nói 「あまり おおきいです」 là sai."
+        "あまり BẮT BUỘC đi với vị ngữ phủ định, nghĩa là 'không ... lắm'. Nói 「あまり {大|おお}きいです」 là sai."
       ],
       "usages": [
         {
@@ -164,8 +164,8 @@
           "caption": "どう và どんな",
           "headers": ["Từ hỏi", "Hỏi về", "Ví dụ"],
           "rows": [
-            ["どう", "Cảm nghĩ, ấn tượng", "にほんは どうですか"],
-            ["どんな N", "Đặc điểm của sự vật", "にほんは どんな くにですか"]
+            ["どう", "Cảm nghĩ, ấn tượng", "{日本|にほん}は どうですか"],
+            ["どんな N", "Đặc điểm của sự vật", "{日本|にほん}は どんな {国|くに}ですか"]
           ]
         }
       ],

@@ -6,7 +6,7 @@
       "structures": ["V1 て、V2 て、V3 ます。"],
       "explanation": [
         "Chỉ động từ CUỐI CÙNG mới mang thì và thể lịch sự. Các động từ trước đều ở thể て.",
-        "Vì vậy muốn đổi cả câu sang quá khứ thì chỉ cần đổi động từ cuối: 「おきて、あさごはんを たべて、かいしゃへ いきました」.",
+        "Vì vậy muốn đổi cả câu sang quá khứ thì chỉ cần đổi động từ cuối: 「{起|お}きて、{朝|あさ}ご{飯|はん}を {食|た}べて、{会社|かいしゃ}へ {行|い}きました」.",
         "Thứ tự các vế PHẢI đúng thứ tự thời gian thực tế. Đảo vế là đảo luôn nghĩa."
       ],
       "usages": [
@@ -45,15 +45,15 @@
           "caption": "Cách nối ba loại",
           "headers": ["Loại", "Cách nối", "Ví dụ"],
           "rows": [
-            ["Tính từ い", "Bỏ い thêm くて", "やすい → やすくて"],
-            ["Tính từ な", "Thêm で", "しずか → しずかで"],
+            ["Tính từ い", "Bỏ い thêm くて", "{安|やす}い → {安|やす}くて"],
+            ["Tính từ な", "Thêm で", "{静|しず}か → {静|しず}かで"],
             ["Danh từ", "Thêm で", "２５さい → ２５さいで"],
             ["いい", "Bất quy tắc", "いい → よくて"]
           ]
         }
       ],
       "notes": [
-        "Chỉ nối được các vế CÙNG CHIỀU — cùng khen hoặc cùng chê. Hai ý trái chiều thì phải dùng が như ở bài 8: 「やすいですが、まずいです」."
+        "Chỉ nối được các vế CÙNG CHIỀU — cùng khen hoặc cùng chê. Hai ý trái chiều thì phải dùng が như ở bài 8: 「{安|やす}いですが、まずいです」."
       ],
       "usages": [
         {
@@ -85,7 +85,7 @@
         "から ở đây KHÔNG mang nghĩa lý do như ở bài 9, mà là 'sau khi'.",
         "Khác với cách nối bằng thể て đơn thuần ở chỗ: てから nhấn mạnh rằng việc trước phải HOÀN TẤT rồi mới sang việc sau.",
         "Cả câu chỉ có một vế てから. Muốn kể ba việc liên tiếp thì dùng thể て nối thường.",
-        "Chủ ngữ của vế てから đi với が chứ không đi với は: 「この しごとが おわってから、たべます」."
+        "Chủ ngữ của vế てから đi với が chứ không đi với は: 「この {仕事|しごと}が {終|お}わってから、{食|た}べます」."
       ],
       "usages": [
         {
@@ -115,7 +115,7 @@
       "explanation": [
         "N1 là chủ đề tổng thể, N2 là bộ phận hay khía cạnh của N1, A là tính chất của bộ phận đó.",
         "Cấu trúc này rất Nhật: nêu cả rồi mới nêu phần. Tiếng Việt thường gộp lại thành một cụm.",
-        "Đã gặp bóng dáng của nó ở bài 9 với 「わたしは にほんごが わかります」."
+        "Đã gặp bóng dáng của nó ở bài 9 với 「{私|わたし}は {日本語|にほんご}が わかります」."
       ],
       "usages": [
         {
@@ -199,15 +199,15 @@
       "structures": ["N（nơi chốn）を でます", "N（phương tiện）を おります"],
       "explanation": [
         "Với でます (ra khỏi), おります (xuống xe), を chỉ điểm xuất phát — chỗ mình rời đi. Đây không phải を chỉ tân ngữ ở bài 6.",
-        "Ngược lại, lên xe là 「N に のります」, vào là 「N に はいります」 — dùng に (bài 15)."
+        "Ngược lại, lên xe là 「N に {乗|の}ります」, vào là 「N に {入|はい}ります」 — dùng に (bài 15)."
       ],
       "tables": [
         {
           "caption": "Lên — xuống, vào — ra",
           "headers": ["Hướng vào (に)", "Hướng ra (を)"],
           "rows": [
-            ["でんしゃに のります", "でんしゃを おります"],
-            ["へやに はいります", "へやを でます"]
+            ["{電車|でんしゃ}に {乗|の}ります", "{電車|でんしゃ}を {降|お}ります"],
+            ["{部屋|へや}に {入|はい}ります", "{部屋|へや}を {出|で}ます"]
           ]
         }
       ],

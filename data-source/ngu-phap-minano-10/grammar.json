@@ -14,15 +14,15 @@
           "caption": "Chọn động từ nào",
           "headers": ["Chủ thể", "Động từ", "Ví dụ"],
           "rows": [
-            ["Đồ vật", "あります", "つくえが あります"],
-            ["Cây cối", "あります", "きが あります"],
-            ["Người", "います", "おとこの ひとが います"],
-            ["Động vật", "います", "いぬが います"]
+            ["Đồ vật", "あります", "{机|つくえ}が あります"],
+            ["Cây cối", "あります", "{木|き}が あります"],
+            ["Người", "います", "{男|おとこ}の {人|ひと}が います"],
+            ["Động vật", "います", "{犬|いぬ}が います"]
           ]
         }
       ],
       "notes": [
-        "Ranh giới nằm ở cách người nói nhìn sự vật: chiếc xe đỗ một chỗ là đồ vật nên 「くるまが あります」; còn taxi, xe buýt có người lái đang đợi hay đang chạy thì người Nhật hay nói 「タクシーが います」. Ở trình độ này cứ theo luật: đồ vật dùng あります."
+        "Ranh giới nằm ở cách người nói nhìn sự vật: chiếc xe đỗ một chỗ là đồ vật nên 「{車|くるま}が あります」; còn taxi, xe buýt có người lái đang đợi hay đang chạy thì người Nhật hay nói 「タクシーが います」. Ở trình độ này cứ theo luật: đồ vật dùng あります."
       ],
       "usages": [
         {
@@ -62,13 +62,13 @@
           "caption": "に và で",
           "headers": ["Trợ từ", "Vai trò", "Ví dụ"],
           "rows": [
-            ["に", "Nơi tồn tại", "へやに つくえが あります"],
-            ["で", "Nơi hành động xảy ra", "へやで べんきょうします"]
+            ["に", "Nơi tồn tại", "{部屋|へや}に {机|つくえ}が あります"],
+            ["で", "Nơi hành động xảy ra", "{部屋|へや}で {勉強|べんきょう}します"]
           ]
         }
       ],
       "notes": [
-        "Từ nghi vấn đứng trước あります／います luôn đi với が: 「なにが ありますか」, 「だれが いますか」. Không nói 「なには」, 「だれは」."
+        "Từ nghi vấn đứng trước あります／います luôn đi với が: 「{何|なに}が ありますか」, 「だれが いますか」. Không nói 「{何|なに}は」, 「だれは」."
       ],
       "usages": [
         {
@@ -109,13 +109,13 @@
           "caption": "Hai trọng tâm khác nhau",
           "headers": ["Mẫu", "Câu hỏi tương ứng", "Thông tin mới"],
           "rows": [
-            ["へやに つくえが あります", "へやに なにが ありますか", "Cái bàn"],
-            ["つくえは へやに あります", "つくえは どこに ありますか", "Trong phòng"]
+            ["{部屋|へや}に {机|つくえ}が あります", "{部屋|へや}に {何|なに}が ありますか", "Cái bàn"],
+            ["{机|つくえ}は {部屋|へや}に あります", "{机|つくえ}は どこに ありますか", "Trong phòng"]
           ]
         }
       ],
       "notes": [
-        "Trong hội thoại, người Nhật hay nhắc lại điều được hỏi rồi mới trả lời: 「アジアストアですか。あの ビルの なかです。」"
+        "Trong hội thoại, người Nhật hay nhắc lại điều được hỏi rồi mới trả lời: 「アジアストアですか。あの ビルの {中|なか}です。」"
       ],
       "usages": [
         {
@@ -148,7 +148,7 @@
       "structures": ["N（vật mốc）の ＋ từ chỉ vị trí ＋ に"],
       "explanation": [
         "Trật tự cố định: vật mốc đứng trước, の, rồi mới đến từ chỉ vị trí. Ngược hẳn tiếng Việt.",
-        "Tiếng Việt nói 'trên bàn' còn tiếng Nhật nói 「つくえの うえ」 — nghĩa đen là 'bàn của phần trên'.",
+        "Tiếng Việt nói 'trên bàn' còn tiếng Nhật nói 「{机|つくえ}の {上|うえ}」 — nghĩa đen là 'bàn của phần trên'.",
         "Cả cụm đó là một danh từ chỉ nơi chốn nên thêm に vào sau là dùng được ngay."
       ],
       "tables": [
@@ -159,21 +159,21 @@
             ["うえ", "trên"],
             ["した", "dưới"],
             ["まえ", "trước"],
-            ["うしろ", "sau"],
+            ["{後|うし}ろ", "sau"],
             ["みぎ", "bên phải"],
-            ["ひだり", "bên trái"],
+            ["{左|ひだり}", "bên trái"],
             ["なか", "bên trong"],
             ["そと", "bên ngoài"],
-            ["となり", "bên cạnh"],
-            ["ちかく", "gần"],
-            ["あいだ", "ở giữa hai vật"]
+            ["{隣|となり}", "bên cạnh"],
+            ["{近|ちか}く", "gần"],
+            ["{間|あいだ}", "ở giữa hai vật"]
           ]
         }
       ],
       "notes": [
-        "あいだ cần HAI vật mốc, nối với nhau bằng と: 「ぎんこうと ゆうびんきょくの あいだ」.",
+        "あいだ cần HAI vật mốc, nối với nhau bằng と: 「{銀行|ぎんこう}と {郵便局|ゆうびんきょく}の {間|あいだ}」.",
         "となり chỉ dùng cho hai vật cùng loại đứng kề nhau; ちかく chỉ nói chung là ở gần.",
-        "Sau từ chỉ vị trí cũng thêm được で để nói nơi diễn ra hành động: 「えきの ちかくで ともだちに あいました」."
+        "Sau từ chỉ vị trí cũng thêm được で để nói nơi diễn ra hành động: 「{駅|えき}の {近|ちか}くで {友達|ともだち}に {会|あ}いました」."
       ],
       "usages": [
         {
@@ -213,8 +213,8 @@
           "caption": "と và や",
           "headers": ["Trợ từ", "Ý", "Ví dụ"],
           "rows": [
-            ["と", "Liệt kê đủ, không thiếu gì", "はこの なかに ほんと ノートが あります"],
-            ["や ～ など", "Nêu tiêu biểu, còn nữa", "はこの なかに ほんや ノートなどが あります"]
+            ["と", "Liệt kê đủ, không thiếu gì", "{箱|はこ}の {中|なか}に {本|ほん}と ノートが あります"],
+            ["や ～ など", "Nêu tiêu biểu, còn nữa", "{箱|はこ}の {中|なか}に {本|ほん}や ノートなどが あります"]
           ]
         }
       ],

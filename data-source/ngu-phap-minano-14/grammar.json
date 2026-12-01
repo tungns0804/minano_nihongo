@@ -14,10 +14,10 @@
           "caption": "Nhận diện ba nhóm",
           "headers": ["Nhóm", "Dấu hiệu", "Ví dụ"],
           "rows": [
-            ["I", "Âm hàng い trước ます", "かきます, のみます, かえります"],
-            ["II", "Âm hàng え trước ます", "たべます, ねます, おしえます"],
-            ["II ngoại lệ", "Âm hàng い nhưng vẫn nhóm II", "みます, おきます, かります, います"],
-            ["III", "Chỉ hai động từ", "きます, します"]
+            ["I", "Âm hàng い trước ます", "{書|か}きます, {飲|の}みます, {帰|かえ}ります"],
+            ["II", "Âm hàng え trước ます", "{食|た}べます, {寝|ね}ます, {教|おし}えます"],
+            ["II ngoại lệ", "Âm hàng い nhưng vẫn nhóm II", "{見|み}ます, {起|お}きます, {借|か}ります, います"],
+            ["III", "Chỉ hai động từ", "{来|き}ます, します"]
           ]
         }
       ],
@@ -59,19 +59,19 @@
           "caption": "Luật chia thể て của nhóm I",
           "headers": ["Âm trước ます", "Đổi thành", "Ví dụ"],
           "rows": [
-            ["い, ち, り", "って", "かいます → かって"],
-            ["み, び, に", "んで", "のみます → のんで"],
-            ["き", "いて", "かきます → かいて"],
-            ["ぎ", "いで", "いそぎます → いそいで"],
-            ["し", "して", "はなします → はなして"]
+            ["い, ち, り", "って", "{買|か}います → {買|か}って"],
+            ["み, び, に", "んで", "{飲|の}みます → {飲|の}んで"],
+            ["き", "いて", "{書|か}きます → {書|か}いて"],
+            ["ぎ", "いで", "{急|いそ}ぎます → {急|いそ}いで"],
+            ["し", "して", "{話|はな}します → {話|はな}して"]
           ]
         },
         {
           "caption": "Nhóm II và III",
           "headers": ["Nhóm", "Cách chia", "Ví dụ"],
           "rows": [
-            ["II", "Bỏ ます thêm て", "たべます → たべて"],
-            ["III", "Học thuộc", "きます → きて / します → して"]
+            ["II", "Bỏ ます thêm て", "{食|た}べます → {食|た}べて"],
+            ["III", "Học thuộc", "{来|き}ます → {来|き}て / します → して"]
           ]
         }
       ],
@@ -106,7 +106,7 @@
       "explanation": [
         "Đây là mẫu nhờ vả cơ bản nhất, dùng được với bạn bè, đồng nghiệp ngang hàng và người dưới.",
         "Với người trên thì mẫu này vẫn hơi thiếu lễ độ vì nó mang sắc thái chỉ thị. Bài 26 sẽ học 「～て いただけませんか」 mềm hơn nhiều.",
-        "Ngoài nhờ vả, mẫu này còn dùng để MỜI: 「どうぞ たべて ください」."
+        "Ngoài nhờ vả, mẫu này còn dùng để MỜI: 「どうぞ {食|た}べて ください」."
       ],
       "usages": [
         {
@@ -183,7 +183,7 @@
       "explanation": [
         "Người nói đề nghị làm giúp người nghe một việc — 'để tôi ... nhé'.",
         "Ở bài 22, mẫu này còn dùng để rủ người nghe CÙNG làm một việc.",
-        "Nhận lời thì đáp 「ええ、おねがいします」; từ chối thì đáp 「いいえ、けっこうです」."
+        "Nhận lời thì đáp 「ええ、お{願|ねが}いします」; từ chối thì đáp 「いいえ、{結構|けっこう}です」."
       ],
       "usages": [
         {

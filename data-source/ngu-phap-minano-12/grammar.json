@@ -14,8 +14,8 @@
           "caption": "Bảng chia danh từ và tính từ な",
           "headers": ["", "Khẳng định", "Phủ định"],
           "rows": [
-            ["Hiện tại", "あめです", "あめじゃ ありません"],
-            ["Quá khứ", "あめでした", "あめじゃ ありませんでした"]
+            ["Hiện tại", "{雨|あめ}です", "{雨|あめ}じゃ ありません"],
+            ["Quá khứ", "{雨|あめ}でした", "{雨|あめ}じゃ ありませんでした"]
           ]
         }
       ],
@@ -51,15 +51,15 @@
       "explanation": [
         "Bỏ い cuối rồi thêm かったです: たのしい → たのしかったです.",
         "Phủ định quá khứ: bỏ い thêm くなかったです: たのしい → たのしくなかったです.",
-        "Chú ý です KHÔNG đổi thành でした. Nói 「たのしいでした」 là sai — bản thân かった đã mang nghĩa quá khứ rồi."
+        "Chú ý です KHÔNG đổi thành でした. Nói 「{楽|たの}しいでした」 là sai — bản thân かった đã mang nghĩa quá khứ rồi."
       ],
       "tables": [
         {
           "caption": "Bảng chia tính từ い",
           "headers": ["", "Khẳng định", "Phủ định"],
           "rows": [
-            ["Hiện tại", "たのしいです", "たのしくないです"],
-            ["Quá khứ", "たのしかったです", "たのしくなかったです"]
+            ["Hiện tại", "{楽|たの}しいです", "{楽|たの}しくないです"],
+            ["Quá khứ", "{楽|たの}しかったです", "{楽|たの}しくなかったです"]
           ]
         }
       ],
@@ -131,7 +131,7 @@
       ],
       "explanation": [
         "Khi so sánh HAI thứ thì luôn dùng どちら, kể cả khi đối tượng là đồ vật hay nơi chốn — không dùng どれ hay どこ.",
-        "Trả lời bằng 「～の ほうが Aです」. Cụm の ほう nghĩa là 'phía bên ...'.",
+        "Trả lời bằng 「～の {方|ほう}が Aです」. Cụm の ほう nghĩa là 'phía bên ...'.",
         "Nếu cả hai như nhau thì đáp 「どちらも Aです」."
       ],
       "usages": [
@@ -167,7 +167,7 @@
         "→ N が いちばん Aです。"
       ],
       "explanation": [
-        "Phạm vi so sánh đứng đầu câu, kèm 「の なかで」. Nếu phạm vi là nơi chốn hay thời gian thì chỉ cần で.",
+        "Phạm vi so sánh đứng đầu câu, kèm 「の {中|なか}で」. Nếu phạm vi là nơi chốn hay thời gian thì chỉ cần で.",
         "Từ hỏi chọn theo loại đối tượng: なに cho vật, どこ cho nơi chốn, だれ cho người, いつ cho thời gian, どれ khi chọn trong danh sách cụ thể.",
         "Câu trả lời KHÔNG dùng は mà dùng が, vì phần trả lời chính là thông tin mới."
       ],
@@ -212,11 +212,11 @@
     },
     {
       "title": "Tính từ ＋ の — thay cho danh từ",
-      "summary": "Khi danh từ đã rõ, nói 「おおきいの」 'cái to' thay vì lặp lại danh từ.",
+      "summary": "Khi danh từ đã rõ, nói 「{大|おお}きいの」 'cái to' thay vì lặp lại danh từ.",
       "structures": ["Aい ＋ の", "Aな ＋ な ＋ の"],
       "explanation": [
         "Giống 「N1 の」 ở bài 2: の đứng thay cho danh từ đã nhắc tới, nghĩa là 'cái ...'.",
-        "Tính từ い thêm thẳng の: 「あかいの」; tính từ な giữ な: 「きれいなの」."
+        "Tính từ い thêm thẳng の: 「{赤|あか}いの」; tính từ な giữ な: 「きれいなの」."
       ],
       "notes": [
         "の chỉ thay cho đồ vật, không dùng để chỉ người."
