@@ -58,6 +58,23 @@ export function daysSince(entry: LessonPractice, today: DayNumber): number {
   return Math.max(0, today - entry.lastDay);
 }
 
+/** Số nấc của thang "độ quen" — năm chấm dưới nút Bắt đầu. */
+export const FAMILIARITY_STEPS = 5;
+
+/**
+ * Độ quen 1..5 của một bài, đếm theo số NGÀY đã luyện chứ không theo số lượt: bảy
+ * lượt dồn trong một tối vẫn chỉ là "mới luyện", còn ba lượt rải ba ngày mới là đang
+ * nhớ dần — đúng điều lặp lại ngắt quãng dạy.
+ */
+export function familiarity(entry: LessonPractice): number {
+  return Math.min(Math.max(entry.days, 1), FAMILIARITY_STEPS);
+}
+
+/** Tỉ lệ đúng cộng dồn mọi lượt, làm tròn tới phần trăm. */
+export function accuracyPercent(entry: LessonPractice): number {
+  return entry.questions > 0 ? Math.round((entry.correct / entry.questions) * 100) : 0;
+}
+
 const isCount = (value: unknown): value is number =>
   typeof value === 'number' && Number.isInteger(value) && value >= 0;
 

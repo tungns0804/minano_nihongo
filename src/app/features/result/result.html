@@ -17,8 +17,11 @@
           <div class="score-meta">
             <h1>{{ t('result.title') }}</h1>
             <p class="muted">{{ data.lessonName }}</p>
-            @if (roundText(); as round) {
-              <p class="result-round">{{ round }}</p>
+            @if (round(); as r) {
+              <p class="result-round">
+                <span class="round-badge"><app-icon name="repeat" />{{ r.badge }}</span>
+                <span class="round-detail">{{ r.detail }}</span>
+              </p>
             }
 
             <div class="stat-row">

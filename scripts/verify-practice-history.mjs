@@ -15,7 +15,7 @@ import { c, log as print } from './script-utils.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const MODEL = join(HERE, '..', 'src', 'app', 'core', 'activity', 'practice-history.model.ts');
-const { daysSince, recordSession, sanitizeHistory } = await import(pathToFileURL(MODEL));
+const { accuracyPercent, daysSince, familiarity, recordSession, sanitizeHistory } = await import(pathToFileURL(MODEL));
 
 let checks = 0;
 const problems = [];
@@ -84,6 +84,14 @@ expect(
   sanitizeHistory({ x: { sessions: 2, questions: 10, correct: 99, days: 9, lastDay: TODAY } }).x,
   { sessions: 2, questions: 10, correct: 10, days: 2, lastDay: TODAY },
 );
+
+// Độ quen theo NGÀY, không theo lượt; tỉ lệ đúng làm tròn.
+const entry = (days, questions = 10, correct = 10) => ({ sessions: 9, questions, correct, days, lastDay: TODAY });
+expect('độ quen: 9 lượt trong 1 ngày vẫn là nấc 1', familiarity(entry(1)), 1);
+expect('độ quen: 3 ngày', familiarity(entry(3)), 3);
+expect('độ quen: kẹp ở nấc 5', familiarity(entry(12)), 5);
+expect('tỉ lệ đúng', accuracyPercent(entry(1, 3, 2)), 67);
+expect('tỉ lệ đúng khi 0 câu', accuracyPercent(entry(1, 0, 0)), 0);
 
 if (problems.length > 0) {
   for (const problem of problems) print(`${c.red}[LOI] ${problem}${c.reset}`);

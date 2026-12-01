@@ -34,10 +34,19 @@ export const LESSON_MESSAGES = {
   },
   'lesson.setup.moreHintCount': { vi: 'số câu, tuỳ chọn khác', ja: '問題数・その他' },
   // Dòng "đã luyện bao nhiêu lượt" dưới nút Bắt đầu (shared/practice-setup.ts).
-  'lesson.setup.history': {
-    vi: 'Đã luyện {count} lượt ({questions} câu) trong {days} ngày · lần gần nhất: {when}',
-    ja: 'これまで{days}日間で{count}回（{questions}問）練習 · 最終：{when}',
+  'lesson.setup.history.title': { vi: 'Đã luyện {count} lượt', ja: '{count}回練習済み' },
+  'lesson.setup.history.last': { vi: 'gần nhất: {when}', ja: '最終：{when}' },
+  'lesson.setup.history.meta': {
+    vi: '{days} ngày · {questions} câu · đúng {accuracy}%',
+    ja: '{days}日間 · {questions}問 · 正答率{accuracy}%',
   },
+  // Độ quen theo số ngày đã luyện (familiarity() trong practice-history.model.ts).
+  'lesson.setup.level.1': { vi: 'Mới luyện', ja: '練習開始' },
+  'lesson.setup.level.2': { vi: 'Đang làm quen', ja: '慣れ始め' },
+  'lesson.setup.level.3': { vi: 'Đang nhớ dần', ja: '定着中' },
+  'lesson.setup.level.4': { vi: 'Khá chắc', ja: 'ほぼ定着' },
+  'lesson.setup.level.5': { vi: 'Đã quen', ja: '定着' },
+  'lesson.setup.levelAria': { vi: 'Độ quen {level}/{total}: {label}', ja: '習熟度 {level}/{total}：{label}' },
   'lesson.setup.historyNone': {
     vi: 'Chưa luyện lượt nào — làm xong một lượt là được ghi lại ở đây.',
     ja: 'まだ練習していません。最後まで解くとここに記録されます。',

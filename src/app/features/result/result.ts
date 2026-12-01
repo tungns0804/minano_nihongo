@@ -16,6 +16,7 @@ import { StarButton } from '../../shared/star-button';
 import { Icon } from '../../shared/icon';
 import { ActivityStore } from '../../core/activity/activity-store';
 import { PracticeHistoryStore } from '../../core/activity/practice-history-store';
+import { accuracyPercent } from '../../core/activity/practice-history.model';
 import { N3AutoTick } from '../../core/n3/n3-auto-tick';
 
 type ResultFilter = 'all' | 'wrong' | 'retried';
@@ -88,13 +89,22 @@ export class Result {
    * `PracticeSessionStore.finish`), nên số lượt hiện tại chính là số thứ tự của nó.
    * Phiên Ôn tập không phải lượt của bài nào nên không có dòng này.
    */
-  protected readonly roundText = computed(() => {
+  protected readonly round = computed(() => {
     const config = this.summary()?.config;
-    if (!config || config.review) return '';
+    if (!config || config.review) return null;
     const record = this.history.of(config.lessonId);
-    return record
-      ? this.t('result.round', { count: record.sessions, questions: record.questions })
-      : '';
+    if (!record) return null;
+    return {
+      badge: this.t('result.round.badge', { count: record.sessions }),
+      detail:
+        record.sessions === 1
+          ? this.t('result.round.first')
+          : this.t('result.round.total', {
+              questions: record.questions,
+              days: record.days,
+              accuracy: accuracyPercent(record),
+            }),
+    };
   });
 
   readonly filter = signal<ResultFilter>('all');

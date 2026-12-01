@@ -66,13 +66,30 @@
   gap: var(--sp-1);
 }
 
-/* "Lượt luyện thứ N của bài này" — ngay dưới tên bài, đậm hơn dòng tên một bậc. */
+/* "↻ Lượt thứ N" — viên nổi bật ngay dưới tên bài, cộng dồn của bài đi kèm bên cạnh. */
 .result-round {
   margin: 0;
-  color: var(--accent);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-1) var(--sp-2);
   font-size: var(--fs-sm);
-  font-weight: 600;
   font-variant-numeric: tabular-nums;
+}
+
+.round-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.round-detail {
+  color: var(--text-muted);
 }
 
 /* Bốn ô số liệu thành bốn ô có nền riêng, chia đều một hàng.
