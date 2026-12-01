@@ -11,6 +11,7 @@ import { GrammarExampleRef } from '../lessons/vocabulary.model';
 import { acceptedAnswersOf } from './answer-check';
 import { limitAttempts } from './vocabulary-questions';
 import { shuffle } from '../utils/random';
+import { plainText } from '../translation/markup';
 
 /**
  * Dựng câu hỏi cho bài NGỮ PHÁP: hiện một câu ở thứ tiếng này, người học viết lại
@@ -40,12 +41,15 @@ export function buildGrammarQuestions(
   allExamples: readonly GrammarExampleRef[] = pool,
 ): PracticeQuestion[] {
   const toJapanese = config.direction === 'vi-jp';
+  // Câu tiếng Nhật viết kèm furigana ({飲|の}みます); lựa chọn và đáp án hiển thị dùng
+  // chữ thường có chữ Hán, còn bộ chấm khớp theo chính câu mẫu (gõ kanji hay kana đều đúng).
   const answerOf = (ref: GrammarExampleRef) =>
-    toJapanese ? ref.example.japanese : ref.example.vietnamese;
+    toJapanese ? plainText(ref.example.japanese) : ref.example.vietnamese;
 
   return pool.map((ref) => {
     const { example, point, usage } = ref;
-    const prompt = toJapanese ? example.vietnamese : example.japanese;
+    const japanese = plainText(example.japanese);
+    const prompt = toJapanese ? example.vietnamese : japanese;
     const correctAnswer = answerOf(ref);
     const choices =
       config.answerMode === 'choice' ? grammarChoices(ref, allExamples, answerOf) : [];
@@ -53,7 +57,7 @@ export function buildGrammarQuestions(
     const lines: RecapItem[] = [
       recapJp('grammar.recap.pattern', point.title),
       recap('grammar.recap.usage', usage.title),
-      recapJp('lesson.col.japanese', example.japanese),
+      recapJp('lesson.col.japanese', japanese),
       recap('lesson.col.meaningShort', example.vietnamese),
     ];
 
@@ -64,7 +68,7 @@ export function buildGrammarQuestions(
     return makeQuestion({
       subject: {
         id: example.id,
-        title: example.japanese,
+        title: japanese,
         titleIsJapanese: true,
         subtitle: point.title,
         detail: example.vietnamese,
@@ -79,7 +83,8 @@ export function buildGrammarQuestions(
       hint: config.showGrammarHint ? grammarHint(point.title, point.structures) : null,
       hintIsJapanese: true,
       correctAnswer,
-      acceptedAnswers: toJapanese ? [correctAnswer] : acceptedAnswersOf(correctAnswer),
+      acceptedAnswers: toJapanese ? [] : acceptedAnswersOf(correctAnswer),
+      acceptedPatterns: toJapanese ? [example.japanese] : [],
       answerIsJapanese: toJapanese,
       answerPromptKey: (toJapanese
         ? 'practice.answerPrompt.sentenceJapanese'
@@ -87,6 +92,16 @@ export function buildGrammarQuestions(
       ignorePunctuation: true,
       isSentence: true,
       choices,
+      // Câu có furigana: màn luyện tập vẽ câu hỏi (Nhật → Việt) và đáp án (Việt → Nhật)
+      // bằng chữ Hán, furigana bật/tắt theo `config.showFurigana` — tắt là luyện đọc kanji.
+      sentence: {
+        japanese: example.japanese,
+        speaker: '',
+        context: null,
+        grammar: [],
+        alternatives: [],
+        complete: null,
+      },
       maxWrongAttempts: limitAttempts(config.maxWrongAttempts, config.answerMode, choices.length),
     });
   });

@@ -30,15 +30,15 @@
           "detail": "Kết quả của việc ai đó đã làm vẫn còn đó.",
           "examples": [
             {
-              "japanese": "かべに カレンダーが かけて あります。",
+              "japanese": "{壁|かべ}に カレンダーが {掛|か}けて あります。",
               "vietnamese": "Trên tường có treo cuốn lịch."
             },
             {
-              "japanese": "ふうとうに きってが はって あります。",
+              "japanese": "{封筒|ふうとう}に {切手|きって}が {貼|は}って あります。",
               "vietnamese": "Trên phong bì có dán tem."
             },
             {
-              "japanese": "にわに はなが うえて あります。",
+              "japanese": "{庭|にわ}に {花|はな}が {植|う}えて あります。",
               "vietnamese": "Ở vườn có trồng hoa."
             }
           ]
@@ -48,11 +48,11 @@
           "detail": "N2は N1に ～て あります.",
           "examples": [
             {
-              "japanese": "ほんは たなに おいて あります。",
+              "japanese": "{本|ほん}は {棚|たな}に {置|お}いて あります。",
               "vietnamese": "Sách thì được để trên giá."
             },
             {
-              "japanese": "きっては ふうとうに はって あります。",
+              "japanese": "{切手|きって}は {封筒|ふうとう}に {貼|は}って あります。",
               "vietnamese": "Tem thì được dán trên phong bì."
             }
           ]
@@ -62,11 +62,11 @@
           "detail": "Nhấn rằng việc cần làm đã làm rồi.",
           "examples": [
             {
-              "japanese": "ばんごはんは もう つくって ありますよ。",
+              "japanese": "{晩|ばん}ご{飯|はん}は もう {作|つく}って ありますよ。",
               "vietnamese": "Bữa tối đã nấu xong rồi đấy."
             },
             {
-              "japanese": "しりょうは もう コピーして あります。",
+              "japanese": "{資料|しりょう}は もう コピーして あります。",
               "vietnamese": "Tài liệu đã photo xong rồi."
             }
           ]
@@ -88,11 +88,11 @@
           "detail": "Làm trước để lát nữa dùng.",
           "examples": [
             {
-              "japanese": "かいぎの まえに しりょうを コピーして おきます。",
+              "japanese": "{会議|かいぎ}の {前|まえ}に {資料|しりょう}を コピーして おきます。",
               "vietnamese": "Trước cuộc họp tôi sẽ photo sẵn tài liệu."
             },
             {
-              "japanese": "りょこうの まえに ホテルを よやくして おいて ください。",
+              "japanese": "{旅行|りょこう}の {前|まえ}に ホテルを {予約|よやく}して おいて ください。",
               "vietnamese": "Trước chuyến đi hãy đặt sẵn khách sạn."
             }
           ]
@@ -102,11 +102,11 @@
           "detail": "Không làm thì việc sau không chạy được.",
           "examples": [
             {
-              "japanese": "ごはんを たべてから、おちゃわんを あらって おかなければ なりません。",
+              "japanese": "ご{飯|はん}を {食|た}べてから、お{茶碗|ちゃわん}を {洗|あら}って おかなければ なりません。",
               "vietnamese": "Ăn cơm xong thì phải rửa bát."
             },
             {
-              "japanese": "じしょを つかってから、もとの ところに もどして おいて ください。",
+              "japanese": "{辞書|じしょ}を {使|つか}ってから、もとの ところに {戻|もど}して おいて ください。",
               "vietnamese": "Dùng từ điển xong hãy trả về chỗ cũ."
             }
           ]
@@ -116,11 +116,11 @@
           "detail": "Không đụng vào, giữ nguyên hiện trạng.",
           "examples": [
             {
-              "japanese": "あついですから、そのままに して おいて ください。",
+              "japanese": "{熱|あつ}いですから、そのままに して おいて ください。",
               "vietnamese": "Vì trời nóng nên cứ để nguyên như thế nhé."
             },
             {
-              "japanese": "ちちは まだ たべて いませんから、そのままに して おいて ください。",
+              "japanese": "{父|ちち}は まだ {食|た}べて いませんから、そのままに して おいて ください。",
               "vietnamese": "Bố vẫn chưa ăn nên cứ để nguyên vậy đi."
             }
           ]
@@ -141,15 +141,15 @@
           "detail": "Việc bắt đầu rồi và chưa dứt.",
           "examples": [
             {
-              "japanese": "まだ あめが ふって います。",
+              "japanese": "まだ {雨|あめ}が {降|ふ}って います。",
               "vietnamese": "Trời vẫn còn đang mưa."
             },
             {
-              "japanese": "どうぐを かたづけましょうか。",
+              "japanese": "{道具|どうぐ}を {片付|かたづ}けましょうか。",
               "vietnamese": "Để tôi dọn dụng cụ nhé?"
             },
             {
-              "japanese": "まだ つかって いますから、そのままに して おいて ください。",
+              "japanese": "まだ {使|つか}って いますから、そのままに して おいて ください。",
               "vietnamese": "Tôi vẫn đang dùng nên cứ để nguyên như thế nhé."
             }
           ]
@@ -172,7 +172,7 @@
               "vietnamese": "Anh đang chơi môn thể thao nào?"
             },
             {
-              "japanese": "そうですね。テニスとか すいえいとか……。",
+              "japanese": "そうですね。テニスとか {水泳|すいえい}とか……。",
               "vietnamese": "À vâng, mấy môn như tennis, bơi lội…"
             }
           ]
@@ -192,11 +192,11 @@
           "title": "'Cũng …' sau một trợ từ khác",
           "examples": [
             {
-              "japanese": "ほかにも いろいろ あります。",
+              "japanese": "{他|ほか}にも いろいろ あります。",
               "vietnamese": "Ngoài ra còn có nhiều thứ khác nữa."
             },
             {
-              "japanese": "ともだちからも メールが きました。",
+              "japanese": "{友達|ともだち}からも メールが {来|き}ました。",
               "vietnamese": "Bạn tôi cũng gửi email tới."
             }
           ]

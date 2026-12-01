@@ -25,19 +25,19 @@
           "detail": "Thời tiết, lễ hội, chuyến đi.",
           "examples": [
             {
-              "japanese": "きのうは あめでした。",
+              "japanese": "{昨日|きのう}は {雨|あめ}でした。",
               "vietnamese": "Hôm qua trời mưa."
             },
             {
-              "japanese": "きのうは やすみじゃ ありませんでした。",
+              "japanese": "{昨日|きのう}は {休|やす}みじゃ ありませんでした。",
               "vietnamese": "Hôm qua không phải ngày nghỉ."
             },
             {
-              "japanese": "おまつりは にぎやかでした。",
+              "japanese": "お{祭|まつ}りは にぎやかでした。",
               "vietnamese": "Lễ hội đã rất nhộn nhịp."
             },
             {
-              "japanese": "ホテルは しずかじゃ ありませんでした。",
+              "japanese": "ホテルは {静|しず}かじゃ ありませんでした。",
               "vietnamese": "Khách sạn đã không yên tĩnh."
             }
           ]
@@ -72,19 +72,19 @@
           "detail": "Câu trả lời quen thuộc khi được hỏi 「どうでしたか」.",
           "examples": [
             {
-              "japanese": "りょこうは たのしかったです。",
+              "japanese": "{旅行|りょこう}は {楽|たの}しかったです。",
               "vietnamese": "Chuyến du lịch đã rất vui."
             },
             {
-              "japanese": "てんきは よくなかったです。",
+              "japanese": "{天気|てんき}は よくなかったです。",
               "vietnamese": "Thời tiết đã không tốt."
             },
             {
-              "japanese": "しけんは むずかしかったですか。",
+              "japanese": "{試験|しけん}は {難|むずか}しかったですか。",
               "vietnamese": "Bài thi có khó không?"
             },
             {
-              "japanese": "いいえ、あまり むずかしくなかったです。",
+              "japanese": "いいえ、あまり {難|むずか}しくなかったです。",
               "vietnamese": "Không, không khó lắm."
             }
           ]
@@ -106,15 +106,15 @@
           "detail": "Thứ hơn đứng đầu.",
           "examples": [
             {
-              "japanese": "この くるまは あの くるまより おおきいです。",
+              "japanese": "この {車|くるま}は あの {車|くるま}より {大|おお}きいです。",
               "vietnamese": "Chiếc xe này to hơn chiếc xe kia."
             },
             {
-              "japanese": "しんかんせんは バスより はやいです。",
+              "japanese": "{新幹線|しんかんせん}は バスより {速|はや}いです。",
               "vietnamese": "Tàu Shinkansen nhanh hơn xe buýt."
             },
             {
-              "japanese": "とうきょうは ハノイより さむいです。",
+              "japanese": "{東京|とうきょう}は ハノイより {寒|さむ}いです。",
               "vietnamese": "Tokyo lạnh hơn Hà Nội."
             }
           ]
@@ -140,15 +140,15 @@
           "detail": "Luôn dùng どちら dù đối tượng là gì.",
           "examples": [
             {
-              "japanese": "サッカーと やきゅうと どちらが おもしろいですか。",
+              "japanese": "サッカーと {野球|やきゅう}と どちらが {面白|おもしろ}いですか。",
               "vietnamese": "Bóng đá và bóng chày thì môn nào thú vị hơn?"
             },
             {
-              "japanese": "サッカーの ほうが おもしろいです。",
+              "japanese": "サッカーの {方|ほう}が {面白|おもしろ}いです。",
               "vietnamese": "Bóng đá thú vị hơn."
             },
             {
-              "japanese": "とうきょうと おおさかと どちらが にぎやかですか。",
+              "japanese": "{東京|とうきょう}と {大阪|おおさか}と どちらが にぎやかですか。",
               "vietnamese": "Tokyo và Osaka thì nơi nào nhộn nhịp hơn?"
             },
             {
@@ -190,19 +190,19 @@
           "detail": "Phạm vi đứng đầu câu.",
           "examples": [
             {
-              "japanese": "にほんりょうりで なにが いちばん おいしいですか。",
+              "japanese": "{日本料理|にほんりょうり}で {何|なに}が {一番|いちばん} おいしいですか。",
               "vietnamese": "Trong các món Nhật thì món nào ngon nhất?"
             },
             {
-              "japanese": "てんぷらが いちばん おいしいです。",
+              "japanese": "てんぷらが {一番|いちばん} おいしいです。",
               "vietnamese": "Món tempura là ngon nhất."
             },
             {
-              "japanese": "かぞくの なかで だれが いちばん せが たかいですか。",
+              "japanese": "{家族|かぞく}の {中|なか}で だれが {一番|いちばん} {背|せ}が {高|たか}いですか。",
               "vietnamese": "Trong gia đình thì ai cao nhất?"
             },
             {
-              "japanese": "１ねんで いつが いちばん さむいですか。",
+              "japanese": "１{年|ねん}で いつが {一番|いちばん} {寒|さむ}いですか。",
               "vietnamese": "Trong một năm thì lúc nào lạnh nhất?",
               "reading": "いちねんで いつが いちばん さむいですか。"
             }
@@ -227,15 +227,15 @@
           "detail": "Danh từ đã rõ nên không nhắc lại.",
           "examples": [
             {
-              "japanese": "わたしの かさは あの あおいのです。",
+              "japanese": "{私|わたし}の {傘|かさ}は あの {青|あお}いのです。",
               "vietnamese": "Cái ô của tôi là cái màu xanh kia."
             },
             {
-              "japanese": "カリナさんの かばんは あの おおきいのです。",
+              "japanese": "カリナさんの かばんは あの {大|おお}きいのです。",
               "vietnamese": "Cặp của chị Karina là cái to kia."
             },
             {
-              "japanese": "あかいのを ください。",
+              "japanese": "{赤|あか}いのを ください。",
               "vietnamese": "Cho tôi cái màu đỏ."
             }
           ]

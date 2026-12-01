@@ -34,15 +34,15 @@
           "detail": "Nêu nguồn bằng ～に よると.",
           "examples": [
             {
-              "japanese": "てんきよほうに よると、あした あめが ふるそうです。",
+              "japanese": "{天気予報|てんきよほう}に よると、{明日|あした} {雨|あめ}が {降|ふ}るそうです。",
               "vietnamese": "Theo dự báo thời tiết thì mai trời sẽ mưa."
             },
             {
-              "japanese": "せんせいの はなしに よると、にほんの ぶんかは とても おもしろいそうです。",
+              "japanese": "{先生|せんせい}の {話|はなし}に よると、{日本|にほん}の {文化|ぶんか}は とても {面白|おもしろ}いそうです。",
               "vietnamese": "Theo lời cô giáo thì văn hoá Nhật rất thú vị."
             },
             {
-              "japanese": "だいがくに ごうかくしたそうですね。おめでとうございます。",
+              "japanese": "{大学|だいがく}に {合格|ごうかく}したそうですね。おめでとうございます。",
               "vietnamese": "Nghe nói cháu đã đỗ đại học. Chúc mừng nhé."
             }
           ]
@@ -66,19 +66,19 @@
           "detail": "Không chắc chắn, có thể sai.",
           "examples": [
             {
-              "japanese": "せきが でるし、あたまも いたい。どうも かぜを ひいたようです。",
+              "japanese": "せきが {出|で}るし、{頭|あたま}も {痛|いた}い。どうも {風邪|かぜ}を {引|ひ}いたようです。",
               "vietnamese": "Tôi vừa ho vừa đau đầu. Hình như bị cảm rồi."
             },
             {
-              "japanese": "へやに だれかが はいったようです。",
+              "japanese": "{部屋|へや}に だれかが {入|はい}ったようです。",
               "vietnamese": "Hình như có ai đó đã vào phòng."
             },
             {
-              "japanese": "どうも じこのようですね。",
+              "japanese": "どうも {事故|じこ}のようですね。",
               "vietnamese": "Có vẻ như là tai nạn nhỉ."
             },
             {
-              "japanese": "かれの おくさんは タバコの においが きらいなようです。",
+              "japanese": "{彼|かれ}の {奥|おく}さんは タバコの においが {嫌|きら}いなようです。",
               "vietnamese": "Hình như vợ anh ấy ghét mùi thuốc lá."
             }
           ]
@@ -99,19 +99,19 @@
           "detail": "Nhận biết bằng giác quan.",
           "examples": [
             {
-              "japanese": "この はなは いい かおりが しますね。",
+              "japanese": "この {花|はな}は いい {香|かお}りが しますね。",
               "vietnamese": "Bông hoa này có mùi thơm nhỉ."
             },
             {
-              "japanese": "どこかで あかちゃんの なく こえが します。",
+              "japanese": "どこかで {赤|あか}ちゃんの {泣|な}く {声|こえ}が します。",
               "vietnamese": "Có tiếng em bé khóc ở đâu đó."
             },
             {
-              "japanese": "しょくじを すると はきけが します。",
+              "japanese": "{食事|しょくじ}を すると {吐|は}き{気|け}が します。",
               "vietnamese": "Cứ ăn vào là tôi thấy buồn nôn."
             },
             {
-              "japanese": "おおきな おとが します。こうつうじこが おこったようです。",
+              "japanese": "{大|おお}きな {音|おと}が します。{交通事故|こうつうじこ}が {起|お}こったようです。",
               "vietnamese": "Có tiếng động lớn. Hình như đã xảy ra tai nạn giao thông."
             }
           ]

@@ -29,11 +29,11 @@
           "detail": "Đi qua thể て rồi đổi đuôi.",
           "examples": [
             {
-              "japanese": "いきます → いって → いった",
+              "japanese": "{行|い}きます → {行|い}って → {行|い}った",
               "vietnamese": "ikimasu qua itte rồi thành itta."
             },
             {
-              "japanese": "およぎます → およいで → およいだ",
+              "japanese": "{泳|およ}ぎます → {泳|およ}いで → {泳|およ}いだ",
               "vietnamese": "oyogimasu qua oyoide rồi thành oyoida."
             }
           ]
@@ -58,19 +58,19 @@
           "detail": "Thường kèm số lần.",
           "examples": [
             {
-              "japanese": "わたしは にほんへ いった ことが あります。",
+              "japanese": "{私|わたし}は {日本|にほん}へ {行|い}った ことが あります。",
               "vietnamese": "Tôi đã từng đi Nhật."
             },
             {
-              "japanese": "うまに のった ことが ありますか。",
+              "japanese": "{馬|うま}に {乗|の}った ことが ありますか。",
               "vietnamese": "Anh đã từng cưỡi ngựa bao giờ chưa?"
             },
             {
-              "japanese": "いいえ、いちども ありません。",
+              "japanese": "いいえ、{一度|いちど}も ありません。",
               "vietnamese": "Chưa, tôi chưa từng một lần nào."
             },
             {
-              "japanese": "ふじさんに のぼった ことが あります。",
+              "japanese": "{富士山|ふじさん}に {登|のぼ}った ことが あります。",
               "vietnamese": "Tôi đã từng leo núi Phú Sĩ."
             }
           ]
@@ -105,15 +105,15 @@
           "detail": "Chỉ nêu vài việc tiêu biểu.",
           "examples": [
             {
-              "japanese": "にちようびは そうじしたり、せんたくしたり します。",
+              "japanese": "{日曜日|にちようび}は {掃除|そうじ}したり、{洗濯|せんたく}したり します。",
               "vietnamese": "Chủ nhật tôi dọn nhà, giặt giũ và làm nhiều việc khác."
             },
             {
-              "japanese": "きのうは ほんを よんだり、おんがくを きいたり しました。",
+              "japanese": "{昨日|きのう}は {本|ほん}を {読|よ}んだり、{音楽|おんがく}を {聞|き}いたり しました。",
               "vietnamese": "Hôm qua tôi đọc sách, nghe nhạc và làm mấy việc khác nữa."
             },
             {
-              "japanese": "やすみの ひは さんぽしたり、かいものに いったり します。",
+              "japanese": "{休|やす}みの {日|ひ}は {散歩|さんぽ}したり、{買|か}い{物|もの}に {行|い}ったり します。",
               "vietnamese": "Ngày nghỉ tôi đi dạo, đi mua sắm, v.v."
             }
           ]
@@ -150,15 +150,15 @@
           "detail": "Thời tiết, sức khỏe, trình độ.",
           "examples": [
             {
-              "japanese": "さむく なりました。",
+              "japanese": "{寒|さむ}く なりました。",
               "vietnamese": "Trời đã trở lạnh."
             },
             {
-              "japanese": "にほんごが じょうずに なりました。",
+              "japanese": "{日本語|にほんご}が {上手|じょうず}に なりました。",
               "vietnamese": "Tiếng Nhật của tôi đã giỏi lên."
             },
             {
-              "japanese": "からだが げんきに なりました。",
+              "japanese": "{体|からだ}が {元気|げんき}に なりました。",
               "vietnamese": "Sức khỏe tôi đã khá lên."
             }
           ]
@@ -168,16 +168,16 @@
           "detail": "Nghề nghiệp, mùa, tuổi.",
           "examples": [
             {
-              "japanese": "むすこは いしゃに なりました。",
+              "japanese": "{息子|むすこ}は {医者|いしゃ}に なりました。",
               "vietnamese": "Con trai tôi đã trở thành bác sĩ."
             },
             {
-              "japanese": "らいげつ ２０さいに なります。",
+              "japanese": "{来月|らいげつ} ２０{歳|さい}に なります。",
               "vietnamese": "Tháng sau tôi tròn 20 tuổi.",
               "reading": "らいげつ はたちに なります。"
             },
             {
-              "japanese": "もう すぐ はるに なります。",
+              "japanese": "もう すぐ {春|はる}に なります。",
               "vietnamese": "Sắp sang mùa xuân rồi."
             }
           ]

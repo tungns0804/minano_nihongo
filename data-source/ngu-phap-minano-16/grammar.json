@@ -15,16 +15,16 @@
           "detail": "Động từ cuối quyết định thì của cả câu.",
           "examples": [
             {
-              "japanese": "あさ ６じに おきて、あさごはんを たべて、かいしゃへ いきます。",
+              "japanese": "{朝|あさ} ６{時|じ}に {起|お}きて、{朝|あさ}ご{飯|はん}を {食|た}べて、{会社|かいしゃ}へ {行|い}きます。",
               "vietnamese": "Buổi sáng tôi dậy lúc 6 giờ, ăn sáng rồi đi đến công ty.",
               "reading": "あさ ろくじに おきて、あさごはんを たべて、かいしゃへ いきます。"
             },
             {
-              "japanese": "きのう としょかんへ いって、ほんを かりました。",
+              "japanese": "{昨日|きのう} {図書館|としょかん}へ {行|い}って、{本|ほん}を {借|か}りました。",
               "vietnamese": "Hôm qua tôi đã đến thư viện và mượn sách."
             },
             {
-              "japanese": "うちへ かえって、シャワーを あびて、ねます。",
+              "japanese": "うちへ {帰|かえ}って、シャワーを {浴|あ}びて、{寝|ね}ます。",
               "vietnamese": "Tôi về nhà, tắm rồi đi ngủ."
             }
           ]
@@ -61,15 +61,15 @@
           "detail": "Vế cuối mang thì và thể lịch sự.",
           "examples": [
             {
-              "japanese": "この へやは ひろくて、あかるいです。",
+              "japanese": "この {部屋|へや}は {広|ひろ}くて、{明|あか}るいです。",
               "vietnamese": "Căn phòng này rộng và sáng sủa."
             },
             {
-              "japanese": "ミラーさんは しんせつで、ハンサムです。",
+              "japanese": "ミラーさんは {親切|しんせつ}で、ハンサムです。",
               "vietnamese": "Anh Miller tốt bụng và đẹp trai."
             },
             {
-              "japanese": "アンさんは ２３さいで、がくせいです。",
+              "japanese": "アンさんは ２３{歳|さい}で、{学生|がくせい}です。",
               "vietnamese": "Chị An 23 tuổi và là sinh viên.",
               "reading": "アンさんは にじゅうさんさいで、がくせいです。"
             }
@@ -93,15 +93,15 @@
           "detail": "Việc trước phải xong hẳn.",
           "examples": [
             {
-              "japanese": "しごとが おわってから、えいがを みます。",
+              "japanese": "{仕事|しごと}が {終|お}わってから、{映画|えいが}を {見|み}ます。",
               "vietnamese": "Sau khi xong việc tôi sẽ đi xem phim."
             },
             {
-              "japanese": "しゅくだいを してから、あそびます。",
+              "japanese": "{宿題|しゅくだい}を してから、{遊|あそ}びます。",
               "vietnamese": "Làm bài tập xong rồi tôi mới đi chơi."
             },
             {
-              "japanese": "おかねを いれてから、ボタンを おして ください。",
+              "japanese": "お{金|かね}を {入|い}れてから、ボタンを {押|お}して ください。",
               "vietnamese": "Anh cho tiền vào rồi mới ấn nút."
             }
           ]
@@ -123,15 +123,15 @@
           "detail": "Chủ đề lớn trước, bộ phận sau.",
           "examples": [
             {
-              "japanese": "この まちは けしきが きれいです。",
+              "japanese": "この {町|まち}は {景色|けしき}が きれいです。",
               "vietnamese": "Thành phố này có phong cảnh đẹp."
             },
             {
-              "japanese": "とうきょうは ものが たかいです。",
+              "japanese": "{東京|とうきょう}は {物|もの}が {高|たか}いです。",
               "vietnamese": "Ở Tokyo đồ đạc đắt đỏ."
             },
             {
-              "japanese": "アンさんは かみが ながいです。",
+              "japanese": "アンさんは {髪|かみ}が {長|なが}いです。",
               "vietnamese": "Chị An có mái tóc dài."
             }
           ]
@@ -152,16 +152,16 @@
           "detail": "Trả lời bằng chuỗi thể て.",
           "examples": [
             {
-              "japanese": "だいがくまで どうやって いきますか。",
+              "japanese": "{大学|だいがく}まで どうやって {行|い}きますか。",
               "vietnamese": "Đi đến trường đại học bằng cách nào ạ?"
             },
             {
-              "japanese": "きょうとえきから １６ばんの バスに のって、だいがくまえで おります。",
+              "japanese": "{京都駅|きょうとえき}から １６{番|ばん}の バスに {乗|の}って、{大学前|だいがくまえ}で {降|お}ります。",
               "vietnamese": "Từ ga Kyoto anh lên xe buýt số 16 rồi xuống ở trạm trước trường đại học.",
               "reading": "きょうとえきから じゅうろくばんの バスに のって、だいがくまえで おります。"
             },
             {
-              "japanese": "この きかいは どうやって つかいますか。",
+              "japanese": "この {機械|きかい}は どうやって {使|つか}いますか。",
               "vietnamese": "Cái máy này dùng như thế nào ạ?"
             }
           ]
@@ -182,11 +182,11 @@
           "detail": "Từ ba thứ trở lên.",
           "examples": [
             {
-              "japanese": "ミラーさんの かさは どれですか。",
+              "japanese": "ミラーさんの {傘|かさ}は どれですか。",
               "vietnamese": "Cái ô của anh Miller là cái nào?"
             },
             {
-              "japanese": "どの ひとが やまださんですか。",
+              "japanese": "どの {人|ひと}が {山田|やまだ}さんですか。",
               "vietnamese": "Người nào là anh Yamada vậy?"
             }
           ]
@@ -217,12 +217,12 @@
           "detail": "Nơi chốn hoặc phương tiện đi với を.",
           "examples": [
             {
-              "japanese": "まいあさ ７じはんに うちを でます。",
+              "japanese": "{毎朝|まいあさ} ７{時半|じはん}に うちを {出|で}ます。",
               "vietnamese": "Sáng nào tôi cũng ra khỏi nhà lúc 7 rưỡi.",
               "reading": "まいあさ しちじはんに うちを でます。"
             },
             {
-              "japanese": "うめだで でんしゃを おりました。",
+              "japanese": "{梅田|うめだ}で {電車|でんしゃ}を {降|お}りました。",
               "vietnamese": "Tôi đã xuống tàu ở Umeda."
             }
           ]

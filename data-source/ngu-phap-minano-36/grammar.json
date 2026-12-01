@@ -15,7 +15,7 @@
           "detail": "Vế 1 dùng thể khả năng.",
           "examples": [
             {
-              "japanese": "だいがくに はいれる ように、まいばん べんきょうして います。",
+              "japanese": "{大学|だいがく}に {入|はい}れる ように、{毎晩|まいばん} {勉強|べんきょう}して います。",
               "vietnamese": "Để vào được đại học, tối nào tôi cũng học."
             }
           ]
@@ -25,7 +25,7 @@
           "detail": "Vế 1 dùng thể ない.",
           "examples": [
             {
-              "japanese": "うんてんする とき、ねむく ならない ように、コーヒーを のみます。",
+              "japanese": "{運転|うんてん}する とき、{眠|ねむ}く ならない ように、コーヒーを {飲|の}みます。",
               "vietnamese": "Khi lái xe, để không buồn ngủ thì tôi uống cà phê."
             }
           ]
@@ -63,11 +63,11 @@
           "detail": "Trước không làm được, giờ làm được.",
           "examples": [
             {
-              "japanese": "いま、なっとうが たべられる ように なりました。",
+              "japanese": "{今|いま}、{納豆|なっとう}が {食|た}べられる ように なりました。",
               "vietnamese": "Bây giờ tôi đã ăn được natto rồi."
             },
             {
-              "japanese": "いま、けいたいで おかねが おくれる ように なりました。",
+              "japanese": "{今|いま}、{携帯|けいたい}で お{金|かね}が {送|おく}れる ように なりました。",
               "vietnamese": "Bây giờ đã gửi tiền bằng điện thoại được rồi."
             }
           ]
@@ -77,11 +77,11 @@
           "detail": "Trước làm được, giờ thì không.",
           "examples": [
             {
-              "japanese": "ふとりましたから、この シャツが きられなく なりました。",
+              "japanese": "{太|ふと}りましたから、この シャツが {着|き}られなく なりました。",
               "vietnamese": "Vì béo lên nên tôi không mặc được cái áo này nữa."
             },
             {
-              "japanese": "はが わるく なりましたから、かたい ものが たべられなく なりました。",
+              "japanese": "{歯|は}が {悪|わる}く なりましたから、{硬|かた}い {物|もの}が {食|た}べられなく なりました。",
               "vietnamese": "Vì răng yếu đi nên tôi không ăn được đồ cứng nữa."
             }
           ]
@@ -91,7 +91,7 @@
           "detail": "Không dùng động từ khả năng.",
           "examples": [
             {
-              "japanese": "まえは よく たばこを すいましたが、さいきん すわない ように なりました。",
+              "japanese": "{前|まえ}は よく たばこを {吸|す}いましたが、{最近|さいきん} {吸|す}わない ように なりました。",
               "vietnamese": "Trước đây tôi hay hút thuốc nhưng gần đây thì không hút nữa."
             }
           ]
@@ -100,11 +100,11 @@
           "title": "Hỏi và trả lời đã làm được chưa",
           "examples": [
             {
-              "japanese": "ショパンの きょくが ひけるように なりましたか。",
+              "japanese": "ショパンの {曲|きょく}が {弾|ひ}けるように なりましたか。",
               "vietnamese": "Anh đã đánh được bản nhạc của Chopin chưa?"
             },
             {
-              "japanese": "いいえ、まだ ひけません。",
+              "japanese": "いいえ、まだ {弾|ひ}けません。",
               "vietnamese": "Chưa, tôi vẫn chưa đánh được."
             }
           ]
@@ -132,11 +132,11 @@
           "detail": "Việc mình đang nỗ lực làm đều.",
           "examples": [
             {
-              "japanese": "げんきに なる ように、まいにち うんどうする ように して います。",
+              "japanese": "{元気|げんき}に なる ように、{毎日|まいにち} {運動|うんどう}する ように して います。",
               "vietnamese": "Để khoẻ lên, ngày nào tôi cũng cố tập thể dục."
             },
             {
-              "japanese": "ふとらない ように して いますから、あまい ものを たべません。",
+              "japanese": "{太|ふと}らない ように して いますから、{甘|あま}い {物|もの}を {食|た}べません。",
               "vietnamese": "Vì đang cố để không béo lên nên tôi không ăn đồ ngọt."
             }
           ]
@@ -146,11 +146,11 @@
           "detail": "Nhẹ hơn Vてください.",
           "examples": [
             {
-              "japanese": "ぜったいに パスポートを なくさない ように して ください。",
+              "japanese": "{絶対|ぜったい}に パスポートを なくさない ように して ください。",
               "vietnamese": "Tuyệt đối cố gắng đừng làm mất hộ chiếu."
             },
             {
-              "japanese": "もっと やさいを たべる ように して ください。",
+              "japanese": "もっと {野菜|やさい}を {食|た}べる ように して ください。",
               "vietnamese": "Hãy cố ăn nhiều rau hơn."
             }
           ]
@@ -169,11 +169,11 @@
           "title": "Làm việc gì đó như thế nào",
           "examples": [
             {
-              "japanese": "はやく じょうずに おちゃが たてられる ように なりたいです。",
+              "japanese": "{早|はや}く {上手|じょうず}に お{茶|ちゃ}が {点|た}てられる ように なりたいです。",
               "vietnamese": "Tôi muốn sớm pha được trà đạo thật giỏi."
             },
             {
-              "japanese": "じを きれいに かいて ください。",
+              "japanese": "{字|じ}を きれいに {書|か}いて ください。",
               "vietnamese": "Hãy viết chữ cho đẹp."
             }
           ]

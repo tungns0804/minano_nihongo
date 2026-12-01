@@ -36,19 +36,19 @@
           "detail": "Vế sau tự do, kể cả nhờ vả và mệnh lệnh.",
           "examples": [
             {
-              "japanese": "あめが ふったら、でかけません。",
+              "japanese": "{雨|あめ}が {降|ふ}ったら、{出|で}かけません。",
               "vietnamese": "Nếu trời mưa thì tôi không ra ngoài."
             },
             {
-              "japanese": "やすかったら、かいたいです。",
+              "japanese": "{安|やす}かったら、{買|か}いたいです。",
               "vietnamese": "Nếu rẻ thì tôi muốn mua."
             },
             {
-              "japanese": "じかんが あったら、てつだって ください。",
+              "japanese": "{時間|じかん}が あったら、{手伝|てつだ}って ください。",
               "vietnamese": "Nếu có thời gian thì anh giúp tôi với."
             },
             {
-              "japanese": "１おくえん あったら、いえを かいます。",
+              "japanese": "１{億円|おくえん} あったら、{家|いえ}を {買|か}います。",
               "vietnamese": "Nếu có 100 triệu yên thì tôi sẽ mua nhà.",
               "reading": "いちおくえん あったら、いえを かいます。"
             }
@@ -59,16 +59,16 @@
           "detail": "Không phải giả định mà là chuyện sẽ xảy ra.",
           "examples": [
             {
-              "japanese": "しごとが おわったら、すぐ かえります。",
+              "japanese": "{仕事|しごと}が {終|お}わったら、すぐ {帰|かえ}ります。",
               "vietnamese": "Xong việc là tôi về ngay."
             },
             {
-              "japanese": "２０さいに なったら、たばこを すっても いいです。",
+              "japanese": "２０{歳|さい}に なったら、たばこを {吸|す}っても いいです。",
               "vietnamese": "Đến 20 tuổi thì được phép hút thuốc.",
               "reading": "はたちに なったら、たばこを すっても いいです。"
             },
             {
-              "japanese": "にほんへ きたら、れんらくして ください。",
+              "japanese": "{日本|にほん}へ {来|き}たら、{連絡|れんらく}して ください。",
               "vietnamese": "Khi nào đến Nhật anh liên lạc với tôi nhé."
             }
           ]
@@ -105,19 +105,19 @@
           "detail": "Vế sau đi ngược mong đợi.",
           "examples": [
             {
-              "japanese": "あめが ふっても、でかけます。",
+              "japanese": "{雨|あめ}が {降|ふ}っても、{出|で}かけます。",
               "vietnamese": "Dù trời mưa tôi vẫn ra ngoài."
             },
             {
-              "japanese": "やすくても、かいません。",
+              "japanese": "{安|やす}くても、{買|か}いません。",
               "vietnamese": "Dù rẻ tôi cũng không mua."
             },
             {
-              "japanese": "にちようびでも、はたらきます。",
+              "japanese": "{日曜日|にちようび}でも、{働|はたら}きます。",
               "vietnamese": "Dù là Chủ nhật tôi vẫn đi làm."
             },
             {
-              "japanese": "べんきょうしても、なかなか じょうずに なりません。",
+              "japanese": "{勉強|べんきょう}しても、なかなか {上手|じょうず}に なりません。",
               "vietnamese": "Dù có học thì mãi vẫn không giỏi lên được."
             }
           ]
@@ -139,11 +139,11 @@
           "detail": "Đi cùng ～たら.",
           "examples": [
             {
-              "japanese": "もし あした ひまだったら、うみへ いきませんか。",
+              "japanese": "もし {明日|あした} {暇|ひま}だったら、{海|うみ}へ {行|い}きませんか。",
               "vietnamese": "Nếu mai anh rảnh thì mình đi biển nhé?"
             },
             {
-              "japanese": "もし １おくえん あったら、なにを しますか。",
+              "japanese": "もし １{億円|おくえん} あったら、{何|なに}を しますか。",
               "vietnamese": "Nếu có 100 triệu yên thì anh sẽ làm gì?",
               "reading": "もし いちおくえん あったら、なにを しますか。"
             }
@@ -154,11 +154,11 @@
           "detail": "Đi cùng ～ても.",
           "examples": [
             {
-              "japanese": "いくら かんがえても、わかりません。",
+              "japanese": "いくら {考|かんが}えても、わかりません。",
               "vietnamese": "Dù có nghĩ đến mấy tôi cũng không hiểu."
             },
             {
-              "japanese": "いくら たかくても、これが ほしいです。",
+              "japanese": "いくら {高|たか}くても、これが {欲|ほ}しいです。",
               "vietnamese": "Dù đắt đến mấy tôi cũng muốn có cái này."
             }
           ]

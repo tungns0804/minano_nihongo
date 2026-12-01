@@ -18,19 +18,19 @@
           "detail": "Sở hữu, sự kiện, thời gian rảnh.",
           "examples": [
             {
-              "japanese": "わたしは くるまが あります。",
+              "japanese": "{私|わたし}は {車|くるま}が あります。",
               "vietnamese": "Tôi có xe ô tô."
             },
             {
-              "japanese": "あした しけんが あります。",
+              "japanese": "{明日|あした} {試験|しけん}が あります。",
               "vietnamese": "Ngày mai có bài kiểm tra."
             },
             {
-              "japanese": "きょうは じかんが ありません。",
+              "japanese": "{今日|きょう}は {時間|じかん}が ありません。",
               "vietnamese": "Hôm nay tôi không có thời gian."
             },
             {
-              "japanese": "こまかい おかねが ありますか。",
+              "japanese": "{細|こま}かい お{金|かね}が ありますか。",
               "vietnamese": "Anh có tiền lẻ không?"
             }
           ]
@@ -40,15 +40,15 @@
           "detail": "Đối tượng đi với が.",
           "examples": [
             {
-              "japanese": "にほんごが わかりますか。",
+              "japanese": "{日本語|にほんご}が わかりますか。",
               "vietnamese": "Anh có hiểu tiếng Nhật không?"
             },
             {
-              "japanese": "はい、すこし わかります。",
+              "japanese": "はい、{少|すこ}し わかります。",
               "vietnamese": "Vâng, tôi hiểu một chút."
             },
             {
-              "japanese": "かんじが ぜんぜん わかりません。",
+              "japanese": "{漢字|かんじ}が {全然|ぜんぜん} わかりません。",
               "vietnamese": "Tôi hoàn toàn không hiểu chữ Hán."
             }
           ]
@@ -73,19 +73,19 @@
           "detail": "Chủ đề đi với は, đối tượng đi với が.",
           "examples": [
             {
-              "japanese": "わたしは にほんの おんがくが すきです。",
+              "japanese": "{私|わたし}は {日本|にほん}の {音楽|おんがく}が {好|す}きです。",
               "vietnamese": "Tôi thích nhạc Nhật."
             },
             {
-              "japanese": "わたしは やさいが きらいです。",
+              "japanese": "{私|わたし}は {野菜|やさい}が {嫌|きら}いです。",
               "vietnamese": "Tôi ghét rau."
             },
             {
-              "japanese": "どんな スポーツが すきですか。",
+              "japanese": "どんな スポーツが {好|す}きですか。",
               "vietnamese": "Anh thích môn thể thao nào?"
             },
             {
-              "japanese": "サッカーが すきです。",
+              "japanese": "サッカーが {好|す}きです。",
               "vietnamese": "Tôi thích bóng đá."
             }
           ]
@@ -95,15 +95,15 @@
           "detail": "じょうず và へた.",
           "examples": [
             {
-              "japanese": "アンさんは りょうりが じょうずです。",
+              "japanese": "アンさんは {料理|りょうり}が {上手|じょうず}です。",
               "vietnamese": "Chị An nấu ăn giỏi."
             },
             {
-              "japanese": "わたしは えが へたです。",
+              "japanese": "{私|わたし}は {絵|え}が {下手|へた}です。",
               "vietnamese": "Tôi vẽ kém."
             },
             {
-              "japanese": "ミラーさんは にほんごが じょうずですね。",
+              "japanese": "ミラーさんは {日本語|にほんご}が {上手|じょうず}ですね。",
               "vietnamese": "Anh Miller giỏi tiếng Nhật nhỉ."
             }
           ]
@@ -137,15 +137,15 @@
           "detail": "Đứng ngay trước vị ngữ.",
           "examples": [
             {
-              "japanese": "えいごが よく わかります。",
+              "japanese": "{英語|えいご}が よく わかります。",
               "vietnamese": "Tôi hiểu rõ tiếng Anh."
             },
             {
-              "japanese": "かんじが すこし わかります。",
+              "japanese": "{漢字|かんじ}が {少|すこ}し わかります。",
               "vietnamese": "Tôi hiểu chữ Hán một chút."
             },
             {
-              "japanese": "おかねが たくさん あります。",
+              "japanese": "お{金|かね}が たくさん あります。",
               "vietnamese": "Tôi có nhiều tiền."
             }
           ]
@@ -155,11 +155,11 @@
           "detail": "Quên phủ định là câu sai ngay.",
           "examples": [
             {
-              "japanese": "ドイツごは あまり わかりません。",
+              "japanese": "ドイツ{語|ご}は あまり わかりません。",
               "vietnamese": "Tôi không hiểu tiếng Đức lắm."
             },
             {
-              "japanese": "おさけは ぜんぜん のみません。",
+              "japanese": "お{酒|さけ}は {全然|ぜんぜん} {飲|の}みません。",
               "vietnamese": "Tôi hoàn toàn không uống rượu."
             }
           ]
@@ -181,11 +181,11 @@
           "detail": "Cách viết chuẩn mực.",
           "examples": [
             {
-              "japanese": "じかんが ありませんから、しんぶんを よみません。",
+              "japanese": "{時間|じかん}が ありませんから、{新聞|しんぶん}を {読|よ}みません。",
               "vietnamese": "Vì không có thời gian nên tôi không đọc báo."
             },
             {
-              "japanese": "あたまが いたいですから、きょうは やすみます。",
+              "japanese": "{頭|あたま}が {痛|いた}いですから、{今日|きょう}は {休|やす}みます。",
               "vietnamese": "Vì đau đầu nên hôm nay tôi nghỉ."
             }
           ]
@@ -195,11 +195,11 @@
           "detail": "Hay gặp trong hội thoại.",
           "examples": [
             {
-              "japanese": "きょうは いきません。びょうきですから。",
+              "japanese": "{今日|きょう}は {行|い}きません。{病気|びょうき}ですから。",
               "vietnamese": "Hôm nay tôi không đi. Vì tôi bị ốm."
             },
             {
-              "japanese": "こんばん パーティーが ありますから、はやく かえります。",
+              "japanese": "{今晩|こんばん} パーティーが ありますから、{早|はや}く {帰|かえ}ります。",
               "vietnamese": "Vì tối nay có tiệc nên tôi về sớm."
             }
           ]
@@ -221,19 +221,19 @@
           "detail": "Trả lời chỉ cần vế から.",
           "examples": [
             {
-              "japanese": "どうして きょう はやく かえりますか。",
+              "japanese": "どうして {今日|きょう} {早|はや}く {帰|かえ}りますか。",
               "vietnamese": "Tại sao hôm nay anh về sớm vậy?"
             },
             {
-              "japanese": "つまが びょうきですから。",
+              "japanese": "{妻|つま}が {病気|びょうき}ですから。",
               "vietnamese": "Vì vợ tôi bị ốm."
             },
             {
-              "japanese": "どうして にほんへ きましたか。",
+              "japanese": "どうして {日本|にほん}へ {来|き}ましたか。",
               "vietnamese": "Tại sao anh lại đến Nhật?"
             },
             {
-              "japanese": "にほんの おんがくが すきですから。",
+              "japanese": "{日本|にほん}の {音楽|おんがく}が {好|す}きですから。",
               "vietnamese": "Vì tôi thích âm nhạc Nhật."
             }
           ]
@@ -243,7 +243,7 @@
           "detail": "Không phải nhắc lại câu vừa nghe.",
           "examples": [
             {
-              "japanese": "きょうは はやく かえります。",
+              "japanese": "{今日|きょう}は {早|はや}く {帰|かえ}ります。",
               "vietnamese": "Hôm nay tôi về sớm."
             },
             {
@@ -251,7 +251,7 @@
               "vietnamese": "Tại sao vậy?"
             },
             {
-              "japanese": "こどもの たんじょうびですから。",
+              "japanese": "{子|こ}どもの {誕生日|たんじょうび}ですから。",
               "vietnamese": "Vì hôm nay là sinh nhật con tôi."
             }
           ]

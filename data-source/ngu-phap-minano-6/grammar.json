@@ -15,19 +15,19 @@
           "detail": "Tân ngữ đứng trước động từ.",
           "examples": [
             {
-              "japanese": "ごはんを たべます。",
+              "japanese": "ご{飯|はん}を {食|た}べます。",
               "vietnamese": "Tôi ăn cơm."
             },
             {
-              "japanese": "たばこを すいます。",
+              "japanese": "たばこを {吸|す}います。",
               "vietnamese": "Tôi hút thuốc."
             },
             {
-              "japanese": "きのう えいがを みました。",
+              "japanese": "{昨日|きのう} {映画|えいが}を {見|み}ました。",
               "vietnamese": "Hôm qua tôi đã đi xem phim."
             },
             {
-              "japanese": "まいあさ しんぶんを よみます。",
+              "japanese": "{毎朝|まいあさ} {新聞|しんぶん}を {読|よ}みます。",
               "vietnamese": "Sáng nào tôi cũng đọc báo."
             }
           ]
@@ -37,15 +37,15 @@
           "detail": "Thay tân ngữ bằng なに.",
           "examples": [
             {
-              "japanese": "けさ なにを のみましたか。",
+              "japanese": "{今朝|けさ} {何|なに}を {飲|の}みましたか。",
               "vietnamese": "Sáng nay anh đã uống gì?"
             },
             {
-              "japanese": "ミルクを のみました。",
+              "japanese": "ミルクを {飲|の}みました。",
               "vietnamese": "Tôi đã uống sữa."
             },
             {
-              "japanese": "にちようび なにを しますか。",
+              "japanese": "{日曜日|にちようび} {何|なに}を しますか。",
               "vietnamese": "Chủ nhật anh sẽ làm gì?"
             }
           ]
@@ -86,7 +86,7 @@
               "vietnamese": "Tôi đã chơi bóng đá."
             },
             {
-              "japanese": "しゅくだいを します。",
+              "japanese": "{宿題|しゅくだい}を します。",
               "vietnamese": "Tôi làm bài tập về nhà."
             }
           ]
@@ -108,15 +108,15 @@
           "detail": "Nhìn âm đầu của từ đứng ngay sau.",
           "examples": [
             {
-              "japanese": "なにを かいましたか。",
+              "japanese": "{何|なに}を {買|か}いましたか。",
               "vietnamese": "Anh đã mua gì vậy?"
             },
             {
-              "japanese": "それは なんですか。",
+              "japanese": "それは {何|なん}ですか。",
               "vietnamese": "Cái đó là cái gì vậy?"
             },
             {
-              "japanese": "なんの ざっしですか。",
+              "japanese": "{何|なん}の {雑誌|ざっし}ですか。",
               "vietnamese": "Đó là tạp chí về cái gì vậy?"
             }
           ]
@@ -148,19 +148,19 @@
           "detail": "Cụm nơi chốn đứng trước tân ngữ.",
           "examples": [
             {
-              "japanese": "きょうしつで ごはんを たべます。",
+              "japanese": "{教室|きょうしつ}で ご{飯|はん}を {食|た}べます。",
               "vietnamese": "Tôi ăn cơm ở lớp học."
             },
             {
-              "japanese": "きのう としょかんで ほんを よみました。",
+              "japanese": "{昨日|きのう} {図書館|としょかん}で {本|ほん}を {読|よ}みました。",
               "vietnamese": "Hôm qua tôi đã đọc sách ở thư viện."
             },
             {
-              "japanese": "どこで にくを かいますか。",
+              "japanese": "どこで {肉|にく}を {買|か}いますか。",
               "vietnamese": "Anh mua thịt ở đâu vậy?"
             },
             {
-              "japanese": "スーパーで かいます。",
+              "japanese": "スーパーで {買|か}います。",
               "vietnamese": "Tôi mua ở siêu thị."
             }
           ]
@@ -185,7 +185,7 @@
           "detail": "Người nghe được quyền từ chối dễ dàng.",
           "examples": [
             {
-              "japanese": "いっしょに ごはんを たべませんか。",
+              "japanese": "{一緒|いっしょ}に ご{飯|はん}を {食|た}べませんか。",
               "vietnamese": "Anh ăn cơm cùng tôi nhé?"
             },
             {
@@ -197,7 +197,7 @@
               "vietnamese": "Xin lỗi, tôi hơi bận một chút…"
             },
             {
-              "japanese": "いっしょに きょうとへ いきませんか。",
+              "japanese": "{一緒|いっしょ}に {京都|きょうと}へ {行|い}きませんか。",
               "vietnamese": "Chúng ta cùng đi Kyoto nhé?"
             }
           ]
@@ -218,15 +218,15 @@
           "detail": "Thường đi ngay sau lời nhận rủ.",
           "examples": [
             {
-              "japanese": "ええ、いいですね。たべましょう。",
+              "japanese": "ええ、いいですね。{食|た}べましょう。",
               "vietnamese": "Vâng, hay đấy. Chúng ta ăn thôi."
             },
             {
-              "japanese": "いっしょに かえりましょう。",
+              "japanese": "{一緒|いっしょ}に {帰|かえ}りましょう。",
               "vietnamese": "Chúng ta cùng về nhé."
             },
             {
-              "japanese": "１２じですね。ひるごはんを たべましょう。",
+              "japanese": "１２{時|じ}ですね。{昼|ひる}ご{飯|はん}を {食|た}べましょう。",
               "vietnamese": "12 giờ rồi nhỉ. Chúng ta ăn trưa thôi.",
               "reading": "じゅうにじですね。ひるごはんを たべましょう。"
             }
@@ -248,11 +248,11 @@
           "detail": "Hay đi kèm một câu nhận xét ngắn.",
           "examples": [
             {
-              "japanese": "にちようび きょうとへ いきました。",
+              "japanese": "{日曜日|にちようび} {京都|きょうと}へ {行|い}きました。",
               "vietnamese": "Chủ nhật tôi đã đi Kyoto."
             },
             {
-              "japanese": "きょうとですか。いいですね。",
+              "japanese": "{京都|きょうと}ですか。いいですね。",
               "vietnamese": "Kyoto à? Hay quá nhỉ."
             }
           ]

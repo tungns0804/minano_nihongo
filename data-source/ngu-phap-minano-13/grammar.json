@@ -31,15 +31,15 @@
           "detail": "Chủ ngữ là わたし, thường được lược bỏ.",
           "examples": [
             {
-              "japanese": "わたしは くるまが ほしいです。",
+              "japanese": "{私|わたし}は {車|くるま}が {欲|ほ}しいです。",
               "vietnamese": "Tôi muốn có một chiếc ô tô."
             },
             {
-              "japanese": "いま なにが いちばん ほしいですか。",
+              "japanese": "{今|いま} {何|なに}が {一番|いちばん} {欲|ほ}しいですか。",
               "vietnamese": "Bây giờ bạn muốn có cái gì nhất?"
             },
             {
-              "japanese": "ひろい うちが ほしいです。",
+              "japanese": "{広|ひろ}い うちが {欲|ほ}しいです。",
               "vietnamese": "Tôi muốn có một ngôi nhà rộng."
             }
           ]
@@ -49,12 +49,12 @@
           "detail": "Trả lời khi không muốn thứ gì.",
           "examples": [
             {
-              "japanese": "いまは なにも ほしくないです。",
+              "japanese": "{今|いま}は {何|なに}も {欲|ほ}しくないです。",
               "vietnamese": "Bây giờ tôi không muốn gì cả.",
               "note": "なにも luôn đi với vị ngữ phủ định."
             },
             {
-              "japanese": "こどもの とき、じてんしゃが ほしかったです。",
+              "japanese": "{子|こ}どもの とき、{自転車|じてんしゃ}が {欲|ほ}しかったです。",
               "vietnamese": "Hồi bé tôi đã rất muốn có một chiếc xe đạp."
             }
           ]
@@ -103,15 +103,15 @@
           "detail": "Chủ ngữ わたし thường được lược bỏ.",
           "examples": [
             {
-              "japanese": "わたしは おきなわへ いきたいです。",
+              "japanese": "{私|わたし}は {沖縄|おきなわ}へ {行|い}きたいです。",
               "vietnamese": "Tôi muốn đi Okinawa."
             },
             {
-              "japanese": "しゅうまつは かわで さかなを つりたいです。",
+              "japanese": "{週末|しゅうまつ}は {川|かわ}で {魚|さかな}を {釣|つ}りたいです。",
               "vietnamese": "Cuối tuần tôi muốn đi câu cá ở sông."
             },
             {
-              "japanese": "つかれましたから、ちょっと やすみたいです。",
+              "japanese": "{疲|つか}れましたから、ちょっと {休|やす}みたいです。",
               "vietnamese": "Vì mệt rồi nên tôi muốn nghỉ một chút."
             }
           ]
@@ -121,12 +121,12 @@
           "detail": "Rất hay gặp trong hội thoại.",
           "examples": [
             {
-              "japanese": "わたしは てんぷらが たべたいです。",
+              "japanese": "{私|わたし}は てんぷらが {食|た}べたいです。",
               "vietnamese": "Tôi muốn ăn món tempura.",
               "note": "Nói 「てんぷらを たべたいです」 cũng đúng."
             },
             {
-              "japanese": "つめたい みずが のみたいです。",
+              "japanese": "{冷|つめ}たい {水|みず}が {飲|の}みたいです。",
               "vietnamese": "Tôi muốn uống nước lạnh."
             }
           ]
@@ -136,15 +136,15 @@
           "detail": "Chia như tính từ い.",
           "examples": [
             {
-              "japanese": "きょうは どこも いきたくないです。",
+              "japanese": "{今日|きょう}は どこも {行|い}きたくないです。",
               "vietnamese": "Hôm nay tôi không muốn đi đâu cả."
             },
             {
-              "japanese": "なつやすみは なにを したいですか。",
+              "japanese": "{夏休|なつやす}みは {何|なに}を したいですか。",
               "vietnamese": "Nghỉ hè bạn muốn làm gì?"
             },
             {
-              "japanese": "おなかが いたいですから、なにも たべたくないです。",
+              "japanese": "おなかが {痛|いた}いですから、{何|なに}も {食|た}べたくないです。",
               "vietnamese": "Vì đau bụng nên tôi không muốn ăn gì cả."
             }
           ]
@@ -182,19 +182,19 @@
           "detail": "Bỏ ます của động từ rồi thêm に.",
           "examples": [
             {
-              "japanese": "こうべへ インドりょうりを たべに いきます。",
+              "japanese": "{神戸|こうべ}へ インド{料理|りょうり}を {食|た}べに {行|い}きます。",
               "vietnamese": "Tôi đi Kobe để ăn món Ấn Độ."
             },
             {
-              "japanese": "くうこうへ ともだちを むかえに いきます。",
+              "japanese": "{空港|くうこう}へ {友達|ともだち}を {迎|むか}えに {行|い}きます。",
               "vietnamese": "Tôi ra sân bay để đón bạn."
             },
             {
-              "japanese": "うちへ ひるごはんを たべに かえります。",
+              "japanese": "うちへ {昼|ひる}ご{飯|はん}を {食|た}べに {帰|かえ}ります。",
               "vietnamese": "Tôi về nhà để ăn cơm trưa."
             },
             {
-              "japanese": "ゆうびんきょくへ てがみを だしに いきます。",
+              "japanese": "{郵便局|ゆうびんきょく}へ {手紙|てがみ}を {出|だ}しに {行|い}きます。",
               "vietnamese": "Tôi đến bưu điện để gửi thư."
             }
           ]
@@ -204,19 +204,19 @@
           "detail": "Dùng thẳng danh từ, không cần động từ.",
           "examples": [
             {
-              "japanese": "デパートへ かいものに いきます。",
+              "japanese": "デパートへ {買|か}い{物|もの}に {行|い}きます。",
               "vietnamese": "Tôi đi trung tâm thương mại để mua sắm."
             },
             {
-              "japanese": "きょうとの おまつりに いきます。",
+              "japanese": "{京都|きょうと}の お{祭|まつ}りに {行|い}きます。",
               "vietnamese": "Tôi đi lễ hội ở Kyoto."
             },
             {
-              "japanese": "にほんへ びじゅつの べんきょうに きました。",
+              "japanese": "{日本|にほん}へ {美術|びじゅつ}の {勉強|べんきょう}に {来|き}ました。",
               "vietnamese": "Tôi đã đến Nhật để học mỹ thuật."
             },
             {
-              "japanese": "しやくしょへ とうろくに いきます。",
+              "japanese": "{市役所|しやくしょ}へ {登録|とうろく}に {行|い}きます。",
               "vietnamese": "Tôi đến văn phòng hành chính thành phố để đăng ký."
             }
           ]
@@ -251,11 +251,11 @@
           "detail": "Nơi chốn đi với に.",
           "examples": [
             {
-              "japanese": "あの きっさてんに はいりましょう。",
+              "japanese": "あの {喫茶店|きっさてん}に {入|はい}りましょう。",
               "vietnamese": "Chúng ta vào quán giải khát kia đi."
             },
             {
-              "japanese": "つかれましたから、あの みせに はいりませんか。",
+              "japanese": "{疲|つか}れましたから、あの {店|みせ}に {入|はい}りませんか。",
               "vietnamese": "Vì mệt rồi, hay là mình vào quán kia nhé?"
             }
           ]
@@ -265,11 +265,11 @@
           "detail": "Nơi chốn đi với を.",
           "examples": [
             {
-              "japanese": "７じに うちを でます。",
+              "japanese": "７{時|じ}に うちを {出|で}ます。",
               "vietnamese": "7 giờ tôi ra khỏi nhà."
             },
             {
-              "japanese": "かいぎが おわりましたから、かいしゃを でました。",
+              "japanese": "{会議|かいぎ}が {終|お}わりましたから、{会社|かいしゃ}を {出|で}ました。",
               "vietnamese": "Vì cuộc họp đã kết thúc nên tôi ra khỏi công ty."
             }
           ]
@@ -305,17 +305,17 @@
           "detail": "Người hỏi chưa biết là có hay không.",
           "examples": [
             {
-              "japanese": "なつやすみは どこか いきましたか。",
+              "japanese": "{夏休|なつやす}みは どこか {行|い}きましたか。",
               "vietnamese": "Nghỉ hè bạn có đi đâu không?",
               "note": "Đầy đủ là どこかへ, nhưng へ thường được lược bỏ."
             },
             {
-              "japanese": "はい、おきなわへ いきました。",
+              "japanese": "はい、{沖縄|おきなわ}へ {行|い}きました。",
               "vietnamese": "Có, tôi đã đi Okinawa.",
               "note": "Trả lời cho どこか いきましたか。"
             },
             {
-              "japanese": "いいえ、どこも いきませんでした。",
+              "japanese": "いいえ、どこも {行|い}きませんでした。",
               "vietnamese": "Không, tôi chẳng đi đâu cả."
             }
           ]
@@ -325,11 +325,11 @@
           "detail": "Hay đi kèm ～たいです.",
           "examples": [
             {
-              "japanese": "のどが かわきましたから、なにか のみたいです。",
+              "japanese": "のどが {渇|かわ}きましたから、{何|なに}か {飲|の}みたいです。",
               "vietnamese": "Vì khát nước nên tôi muốn uống cái gì đó."
             },
             {
-              "japanese": "おなかが すきましたね。なにか たべませんか。",
+              "japanese": "おなかが すきましたね。{何|なに}か {食|た}べませんか。",
               "vietnamese": "Đói rồi nhỉ. Mình ăn gì đó không?"
             }
           ]
@@ -358,7 +358,7 @@
               "reading": "ごちゅうもんは。"
             },
             {
-              "japanese": "ぎゅうどんを おねがいします。",
+              "japanese": "{牛丼|ぎゅうどん}を お{願|ねが}いします。",
               "vietnamese": "Cho tôi một suất cơm thịt bò."
             },
             {
@@ -367,7 +367,7 @@
               "reading": "しょうしょう おまちください。"
             },
             {
-              "japanese": "べつべつに おねがいします。",
+              "japanese": "{別々|べつべつ}に お{願|ねが}いします。",
               "vietnamese": "Cho chúng tôi thanh toán riêng."
             }
           ]

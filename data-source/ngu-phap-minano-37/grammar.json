@@ -43,15 +43,15 @@
           "detail": "N1 は N2 に V bị động.",
           "examples": [
             {
-              "japanese": "わたしは せんせいに ほめられました。",
+              "japanese": "{私|わたし}は {先生|せんせい}に {褒|ほ}められました。",
               "vietnamese": "Tôi được thầy giáo khen."
             },
             {
-              "japanese": "わたしは ぶちょうに しかられました。",
+              "japanese": "{私|わたし}は {部長|ぶちょう}に {叱|しか}られました。",
               "vietnamese": "Tôi bị trưởng phòng mắng."
             },
             {
-              "japanese": "わたしは いぬに かまれました。",
+              "japanese": "{私|わたし}は {犬|いぬ}に かまれました。",
               "vietnamese": "Tôi bị chó cắn."
             }
           ]
@@ -61,11 +61,11 @@
           "detail": "Luôn mang sắc thái phiền toái.",
           "examples": [
             {
-              "japanese": "わたしは おとうとに パソコンを こわされました。",
+              "japanese": "{私|わたし}は {弟|おとうと}に パソコンを {壊|こわ}されました。",
               "vietnamese": "Tôi bị em trai làm hỏng máy tính."
             },
             {
-              "japanese": "わたしは こどもに ふくを よごされました。",
+              "japanese": "{私|わたし}は {子|こ}どもに {服|ふく}を {汚|よご}されました。",
               "vietnamese": "Tôi bị con làm bẩn quần áo."
             }
           ]
@@ -75,11 +75,11 @@
           "detail": "Không cần nói ai làm, chỉ nói sự việc.",
           "examples": [
             {
-              "japanese": "ベトナムの こめは アメリカへ ゆしゅつされます。",
+              "japanese": "ベトナムの {米|こめ}は アメリカへ {輸出|ゆしゅつ}されます。",
               "vietnamese": "Gạo Việt Nam được xuất khẩu sang Mỹ."
             },
             {
-              "japanese": "この ビルは 2014ねんに たてられました。",
+              "japanese": "この ビルは 2014{年|ねん}に {建|た}てられました。",
               "vietnamese": "Toà nhà này được xây vào năm 2014."
             }
           ]
@@ -104,11 +104,11 @@
           "detail": "Nhìn sản phẩm không đoán ra.",
           "examples": [
             {
-              "japanese": "かみは きから つくられます。",
+              "japanese": "{紙|かみ}は {木|き}から {作|つく}られます。",
               "vietnamese": "Giấy được làm từ gỗ."
             },
             {
-              "japanese": "ビールは むぎから つくられます。",
+              "japanese": "ビールは {麦|むぎ}から {作|つく}られます。",
               "vietnamese": "Bia được làm từ lúa mạch."
             }
           ]
@@ -118,7 +118,7 @@
           "detail": "Nhìn là biết làm bằng gì.",
           "examples": [
             {
-              "japanese": "この つくえは きで つくられて います。",
+              "japanese": "この {机|つくえ}は {木|き}で {作|つく}られて います。",
               "vietnamese": "Cái bàn này được làm bằng gỗ."
             }
           ]
@@ -137,11 +137,11 @@
           "title": "Chỉ vị trí so với vật đang nói",
           "examples": [
             {
-              "japanese": "あの なかに はいれますか。",
+              "japanese": "あの {中|なか}に {入|はい}れますか。",
               "vietnamese": "Vào trong đó được không?"
             },
             {
-              "japanese": "その となりは ぎんこうです。",
+              "japanese": "その {隣|となり}は {銀行|ぎんこう}です。",
               "vietnamese": "Bên cạnh đó là ngân hàng."
             }
           ]

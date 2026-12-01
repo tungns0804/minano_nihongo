@@ -30,15 +30,15 @@
           "detail": "Vế sau là động từ hoặc tính từ chỉ cảm xúc.",
           "examples": [
             {
-              "japanese": "ニュースを きいて、びっくりしました。",
+              "japanese": "ニュースを {聞|き}いて、びっくりしました。",
               "vietnamese": "Nghe tin đó xong tôi đã rất ngạc nhiên."
             },
             {
-              "japanese": "かぞくに あえなくて、さびしいです。",
+              "japanese": "{家族|かぞく}に {会|あ}えなくて、{寂|さび}しいです。",
               "vietnamese": "Vì không được gặp gia đình nên tôi thấy cô đơn."
             },
             {
-              "japanese": "こどもが ぶじで、あんしんしました。",
+              "japanese": "{子|こ}どもが {無事|ぶじ}で、{安心|あんしん}しました。",
               "vietnamese": "Vì con bình an vô sự nên tôi đã yên tâm."
             }
           ]
@@ -48,19 +48,19 @@
           "detail": "Vế sau tả kết quả tự nhiên sinh ra.",
           "examples": [
             {
-              "japanese": "じこが あって、バスが おくれました。",
+              "japanese": "{事故|じこ}が あって、バスが {遅|おく}れました。",
               "vietnamese": "Vì có tai nạn nên xe buýt đến muộn."
             },
             {
-              "japanese": "がっこうに おくれて、せんせいに しかられました。",
+              "japanese": "{学校|がっこう}に {遅|おく}れて、{先生|せんせい}に {叱|しか}られました。",
               "vietnamese": "Vì đi học muộn nên tôi bị thầy mắng."
             },
             {
-              "japanese": "はなしが ふくざつで、よく わかりませんでした。",
+              "japanese": "{話|はなし}が {複雑|ふくざつ}で、よく わかりませんでした。",
               "vietnamese": "Vì câu chuyện phức tạp nên tôi không hiểu lắm."
             },
             {
-              "japanese": "どようびは ようじが あって、いけません。",
+              "japanese": "{土曜日|どようび}は {用事|ようじ}が あって、{行|い}けません。",
               "vietnamese": "Thứ Bảy tôi có việc bận nên không đi được."
             }
           ]
@@ -93,15 +93,15 @@
           "detail": "Bỏ い thêm くて, hoặc thêm で.",
           "examples": [
             {
-              "japanese": "しごとが いそがしくて、やすむ じかんが ありません。",
+              "japanese": "{仕事|しごと}が {忙|いそが}しくて、{休|やす}む {時間|じかん}が ありません。",
               "vietnamese": "Vì công việc bận rộn nên tôi không có thời gian nghỉ."
             },
             {
-              "japanese": "この もんだいは むずかしくて、ぜんぜん わかりません。",
+              "japanese": "この {問題|もんだい}は {難|むずか}しくて、{全然|ぜんぜん} わかりません。",
               "vietnamese": "Bài này khó quá nên tôi hoàn toàn không hiểu."
             },
             {
-              "japanese": "こうつうが ふべんで、こまって います。",
+              "japanese": "{交通|こうつう}が {不便|ふべん}で、{困|こま}って います。",
               "vietnamese": "Vì giao thông bất tiện nên tôi đang gặp khó khăn."
             }
           ]
@@ -111,15 +111,15 @@
           "detail": "Thêm で vào sau danh từ.",
           "examples": [
             {
-              "japanese": "じしんで ビルが たおれました。",
+              "japanese": "{地震|じしん}で ビルが {倒|たお}れました。",
               "vietnamese": "Tòa nhà đã đổ vì động đất."
             },
             {
-              "japanese": "びょうきで かいしゃを やすみました。",
+              "japanese": "{病気|びょうき}で {会社|かいしゃ}を {休|やす}みました。",
               "vietnamese": "Tôi đã nghỉ làm vì bị ốm."
             },
             {
-              "japanese": "じこで でんしゃが とまりました。",
+              "japanese": "{事故|じこ}で {電車|でんしゃ}が {止|と}まりました。",
               "vietnamese": "Tàu điện đã dừng vì tai nạn."
             }
           ]
@@ -159,15 +159,15 @@
           "detail": "Đây là chỗ ので tỏa sáng so với から.",
           "examples": [
             {
-              "japanese": "にほんごが わからないので、えいごで はなして いただけませんか。",
+              "japanese": "{日本語|にほんご}が わからないので、{英語|えいご}で {話|はな}して いただけませんか。",
               "vietnamese": "Vì tôi không hiểu tiếng Nhật nên anh nói bằng tiếng Anh giúp tôi được không?"
             },
             {
-              "japanese": "ようじが あるので、おさきに しつれいします。",
+              "japanese": "{用事|ようじ}が あるので、お{先|さき}に {失礼|しつれい}します。",
               "vietnamese": "Vì có việc bận nên tôi xin phép về trước."
             },
             {
-              "japanese": "あしたは やすみなので、どこかへ いきたいです。",
+              "japanese": "{明日|あした}は {休|やす}みなので、どこかへ {行|い}きたいです。",
               "vietnamese": "Vì mai là ngày nghỉ nên tôi muốn đi đâu đó.",
               "note": "Danh từ thêm な chứ không thêm だ."
             }
@@ -178,11 +178,11 @@
           "detail": "Sự việc tự nó dẫn tới kết quả.",
           "examples": [
             {
-              "japanese": "この へやは しずかなので、よく べんきょうできます。",
+              "japanese": "この {部屋|へや}は {静|しず}かなので、よく {勉強|べんきょう}できます。",
               "vietnamese": "Vì phòng này yên tĩnh nên tôi học được tốt."
             },
             {
-              "japanese": "あめが ふって いるので、きょうは でかけません。",
+              "japanese": "{雨|あめ}が {降|ふ}って いるので、{今日|きょう}は {出|で}かけません。",
               "vietnamese": "Vì trời đang mưa nên hôm nay tôi không ra ngoài."
             }
           ]
@@ -203,15 +203,15 @@
           "detail": "Thể từ điển hoặc N の.",
           "examples": [
             {
-              "japanese": "かいしゃへ いく とちゅうで、じこを みました。",
+              "japanese": "{会社|かいしゃ}へ {行|い}く {途中|とちゅう}で、{事故|じこ}を {見|み}ました。",
               "vietnamese": "Trên đường đến công ty tôi đã nhìn thấy một vụ tai nạn."
             },
             {
-              "japanese": "うちへ かえる とちゅうで、ゆうびんきょくに よりました。",
+              "japanese": "うちへ {帰|かえ}る {途中|とちゅう}で、{郵便局|ゆうびんきょく}に {寄|よ}りました。",
               "vietnamese": "Trên đường về nhà tôi đã ghé bưu điện."
             },
             {
-              "japanese": "りょこうの とちゅうで、さいふを なくしました。",
+              "japanese": "{旅行|りょこう}の {途中|とちゅう}で、{財布|さいふ}を なくしました。",
               "vietnamese": "Giữa chuyến du lịch tôi đã đánh mất ví."
             }
           ]

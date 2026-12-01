@@ -17,19 +17,19 @@
           "detail": "Hướng dẫn cách xử lý.",
           "examples": [
             {
-              "japanese": "でんしゃに まにあわない ばあいは、れんらくして ください。",
+              "japanese": "{電車|でんしゃ}に {間|ま}に{合|あ}わない {場合|ばあい}は、{連絡|れんらく}して ください。",
               "vietnamese": "Trong trường hợp không kịp tàu, hãy liên lạc lại."
             },
             {
-              "japanese": "パソコンが こしょうの ばあいは、ミラーさんに れんらくして ください。",
+              "japanese": "パソコンが {故障|こしょう}の {場合|ばあい}は、ミラーさんに {連絡|れんらく}して ください。",
               "vietnamese": "Trong trường hợp máy tính hỏng, hãy liên lạc với anh Miller."
             },
             {
-              "japanese": "かじの ばあいは、119ばんに でんわして ください。",
+              "japanese": "{火事|かじ}の {場合|ばあい}は、119{番|ばん}に {電話|でんわ}して ください。",
               "vietnamese": "Trong trường hợp hoả hoạn, hãy gọi số 119."
             },
             {
-              "japanese": "せきが ひどい ばあいは、この くすりを のんで ください。",
+              "japanese": "せきが ひどい {場合|ばあい}は、この {薬|くすり}を {飲|の}んで ください。",
               "vietnamese": "Trong trường hợp ho nặng, hãy uống thuốc này."
             }
           ]
@@ -74,11 +74,11 @@
           "detail": "Người nói ngạc nhiên.",
           "examples": [
             {
-              "japanese": "ダイエットして いるのに、ふとって しまいました。",
+              "japanese": "ダイエットして いるのに、{太|ふと}って しまいました。",
               "vietnamese": "Tôi đang ăn kiêng thế mà lại tăng cân."
             },
             {
-              "japanese": "くすりを のんだのに、ねつが さがりません。",
+              "japanese": "{薬|くすり}を {飲|の}んだのに、{熱|ねつ}が {下|さ}がりません。",
               "vietnamese": "Đã uống thuốc thế mà vẫn không hạ sốt."
             }
           ]
@@ -88,15 +88,15 @@
           "detail": "Người nói khó chịu, trách móc.",
           "examples": [
             {
-              "japanese": "きょうは にちようびなのに、はたらかないと いけません。",
+              "japanese": "{今日|きょう}は {日曜日|にちようび}なのに、{働|はたら}かないと いけません。",
               "vietnamese": "Hôm nay là chủ nhật thế mà vẫn phải làm việc."
             },
             {
-              "japanese": "しごとは たいへんなのに、きゅうりょうは やすいです。",
+              "japanese": "{仕事|しごと}は {大変|たいへん}なのに、{給料|きゅうりょう}は {安|やす}いです。",
               "vietnamese": "Công việc thì vất vả vậy mà lương lại thấp."
             },
             {
-              "japanese": "やくそくしたのに、どうして こなかったんですか。",
+              "japanese": "{約束|やくそく}したのに、どうして {来|こ}なかったんですか。",
               "vietnamese": "Đã hẹn rồi thế mà sao lại không đến?"
             }
           ]

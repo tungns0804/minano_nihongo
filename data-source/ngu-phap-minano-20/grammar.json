@@ -18,12 +18,12 @@
           "detail": "So sánh trực tiếp hai thể.",
           "examples": [
             {
-              "japanese": "あした とうきょうへ いきます。",
+              "japanese": "{明日|あした} {東京|とうきょう}へ {行|い}きます。",
               "vietnamese": "Ngày mai tôi sẽ đi Tokyo.",
               "note": "Thể lịch sự."
             },
             {
-              "japanese": "あした とうきょうへ いく。",
+              "japanese": "{明日|あした} {東京|とうきょう}へ {行|い}く。",
               "vietnamese": "Mai tớ đi Tokyo.",
               "note": "Thể thông thường, cùng nghĩa."
             }
@@ -85,15 +85,15 @@
           "detail": "Luyện từng từ loại một.",
           "examples": [
             {
-              "japanese": "たべませんでした → たべなかった",
+              "japanese": "{食|た}べませんでした → {食|た}べなかった",
               "vietnamese": "tabemasen deshita chuyển thành tabenakatta."
             },
             {
-              "japanese": "おもしろかったです → おもしろかった",
+              "japanese": "{面白|おもしろ}かったです → {面白|おもしろ}かった",
               "vietnamese": "omoshirokatta desu chuyển thành omoshirokatta."
             },
             {
-              "japanese": "がくせいじゃ ありません → がくせいじゃ ない",
+              "japanese": "{学生|がくせい}じゃ ありません → {学生|がくせい}じゃ ない",
               "vietnamese": "gakusei ja arimasen chuyển thành gakusei ja nai."
             }
           ]
@@ -136,19 +136,19 @@
           "detail": "Bỏ か, lược trợ từ, lên giọng ở cuối.",
           "examples": [
             {
-              "japanese": "あした ひま？",
+              "japanese": "{明日|あした} {暇|ひま}？",
               "vietnamese": "Mai cậu rảnh không?"
             },
             {
-              "japanese": "うん、ひま。",
+              "japanese": "うん、{暇|ひま}。",
               "vietnamese": "Ừ, rảnh."
             },
             {
-              "japanese": "いっしょに えいが みない？",
+              "japanese": "{一緒|いっしょ}に {映画|えいが} {見|み}ない？",
               "vietnamese": "Cùng đi xem phim không?"
             },
             {
-              "japanese": "ううん、あんまり すきじゃ ない。",
+              "japanese": "ううん、あんまり {好|す}きじゃ ない。",
               "vietnamese": "Không, tớ không thích lắm."
             },
             {
@@ -177,7 +177,7 @@
               "vietnamese": "Món cà ri đó có ngon không?"
             },
             {
-              "japanese": "うん、からいけど、おいしい。",
+              "japanese": "うん、{辛|から}いけど、おいしい。",
               "vietnamese": "Ừ, hơi cay nhưng ngon."
             }
           ]
@@ -187,7 +187,7 @@
           "detail": "Nêu hoàn cảnh rồi rủ rê, nhờ vả.",
           "examples": [
             {
-              "japanese": "すもうの チケットが あるけど、いっしょに いかない？",
+              "japanese": "{相撲|すもう}の チケットが あるけど、{一緒|いっしょ}に {行|い}かない？",
               "vietnamese": "Tớ có vé xem sumo, đi cùng không?"
             },
             {

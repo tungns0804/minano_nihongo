@@ -9,6 +9,10 @@
  * Sửa một bên thì phải sửa bên kia.
  */
 
+// Chỉ bài ngữ pháp (parseGrammar, không có bản soi gương trong app) dùng tới: câu ví
+// dụ viết theo cú pháp furigana {漢字|かんじ} của khu Luyện dịch.
+import { kanaText, markupProblems } from '../src/app/core/translation/markup.ts';
+
 /** Ký tự phân tách các "nghĩa" thay thế nhau bên trong một ô. */
 export const ALTERNATIVE_SEPARATOR = '/';
 
@@ -484,6 +488,11 @@ export function parseConversation(raw) {
  * Id câu ví dụ băm từ RIÊNG câu tiếng Nhật, giống bài hội thoại: sửa lại bản dịch
  * tiếng Việt cho sát nghĩa hơn thì id giữ nguyên, dấu ★ của câu đó không mất.
  *
+ * Câu ví dụ được viết kèm chữ Hán theo cú pháp furigana `{飲|の}みすぎました` (xem
+ * `core/translation/markup.ts`), và id băm từ PHẦN KANA của câu (`kanaText`). Câu
+ * trước đây viết toàn hiragana, nên thêm chữ Hán mà giữ nguyên từng chữ kana và
+ * khoảng trắng thì id không đổi — dấu ★, lịch ôn và số lượt luyện vẫn khớp.
+ *
  * Issue trả về mang `path` (ví dụ `points[0].usages[1].examples[2]`) thay cho số dòng,
  * vì JSON không có khái niệm "dòng thứ mấy" khi đã parse xong.
  *
@@ -567,14 +576,21 @@ export function parseGrammar(raw) {
           return;
         }
 
+        const problems = markupProblems(japanese);
+        if (problems.length > 0) {
+          fail(examplePath, `Câu "${japanese}" sai cú pháp furigana: ${problems.join('; ')}`);
+          return;
+        }
+
         // Trùng câu tiếng Nhật thì id sẽ trùng theo, mà id là khoá của dấu ★.
-        if (seenSentences.has(japanese)) {
+        const kana = kanaText(japanese);
+        if (seenSentences.has(kana)) {
           warn(examplePath, `Trùng câu "${japanese}" đã có ở trên, câu này bị bỏ qua`, 'duplicate-sentence');
           return;
         }
-        seenSentences.add(japanese);
+        seenSentences.add(kana);
 
-        let id = hashId(japanese);
+        let id = hashId(kana);
         if (usedExampleIds.has(id)) {
           let suffix = 2;
           while (usedExampleIds.has(`${id}-${suffix}`)) suffix++;

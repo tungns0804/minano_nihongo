@@ -51,15 +51,15 @@
           "detail": "Người lớn tuổi, người có chức vụ cao nói với người dưới.",
           "examples": [
             {
-              "japanese": "はやく ねろ！",
+              "japanese": "{早|はや}く {寝|ね}ろ！",
               "vietnamese": "Ngủ sớm đi!"
             },
             {
-              "japanese": "ちゃんと べんきょうしろ！",
+              "japanese": "ちゃんと {勉強|べんきょう}しろ！",
               "vietnamese": "Học hành cho nghiêm túc vào!"
             },
             {
-              "japanese": "あした、いえへ こいよ。",
+              "japanese": "{明日|あした}、{家|いえ}へ {来|こ}いよ。",
               "vietnamese": "Ngày mai đến nhà tôi nhé."
             }
           ]
@@ -69,19 +69,19 @@
           "detail": "Diễn tập, thể thao, khẩn cấp.",
           "examples": [
             {
-              "japanese": "にげろ！",
+              "japanese": "{逃|に}げろ！",
               "vietnamese": "Chạy đi!"
             },
             {
-              "japanese": "エレベーターを つかうな！",
+              "japanese": "エレベーターを {使|つか}うな！",
               "vietnamese": "Không được dùng thang máy!"
             },
             {
-              "japanese": "たて！",
+              "japanese": "{立|た}て！",
               "vietnamese": "Đứng lên!"
             },
             {
-              "japanese": "すわれ！",
+              "japanese": "{座|すわ}れ！",
               "vietnamese": "Ngồi xuống!"
             }
           ]
@@ -91,7 +91,7 @@
           "detail": "Trường hợp duy nhất nữ giới cũng dùng.",
           "examples": [
             {
-              "japanese": "がんばれ！",
+              "japanese": "{頑張|がんば}れ！",
               "vietnamese": "Cố lên!"
             },
             {
@@ -99,7 +99,7 @@
               "vietnamese": "Đừng bỏ cuộc!"
             },
             {
-              "japanese": "なくな！",
+              "japanese": "{泣|な}くな！",
               "vietnamese": "Đừng khóc!"
             }
           ]
@@ -109,15 +109,15 @@
           "detail": "Chữ trên biển thường viết ở hai thể này cho ngắn.",
           "examples": [
             {
-              "japanese": "とまれ！",
+              "japanese": "{止|と}まれ！",
               "vietnamese": "Dừng lại!"
             },
             {
-              "japanese": "はいるな！",
+              "japanese": "{入|はい}るな！",
               "vietnamese": "Cấm vào!"
             },
             {
-              "japanese": "あぶない、およぐな！",
+              "japanese": "{危|あぶ}ない、{泳|およ}ぐな！",
               "vietnamese": "Nguy hiểm, cấm bơi!"
             }
           ]
@@ -139,11 +139,11 @@
           "detail": "Người trên nói với người dưới.",
           "examples": [
             {
-              "japanese": "たべなさい。",
+              "japanese": "{食|た}べなさい。",
               "vietnamese": "Ăn đi con."
             },
             {
-              "japanese": "べんきょうしなさい。",
+              "japanese": "{勉強|べんきょう}しなさい。",
               "vietnamese": "Học bài đi."
             }
           ]
@@ -162,11 +162,11 @@
           "detail": "Chữ này đọc là gì.",
           "examples": [
             {
-              "japanese": "あの かんじは なんと よみますか。",
+              "japanese": "あの {漢字|かんじ}は {何|なん}と {読|よ}みますか。",
               "vietnamese": "Chữ Hán kia đọc là gì vậy?"
             },
             {
-              "japanese": "「むりょう」と よみます。",
+              "japanese": "「{無料|むりょう}」と {読|よ}みます。",
               "vietnamese": "Đọc là \"muryou\".",
               "note": "Trả lời cho câu hỏi về cách đọc."
             }
@@ -177,11 +177,11 @@
           "detail": "Trên biển, trên giấy viết gì.",
           "examples": [
             {
-              "japanese": "あそこに なんと かいて あるんですか。",
+              "japanese": "あそこに {何|なん}と {書|か}いて あるんですか。",
               "vietnamese": "Đằng kia viết gì vậy?"
             },
             {
-              "japanese": "「しようきんし」と かいて あります。",
+              "japanese": "「{使用禁止|しようきんし}」と {書|か}いて あります。",
               "vietnamese": "Có viết là \"cấm sử dụng\"."
             }
           ]
@@ -200,11 +200,11 @@
           "detail": "Cái này nghĩa là gì.",
           "examples": [
             {
-              "japanese": "この マークは どういう いみですか。",
+              "japanese": "この マークは どういう {意味|いみ}ですか。",
               "vietnamese": "Ký hiệu này nghĩa là gì vậy?"
             },
             {
-              "japanese": "「ひだりへ まがるな」と いう いみです。",
+              "japanese": "「{左|ひだり}へ {曲|ま}がるな」と いう {意味|いみ}です。",
               "vietnamese": "Nghĩa là cấm rẽ trái."
             }
           ]
@@ -226,7 +226,7 @@
           "detail": "Nghe được từ chính người đó.",
           "examples": [
             {
-              "japanese": "30ぷんで もどると いって いました。",
+              "japanese": "30{分|ぷん}で {戻|もど}ると {言|い}って いました。",
               "vietnamese": "Chị ấy nhắn là 30 phút nữa sẽ quay lại."
             }
           ]
@@ -236,7 +236,7 @@
           "detail": "Cách nói lịch sự khi nhờ chuyển lời.",
           "examples": [
             {
-              "japanese": "すみませんが、あした こられないと つたえて いただけませんか。",
+              "japanese": "すみませんが、{明日|あした} {来|こ}られないと {伝|つた}えて いただけませんか。",
               "vietnamese": "Xin lỗi, nhờ anh nhắn lại giúp là ngày mai tôi không đến được ạ."
             }
           ]

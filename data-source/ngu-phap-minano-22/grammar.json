@@ -31,19 +31,19 @@
           "detail": "Mệnh đề đứng ngay trước danh từ.",
           "examples": [
             {
-              "japanese": "これは ミラーさんが つくった ケーキです。",
+              "japanese": "これは ミラーさんが {作|つく}った ケーキです。",
               "vietnamese": "Đây là cái bánh do anh Miller làm."
             },
             {
-              "japanese": "きのう ならった ことばを ふくしゅうします。",
+              "japanese": "{昨日|きのう} {習|なら}った {言葉|ことば}を {復習|ふくしゅう}します。",
               "vietnamese": "Tôi ôn lại những từ đã học hôm qua."
             },
             {
-              "japanese": "せが たかくて、かみが くろい ひとが やまださんです。",
+              "japanese": "{背|せ}が {高|たか}くて、{髪|かみ}が {黒|くろ}い {人|ひと}が {山田|やまだ}さんです。",
               "vietnamese": "Người cao và tóc đen là anh Yamada."
             },
             {
-              "japanese": "わたしが すんで いる まちは しずかです。",
+              "japanese": "{私|わたし}が {住|す}んで いる {町|まち}は {静|しず}かです。",
               "vietnamese": "Thành phố tôi đang sống rất yên tĩnh."
             }
           ]
@@ -53,11 +53,11 @@
           "detail": "Cụm được bổ nghĩa dùng như một danh từ bình thường.",
           "examples": [
             {
-              "japanese": "わたしが うまれた まちは ハノイです。",
+              "japanese": "{私|わたし}が {生|う}まれた {町|まち}は ハノイです。",
               "vietnamese": "Thành phố tôi sinh ra là Hà Nội."
             },
             {
-              "japanese": "ともだちが とった しゃしんを みました。",
+              "japanese": "{友達|ともだち}が {撮|と}った {写真|しゃしん}を {見|み}ました。",
               "vietnamese": "Tôi đã xem tấm ảnh do bạn tôi chụp."
             }
           ]
@@ -79,19 +79,19 @@
           "detail": "Hay dùng để từ chối một lời rủ.",
           "examples": [
             {
-              "japanese": "けさ しんぶんを よむ じかんが ありませんでした。",
+              "japanese": "{今朝|けさ} {新聞|しんぶん}を {読|よ}む {時間|じかん}が ありませんでした。",
               "vietnamese": "Sáng nay tôi không có thời gian đọc báo."
             },
             {
-              "japanese": "ともだちに あう やくそくが あります。",
+              "japanese": "{友達|ともだち}に {会|あ}う {約束|やくそく}が あります。",
               "vietnamese": "Tôi có hẹn gặp bạn."
             },
             {
-              "japanese": "きょうは ようじが ありますから、はやく かえります。",
+              "japanese": "{今日|きょう}は {用事|ようじ}が ありますから、{早|はや}く {帰|かえ}ります。",
               "vietnamese": "Hôm nay tôi có việc bận nên về sớm."
             },
             {
-              "japanese": "ゆっくり やすむ じかんが ほしいです。",
+              "japanese": "ゆっくり {休|やす}む {時間|じかん}が {欲|ほ}しいです。",
               "vietnamese": "Tôi muốn có thời gian nghỉ ngơi thong thả."
             }
           ]
@@ -123,11 +123,11 @@
           "detail": "Trợ từ trước danh từ trung tâm biến mất.",
           "examples": [
             {
-              "japanese": "あそこに いる ひとは だれですか。",
+              "japanese": "あそこに いる {人|ひと}は だれですか。",
               "vietnamese": "Người đang ở đằng kia là ai vậy?"
             },
             {
-              "japanese": "わたしが かった ほんは とても おもしろいです。",
+              "japanese": "{私|わたし}が {買|か}った {本|ほん}は とても {面白|おもしろ}いです。",
               "vietnamese": "Quyển sách tôi mua rất thú vị."
             }
           ]
@@ -148,19 +148,19 @@
           "detail": "Chủ ngữ ngầm hiểu là わたしたち.",
           "examples": [
             {
-              "japanese": "ちょっと やすみましょうか。",
+              "japanese": "ちょっと {休|やす}みましょうか。",
               "vietnamese": "Chúng ta nghỉ một chút nhé?"
             },
             {
-              "japanese": "なんじに いきましょうか。",
+              "japanese": "{何時|なんじ}に {行|い}きましょうか。",
               "vietnamese": "Mấy giờ chúng ta đi nhỉ?"
             },
             {
-              "japanese": "この へや、きょう みる ことが できますか。",
+              "japanese": "この {部屋|へや}、{今日|きょう} {見|み}る ことが できますか。",
               "vietnamese": "Hôm nay tôi xem căn phòng này được không ạ?"
             },
             {
-              "japanese": "ええ。いまから いきましょうか。",
+              "japanese": "ええ。{今|いま}から {行|い}きましょうか。",
               "vietnamese": "Vâng. Chúng ta đi ngay bây giờ nhé?"
             }
           ]

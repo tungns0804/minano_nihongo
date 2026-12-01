@@ -45,11 +45,11 @@
           "detail": "Nói với bạn bè, người thân.",
           "examples": [
             {
-              "japanese": "こんばん、いっしょに ビールを のもう。",
+              "japanese": "{今晩|こんばん}、{一緒|いっしょ}に ビールを {飲|の}もう。",
               "vietnamese": "Tối nay cùng đi uống bia nhé."
             },
             {
-              "japanese": "ねえ、いっしょに うたを うたおう。",
+              "japanese": "ねえ、{一緒|いっしょ}に {歌|うた}を {歌|うた}おう。",
               "vietnamese": "Này, cùng đi hát nhé."
             }
           ]
@@ -59,7 +59,7 @@
           "detail": "Đồng ý với lời rủ.",
           "examples": [
             {
-              "japanese": "うん、やすもう。",
+              "japanese": "うん、{休|やす}もう。",
               "vietnamese": "Ừ, cùng nghỉ đi.",
               "note": "Trả lời cho ちょっと いっしょに やすまない。"
             }
@@ -70,15 +70,15 @@
           "detail": "Dạng thân mật của ～ましょうか.",
           "examples": [
             {
-              "japanese": "てつだおうか。",
+              "japanese": "{手伝|てつだ}おうか。",
               "vietnamese": "Để tôi giúp nhé."
             },
             {
-              "japanese": "にもつを もとうか。",
+              "japanese": "{荷物|にもつ}を {持|も}とうか。",
               "vietnamese": "Để tôi xách hành lý cho nhé."
             },
             {
-              "japanese": "まどを あけようか。",
+              "japanese": "{窓|まど}を {開|あ}けようか。",
               "vietnamese": "Để tôi mở cửa sổ nhé."
             }
           ]
@@ -100,15 +100,15 @@
           "detail": "Định làm gì đó.",
           "examples": [
             {
-              "japanese": "しごとが おわったら、いえへ かえろうと おもいます。",
+              "japanese": "{仕事|しごと}が {終|お}わったら、{家|いえ}へ {帰|かえ}ろうと {思|おも}います。",
               "vietnamese": "Xong việc là tôi định về nhà."
             },
             {
-              "japanese": "こうこうを でたら、がいこくに りゅうがくしようと おもって います。",
+              "japanese": "{高校|こうこう}を {出|で}たら、{外国|がいこく}に {留学|りゅうがく}しようと {思|おも}って います。",
               "vietnamese": "Học xong cấp ba tôi định đi du học nước ngoài."
             },
             {
-              "japanese": "かれは らいねん けっこんしようと おもって います。",
+              "japanese": "{彼|かれ}は {来年|らいねん} {結婚|けっこん}しようと {思|おも}って います。",
               "vietnamese": "Anh ấy định sang năm sẽ kết hôn.",
               "note": "Ngôi thứ ba chỉ dùng được と おもって います."
             }
@@ -128,15 +128,15 @@
           "detail": "Ý định đã chốt.",
           "examples": [
             {
-              "japanese": "ことしの おわりに にほんごの しけんを うける つもりです。",
+              "japanese": "{今年|ことし}の {終|お}わりに {日本語|にほんご}の {試験|しけん}を {受|う}ける つもりです。",
               "vietnamese": "Cuối năm nay tôi định thi kỳ thi tiếng Nhật."
             },
             {
-              "japanese": "ことし、くにへ かえらない つもりです。",
+              "japanese": "{今年|ことし}、{国|くに}へ {帰|かえ}らない つもりです。",
               "vietnamese": "Năm nay tôi không định về nước."
             },
             {
-              "japanese": "いまから、たばこを すわない つもりです。",
+              "japanese": "{今|いま}から、たばこを {吸|す}わない つもりです。",
               "vietnamese": "Từ giờ tôi định sẽ không hút thuốc nữa."
             }
           ]
@@ -158,11 +158,11 @@
           "detail": "Lịch trình đã sắp xếp.",
           "examples": [
             {
-              "japanese": "ベトナムに ある にほんの かいしゃで はたらく よていです。",
+              "japanese": "ベトナムに ある {日本|にほん}の {会社|かいしゃ}で {働|はたら}く {予定|よてい}です。",
               "vietnamese": "Tôi dự định làm việc cho một công ty Nhật ở Việt Nam."
             },
             {
-              "japanese": "かいしゃの りょこうは しゅうまつの よていです。",
+              "japanese": "{会社|かいしゃ}の {旅行|りょこう}は {週末|しゅうまつ}の {予定|よてい}です。",
               "vietnamese": "Chuyến du lịch công ty dự định vào cuối tuần."
             }
           ]
@@ -184,15 +184,15 @@
           "detail": "Việc chưa xảy ra.",
           "examples": [
             {
-              "japanese": "ぎんこうは まだ あいて いません。",
+              "japanese": "{銀行|ぎんこう}は まだ {開|あ}いて いません。",
               "vietnamese": "Ngân hàng vẫn chưa mở cửa."
             },
             {
-              "japanese": "レポートは もう かきましたか。",
+              "japanese": "レポートは もう {書|か}きましたか。",
               "vietnamese": "Anh đã viết xong báo cáo chưa?"
             },
             {
-              "japanese": "いいえ、まだ かいて いません。",
+              "japanese": "いいえ、まだ {書|か}いて いません。",
               "vietnamese": "Chưa, tôi vẫn chưa viết xong."
             }
           ]
@@ -211,11 +211,11 @@
           "title": "Dùng như danh từ",
           "examples": [
             {
-              "japanese": "かえりの しんかんせんは どこから のりますか。",
+              "japanese": "{帰|かえ}りの {新幹線|しんかんせん}は どこから {乗|の}りますか。",
               "vietnamese": "Tàu Shinkansen chiều về thì lên ở đâu?"
             },
             {
-              "japanese": "やすみは なんようびですか。",
+              "japanese": "{休|やす}みは {何曜日|なんようび}ですか。",
               "vietnamese": "Ngày nghỉ là thứ mấy?"
             }
           ]

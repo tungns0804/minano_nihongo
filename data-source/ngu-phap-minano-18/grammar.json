@@ -28,15 +28,15 @@
           "detail": "Nhóm I là nhóm cần chú ý nhất.",
           "examples": [
             {
-              "japanese": "いきます → いく",
+              "japanese": "{行|い}きます → {行|い}く",
               "vietnamese": "ikimasu chuyển thành iku."
             },
             {
-              "japanese": "およぎます → およぐ",
+              "japanese": "{泳|およ}ぎます → {泳|およ}ぐ",
               "vietnamese": "oyogimasu chuyển thành oyogu."
             },
             {
-              "japanese": "ねます → ねる",
+              "japanese": "{寝|ね}ます → {寝|ね}る",
               "vietnamese": "nemasu chuyển thành neru."
             }
           ]
@@ -58,15 +58,15 @@
           "detail": "Biết làm gì, làm được gì.",
           "examples": [
             {
-              "japanese": "わたしは にほんごを はなす ことが できます。",
+              "japanese": "{私|わたし}は {日本語|にほんご}を {話|はな}す ことが できます。",
               "vietnamese": "Tôi nói được tiếng Nhật."
             },
             {
-              "japanese": "ミラーさんは かんじを よむ ことが できます。",
+              "japanese": "ミラーさんは {漢字|かんじ}を {読|よ}む ことが できます。",
               "vietnamese": "Anh Miller đọc được chữ Hán."
             },
             {
-              "japanese": "わたしは ピアノを ひく ことが できません。",
+              "japanese": "{私|わたし}は ピアノを {弾|ひ}く ことが できません。",
               "vietnamese": "Tôi không chơi được đàn piano."
             }
           ]
@@ -76,11 +76,11 @@
           "detail": "Không nói về năng lực mà nói về điều kiện.",
           "examples": [
             {
-              "japanese": "この ホテルで インターネットを つかう ことが できます。",
+              "japanese": "この ホテルで インターネットを {使|つか}う ことが できます。",
               "vietnamese": "Ở khách sạn này có thể dùng internet."
             },
             {
-              "japanese": "カードで はらう ことが できますか。",
+              "japanese": "カードで {払|はら}う ことが できますか。",
               "vietnamese": "Tôi trả bằng thẻ có được không ạ?"
             }
           ]
@@ -102,15 +102,15 @@
           "detail": "Câu hỏi thường gặp: 「しゅみは なんですか」.",
           "examples": [
             {
-              "japanese": "わたしの しゅみは おんがくを きく ことです。",
+              "japanese": "{私|わたし}の {趣味|しゅみ}は {音楽|おんがく}を {聞|き}く ことです。",
               "vietnamese": "Sở thích của tôi là nghe nhạc."
             },
             {
-              "japanese": "しゅみは ほんを よむ ことです。",
+              "japanese": "{趣味|しゅみ}は {本|ほん}を {読|よ}む ことです。",
               "vietnamese": "Sở thích của tôi là đọc sách."
             },
             {
-              "japanese": "しゅみは なんですか。",
+              "japanese": "{趣味|しゅみ}は {何|なん}ですか。",
               "vietnamese": "Sở thích của anh là gì?"
             }
           ]
@@ -146,19 +146,19 @@
           "detail": "Động từ luôn ở thể từ điển.",
           "examples": [
             {
-              "japanese": "ねる まえに、ほんを よみます。",
+              "japanese": "{寝|ね}る {前|まえ}に、{本|ほん}を {読|よ}みます。",
               "vietnamese": "Trước khi ngủ tôi đọc sách."
             },
             {
-              "japanese": "にほんへ くる まえに、にほんごを べんきょうしました。",
+              "japanese": "{日本|にほん}へ {来|く}る {前|まえ}に、{日本語|にほんご}を {勉強|べんきょう}しました。",
               "vietnamese": "Trước khi đến Nhật tôi đã học tiếng Nhật."
             },
             {
-              "japanese": "しょくじの まえに、てを あらいます。",
+              "japanese": "{食事|しょくじ}の {前|まえ}に、{手|て}を {洗|あら}います。",
               "vietnamese": "Trước bữa ăn tôi rửa tay."
             },
             {
-              "japanese": "３ねん まえに けっこんしました。",
+              "japanese": "３{年|ねん} {前|まえ}に {結婚|けっこん}しました。",
               "vietnamese": "Tôi đã kết hôn cách đây ba năm.",
               "reading": "さんねん まえに けっこんしました。"
             }
@@ -180,12 +180,12 @@
           "detail": "Vị ngữ bắt buộc phủ định.",
           "examples": [
             {
-              "japanese": "にほんでは なかなか うまを みる ことが できません。",
+              "japanese": "{日本|にほん}では なかなか {馬|うま}を {見|み}る ことが できません。",
               "vietnamese": "Ở Nhật khó mà có dịp nhìn thấy ngựa.",
               "note": "にほんでは: muốn đưa cụm có で lên làm chủ đề thì giữ で rồi thêm は."
             },
             {
-              "japanese": "バスが なかなか きません。",
+              "japanese": "バスが なかなか {来|き}ません。",
               "vietnamese": "Xe buýt mãi vẫn chưa đến."
             }
           ]
@@ -195,11 +195,11 @@
           "detail": "Đi với nguyện vọng hoặc lời mời.",
           "examples": [
             {
-              "japanese": "ぜひ にほんへ いきたいです。",
+              "japanese": "ぜひ {日本|にほん}へ {行|い}きたいです。",
               "vietnamese": "Tôi nhất định muốn đi Nhật."
             },
             {
-              "japanese": "ぜひ うちへ あそびに きて ください。",
+              "japanese": "ぜひ うちへ {遊|あそ}びに {来|き}て ください。",
               "vietnamese": "Anh nhất định phải đến nhà tôi chơi nhé."
             }
           ]

@@ -118,10 +118,13 @@ for (const file of readdirSync(lessonsDir).filter((name) => name.endsWith('.json
   // Khoá đúng là `grammarPoints`. Bản trước đọc `points` — tên trong grammar.json chứ
   // không phải trong file đã sinh — nên suốt một thời gian không câu ví dụ ngữ pháp
   // nào được quét mà vẫn báo OK.
+  // Câu tiếng Nhật của ví dụ ngữ pháp viết kèm furigana ({飲|の}みます) nên được chấm
+  // theo câu mẫu — thử ở phần "Câu ví dụ ngữ pháp 皆の日本語" phía dưới. Ở đây chỉ còn
+  // bản dịch tiếng Việt.
   for (const point of lesson.grammarPoints ?? []) {
     for (const usage of point.usages ?? []) {
       for (const example of usage.examples ?? []) {
-        pairs.push([example.japanese, JA], [example.vietnamese, VI]);
+        pairs.push([example.vietnamese, VI]);
       }
     }
   }
@@ -199,6 +202,33 @@ for (const file of readdirSync(lessonsDir).filter((name) => name.endsWith('.json
         checks++;
         if (half && isPatternCorrect(half, patterns, options)) {
           problems.push(`[${file}] dịch thiếu nửa câu mà vẫn được chấm đúng\n     câu mẫu: ${patterns[0]}\n     người học gõ: ${half}`);
+        }
+      }
+    }
+  }
+}
+
+// ── Câu ví dụ ngữ pháp 皆の日本語: viết kèm furigana, chấm theo câu mẫu ─────────
+// Gõ chữ Hán, gõ toàn kana (đúng như câu cũ), gõ lẫn đều phải đúng; thiếu nửa câu thì sai.
+let minnaGrammarExamples = 0;
+for (const file of readdirSync(lessonsDir).filter((name) => name.endsWith('.json'))) {
+  if (file === 'index.json') continue;
+  const lesson = JSON.parse(readFileSync(join(lessonsDir, file), 'utf8'));
+  for (const point of lesson.grammarPoints ?? []) {
+    for (const usage of point.usages ?? []) {
+      for (const example of usage.examples ?? []) {
+        minnaGrammarExamples++;
+        const patterns = [example.japanese];
+        for (const typed of [...patternForms(example.japanese), kanaText(example.japanese).replace(/\s+/g, '')]) {
+          checks++;
+          if (!isPatternCorrect(typed, patterns, JA)) {
+            problems.push(`[${file}] câu ví dụ ngữ pháp gõ đúng mà bị chấm sai\n     câu mẫu: ${example.japanese}\n     người học gõ: ${typed}`);
+          }
+        }
+        const half = firstHalf(plainText(example.japanese));
+        checks++;
+        if ([...half].length > 3 && isPatternCorrect(half, patterns, JA)) {
+          problems.push(`[${file}] câu ví dụ ngữ pháp gõ thiếu nửa câu mà vẫn đúng\n     câu mẫu: ${example.japanese}\n     người học gõ: ${half}`);
         }
       }
     }
@@ -333,7 +363,7 @@ if (problems.length > 0) {
 } else {
   process.stdout.write(
     `OK: dau cau va khoang trang khong lam sai ket qua cham ` +
-      `(${checks} luot thu tren ${sentences} cau hoi thoai + ngu phap, ${translationLines} cau luyen dich, ` +
+      `(${checks} luot thu tren ${sentences} cau hoi thoai + ngu phap, ${translationLines} cau luyen dich, ${minnaGrammarExamples} cau vi du ngu phap minano, ` +
       `${n4Examples} cau vi du cua cac sach ngu phap, ${vocabWords} nghia tu vung).\n`,
   );
 }

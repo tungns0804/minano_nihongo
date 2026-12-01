@@ -32,15 +32,15 @@
               "vietnamese": "Cái này là máy ảnh."
             },
             {
-              "japanese": "それは わたしの てちょうです。",
+              "japanese": "それは {私|わたし}の {手帳|てちょう}です。",
               "vietnamese": "Cái đó là sổ tay của tôi."
             },
             {
-              "japanese": "あれは とけいです。",
+              "japanese": "あれは {時計|とけい}です。",
               "vietnamese": "Cái kia là đồng hồ."
             },
             {
-              "japanese": "これは ざっしじゃ ありません。ほんです。",
+              "japanese": "これは {雑誌|ざっし}じゃ ありません。{本|ほん}です。",
               "vietnamese": "Cái này không phải là tạp chí. Đây là sách.",
               "note": "Câu sau lược これは vì chủ đề đã rõ."
             }
@@ -51,15 +51,15 @@
           "detail": "Thay chỗ chưa biết bằng なん.",
           "examples": [
             {
-              "japanese": "あれは なんですか。",
+              "japanese": "あれは {何|なん}ですか。",
               "vietnamese": "Cái kia là cái gì vậy?"
             },
             {
-              "japanese": "てちょうです。",
+              "japanese": "{手帳|てちょう}です。",
               "vietnamese": "Là quyển sổ tay."
             },
             {
-              "japanese": "それは なんですか。",
+              "japanese": "それは {何|なん}ですか。",
               "vietnamese": "Cái đó là cái gì vậy?"
             }
           ]
@@ -91,7 +91,7 @@
           "detail": "Danh từ đi ngay sau この／その／あの.",
           "examples": [
             {
-              "japanese": "この ほんは わたしのです。",
+              "japanese": "この {本|ほん}は {私|わたし}のです。",
               "vietnamese": "Quyển sách này là của tôi."
             },
             {
@@ -99,11 +99,11 @@
               "vietnamese": "Cái cặp đó có phải của anh không?"
             },
             {
-              "japanese": "あの ひとは サントスさんです。",
+              "japanese": "あの {人|ひと}は サントスさんです。",
               "vietnamese": "Người kia là anh Santos."
             },
             {
-              "japanese": "この テレビは わたしのです。",
+              "japanese": "この テレビは {私|わたし}のです。",
               "vietnamese": "Cái tivi này là của tôi."
             }
           ]
@@ -128,7 +128,7 @@
           "detail": "Ngắn hơn việc nhắc lại cả danh từ.",
           "examples": [
             {
-              "japanese": "それは ざっしですか。",
+              "japanese": "それは {雑誌|ざっし}ですか。",
               "vietnamese": "Cái đó là tạp chí phải không?"
             },
             {
@@ -147,7 +147,7 @@
               "note": "Đúng ngữ pháp nhưng ít dùng; thường nói いいえ、ちがいます。"
             },
             {
-              "japanese": "いいえ、ちがいます。ボールペンです。",
+              "japanese": "いいえ、{違|ちが}います。ボールペンです。",
               "vietnamese": "Không, nhầm rồi. Đây là bút bi."
             },
             {
@@ -155,7 +155,7 @@
               "vietnamese": "Cái đó có phải là của anh Miller không?"
             },
             {
-              "japanese": "いいえ、ちがいます。",
+              "japanese": "いいえ、{違|ちが}います。",
               "vietnamese": "Không, không phải."
             }
           ]
@@ -176,7 +176,7 @@
           "detail": "Trả lời bằng chính lựa chọn đó.",
           "examples": [
             {
-              "japanese": "それは コーヒーですか、こうちゃですか。",
+              "japanese": "それは コーヒーですか、{紅茶|こうちゃ}ですか。",
               "vietnamese": "Cái đó là cà phê hay là trà đen?"
             },
             {
@@ -184,7 +184,7 @@
               "vietnamese": "Là cà phê."
             },
             {
-              "japanese": "これは ざっしですか、しんぶんですか。",
+              "japanese": "これは {雑誌|ざっし}ですか、{新聞|しんぶん}ですか。",
               "vietnamese": "Cái này là tạp chí hay là báo?"
             }
           ]
@@ -218,19 +218,19 @@
           "detail": "Hỏi bằng 「なんの N ですか」.",
           "examples": [
             {
-              "japanese": "これは コンピューターの ざっしです。",
+              "japanese": "これは コンピューターの {雑誌|ざっし}です。",
               "vietnamese": "Cái này là tạp chí về máy tính."
             },
             {
-              "japanese": "それは なんの ほんですか。",
+              "japanese": "それは {何|なん}の {本|ほん}ですか。",
               "vietnamese": "Cái đó là sách về cái gì vậy?"
             },
             {
-              "japanese": "にほんごの ほんです。",
+              "japanese": "{日本語|にほんご}の {本|ほん}です。",
               "vietnamese": "Là sách tiếng Nhật."
             },
             {
-              "japanese": "わたしは コンピューターの けんきゅうしゃです。",
+              "japanese": "{私|わたし}は コンピューターの {研究者|けんきゅうしゃ}です。",
               "vietnamese": "Tôi là nhà nghiên cứu máy tính."
             }
           ]
@@ -240,7 +240,7 @@
           "detail": "Trả lời thường lược luôn danh từ phía sau.",
           "examples": [
             {
-              "japanese": "これは だれの かさですか。",
+              "japanese": "これは だれの {傘|かさ}ですか。",
               "vietnamese": "Cái ô này là của ai vậy?"
             },
             {
@@ -249,7 +249,7 @@
               "note": "Đã rõ đang nói về cái ô nên lược かさ."
             },
             {
-              "japanese": "この かぎは わたしのです。",
+              "japanese": "この {鍵|かぎ}は {私|わたし}のです。",
               "vietnamese": "Chiếc chìa khóa này là của tôi."
             }
           ]
@@ -270,7 +270,7 @@
           "detail": "Câu đệm giữ nhịp hội thoại.",
           "examples": [
             {
-              "japanese": "これは にほんの カメラです。",
+              "japanese": "これは {日本|にほん}の カメラです。",
               "vietnamese": "Đây là máy ảnh của Nhật."
             },
             {
@@ -295,15 +295,15 @@
           "detail": "Hai tình huống お hay xuất hiện nhất ở bài 2.",
           "examples": [
             {
-              "japanese": "これは にほんの おみやげです。",
+              "japanese": "これは {日本|にほん}の お{土産|みやげ}です。",
               "vietnamese": "Đây là quà từ Nhật Bản."
             },
             {
-              "japanese": "それは おさけですか。",
+              "japanese": "それは お{酒|さけ}ですか。",
               "vietnamese": "Cái đó là rượu à?"
             },
             {
-              "japanese": "はい、にほんの おさけです。",
+              "japanese": "はい、{日本|にほん}の お{酒|さけ}です。",
               "vietnamese": "Vâng, là rượu Nhật."
             }
           ]

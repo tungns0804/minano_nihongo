@@ -15,15 +15,15 @@
           "detail": "Nhận xét về một hành động.",
           "examples": [
             {
-              "japanese": "サッカーを みるのは おもしろいです。",
+              "japanese": "サッカーを {見|み}るのは {面白|おもしろ}いです。",
               "vietnamese": "Việc xem bóng đá thì thú vị."
             },
             {
-              "japanese": "しゅうかんを かえるのは むずかしいです。",
+              "japanese": "{習慣|しゅうかん}を {変|か}えるのは {難|むずか}しいです。",
               "vietnamese": "Việc thay đổi thói quen thì khó."
             },
             {
-              "japanese": "でんわを つかいながら、うんてんするのは きけんです。",
+              "japanese": "{電話|でんわ}を {使|つか}いながら、{運転|うんてん}するのは {危険|きけん}です。",
               "vietnamese": "Việc vừa dùng điện thoại vừa lái xe thì nguy hiểm."
             }
           ]
@@ -45,15 +45,15 @@
           "detail": "Giỏi, kém, thích, ghét việc gì.",
           "examples": [
             {
-              "japanese": "サッカーを みるのが すきです。",
+              "japanese": "サッカーを {見|み}るのが {好|す}きです。",
               "vietnamese": "Tôi thích xem bóng đá."
             },
             {
-              "japanese": "かのじょは はしるのが はやいです。",
+              "japanese": "{彼女|かのじょ}は {走|はし}るのが {速|はや}いです。",
               "vietnamese": "Cô ấy chạy nhanh."
             },
             {
-              "japanese": "わたしは りょうりを つくるのが へたです。",
+              "japanese": "{私|わたし}は {料理|りょうり}を {作|つく}るのが {下手|へた}です。",
               "vietnamese": "Tôi nấu ăn kém."
             }
           ]
@@ -72,7 +72,7 @@
           "detail": "Hành động bị quên, không phải đồ vật.",
           "examples": [
             {
-              "japanese": "きのうの ばん、ねる とき、でんきを けすのを わすれました。",
+              "japanese": "{昨日|きのう}の {晩|ばん}、{寝|ね}る とき、{電気|でんき}を {消|け}すのを {忘|わす}れました。",
               "vietnamese": "Tối qua lúc đi ngủ tôi quên tắt đèn."
             }
           ]
@@ -103,11 +103,11 @@
           "detail": "Hỏi về một thông tin cụ thể.",
           "examples": [
             {
-              "japanese": "きのう、しゃちょうが にゅういんしたのを しって いますか。",
+              "japanese": "{昨日|きのう}、{社長|しゃちょう}が {入院|にゅういん}したのを {知|し}って いますか。",
               "vietnamese": "Bạn có biết hôm qua giám đốc nhập viện không?"
             },
             {
-              "japanese": "この マンションで ペットが かえないのを しって いますか。",
+              "japanese": "この マンションで ペットが {飼|か}えないのを {知|し}って いますか。",
               "vietnamese": "Bạn có biết chung cư này không được nuôi thú cưng không?"
             }
           ]
@@ -126,17 +126,17 @@
           "detail": "So sánh hai cách nói cùng một ý.",
           "examples": [
             {
-              "japanese": "きせつで ふゆは いちばん さむいです。",
+              "japanese": "{季節|きせつ}で {冬|ふゆ}は {一番|いちばん} {寒|さむ}いです。",
               "vietnamese": "Trong các mùa thì mùa đông lạnh nhất.",
               "note": "Cách nói bình thường."
             },
             {
-              "japanese": "きせつで いちばん さむいのは ふゆです。",
+              "japanese": "{季節|きせつ}で {一番|いちばん} {寒|さむ}いのは {冬|ふゆ}です。",
               "vietnamese": "Mùa lạnh nhất trong các mùa là mùa đông.",
               "note": "Cách nói nhấn mạnh."
             },
             {
-              "japanese": "たいてい、りょうりを つくるのは ははです。",
+              "japanese": "たいてい、{料理|りょうり}を {作|つく}るのは {母|はは}です。",
               "vietnamese": "Người nấu ăn thường là mẹ tôi."
             }
           ]

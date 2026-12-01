@@ -21,7 +21,7 @@
           "detail": "Chọn đúng loại theo người thực hiện hành động.",
           "examples": [
             {
-              "japanese": "しゃちょうは この ほんを よまれましたか。",
+              "japanese": "{社長|しゃちょう}は この {本|ほん}を {読|よ}まれましたか。",
               "vietnamese": "Giám đốc đã đọc cuốn sách này chưa ạ?",
               "note": "Tôn kính ngữ — nói về hành động của người trên."
             }
@@ -55,11 +55,11 @@
           "detail": "Dùng thể bị động cho lịch sự.",
           "examples": [
             {
-              "japanese": "ぶちょう、きのうの かいぎに でられましたか。",
+              "japanese": "{部長|ぶちょう}、{昨日|きのう}の {会議|かいぎ}に {出|で}られましたか。",
               "vietnamese": "Thưa trưởng phòng, hôm qua sếp có dự họp không ạ?"
             },
             {
-              "japanese": "ミラーさんは おさけを やめられました。",
+              "japanese": "ミラーさんは お{酒|さけ}を やめられました。",
               "vietnamese": "Anh Miller đã bỏ rượu rồi ạ."
             }
           ]
@@ -95,15 +95,15 @@
           "detail": "Lịch sự hơn thể bị động.",
           "examples": [
             {
-              "japanese": "せんせい、いつ あたらしい パソコンを おかいに なりましたか。",
+              "japanese": "{先生|せんせい}、いつ {新|あたら}しい パソコンを お{買|か}いに なりましたか。",
               "vietnamese": "Thưa thầy, thầy mua máy tính mới khi nào vậy ạ?"
             },
             {
-              "japanese": "コーヒーを おのみに なりませんか。",
+              "japanese": "コーヒーを お{飲|の}みに なりませんか。",
               "vietnamese": "Anh có dùng cà phê không ạ?"
             },
             {
-              "japanese": "しゃちょうは いつ たばこを おやめに なりましたか。",
+              "japanese": "{社長|しゃちょう}は いつ たばこを おやめに なりましたか。",
               "vietnamese": "Giám đốc bỏ thuốc lá từ khi nào vậy ạ?"
             }
           ]
@@ -149,15 +149,15 @@
           "detail": "Cách lịch sự nhất và phổ biến nhất.",
           "examples": [
             {
-              "japanese": "ワットせんせいは テニスを なさいますか。",
+              "japanese": "ワット{先生|せんせい}は テニスを なさいますか。",
               "vietnamese": "Thầy Watt có chơi tennis không ạ?"
             },
             {
-              "japanese": "これ、よかったら、どうぞ めしあがって ください。",
+              "japanese": "これ、よかったら、どうぞ {召|め}し{上|あ}がって ください。",
               "vietnamese": "Cái này, nếu được thì xin mời anh dùng ạ."
             },
             {
-              "japanese": "せんせい、わたしの さくぶんを ごらんに なりましたか。",
+              "japanese": "{先生|せんせい}、{私|わたし}の {作文|さくぶん}を ご{覧|らん}に なりましたか。",
               "vietnamese": "Thưa thầy, thầy đã xem bài văn của em chưa ạ?"
             }
           ]
@@ -179,15 +179,15 @@
           "detail": "Dùng ở nơi công cộng và với khách.",
           "examples": [
             {
-              "japanese": "どうぞ こちらに おかけ ください。",
+              "japanese": "どうぞ こちらに お{掛|か}け ください。",
               "vietnamese": "Xin mời anh chị ngồi ở đây ạ."
             },
             {
-              "japanese": "この ボタンを おつかい ください。",
+              "japanese": "この ボタンを お{使|つか}い ください。",
               "vietnamese": "Xin hãy dùng nút bấm này ạ."
             },
             {
-              "japanese": "わすれものに ごちゅうい ください。",
+              "japanese": "{忘|わす}れ{物|もの}に ご{注意|ちゅうい} ください。",
               "vietnamese": "Xin chú ý không để quên đồ."
             },
             {
@@ -214,11 +214,11 @@
           "detail": "Chọn お hay ご theo gốc của từ.",
           "examples": [
             {
-              "japanese": "おなまえを おしえて いただけませんか。",
+              "japanese": "お{名前|なまえ}を {教|おし}えて いただけませんか。",
               "vietnamese": "Anh cho tôi biết tên được không ạ?"
             },
             {
-              "japanese": "ごかぞくは おげんきですか。",
+              "japanese": "ご{家族|かぞく}は お{元気|げんき}ですか。",
               "vietnamese": "Gia đình anh vẫn khoẻ chứ ạ?"
             }
           ]
@@ -237,11 +237,11 @@
           "title": "Nêu lý do một cách lịch sự",
           "examples": [
             {
-              "japanese": "ハンスが ゆうべ ねつを だしまして、けさも まだ さがらないんです。",
+              "japanese": "ハンスが ゆうべ {熱|ねつ}を {出|だ}しまして、{今朝|けさ}も まだ {下|さ}がらないんです。",
               "vietnamese": "Tối qua Hans bị sốt, đến sáng nay nhiệt độ vẫn chưa hạ."
             },
             {
-              "japanese": "きょうは がっこうを やすませますので、せんせいに よろしく おつたえ ください。",
+              "japanese": "{今日|きょう}は {学校|がっこう}を {休|やす}ませますので、{先生|せんせい}に よろしく お{伝|つた}え ください。",
               "vietnamese": "Hôm nay tôi cho cháu nghỉ học, nhờ anh nói lại với thầy giáo giúp."
             }
           ]

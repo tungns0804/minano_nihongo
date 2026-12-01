@@ -62,15 +62,15 @@
           "detail": "Nhìn thấy một dấu hiệu, đoán ra chuyện gì đó rồi hỏi lại cho chắc.",
           "examples": [
             {
-              "japanese": "きのうの ばん、たべなかったんですか。",
+              "japanese": "{昨日|きのう}の {晩|ばん}、{食|た}べなかったんですか。",
               "vietnamese": "Tối qua bạn đã không ăn gì à?"
             },
             {
-              "japanese": "りょこうを するんですか。",
+              "japanese": "{旅行|りょこう}を するんですか。",
               "vietnamese": "Bạn sắp đi du lịch à?"
             },
             {
-              "japanese": "りょこうなんですか。",
+              "japanese": "{旅行|りょこう}なんですか。",
               "vietnamese": "Là đi du lịch à?",
               "note": "Danh từ りょこう + な + んですか."
             }
@@ -81,7 +81,7 @@
           "detail": "Đã biết chuyện đó xảy ra, muốn hỏi thêm chi tiết ở đâu, khi nào, với ai.",
           "examples": [
             {
-              "japanese": "シャツ、きれいですね。どこで かったんですか。",
+              "japanese": "シャツ、きれいですね。どこで {買|か}ったんですか。",
               "vietnamese": "Cái áo đẹp nhỉ. Bạn đã mua ở đâu vậy?"
             }
           ]
@@ -91,15 +91,15 @@
           "detail": "Muốn người nghe giải thích lý do của việc vừa xảy ra.",
           "examples": [
             {
-              "japanese": "どうして おくれたんですか。",
+              "japanese": "どうして {遅|おく}れたんですか。",
               "vietnamese": "Tại sao bạn lại đến muộn vậy?"
             },
             {
-              "japanese": "どうして べんきょうしないんですか。",
+              "japanese": "どうして {勉強|べんきょう}しないんですか。",
               "vietnamese": "Tại sao bạn lại không học vậy?"
             },
             {
-              "japanese": "どうして ねないんですか。",
+              "japanese": "どうして {寝|ね}ないんですか。",
               "vietnamese": "Tại sao bạn lại không ngủ vậy?"
             }
           ]
@@ -119,12 +119,12 @@
           "detail": "Câu hỏi dùng んですか thì câu trả lời cũng dùng んです.",
           "examples": [
             {
-              "japanese": "べんきょうが おわったんです。",
+              "japanese": "{勉強|べんきょう}が {終|お}わったんです。",
               "vietnamese": "Vì tôi học xong rồi.",
               "note": "Trả lời cho どうして べんきょうしないんですか。"
             },
             {
-              "japanese": "びょうきなんです。",
+              "japanese": "{病気|びょうき}なんです。",
               "vietnamese": "Vì tôi bị ốm.",
               "note": "Trả lời cho どうしたんですか。"
             }
@@ -135,7 +135,7 @@
           "detail": "Từ chối xong thì thêm một câu んです để người nghe hiểu vì sao.",
           "examples": [
             {
-              "japanese": "すみません、ちょっと ようじが あるんです。",
+              "japanese": "すみません、ちょっと {用事|ようじ}が あるんです。",
               "vietnamese": "Xin lỗi, tôi có chút việc bận.",
               "note": "Từ chối lời mời いっしょに おちゃを のみに いきませんか。"
             }
@@ -146,7 +146,7 @@
           "detail": "Nêu hoàn cảnh bằng んですが rồi mới nói ra điều mình muốn.",
           "examples": [
             {
-              "japanese": "ここは わからないんですが、ちょっと おしえて いただけませんか。",
+              "japanese": "ここは わからないんですが、ちょっと {教|おし}えて いただけませんか。",
               "vietnamese": "Chỗ này tôi không hiểu, chỉ giúp tôi một chút được không ạ?"
             }
           ]
@@ -171,19 +171,19 @@
           "detail": "Nêu hoàn cảnh bằng ～んですが, rồi nhờ bằng ～ていただけませんか.",
           "examples": [
             {
-              "japanese": "かいしゃへ いきたいんですが、おしえて いただけませんか。",
+              "japanese": "{会社|かいしゃ}へ {行|い}きたいんですが、{教|おし}えて いただけませんか。",
               "vietnamese": "Tôi muốn đến công ty, anh chỉ đường giúp tôi được không ạ?"
             },
             {
-              "japanese": "レポートを かいたんですが、チェックして いただけませんか。",
+              "japanese": "レポートを {書|か}いたんですが、チェックして いただけませんか。",
               "vietnamese": "Tôi đã viết xong báo cáo, anh kiểm tra giúp tôi được không ạ?"
             },
             {
-              "japanese": "みちが わからないんですが、えきまで あんないして いただけませんか。",
+              "japanese": "{道|みち}が わからないんですが、{駅|えき}まで {案内|あんない}して いただけませんか。",
               "vietnamese": "Tôi không biết đường, anh dẫn tôi đến ga giúp được không ạ?"
             },
             {
-              "japanese": "せんせい、もう いちど せつめいして いただけませんか。",
+              "japanese": "{先生|せんせい}、もう {一度|いちど} {説明|せつめい}して いただけませんか。",
               "vietnamese": "Thưa thầy, thầy giải thích lại một lần nữa giúp em được không ạ?"
             }
           ]
@@ -208,19 +208,19 @@
           "detail": "Nêu hoàn cảnh trước, hỏi sau.",
           "examples": [
             {
-              "japanese": "あたらしい でんわを かいたいんですが、どこで かったら いいですか。",
+              "japanese": "{新|あたら}しい {電話|でんわ}を {買|か}いたいんですが、どこで {買|か}ったら いいですか。",
               "vietnamese": "Tôi muốn mua điện thoại mới, nên mua ở đâu thì được nhỉ?"
             },
             {
-              "japanese": "おかねを なくしたんですが、どうしたら いいですか。",
+              "japanese": "お{金|かね}を なくしたんですが、どうしたら いいですか。",
               "vietnamese": "Tôi bị mất tiền, tôi nên làm thế nào đây?"
             },
             {
-              "japanese": "ともだちが けっこんするんですが、どんな プレゼントを かったら いいですか。",
+              "japanese": "{友達|ともだち}が {結婚|けっこん}するんですが、どんな プレゼントを {買|か}ったら いいですか。",
               "vietnamese": "Bạn tôi sắp cưới, tôi nên mua quà gì thì được nhỉ?"
             },
             {
-              "japanese": "にほんへ りゅうがくしたいんですが、なにを べんきょうしたら いいですか。",
+              "japanese": "{日本|にほん}へ {留学|りゅうがく}したいんですが、{何|なに}を {勉強|べんきょう}したら いいですか。",
               "vietnamese": "Tôi muốn đi du học Nhật, tôi nên học gì thì được nhỉ?"
             }
           ]
@@ -240,11 +240,11 @@
           "title": "Nói về thứ vừa được nhắc tới",
           "examples": [
             {
-              "japanese": "よく カラオケに いきますか。",
+              "japanese": "よく カラオケに {行|い}きますか。",
               "vietnamese": "Anh có hay đi karaoke không?"
             },
             {
-              "japanese": "いいえ、あまり いきません。カラオケは すきじゃ ないんです。",
+              "japanese": "いいえ、あまり {行|い}きません。カラオケは {好|す}きじゃ ないんです。",
               "vietnamese": "Không, tôi ít đi. Tôi không thích karaoke."
             }
           ]

@@ -15,15 +15,15 @@
           "detail": "Vượt quá mức nên không tốt.",
           "examples": [
             {
-              "japanese": "ゆうべ、おさけを のみすぎました。",
+              "japanese": "ゆうべ、お{酒|さけ}を {飲|の}みすぎました。",
               "vietnamese": "Tối qua tôi uống rượu quá nhiều."
             },
             {
-              "japanese": "ふくを かいすぎました。",
+              "japanese": "{服|ふく}を {買|か}いすぎました。",
               "vietnamese": "Tôi đã mua quá nhiều quần áo."
             },
             {
-              "japanese": "つかれすぎたので、なにも たべたく なかったです。",
+              "japanese": "{疲|つか}れすぎたので、{何|なに}も {食|た}べたく なかったです。",
               "vietnamese": "Vì mệt quá nên tôi chẳng muốn ăn gì."
             }
           ]
@@ -33,7 +33,7 @@
           "detail": "Dùng với tính từ.",
           "examples": [
             {
-              "japanese": "この かばんは たかすぎます。",
+              "japanese": "この かばんは {高|たか}すぎます。",
               "vietnamese": "Cái cặp này đắt quá."
             }
           ]
@@ -55,11 +55,11 @@
           "detail": "Dùng にくい.",
           "examples": [
             {
-              "japanese": "この パソコンは つかいにくいです。",
+              "japanese": "この パソコンは {使|つか}いにくいです。",
               "vietnamese": "Cái máy tính này khó dùng."
             },
             {
-              "japanese": "あめの ひは せんたくものが かわきにくいです。",
+              "japanese": "{雨|あめ}の {日|ひ}は {洗濯物|せんたくもの}が {乾|かわ}きにくいです。",
               "vietnamese": "Ngày mưa thì quần áo giặt khó khô."
             }
           ]
@@ -69,11 +69,11 @@
           "detail": "Dùng やすい.",
           "examples": [
             {
-              "japanese": "しろい シャツは よごれやすいです。",
+              "japanese": "{白|しろ}い シャツは {汚|よご}れやすいです。",
               "vietnamese": "Áo sơ mi trắng thì dễ bẩn."
             },
             {
-              "japanese": "かのじょの こえは ききやすいです。",
+              "japanese": "{彼女|かのじょ}の {声|こえ}は {聞|き}きやすいです。",
               "vietnamese": "Giọng cô ấy rất dễ nghe."
             }
           ]
@@ -105,15 +105,15 @@
           "detail": "Có người chủ động tác động.",
           "examples": [
             {
-              "japanese": "おとを おおきく します。",
+              "japanese": "{音|おと}を {大|おお}きく します。",
               "vietnamese": "Tôi vặn âm thanh to lên."
             },
             {
-              "japanese": "かんたんに して ください。",
+              "japanese": "{簡単|かんたん}に して ください。",
               "vietnamese": "Hãy làm cho đơn giản hơn đi."
             },
             {
-              "japanese": "にばいに して ください。",
+              "japanese": "{二倍|にばい}に して ください。",
               "vietnamese": "Hãy tăng lên gấp đôi."
             }
           ]
@@ -127,7 +127,7 @@
               "vietnamese": "Tôi chọn mì ramen."
             },
             {
-              "japanese": "かいぎは あしたに します。",
+              "japanese": "{会議|かいぎ}は {明日|あした}に します。",
               "vietnamese": "Cuộc họp để sang ngày mai."
             }
           ]

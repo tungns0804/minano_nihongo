@@ -61,15 +61,15 @@
           "detail": "A thì tất nhiên B.",
           "examples": [
             {
-              "japanese": "あきに なれば、はの いろが かわります。",
+              "japanese": "{秋|あき}に なれば、{葉|は}の {色|いろ}が {変|か}わります。",
               "vietnamese": "Cứ sang thu là lá đổi màu."
             },
             {
-              "japanese": "この しけんに ごうかくすれば、だいがくに はいれます。",
+              "japanese": "この {試験|しけん}に {合格|ごうかく}すれば、{大学|だいがく}に {入|はい}れます。",
               "vietnamese": "Nếu đỗ kỳ thi này thì vào được đại học."
             },
             {
-              "japanese": "いしゃの いう とおりに くすりを のめば、びょうきが なおります。",
+              "japanese": "{医者|いしゃ}の {言|い}う とおりに {薬|くすり}を {飲|の}めば、{病気|びょうき}が {治|なお}ります。",
               "vietnamese": "Nếu uống thuốc theo đúng lời bác sĩ thì bệnh sẽ khỏi."
             }
           ]
@@ -79,15 +79,15 @@
           "detail": "Vế sau là ý định của mình.",
           "examples": [
             {
-              "japanese": "あした、あめなら かいしゃを やすもうと おもいます。",
+              "japanese": "{明日|あした}、{雨|あめ}なら {会社|かいしゃ}を {休|やす}もうと {思|おも}います。",
               "vietnamese": "Nếu mai mưa thì tôi định nghỉ làm."
             },
             {
-              "japanese": "やすければ、かいます。",
+              "japanese": "{安|やす}ければ、{買|か}います。",
               "vietnamese": "Nếu rẻ thì tôi mua."
             },
             {
-              "japanese": "ほかの いけんが なければ、おわりましょう。",
+              "japanese": "{他|ほか}の {意見|いけん}が なければ、{終|お}わりましょう。",
               "vietnamese": "Nếu không còn ý kiến nào khác thì ta kết thúc thôi."
             }
           ]
@@ -108,7 +108,7 @@
           "detail": "Trả lời có trọng tâm.",
           "examples": [
             {
-              "japanese": "ペットなら、いぬや ねこなど かえますよ。",
+              "japanese": "ペットなら、{犬|いぬ}や {猫|ねこ}など {飼|か}えますよ。",
               "vietnamese": "Nếu là thú cưng thì chó với mèo nuôi được đấy.",
               "note": "Trả lời cho この マンションで ペットが かえますか。"
             }
@@ -128,7 +128,7 @@
           "detail": "Nêu hoàn cảnh rồi hỏi.",
           "examples": [
             {
-              "japanese": "さいふを なくして しまったんですが、どう すれば いいですか。",
+              "japanese": "{財布|さいふ}を なくして しまったんですが、どう すれば いいですか。",
               "vietnamese": "Tôi trót đánh mất ví rồi, nên làm thế nào đây?"
             }
           ]
@@ -150,15 +150,15 @@
           "detail": "Hai vế cùng tăng.",
           "examples": [
             {
-              "japanese": "おおければ おおいほど いいです。",
+              "japanese": "{多|おお}ければ {多|おお}いほど いいです。",
               "vietnamese": "Càng nhiều càng tốt."
             },
             {
-              "japanese": "たべれば たべるほど ふとります。",
+              "japanese": "{食|た}べれば {食|た}べるほど {太|ふと}ります。",
               "vietnamese": "Càng ăn càng béo."
             },
             {
-              "japanese": "べんきょうすれば するほど じょうずに なります。",
+              "japanese": "{勉強|べんきょう}すれば するほど {上手|じょうず}に なります。",
               "vietnamese": "Càng học càng giỏi lên."
             }
           ]
@@ -178,12 +178,12 @@
           "title": "Hỏi tế nhị",
           "examples": [
             {
-              "japanese": "２、３にち りょこうを しようと おもって いるんですが、どこか いい ところは ありませんか。",
+              "japanese": "２、３{日|にち} {旅行|りょこう}を しようと {思|おも}って いるんですが、どこか いい ところは ありませんか。",
               "vietnamese": "Tôi định đi du lịch 2, 3 ngày, anh có biết chỗ nào hay không?",
               "reading": "にさんにち りょこうを しようと おもって いるんですが、どこか いい ところは ありませんか。"
             },
             {
-              "japanese": "もう すこし やすい へやは ありませんか。",
+              "japanese": "もう {少|すこ}し {安|やす}い {部屋|へや}は ありませんか。",
               "vietnamese": "Có phòng nào rẻ hơn một chút không ạ?"
             }
           ]

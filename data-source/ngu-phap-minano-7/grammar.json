@@ -25,19 +25,19 @@
           "detail": "Công cụ đứng trước で.",
           "examples": [
             {
-              "japanese": "はしで ごはんを たべます。",
+              "japanese": "{箸|はし}で ご{飯|はん}を {食|た}べます。",
               "vietnamese": "Tôi ăn cơm bằng đũa."
             },
             {
-              "japanese": "はさみで かみを きります。",
+              "japanese": "はさみで {紙|かみ}を {切|き}ります。",
               "vietnamese": "Tôi cắt giấy bằng kéo."
             },
             {
-              "japanese": "パソコンで レポートを かきます。",
+              "japanese": "パソコンで レポートを {書|か}きます。",
               "vietnamese": "Tôi viết báo cáo bằng máy tính."
             },
             {
-              "japanese": "なにで ごはんを たべますか。",
+              "japanese": "{何|なに}で ご{飯|はん}を {食|た}べますか。",
               "vietnamese": "Anh ăn cơm bằng gì vậy?"
             }
           ]
@@ -47,11 +47,11 @@
           "detail": "Tên ngôn ngữ cũng đứng trước で.",
           "examples": [
             {
-              "japanese": "えいごで レポートを かきます。",
+              "japanese": "{英語|えいご}で レポートを {書|か}きます。",
               "vietnamese": "Tôi viết báo cáo bằng tiếng Anh."
             },
             {
-              "japanese": "にほんごで てがみを かきました。",
+              "japanese": "{日本語|にほんご}で {手紙|てがみ}を {書|か}きました。",
               "vietnamese": "Tôi đã viết thư bằng tiếng Nhật."
             }
           ]
@@ -72,7 +72,7 @@
           "detail": "Từ cần hỏi đặt trong ngoặc kép.",
           "examples": [
             {
-              "japanese": "「ありがとう」は えいごで なんですか。",
+              "japanese": "「ありがとう」は {英語|えいご}で {何|なん}ですか。",
               "vietnamese": "Từ 'arigatou' trong tiếng Anh là gì?"
             },
             {
@@ -80,7 +80,7 @@
               "vietnamese": "Là 'Thank you'."
             },
             {
-              "japanese": "「こいびと」は ベトナムごで なんですか。",
+              "japanese": "「{恋人|こいびと}」は ベトナム{語|ご}で {何|なん}ですか。",
               "vietnamese": "Từ 'koibito' trong tiếng Việt là gì?"
             }
           ]
@@ -102,20 +102,20 @@
           "detail": "Người nhận đứng trước に, vật trước を.",
           "examples": [
             {
-              "japanese": "わたしは やまださんに はなを あげました。",
+              "japanese": "{私|わたし}は {山田|やまだ}さんに {花|はな}を あげました。",
               "vietnamese": "Tôi đã tặng hoa cho chị Yamada."
             },
             {
-              "japanese": "ミラーさんは アンさんに ほんを あげます。",
+              "japanese": "ミラーさんは アンさんに {本|ほん}を あげます。",
               "vietnamese": "Anh Miller tặng sách cho chị An."
             },
             {
-              "japanese": "ともだちに ５０００えんを かしました。",
+              "japanese": "{友達|ともだち}に ５０００{円|えん}を {貸|か}しました。",
               "vietnamese": "Tôi đã cho bạn mượn 5.000 yên.",
               "reading": "ともだちに ごせんえんを かしました。"
             },
             {
-              "japanese": "だれに でんわを かけましたか。",
+              "japanese": "だれに {電話|でんわ}を かけましたか。",
               "vietnamese": "Anh đã gọi điện cho ai vậy?"
             }
           ]
@@ -153,19 +153,19 @@
           "detail": "Người cho đứng trước に.",
           "examples": [
             {
-              "japanese": "わたしは アンさんに はなを もらいました。",
+              "japanese": "{私|わたし}は アンさんに {花|はな}を もらいました。",
               "vietnamese": "Tôi đã nhận hoa từ chị An."
             },
             {
-              "japanese": "ともだちに じしょを かりました。",
+              "japanese": "{友達|ともだち}に {辞書|じしょ}を {借|か}りました。",
               "vietnamese": "Tôi đã mượn từ điển của bạn."
             },
             {
-              "japanese": "わたしは たなかせんせいに にほんごを ならいました。",
+              "japanese": "{私|わたし}は {田中先生|たなかせんせい}に {日本語|にほんご}を {習|なら}いました。",
               "vietnamese": "Tôi đã học tiếng Nhật từ thầy Tanaka."
             },
             {
-              "japanese": "かいしゃから パソコンを もらいました。",
+              "japanese": "{会社|かいしゃ}から パソコンを もらいました。",
               "vietnamese": "Tôi đã được công ty cấp cho một chiếc máy tính.",
               "note": "Bên cho là tổ chức nên dùng から."
             }
@@ -190,11 +190,11 @@
           "detail": "Cặp câu cố định, học thuộc cả hai vế.",
           "examples": [
             {
-              "japanese": "もう ひるごはんを たべましたか。",
+              "japanese": "もう {昼|ひる}ご{飯|はん}を {食|た}べましたか。",
               "vietnamese": "Anh ăn trưa chưa?"
             },
             {
-              "japanese": "はい、もう たべました。",
+              "japanese": "はい、もう {食|た}べました。",
               "vietnamese": "Vâng, tôi ăn rồi."
             },
             {
@@ -202,7 +202,7 @@
               "vietnamese": "Chưa, tôi vẫn chưa ăn."
             },
             {
-              "japanese": "もう てがみを おくりました。",
+              "japanese": "もう {手紙|てがみ}を {送|おく}りました。",
               "vietnamese": "Tôi đã gửi thư rồi."
             }
           ]
@@ -231,7 +231,7 @@
               "note": "Đầy đủ: この スプーンは すてきですね。"
             },
             {
-              "japanese": "コーヒー、もう いっぱい いかがですか。",
+              "japanese": "コーヒー、もう {一杯|いっぱい} いかがですか。",
               "vietnamese": "Anh dùng thêm một cốc cà phê nhé?",
               "note": "Đầy đủ: コーヒーを もう いっぱい いかがですか。"
             }

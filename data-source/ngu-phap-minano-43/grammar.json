@@ -19,15 +19,15 @@
           "detail": "Dùng với động từ.",
           "examples": [
             {
-              "japanese": "もうすぐ さくらが さきそうですね。",
+              "japanese": "もうすぐ {桜|さくら}が {咲|さ}きそうですね。",
               "vietnamese": "Hoa anh đào có vẻ sắp nở rồi nhỉ."
             },
             {
-              "japanese": "いまにも あめが ふりそうです。",
+              "japanese": "{今|いま}にも {雨|あめ}が {降|ふ}りそうです。",
               "vietnamese": "Trời có vẻ sắp mưa đến nơi rồi."
             },
             {
-              "japanese": "たてものが たおれそうですよ。",
+              "japanese": "{建物|たてもの}が {倒|たお}れそうですよ。",
               "vietnamese": "Toà nhà có vẻ sắp đổ đấy."
             }
           ]
@@ -37,15 +37,15 @@
           "detail": "Dùng với tính từ.",
           "examples": [
             {
-              "japanese": "この りょうりは からそうです。",
+              "japanese": "この {料理|りょうり}は {辛|から}そうです。",
               "vietnamese": "Món này trông có vẻ cay."
             },
             {
-              "japanese": "さむそうですね。まどを しめましょうか。",
+              "japanese": "{寒|さむ}そうですね。{窓|まど}を {閉|し}めましょうか。",
               "vietnamese": "Trông bạn có vẻ lạnh nhỉ. Tôi đóng cửa sổ nhé?"
             },
             {
-              "japanese": "となりの ひとは しんせつそうです。",
+              "japanese": "{隣|となり}の {人|ひと}は {親切|しんせつ}そうです。",
               "vietnamese": "Người bên cạnh trông có vẻ tử tế."
             }
           ]
@@ -67,15 +67,15 @@
           "detail": "Đi một lát rồi về.",
           "examples": [
             {
-              "japanese": "ちょっと たべものを かって きます。",
+              "japanese": "ちょっと {食|た}べ{物|もの}を {買|か}って きます。",
               "vietnamese": "Tôi đi mua chút đồ ăn rồi quay lại ngay."
             },
             {
-              "japanese": "きょうしつに とけいを わすれたので、ちょっと とって きます。",
+              "japanese": "{教室|きょうしつ}に {時計|とけい}を {忘|わす}れたので、ちょっと {取|と}って きます。",
               "vietnamese": "Vì quên đồng hồ ở lớp nên tôi đi lấy rồi quay lại."
             },
             {
-              "japanese": "あんないしょは いちまいしか ないので、コピーして きます。",
+              "japanese": "{案内書|あんないしょ}は {一枚|いちまい}しか ないので、コピーして きます。",
               "vietnamese": "Vì tờ hướng dẫn chỉ còn một tờ nên tôi đi photo rồi quay lại."
             }
           ]
@@ -85,11 +85,11 @@
           "detail": "Không cần nói ra việc làm ở nơi đó.",
           "examples": [
             {
-              "japanese": "ゆうびんきょくへ いって きます。",
+              "japanese": "{郵便局|ゆうびんきょく}へ {行|い}って きます。",
               "vietnamese": "Tôi đi bưu điện rồi về."
             },
             {
-              "japanese": "ちょっと でかけて きます。",
+              "japanese": "ちょっと {出|で}かけて きます。",
               "vietnamese": "Tôi đi ra ngoài một chút rồi về."
             }
           ]
@@ -122,11 +122,11 @@
           "detail": "Thân mật nhưng vẫn lịch sự.",
           "examples": [
             {
-              "japanese": "おべんとうを かって くれませんか。",
+              "japanese": "お{弁当|べんとう}を {買|か}って くれませんか。",
               "vietnamese": "Mua giúp tôi hộp cơm được không?"
             },
             {
-              "japanese": "かさを わすれましたので、かして くれませんか。",
+              "japanese": "{傘|かさ}を {忘|わす}れましたので、{貸|か}して くれませんか。",
               "vietnamese": "Tôi quên ô rồi, cho tôi mượn được không?"
             }
           ]

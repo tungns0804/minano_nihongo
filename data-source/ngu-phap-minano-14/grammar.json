@@ -30,15 +30,15 @@
           "detail": "Nhận nhóm rồi mới chia được thể て.",
           "examples": [
             {
-              "japanese": "かきます は １グループです。",
+              "japanese": "{書|か}きます は １グループです。",
               "vietnamese": "Động từ kakimasu thuộc nhóm I."
             },
             {
-              "japanese": "たべます は ２グループです。",
+              "japanese": "{食|た}べます は ２グループです。",
               "vietnamese": "Động từ tabemasu thuộc nhóm II."
             },
             {
-              "japanese": "べんきょうします は ３グループです。",
+              "japanese": "{勉強|べんきょう}します は ３グループです。",
               "vietnamese": "Động từ benkyou shimasu thuộc nhóm III."
             }
           ]
@@ -84,15 +84,15 @@
           "detail": "Xác định nhóm trước, rồi áp luật.",
           "examples": [
             {
-              "japanese": "かいます → かって",
+              "japanese": "{買|か}います → {買|か}って",
               "vietnamese": "kaimasu chuyển thành katte."
             },
             {
-              "japanese": "のみます → のんで",
+              "japanese": "{飲|の}みます → {飲|の}んで",
               "vietnamese": "nomimasu chuyển thành nonde."
             },
             {
-              "japanese": "いきます → いって",
+              "japanese": "{行|い}きます → {行|い}って",
               "vietnamese": "ikimasu chuyển thành itte."
             }
           ]
@@ -114,15 +114,15 @@
           "detail": "Thêm すみませんが ở đầu cho lịch sự.",
           "examples": [
             {
-              "japanese": "すみませんが、しおを とって ください。",
+              "japanese": "すみませんが、{塩|しお}を {取|と}って ください。",
               "vietnamese": "Xin lỗi, anh lấy giúp tôi lọ muối với."
             },
             {
-              "japanese": "この かんじの よみかたを おしえて ください。",
+              "japanese": "この {漢字|かんじ}の {読|よ}み{方|かた}を {教|おし}えて ください。",
               "vietnamese": "Anh dạy tôi cách đọc chữ Hán này với."
             },
             {
-              "japanese": "ゆっくり はなして ください。",
+              "japanese": "ゆっくり {話|はな}して ください。",
               "vietnamese": "Anh nói chậm lại giúp tôi."
             }
           ]
@@ -132,11 +132,11 @@
           "detail": "Đi kèm どうぞ thì thành lời mời.",
           "examples": [
             {
-              "japanese": "どうぞ たくさん たべて ください。",
+              "japanese": "どうぞ たくさん {食|た}べて ください。",
               "vietnamese": "Mời anh ăn thật nhiều vào."
             },
             {
-              "japanese": "ここに なまえを かいて ください。",
+              "japanese": "ここに {名前|なまえ}を {書|か}いて ください。",
               "vietnamese": "Anh viết tên vào đây giúp tôi."
             }
           ]
@@ -157,19 +157,19 @@
           "detail": "Hay dùng khi gọi điện hỏi thăm.",
           "examples": [
             {
-              "japanese": "ミラーさんは いま でんわを かけて います。",
+              "japanese": "ミラーさんは {今|いま} {電話|でんわ}を かけて います。",
               "vietnamese": "Anh Miller đang gọi điện thoại."
             },
             {
-              "japanese": "いま なにを して いますか。",
+              "japanese": "{今|いま} {何|なに}を して いますか。",
               "vietnamese": "Bây giờ anh đang làm gì vậy?"
             },
             {
-              "japanese": "ごはんを たべて います。",
+              "japanese": "ご{飯|はん}を {食|た}べて います。",
               "vietnamese": "Tôi đang ăn cơm."
             },
             {
-              "japanese": "あめが ふって います。",
+              "japanese": "{雨|あめ}が {降|ふ}って います。",
               "vietnamese": "Trời đang mưa."
             }
           ]
@@ -191,15 +191,15 @@
           "detail": "Chủ ngữ ngầm hiểu là わたし.",
           "examples": [
             {
-              "japanese": "にもつを もちましょうか。",
+              "japanese": "{荷物|にもつ}を {持|も}ちましょうか。",
               "vietnamese": "Để tôi xách hành lý giúp anh nhé?"
             },
             {
-              "japanese": "ええ、おねがいします。",
+              "japanese": "ええ、お{願|ねが}いします。",
               "vietnamese": "Vâng, phiền anh."
             },
             {
-              "japanese": "いいえ、けっこうです。",
+              "japanese": "いいえ、{結構|けっこう}です。",
               "vietnamese": "Không, không cần đâu ạ."
             },
             {
@@ -224,7 +224,7 @@
           "detail": "Thời tiết, sự có mặt của ai đó.",
           "examples": [
             {
-              "japanese": "あ、あめが ふって いますね。",
+              "japanese": "あ、{雨|あめ}が {降|ふ}って いますね。",
               "vietnamese": "Ồ, trời đang mưa nhỉ."
             },
             {
@@ -249,11 +249,11 @@
           "detail": "Bỏ đi thì nghe kém lịch sự hẳn.",
           "examples": [
             {
-              "japanese": "すみませんが、ちょっと まって ください。",
+              "japanese": "すみませんが、ちょっと {待|ま}って ください。",
               "vietnamese": "Xin lỗi, anh đợi một chút nhé."
             },
             {
-              "japanese": "しつれいですが、おくには どちらですか。",
+              "japanese": "{失礼|しつれい}ですが、お{国|くに}は どちらですか。",
               "vietnamese": "Xin lỗi, anh là người nước nào ạ?"
             }
           ]

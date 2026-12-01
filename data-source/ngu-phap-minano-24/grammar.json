@@ -30,15 +30,15 @@
           "detail": "Phần わたしに thường được lược.",
           "examples": [
             {
-              "japanese": "ミラーさんが わたしに クリスマスカードを くれました。",
+              "japanese": "ミラーさんが {私|わたし}に クリスマスカードを くれました。",
               "vietnamese": "Anh Miller đã tặng tôi tấm thiệp Giáng sinh."
             },
             {
-              "japanese": "ともだちが おいしい おかしを くれました。",
+              "japanese": "{友達|ともだち}が おいしい お{菓子|かし}を くれました。",
               "vietnamese": "Bạn tôi đã cho tôi món bánh ngon."
             },
             {
-              "japanese": "ちちが たんじょうびに とけいを くれました。",
+              "japanese": "{父|ちち}が {誕生日|たんじょうび}に {時計|とけい}を くれました。",
               "vietnamese": "Bố đã tặng tôi chiếc đồng hồ vào ngày sinh nhật."
             }
           ]
@@ -63,15 +63,15 @@
           "detail": "Người được giúp đi với に.",
           "examples": [
             {
-              "japanese": "わたしは ともだちに ほんを かして あげました。",
+              "japanese": "{私|わたし}は {友達|ともだち}に {本|ほん}を {貸|か}して あげました。",
               "vietnamese": "Tôi đã cho bạn mượn sách."
             },
             {
-              "japanese": "テレサちゃんに おりがみを おしえて あげました。",
+              "japanese": "テレサちゃんに {折|お}り{紙|がみ}を {教|おし}えて あげました。",
               "vietnamese": "Tôi đã dạy bé Teresa cách gấp giấy origami."
             },
             {
-              "japanese": "ともだちを えきまで おくって あげました。",
+              "japanese": "{友達|ともだち}を {駅|えき}まで {送|おく}って あげました。",
               "vietnamese": "Tôi đã tiễn bạn ra tận nhà ga."
             }
           ]
@@ -93,15 +93,15 @@
           "detail": "Người làm giúp đi với に.",
           "examples": [
             {
-              "japanese": "わたしは やまださんに としょかんの でんわばんごうを おしえて もらいました。",
+              "japanese": "{私|わたし}は {山田|やまだ}さんに {図書館|としょかん}の {電話番号|でんわばんごう}を {教|おし}えて もらいました。",
               "vietnamese": "Tôi đã được anh Yamada cho biết số điện thoại của thư viện."
             },
             {
-              "japanese": "ともだちに にほんごを なおして もらいました。",
+              "japanese": "{友達|ともだち}に {日本語|にほんご}を {直|なお}して もらいました。",
               "vietnamese": "Tôi đã được bạn sửa lại tiếng Nhật cho."
             },
             {
-              "japanese": "せんせいに しゅくだいを みて もらいました。",
+              "japanese": "{先生|せんせい}に {宿題|しゅくだい}を {見|み}て もらいました。",
               "vietnamese": "Tôi đã được thầy xem bài tập giúp."
             }
           ]
@@ -134,15 +134,15 @@
           "detail": "わたしに thường được lược bỏ.",
           "examples": [
             {
-              "japanese": "ともだちが くうこうまで むかえに きて くれました。",
+              "japanese": "{友達|ともだち}が {空港|くうこう}まで {迎|むか}えに {来|き}て くれました。",
               "vietnamese": "Bạn tôi đã ra tận sân bay đón tôi."
             },
             {
-              "japanese": "やまださんが ひっこしを てつだって くれました。",
+              "japanese": "{山田|やまだ}さんが {引|ひ}っ{越|こ}しを {手伝|てつだ}って くれました。",
               "vietnamese": "Anh Yamada đã giúp tôi chuyển nhà."
             },
             {
-              "japanese": "ははが セーターを おくって くれました。",
+              "japanese": "{母|はは}が セーターを {送|おく}って くれました。",
               "vietnamese": "Mẹ đã gửi cho tôi chiếc áo len."
             }
           ]
@@ -164,15 +164,15 @@
           "detail": "Cả câu hỏi lẫn câu trả lời đều dùng が.",
           "examples": [
             {
-              "japanese": "だれが てつだって くれましたか。",
+              "japanese": "だれが {手伝|てつだ}って くれましたか。",
               "vietnamese": "Ai đã giúp anh vậy?"
             },
             {
-              "japanese": "やまださんが てつだって くれました。",
+              "japanese": "{山田|やまだ}さんが {手伝|てつだ}って くれました。",
               "vietnamese": "Anh Yamada đã giúp tôi."
             },
             {
-              "japanese": "だれが この ケーキを つくりましたか。",
+              "japanese": "だれが この ケーキを {作|つく}りましたか。",
               "vietnamese": "Ai đã làm cái bánh này vậy?"
             }
           ]
@@ -196,7 +196,7 @@
               "vietnamese": "Rượu vang ngon nhỉ."
             },
             {
-              "japanese": "ええ、この ワインは さとうさんが くれました。",
+              "japanese": "ええ、この ワインは {佐藤|さとう}さんが くれました。",
               "vietnamese": "Vâng, chai này là chị Sato tặng tôi đấy."
             }
           ]

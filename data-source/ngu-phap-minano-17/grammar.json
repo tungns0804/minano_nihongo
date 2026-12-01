@@ -30,15 +30,15 @@
           "detail": "Xác định nhóm rồi áp luật.",
           "examples": [
             {
-              "japanese": "のみます → のまない",
+              "japanese": "{飲|の}みます → {飲|の}まない",
               "vietnamese": "nomimasu chuyển thành nomanai."
             },
             {
-              "japanese": "すいます → すわない",
+              "japanese": "{吸|す}います → {吸|す}わない",
               "vietnamese": "suimasu chuyển thành suwanai."
             },
             {
-              "japanese": "きます → こない",
+              "japanese": "{来|き}ます → {来|こ}ない",
               "vietnamese": "kimasu chuyển thành konai."
             }
           ]
@@ -60,15 +60,15 @@
           "detail": "Hay dùng trong bệnh viện, trong lớp học.",
           "examples": [
             {
-              "japanese": "ここで しゃしんを とらないで ください。",
+              "japanese": "ここで {写真|しゃしん}を {撮|と}らないで ください。",
               "vietnamese": "Xin đừng chụp ảnh ở đây."
             },
             {
-              "japanese": "しんぱいしないで ください。",
+              "japanese": "{心配|しんぱい}しないで ください。",
               "vietnamese": "Anh đừng lo lắng."
             },
             {
-              "japanese": "この ことは だれにも いわないで ください。",
+              "japanese": "この ことは だれにも {言|い}わないで ください。",
               "vietnamese": "Chuyện này anh đừng nói với ai nhé."
             }
           ]
@@ -93,16 +93,16 @@
           "detail": "Quy định, nghĩa vụ, lịch trình.",
           "examples": [
             {
-              "japanese": "くすりを のまなければ なりません。",
+              "japanese": "{薬|くすり}を {飲|の}まなければ なりません。",
               "vietnamese": "Tôi phải uống thuốc."
             },
             {
-              "japanese": "あした ７じに こなければ なりません。",
+              "japanese": "{明日|あした} ７{時|じ}に {来|こ}なければ なりません。",
               "vietnamese": "Ngày mai tôi phải đến lúc 7 giờ.",
               "reading": "あした しちじに こなければ なりません。"
             },
             {
-              "japanese": "どようびまでに ほんを かえさなければ なりません。",
+              "japanese": "{土曜日|どようび}までに {本|ほん}を {返|かえ}さなければ なりません。",
               "vietnamese": "Phải trả sách trước thứ Bảy."
             }
           ]
@@ -136,15 +136,15 @@
           "detail": "Giải tỏa lo lắng của người nghe.",
           "examples": [
             {
-              "japanese": "あした こなくても いいです。",
+              "japanese": "{明日|あした} {来|こ}なくても いいです。",
               "vietnamese": "Ngày mai anh không cần đến cũng được."
             },
             {
-              "japanese": "くつを ぬがなくても いいです。",
+              "japanese": "{靴|くつ}を {脱|ぬ}がなくても いいです。",
               "vietnamese": "Anh không cần cởi giày đâu."
             },
             {
-              "japanese": "レポートは きょう ださなくても いいですか。",
+              "japanese": "レポートは {今日|きょう} {出|だ}さなくても いいですか。",
               "vietnamese": "Báo cáo hôm nay không nộp cũng được ạ?"
             }
           ]
@@ -166,11 +166,11 @@
           "detail": "を biến mất khi tân ngữ lên làm chủ đề.",
           "examples": [
             {
-              "japanese": "レポートは あした ださなければ なりません。",
+              "japanese": "レポートは {明日|あした} {出|だ}さなければ なりません。",
               "vietnamese": "Báo cáo thì ngày mai phải nộp."
             },
             {
-              "japanese": "コーヒーは のみますが、おさけは のみません。",
+              "japanese": "コーヒーは {飲|の}みますが、お{酒|さけ}は {飲|の}みません。",
               "vietnamese": "Cà phê thì tôi uống nhưng rượu thì không."
             }
           ]
@@ -201,11 +201,11 @@
           "detail": "Đi với động từ chỉ việc xảy ra một lần.",
           "examples": [
             {
-              "japanese": "レポートは きんようびまでに ださなければ なりません。",
+              "japanese": "レポートは {金曜日|きんようび}までに {出|だ}さなければ なりません。",
               "vietnamese": "Báo cáo phải nộp trước thứ Sáu."
             },
             {
-              "japanese": "１０じまでに かえって ください。",
+              "japanese": "１０{時|じ}までに {帰|かえ}って ください。",
               "vietnamese": "Anh hãy về trước 10 giờ nhé.",
               "reading": "じゅうじまでに かえって ください。"
             }

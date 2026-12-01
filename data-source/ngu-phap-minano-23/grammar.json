@@ -43,15 +43,15 @@
           "detail": "Vế sau quyết định thì của cả câu.",
           "examples": [
             {
-              "japanese": "こどもの とき、よく かわで およぎました。",
+              "japanese": "{子|こ}どもの とき、よく {川|かわ}で {泳|およ}ぎました。",
               "vietnamese": "Hồi bé tôi hay bơi ở sông."
             },
             {
-              "japanese": "ひまな とき、うちへ あそびに きませんか。",
+              "japanese": "{暇|ひま}な とき、うちへ {遊|あそ}びに {来|き}ませんか。",
               "vietnamese": "Lúc nào rảnh anh đến nhà tôi chơi nhé?"
             },
             {
-              "japanese": "からだの ちょうしが わるい とき、この くすりを のみます。",
+              "japanese": "{体|からだ}の {調子|ちょうし}が {悪|わる}い とき、この {薬|くすり}を {飲|の}みます。",
               "vietnamese": "Lúc thấy trong người khó chịu thì tôi uống thuốc này."
             }
           ]
@@ -61,15 +61,15 @@
           "detail": "Chú ý trình tự trước sau.",
           "examples": [
             {
-              "japanese": "うちへ かえる とき、ケーキを かいます。",
+              "japanese": "うちへ {帰|かえ}る とき、ケーキを {買|か}います。",
               "vietnamese": "Trên đường về nhà tôi sẽ mua bánh."
             },
             {
-              "japanese": "うちへ かえった とき、「ただいま」と いいます。",
+              "japanese": "うちへ {帰|かえ}った とき、「ただいま」と {言|い}います。",
               "vietnamese": "Khi về đến nhà thì tôi nói 'tadaima'."
             },
             {
-              "japanese": "でかける とき、かぎを かけて ください。",
+              "japanese": "{出|で}かける とき、{鍵|かぎ}を かけて ください。",
               "vietnamese": "Lúc đi ra ngoài anh nhớ khóa cửa nhé."
             }
           ]
@@ -94,15 +94,15 @@
           "detail": "Bấm nút này thì ra kết quả kia.",
           "examples": [
             {
-              "japanese": "この ボタンを おすと、きっぷが でます。",
+              "japanese": "この ボタンを {押|お}すと、{切符|きっぷ}が {出|で}ます。",
               "vietnamese": "Ấn nút này thì vé sẽ ra."
             },
             {
-              "japanese": "みぎの ボタンを おすと、こうちゃが でます。",
+              "japanese": "{右|みぎ}の ボタンを {押|お}すと、{紅茶|こうちゃ}が {出|で}ます。",
               "vietnamese": "Ấn nút bên phải thì trà đen sẽ ra."
             },
             {
-              "japanese": "この つまみを まわすと、おとが おおきく なります。",
+              "japanese": "この つまみを {回|まわ}すと、{音|おと}が {大|おお}きく なります。",
               "vietnamese": "Vặn cái núm này thì âm thanh sẽ to lên."
             }
           ]
@@ -112,11 +112,11 @@
           "detail": "Đi thế này thì thấy thế kia.",
           "examples": [
             {
-              "japanese": "みぎへ まがると、ゆうびんきょくが あります。",
+              "japanese": "{右|みぎ}へ {曲|ま}がると、{郵便局|ゆうびんきょく}が あります。",
               "vietnamese": "Rẽ phải thì sẽ thấy bưu điện."
             },
             {
-              "japanese": "この みちを まっすぐ いくと、えきが あります。",
+              "japanese": "この {道|みち}を まっすぐ {行|い}くと、{駅|えき}が あります。",
               "vietnamese": "Đi thẳng con đường này thì sẽ thấy nhà ga."
             }
           ]
@@ -126,11 +126,11 @@
           "detail": "Chuyện luôn đúng, không phụ thuộc ý ai.",
           "examples": [
             {
-              "japanese": "はるに なると、さくらが さきます。",
+              "japanese": "{春|はる}に なると、{桜|さくら}が {咲|さ}きます。",
               "vietnamese": "Cứ đến mùa xuân là hoa anh đào nở."
             },
             {
-              "japanese": "まいにち れんしゅうしないと、じょうずに なりません。",
+              "japanese": "{毎日|まいにち} {練習|れんしゅう}しないと、{上手|じょうず}に なりません。",
               "vietnamese": "Không luyện tập hằng ngày thì không giỏi lên được.",
               "note": "Vế trước dùng thể ない ＋ と để nêu điều kiện phủ định."
             }
@@ -153,15 +153,15 @@
           "detail": "Mệnh đề phụ dùng が, mệnh đề chính dùng は.",
           "examples": [
             {
-              "japanese": "つまが びょうきの とき、かいしゃを やすみます。",
+              "japanese": "{妻|つま}が {病気|びょうき}の とき、{会社|かいしゃ}を {休|やす}みます。",
               "vietnamese": "Lúc vợ tôi bị ốm thì tôi nghỉ làm."
             },
             {
-              "japanese": "ともだちが きた とき、いっしょに ごはんを たべます。",
+              "japanese": "{友達|ともだち}が {来|き}た とき、{一緒|いっしょ}に ご{飯|はん}を {食|た}べます。",
               "vietnamese": "Lúc bạn đến thì chúng tôi cùng ăn cơm."
             },
             {
-              "japanese": "わたしが つくった りょうりは あまり おいしくないです。",
+              "japanese": "{私|わたし}が {作|つく}った {料理|りょうり}は あまり おいしくないです。",
               "vietnamese": "Món ăn tôi nấu không ngon lắm."
             }
           ]
@@ -181,11 +181,11 @@
           "title": "Cảm nhận tức thì",
           "examples": [
             {
-              "japanese": "おとが ちいさいです。",
+              "japanese": "{音|おと}が {小|ちい}さいです。",
               "vietnamese": "Âm thanh nhỏ quá."
             },
             {
-              "japanese": "きょうは かぜが つよいですね。",
+              "japanese": "{今日|きょう}は {風|かぜ}が {強|つよ}いですね。",
               "vietnamese": "Hôm nay gió mạnh nhỉ."
             }
           ]
@@ -204,15 +204,15 @@
           "title": "Đi qua một nơi",
           "examples": [
             {
-              "japanese": "こうえんを さんぽします。",
+              "japanese": "{公園|こうえん}を {散歩|さんぽ}します。",
               "vietnamese": "Tôi đi dạo trong công viên."
             },
             {
-              "japanese": "みちを わたります。",
+              "japanese": "{道|みち}を {渡|わた}ります。",
               "vietnamese": "Tôi băng qua đường."
             },
             {
-              "japanese": "こうさてんを みぎへ まがります。",
+              "japanese": "{交差点|こうさてん}を {右|みぎ}へ {曲|ま}がります。",
               "vietnamese": "Tôi rẽ phải ở ngã tư."
             }
           ]

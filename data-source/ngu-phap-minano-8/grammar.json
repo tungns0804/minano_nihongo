@@ -30,19 +30,19 @@
           "detail": "Chú ý hai kiểu chia khác nhau.",
           "examples": [
             {
-              "japanese": "この まちは おおきいです。",
+              "japanese": "この {町|まち}は {大|おお}きいです。",
               "vietnamese": "Thành phố này lớn."
             },
             {
-              "japanese": "この まちは おおきくないです。",
+              "japanese": "この {町|まち}は {大|おお}きくないです。",
               "vietnamese": "Thành phố này không lớn."
             },
             {
-              "japanese": "アンさんは しんせつです。",
+              "japanese": "アンさんは {親切|しんせつ}です。",
               "vietnamese": "Chị An tốt bụng."
             },
             {
-              "japanese": "この へやは きれいじゃ ありません。",
+              "japanese": "この {部屋|へや}は きれいじゃ ありません。",
               "vietnamese": "Căn phòng này không sạch đẹp."
             }
           ]
@@ -64,19 +64,19 @@
           "detail": "Nhớ thêm な với loại tính từ な.",
           "examples": [
             {
-              "japanese": "ミラーさんは おもしろい ひとです。",
+              "japanese": "ミラーさんは {面白|おもしろ}い {人|ひと}です。",
               "vietnamese": "Anh Miller là người thú vị."
             },
             {
-              "japanese": "この くるまは あたらしい くるまです。",
+              "japanese": "この {車|くるま}は {新|あたら}しい {車|くるま}です。",
               "vietnamese": "Chiếc xe này là xe mới."
             },
             {
-              "japanese": "アンさんは しんせつな ひとです。",
+              "japanese": "アンさんは {親切|しんせつ}な {人|ひと}です。",
               "vietnamese": "Chị An là người tốt bụng."
             },
             {
-              "japanese": "きょうとは ゆうめいな まちです。",
+              "japanese": "{京都|きょうと}は {有名|ゆうめい}な {町|まち}です。",
               "vietnamese": "Kyoto là một thành phố nổi tiếng."
             }
           ]
@@ -101,7 +101,7 @@
               "vietnamese": "Anh Miller rất đẹp trai."
             },
             {
-              "japanese": "この りょうりは とても おいしいです。",
+              "japanese": "この {料理|りょうり}は とても おいしいです。",
               "vietnamese": "Món ăn này rất ngon."
             }
           ]
@@ -111,11 +111,11 @@
           "detail": "Vế sau bắt buộc phủ định.",
           "examples": [
             {
-              "japanese": "この まちは あまり おおきくないです。",
+              "japanese": "この {町|まち}は あまり {大|おお}きくないです。",
               "vietnamese": "Thành phố này không lớn lắm."
             },
             {
-              "japanese": "にほんごは あまり むずかしくないです。",
+              "japanese": "{日本語|にほんご}は あまり {難|むずか}しくないです。",
               "vietnamese": "Tiếng Nhật không khó lắm."
             }
           ]
@@ -136,15 +136,15 @@
           "detail": "Bữa tiệc, chuyến đi, công việc.",
           "examples": [
             {
-              "japanese": "にほんの せいかつは どうですか。",
+              "japanese": "{日本|にほん}の {生活|せいかつ}は どうですか。",
               "vietnamese": "Cuộc sống ở Nhật thế nào ạ?"
             },
             {
-              "japanese": "たのしいです。",
+              "japanese": "{楽|たの}しいです。",
               "vietnamese": "Vui lắm ạ."
             },
             {
-              "japanese": "かいしゃの しごとは どうですか。",
+              "japanese": "{会社|かいしゃ}の {仕事|しごと}は どうですか。",
               "vietnamese": "Công việc ở công ty thế nào?"
             }
           ]
@@ -175,15 +175,15 @@
           "detail": "Trả lời bằng tính từ bổ nghĩa cho chính danh từ đó.",
           "examples": [
             {
-              "japanese": "ハノイは どんな まちですか。",
+              "japanese": "ハノイは どんな {町|まち}ですか。",
               "vietnamese": "Hà Nội là thành phố như thế nào?"
             },
             {
-              "japanese": "にぎやかな まちです。",
+              "japanese": "にぎやかな {町|まち}です。",
               "vietnamese": "Là một thành phố nhộn nhịp."
             },
             {
-              "japanese": "ミラーさんは どんな ひとですか。",
+              "japanese": "ミラーさんは どんな {人|ひと}ですか。",
               "vietnamese": "Anh Miller là người như thế nào?"
             }
           ]
@@ -205,11 +205,11 @@
           "detail": "Cả hai vế cùng khen hoặc cùng chê.",
           "examples": [
             {
-              "japanese": "この しごとは たのしいです。そして、おもしろいです。",
+              "japanese": "この {仕事|しごと}は {楽|たの}しいです。そして、{面白|おもしろ}いです。",
               "vietnamese": "Công việc này vui. Và thú vị nữa."
             },
             {
-              "japanese": "アンさんは しんせつです。そして、きれいです。",
+              "japanese": "アンさんは {親切|しんせつ}です。そして、きれいです。",
               "vietnamese": "Chị An tốt bụng. Và xinh đẹp nữa."
             }
           ]
@@ -219,11 +219,11 @@
           "detail": "が đứng liền sau です của vế đầu.",
           "examples": [
             {
-              "japanese": "にほんごは むずかしいですが、おもしろいです。",
+              "japanese": "{日本語|にほんご}は {難|むずか}しいですが、{面白|おもしろ}いです。",
               "vietnamese": "Tiếng Nhật khó nhưng thú vị."
             },
             {
-              "japanese": "この へやは ふるいですが、きれいです。",
+              "japanese": "この {部屋|へや}は {古|ふる}いですが、きれいです。",
               "vietnamese": "Căn phòng này cũ nhưng sạch đẹp."
             }
           ]
@@ -244,11 +244,11 @@
           "detail": "Nghĩ một nhịp rồi mới trả lời.",
           "examples": [
             {
-              "japanese": "おしごとは どうですか。",
+              "japanese": "お{仕事|しごと}は どうですか。",
               "vietnamese": "Công việc của anh thế nào?"
             },
             {
-              "japanese": "そうですね。いそがしいですが、おもしろいです。",
+              "japanese": "そうですね。{忙|いそが}しいですが、{面白|おもしろ}いです。",
               "vietnamese": "Ừm, bận nhưng thú vị."
             }
           ]

@@ -50,15 +50,15 @@
           "detail": "Động từ vốn không có tân ngữ.",
           "examples": [
             {
-              "japanese": "おかあさんは こどもを はやく ねさせます。",
+              "japanese": "お{母|かあ}さんは {子|こ}どもを {早|はや}く {寝|ね}させます。",
               "vietnamese": "Mẹ bắt con đi ngủ sớm."
             },
             {
-              "japanese": "おかあさんは こどもを そとで あそばせました。",
+              "japanese": "お{母|かあ}さんは {子|こ}どもを {外|そと}で {遊|あそ}ばせました。",
               "vietnamese": "Mẹ cho phép con chơi ở ngoài."
             },
             {
-              "japanese": "ははは ちちを のみに いかせなかった。",
+              "japanese": "{母|はは}は {父|ちち}を {飲|の}みに {行|い}かせなかった。",
               "vietnamese": "Mẹ đã không cho bố đi nhậu."
             }
           ]
@@ -68,15 +68,15 @@
           "detail": "Động từ đã có N を rồi.",
           "examples": [
             {
-              "japanese": "せんせいは いつも わたしたちに しゅくだいを たくさん させます。",
+              "japanese": "{先生|せんせい}は いつも {私|わたし}たちに {宿題|しゅくだい}を たくさん させます。",
               "vietnamese": "Cô giáo lúc nào cũng bắt chúng tôi làm nhiều bài tập."
             },
             {
-              "japanese": "ははは まいにち わたしに えいごを べんきょうさせます。",
+              "japanese": "{母|はは}は {毎日|まいにち} {私|わたし}に {英語|えいご}を {勉強|べんきょう}させます。",
               "vietnamese": "Ngày nào mẹ cũng bắt tôi học tiếng Anh."
             },
             {
-              "japanese": "ぶちょうは たなかさんに ビールを たくさん のませました。",
+              "japanese": "{部長|ぶちょう}は {田中|たなか}さんに ビールを たくさん {飲|の}ませました。",
               "vietnamese": "Trưởng phòng đã bắt anh Tanaka uống rất nhiều bia."
             }
           ]
@@ -115,11 +115,11 @@
           "detail": "Cách nói rất lịch sự.",
           "examples": [
             {
-              "japanese": "きょうは がっこうを やすませて いただけませんか。",
+              "japanese": "{今日|きょう}は {学校|がっこう}を {休|やす}ませて いただけませんか。",
               "vietnamese": "Hôm nay cho phép em nghỉ học được không ạ?"
             },
             {
-              "japanese": "ここに にもつを おかせて いただけませんか。",
+              "japanese": "ここに {荷物|にもつ}を {置|お}かせて いただけませんか。",
               "vietnamese": "Cho phép tôi để hành lý ở đây được không ạ?"
             }
           ]

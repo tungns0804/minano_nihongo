@@ -17,11 +17,11 @@
           "detail": "Dùng thể た.",
           "examples": [
             {
-              "japanese": "みた とおりに、はなして ください。",
+              "japanese": "{見|み}た とおりに、{話|はな}して ください。",
               "vietnamese": "Hãy kể lại đúng như bạn đã thấy."
             },
             {
-              "japanese": "せんせいが いった とおりに、いって ください。",
+              "japanese": "{先生|せんせい}が {言|い}った とおりに、{言|い}って ください。",
               "vietnamese": "Hãy nói theo đúng như giáo viên đã nói."
             }
           ]
@@ -31,11 +31,11 @@
           "detail": "Dùng Nの.",
           "examples": [
             {
-              "japanese": "この せんの とおりに、きって ください。",
+              "japanese": "この {線|せん}の とおりに、{切|き}って ください。",
               "vietnamese": "Hãy cắt theo đường kẻ này."
             },
             {
-              "japanese": "この とおりに かいて ください。",
+              "japanese": "この とおりに {書|か}いて ください。",
               "vietnamese": "Hãy viết đúng như thế này."
             }
           ]
@@ -59,11 +59,11 @@
           "detail": "Thứ tự trước sau rõ ràng.",
           "examples": [
             {
-              "japanese": "あさごはんの あとで、くすりを のんで ください。",
+              "japanese": "{朝|あさ}ご{飯|はん}の {後|あと}で、{薬|くすり}を {飲|の}んで ください。",
               "vietnamese": "Hãy uống thuốc sau bữa sáng."
             },
             {
-              "japanese": "まいばん、たべた あとで、はを みがいて います。",
+              "japanese": "{毎晩|まいばん}、{食|た}べた {後|あと}で、{歯|は}を {磨|みが}いて います。",
               "vietnamese": "Tối nào ăn xong tôi cũng đánh răng."
             }
           ]
@@ -86,11 +86,11 @@
           "detail": "V1 là cách thức đi kèm, không phải một bước làm trước.",
           "examples": [
             {
-              "japanese": "しょうゆを つけて たべます。",
+              "japanese": "しょうゆを つけて {食|た}べます。",
               "vietnamese": "Chấm xì dầu rồi ăn."
             },
             {
-              "japanese": "かさを もって でかけます。",
+              "japanese": "{傘|かさ}を {持|も}って {出|で}かけます。",
               "vietnamese": "Tôi mang ô theo khi ra ngoài."
             }
           ]
@@ -100,19 +100,19 @@
           "detail": "Chủ ý bỏ qua việc thứ nhất.",
           "examples": [
             {
-              "japanese": "しょうゆを つけないで たべます。",
+              "japanese": "しょうゆを つけないで {食|た}べます。",
               "vietnamese": "Ăn mà không chấm xì dầu."
             },
             {
-              "japanese": "あさごはんを たべないで、かいしゃへ いきます。",
+              "japanese": "{朝|あさ}ご{飯|はん}を {食|た}べないで、{会社|かいしゃ}へ {行|い}きます。",
               "vietnamese": "Tôi không ăn sáng mà đi làm luôn."
             },
             {
-              "japanese": "にちようび、どこも いかないで、いえで やすみます。",
+              "japanese": "{日曜日|にちようび}、どこも {行|い}かないで、{家|いえ}で {休|やす}みます。",
               "vietnamese": "Chủ nhật tôi không đi đâu cả mà ở nhà nghỉ."
             },
             {
-              "japanese": "ゆうべ、ねないで、べんきょうしました。",
+              "japanese": "ゆうべ、{寝|ね}ないで、{勉強|べんきょう}しました。",
               "vietnamese": "Tối qua tôi đã không ngủ mà thức học bài."
             }
           ]

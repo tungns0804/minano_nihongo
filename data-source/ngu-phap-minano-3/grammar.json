@@ -30,15 +30,15 @@
           "detail": "Giới thiệu các phòng trong công ty, trong trường.",
           "examples": [
             {
-              "japanese": "ここは しょくどうです。",
+              "japanese": "ここは {食堂|しょくどう}です。",
               "vietnamese": "Chỗ này là nhà ăn."
             },
             {
-              "japanese": "そこは じむしょです。",
+              "japanese": "そこは {事務所|じむしょ}です。",
               "vietnamese": "Chỗ đó là văn phòng."
             },
             {
-              "japanese": "あそこは かいぎしつです。",
+              "japanese": "あそこは {会議室|かいぎしつ}です。",
               "vietnamese": "Chỗ kia là phòng họp."
             }
           ]
@@ -63,7 +63,7 @@
           "detail": "Kèm tiếp đầu ngữ お ở danh từ.",
           "examples": [
             {
-              "japanese": "おくには どちらですか。",
+              "japanese": "お{国|くに}は どちらですか。",
               "vietnamese": "Anh là người nước nào ạ?"
             },
             {
@@ -71,7 +71,7 @@
               "vietnamese": "Tôi là người Việt Nam."
             },
             {
-              "japanese": "かいしゃは どちらですか。",
+              "japanese": "{会社|かいしゃ}は どちらですか。",
               "vietnamese": "Anh làm ở công ty nào ạ?"
             }
           ]
@@ -115,12 +115,12 @@
               "vietnamese": "Ở chỗ kia ạ."
             },
             {
-              "japanese": "きょうしつは ３がいです。",
+              "japanese": "{教室|きょうしつ}は ３{階|がい}です。",
               "vietnamese": "Lớp học ở tầng 3.",
               "reading": "きょうしつは さんがいです。"
             },
             {
-              "japanese": "やまださんは かいぎしつです。",
+              "japanese": "{山田|やまだ}さんは {会議室|かいぎしつ}です。",
               "vietnamese": "Anh Yamada đang ở phòng họp."
             }
           ]
@@ -130,11 +130,11 @@
           "detail": "Câu cửa miệng khi đi siêu thị.",
           "examples": [
             {
-              "japanese": "うりばは なんがいですか。",
+              "japanese": "{売|う}り{場|ば}は {何階|なんがい}ですか。",
               "vietnamese": "Quầy hàng ở tầng mấy ạ?"
             },
             {
-              "japanese": "でんわは どこですか。",
+              "japanese": "{電話|でんわ}は どこですか。",
               "vietnamese": "Điện thoại ở đâu ạ?"
             }
           ]
@@ -155,11 +155,11 @@
           "detail": "Đối tượng là nước hoặc hãng sản xuất.",
           "examples": [
             {
-              "japanese": "これは どこの くるまですか。",
+              "japanese": "これは どこの {車|くるま}ですか。",
               "vietnamese": "Đây là xe ô tô của hãng nào vậy?"
             },
             {
-              "japanese": "にほんの くるまです。",
+              "japanese": "{日本|にほん}の {車|くるま}です。",
               "vietnamese": "Là xe ô tô của Nhật."
             },
             {
@@ -199,11 +199,11 @@
           "detail": "Mẫu câu bắt buộc thuộc để đi chợ.",
           "examples": [
             {
-              "japanese": "この とけいは いくらですか。",
+              "japanese": "この {時計|とけい}は いくらですか。",
               "vietnamese": "Chiếc đồng hồ này giá bao nhiêu ạ?"
             },
             {
-              "japanese": "２８００えんです。",
+              "japanese": "２８００{円|えん}です。",
               "vietnamese": "Giá 2.800 yên ạ.",
               "reading": "にせんはっぴゃくえんです。"
             },
@@ -230,11 +230,11 @@
           "detail": "Nghe mềm hơn hẳn khi bỏ お.",
           "examples": [
             {
-              "japanese": "おなまえは。",
+              "japanese": "お{名前|なまえ}は。",
               "vietnamese": "Tên anh là gì ạ?"
             },
             {
-              "japanese": "おしごとは なんですか。",
+              "japanese": "お{仕事|しごと}は {何|なん}ですか。",
               "vietnamese": "Anh làm nghề gì ạ?"
             }
           ]

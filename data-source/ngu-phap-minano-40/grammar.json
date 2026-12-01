@@ -18,15 +18,15 @@
           "detail": "Nghi vấn từ giữ nguyên trong câu con.",
           "examples": [
             {
-              "japanese": "きょうしつに がくせいが なんにん いるか、しって いますか。",
+              "japanese": "{教室|きょうしつ}に {学生|がくせい}が {何人|なんにん} いるか、{知|し}って いますか。",
               "vietnamese": "Bạn có biết trong lớp có bao nhiêu học sinh không?"
             },
             {
-              "japanese": "たんじょうびの プレゼントは なにが いいか、おしえて ください。",
+              "japanese": "{誕生日|たんじょうび}の プレゼントは {何|なに}が いいか、{教|おし}えて ください。",
               "vietnamese": "Hãy cho tôi biết quà sinh nhật thì cái gì hợp."
             },
             {
-              "japanese": "かのじょは どんな ひとか、しらべて ください。",
+              "japanese": "{彼女|かのじょ}は どんな {人|ひと}か、{調|しら}べて ください。",
               "vietnamese": "Hãy tìm hiểu xem cô ấy là người như thế nào."
             }
           ]
@@ -48,19 +48,19 @@
           "detail": "Câu hỏi con không có nghi vấn từ.",
           "examples": [
             {
-              "japanese": "おかねが たりるかどうか、しんぱいして います。",
+              "japanese": "お{金|かね}が {足|た}りるかどうか、{心配|しんぱい}して います。",
               "vietnamese": "Tôi đang lo không biết tiền có đủ hay không."
             },
             {
-              "japanese": "この りょうりは からいかどうか、きいて ください。",
+              "japanese": "この {料理|りょうり}は {辛|から}いかどうか、{聞|き}いて ください。",
               "vietnamese": "Hãy hỏi xem món này có cay hay không."
             },
             {
-              "japanese": "かのじょは にほんの りょうりが すきかどうか、しらべて ください。",
+              "japanese": "{彼女|かのじょ}は {日本|にほん}の {料理|りょうり}が {好|す}きかどうか、{調|しら}べて ください。",
               "vietnamese": "Hãy tìm hiểu xem cô ấy có thích món Nhật hay không."
             },
             {
-              "japanese": "かれは ほんとうに いい ひとかどうか、わかりません。",
+              "japanese": "{彼|かれ}は {本当|ほんとう}に いい {人|ひと}かどうか、わかりません。",
               "vietnamese": "Tôi không biết anh ấy có thật sự là người tốt hay không."
             }
           ]
@@ -82,19 +82,19 @@
           "detail": "Làm để biết kết quả thế nào.",
           "examples": [
             {
-              "japanese": "ケーキを つくって みます。",
+              "japanese": "ケーキを {作|つく}って みます。",
               "vietnamese": "Tôi thử làm bánh xem sao."
             },
             {
-              "japanese": "からいかどうか、たべて みて ください。",
+              "japanese": "{辛|から}いかどうか、{食|た}べて みて ください。",
               "vietnamese": "Hãy thử ăn xem có cay hay không."
             },
             {
-              "japanese": "この ほんを よんで みた ほうが いいと おもいます。",
+              "japanese": "この {本|ほん}を {読|よ}んで みた {方|ほう}が いいと {思|おも}います。",
               "vietnamese": "Tôi nghĩ bạn nên thử đọc cuốn sách này."
             },
             {
-              "japanese": "ほっかいどうへ いって みたいです。",
+              "japanese": "{北海道|ほっかいどう}へ {行|い}って みたいです。",
               "vietnamese": "Tôi muốn thử đi Hokkaido."
             }
           ]
@@ -126,11 +126,11 @@
           "detail": "Danh từ hoá tính từ để hỏi số đo.",
           "examples": [
             {
-              "japanese": "この にもつの おもさを おしえて ください。",
+              "japanese": "この {荷物|にもつ}の {重|おも}さを {教|おし}えて ください。",
               "vietnamese": "Hãy cho tôi biết cân nặng của kiện hàng này."
             },
             {
-              "japanese": "ふじさんの たかさは 3776メートルです。",
+              "japanese": "{富士山|ふじさん}の {高|たか}さは 3776メートルです。",
               "vietnamese": "Chiều cao của núi Phú Sĩ là 3776 mét."
             }
           ]
@@ -149,11 +149,11 @@
           "title": "Hỏi mềm mỏng",
           "examples": [
             {
-              "japanese": "ハンスは がっこうで どうでしょうか。",
+              "japanese": "ハンスは {学校|がっこう}で どうでしょうか。",
               "vietnamese": "Ở trường thì Hans thế nào ạ?"
             },
             {
-              "japanese": "この バスは さくらだいがくへ いくでしょうか。",
+              "japanese": "この バスは さくら{大学|だいがく}へ {行|い}くでしょうか。",
               "vietnamese": "Xe buýt này có đi đến Đại học Sakura không ạ?"
             }
           ]

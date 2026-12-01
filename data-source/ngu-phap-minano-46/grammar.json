@@ -29,15 +29,15 @@
           "detail": "Việc chưa bắt đầu.",
           "examples": [
             {
-              "japanese": "これから としょかんへ いく ところです。",
+              "japanese": "これから {図書館|としょかん}へ {行|い}く ところです。",
               "vietnamese": "Bây giờ tôi chuẩn bị đi đến thư viện."
             },
             {
-              "japanese": "いまから ごはんを つくる ところです。",
+              "japanese": "{今|いま}から ご{飯|はん}を {作|つく}る ところです。",
               "vietnamese": "Bây giờ tôi chuẩn bị nấu cơm."
             },
             {
-              "japanese": "ちょうど いまから しあいが はじまる ところです。",
+              "japanese": "ちょうど {今|いま}から {試合|しあい}が {始|はじ}まる ところです。",
               "vietnamese": "Vừa đúng lúc trận đấu chuẩn bị bắt đầu."
             }
           ]
@@ -47,12 +47,12 @@
           "detail": "Việc đang diễn ra ngay lúc này.",
           "examples": [
             {
-              "japanese": "いま テレビを みて いる ところです。",
+              "japanese": "{今|いま} テレビを {見|み}て いる ところです。",
               "vietnamese": "Bây giờ tôi đang xem tivi.",
               "note": "Có ẩn ý: đang dở, đừng tắt."
             },
             {
-              "japanese": "いま りょうりを つくって いる ところです。",
+              "japanese": "{今|いま} {料理|りょうり}を {作|つく}って いる ところです。",
               "vietnamese": "Bây giờ tôi đang nấu ăn."
             }
           ]
@@ -62,15 +62,15 @@
           "detail": "Việc vừa kết thúc.",
           "examples": [
             {
-              "japanese": "かれは たった いま かえった ところです。",
+              "japanese": "{彼|かれ}は たった {今|いま} {帰|かえ}った ところです。",
               "vietnamese": "Anh ấy vừa mới về."
             },
             {
-              "japanese": "その えいがは たった いま おわった ところです。",
+              "japanese": "その {映画|えいが}は たった {今|いま} {終|お}わった ところです。",
               "vietnamese": "Bộ phim đó vừa mới kết thúc."
             },
             {
-              "japanese": "9じの バスは でた ところです。",
+              "japanese": "9{時|じ}の バスは {出|で}た ところです。",
               "vietnamese": "Chuyến buýt 9 giờ vừa mới chạy."
             }
           ]
@@ -92,19 +92,19 @@
           "detail": "Khoảng thời gian tuỳ người nói thấy.",
           "examples": [
             {
-              "japanese": "かのじょは せんげつ かいしゃに はいった ばかりです。",
+              "japanese": "{彼女|かのじょ}は {先月|せんげつ} {会社|かいしゃ}に {入|はい}った ばかりです。",
               "vietnamese": "Cô ấy vừa vào công ty tháng trước."
             },
             {
-              "japanese": "きょねん だいがくを そつぎょうした ばかりです。",
+              "japanese": "{去年|きょねん} {大学|だいがく}を {卒業|そつぎょう}した ばかりです。",
               "vietnamese": "Tôi vừa tốt nghiệp đại học năm ngoái."
             },
             {
-              "japanese": "せんしゅう にほんへ きた ばかりです。",
+              "japanese": "{先週|せんしゅう} {日本|にほん}へ {来|き}た ばかりです。",
               "vietnamese": "Tôi vừa mới đến Nhật tuần trước."
             },
             {
-              "japanese": "きのう そうじを した ばかりなのに、もう きたなく なりました。",
+              "japanese": "{昨日|きのう} {掃除|そうじ}を した ばかりなのに、もう {汚|きたな}く なりました。",
               "vietnamese": "Hôm qua vừa dọn dẹp xong thế mà hôm nay đã bẩn rồi."
             }
           ]
@@ -128,15 +128,15 @@
           "detail": "Luôn có căn cứ đi kèm.",
           "examples": [
             {
-              "japanese": "かのじょは びょうきに なったから、こない はずです。",
+              "japanese": "{彼女|かのじょ}は {病気|びょうき}に なったから、{来|こ}ない はずです。",
               "vietnamese": "Vì cô ấy bị ốm nên chắc là sẽ không đến đâu."
             },
             {
-              "japanese": "かのじょは 15ねんも にほんに すんで いるので、にほんごが じょうずな はずです。",
+              "japanese": "{彼女|かのじょ}は 15{年|ねん}も {日本|にほん}に {住|す}んで いるので、{日本語|にほんご}が {上手|じょうず}な はずです。",
               "vietnamese": "Cô ấy sống ở Nhật tận 15 năm nên chắc chắn giỏi tiếng Nhật."
             },
             {
-              "japanese": "その レストランは いつも ひとが たくさん いますから、りょうりが おいしい はずです。",
+              "japanese": "その レストランは いつも {人|ひと}が たくさん いますから、{料理|りょうり}が おいしい はずです。",
               "vietnamese": "Nhà hàng đó lúc nào cũng đông người nên chắc là đồ ăn ngon."
             }
           ]

@@ -16,15 +16,15 @@
           "detail": "Việc chính đứng ở vế sau.",
           "examples": [
             {
-              "japanese": "ごはんを たべながら、えいがを みます。",
+              "japanese": "ご{飯|はん}を {食|た}べながら、{映画|えいが}を {見|み}ます。",
               "vietnamese": "Tôi vừa ăn cơm vừa xem phim."
             },
             {
-              "japanese": "でんわを つかいながら、うんてんしては いけません。",
+              "japanese": "{電話|でんわ}を {使|つか}いながら、{運転|うんてん}しては いけません。",
               "vietnamese": "Không được vừa dùng điện thoại vừa lái xe."
             },
             {
-              "japanese": "かいしゃで はたらきながら、レストランで アルバイトを します。",
+              "japanese": "{会社|かいしゃ}で {働|はたら}きながら、レストランで アルバイトを します。",
               "vietnamese": "Tôi vừa làm ở công ty vừa làm thêm ở nhà hàng."
             }
           ]
@@ -46,7 +46,7 @@
           "detail": "Việc lặp lại hằng ngày.",
           "examples": [
             {
-              "japanese": "まいにち、8じかん はたらいて います。",
+              "japanese": "{毎日|まいにち}、8{時間|じかん} {働|はたら}いて います。",
               "vietnamese": "Mỗi ngày tôi đều làm việc 8 tiếng."
             }
           ]
@@ -56,7 +56,7 @@
           "detail": "Ngày trước hay làm, giờ thì không.",
           "examples": [
             {
-              "japanese": "がくせいの とき、この ゲームを して いました。",
+              "japanese": "{学生|がくせい}の とき、この ゲームを して いました。",
               "vietnamese": "Hồi còn là học sinh tôi hay chơi trò này."
             }
           ]
@@ -93,15 +93,15 @@
           "detail": "Vừa ~ lại vừa ~.",
           "examples": [
             {
-              "japanese": "ベトナムの りょうりは おいしいし、やすいです。",
+              "japanese": "ベトナムの {料理|りょうり}は おいしいし、{安|やす}いです。",
               "vietnamese": "Món ăn Việt Nam vừa ngon lại vừa rẻ."
             },
             {
-              "japanese": "この まんがは はなしも おもしろいし、えも きれいです。",
+              "japanese": "この {漫画|まんが}は {話|はなし}も {面白|おもしろ}いし、{絵|え}も きれいです。",
               "vietnamese": "Cuốn truyện tranh này câu chuyện hay mà hình vẽ cũng đẹp."
             },
             {
-              "japanese": "かれは しんせつだし、あたまも いいし、それに ユーモアも あります。",
+              "japanese": "{彼|かれ}は {親切|しんせつ}だし、{頭|あたま}も いいし、それに ユーモアも あります。",
               "vietnamese": "Anh ấy vừa tốt bụng, vừa thông minh, lại còn hài hước nữa."
             }
           ]
@@ -111,11 +111,11 @@
           "detail": "から nêu một lý do duy nhất, し nêu vài lý do tiêu biểu.",
           "examples": [
             {
-              "japanese": "たかいですから、かいません。",
+              "japanese": "{高|たか}いですから、{買|か}いません。",
               "vietnamese": "Vì đắt nên tôi không mua."
             },
             {
-              "japanese": "たかいし、すてきじゃないし、かいません。",
+              "japanese": "{高|たか}いし、すてきじゃないし、{買|か}いません。",
               "vietnamese": "Vừa đắt lại vừa không đẹp nên tôi không mua."
             }
           ]
@@ -136,11 +136,11 @@
           "detail": "Nêu lý do trước, kết quả sau それで.",
           "examples": [
             {
-              "japanese": "ざんぎょうが おおいし、ボーナスも ないし……。それで、かいしゃを やめたいんです。",
+              "japanese": "{残業|ざんぎょう}が {多|おお}いし、ボーナスも ないし……。それで、{会社|かいしゃ}を {辞|や}めたいんです。",
               "vietnamese": "Tăng ca nhiều, thưởng lại không có… Vì thế tôi muốn nghỉ việc."
             },
             {
-              "japanese": "その かしゅは うたも じょうずだし、ダンスも すてきです。それで、みんなに にんきが あります。",
+              "japanese": "その {歌手|かしゅ}は {歌|うた}も {上手|じょうず}だし、ダンスも すてきです。それで、みんなに {人気|にんき}が あります。",
               "vietnamese": "Ca sĩ đó hát hay, nhảy cũng đẹp. Vì thế được mọi người yêu thích."
             }
           ]
@@ -160,11 +160,11 @@
           "title": "Riêng những lúc đó thì…",
           "examples": [
             {
-              "japanese": "べんきょうする ときは、おんがくを ききません。",
+              "japanese": "{勉強|べんきょう}する ときは、{音楽|おんがく}を {聞|き}きません。",
               "vietnamese": "Khi học bài thì tôi không nghe nhạc."
             },
             {
-              "japanese": "ねむい ときや つかれた ときは、コーヒーを のみます。",
+              "japanese": "{眠|ねむ}い ときや {疲|つか}れた ときは、コーヒーを {飲|の}みます。",
               "vietnamese": "Những lúc buồn ngủ hay mệt thì tôi uống cà phê."
             }
           ]

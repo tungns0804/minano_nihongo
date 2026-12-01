@@ -27,11 +27,11 @@
           "detail": "Dùng さしあげます.",
           "examples": [
             {
-              "japanese": "わたしは ぶちょうに コーヒーを さしあげました。",
+              "japanese": "{私|わたし}は {部長|ぶちょう}に コーヒーを {差|さ}し{上|あ}げました。",
               "vietnamese": "Tôi biếu trưởng phòng cà phê."
             },
             {
-              "japanese": "きょうしの ひに、せんせいに ネクタイを さしあげました。",
+              "japanese": "{教師|きょうし}の {日|ひ}に、{先生|せんせい}に ネクタイを {差|さ}し{上|あ}げました。",
               "vietnamese": "Ngày nhà giáo tôi biếu thầy cái cà vạt."
             }
           ]
@@ -41,15 +41,15 @@
           "detail": "Dùng やります.",
           "examples": [
             {
-              "japanese": "わたしは むすこに ほんを よんで やりました。",
+              "japanese": "{私|わたし}は {息子|むすこ}に {本|ほん}を {読|よ}んで やりました。",
               "vietnamese": "Tôi đọc sách cho con trai nghe."
             },
             {
-              "japanese": "まいあさ、いぬに えさを やります。",
+              "japanese": "{毎朝|まいあさ}、{犬|いぬ}に えさを やります。",
               "vietnamese": "Sáng nào tôi cũng cho chó ăn."
             },
             {
-              "japanese": "むすめと はなに みずを やります。",
+              "japanese": "{娘|むすめ}と {花|はな}に {水|みず}を やります。",
               "vietnamese": "Tôi cùng con gái tưới nước cho hoa."
             }
           ]
@@ -71,11 +71,11 @@
           "detail": "Dùng くださいます.",
           "examples": [
             {
-              "japanese": "そつぎょうの とき、せんせいは わたしに ペンを くださいました。",
+              "japanese": "{卒業|そつぎょう}の とき、{先生|せんせい}は {私|わたし}に ペンを くださいました。",
               "vietnamese": "Khi tốt nghiệp, thầy giáo đã tặng tôi cây bút."
             },
             {
-              "japanese": "おかねが ないので、せんぱいは わたしに おかねを くださいました。",
+              "japanese": "お{金|かね}が ないので、{先輩|せんぱい}は {私|わたし}に お{金|かね}を くださいました。",
               "vietnamese": "Vì tôi không có tiền nên tiền bối đã cho tôi tiền."
             }
           ]
@@ -85,7 +85,7 @@
           "detail": "Dùng くれます.",
           "examples": [
             {
-              "japanese": "たんじょうびに かいしゃの ひとは わたしに はなを くれました。",
+              "japanese": "{誕生日|たんじょうび}に {会社|かいしゃ}の {人|ひと}は {私|わたし}に {花|はな}を くれました。",
               "vietnamese": "Nhân sinh nhật, người trong công ty đã tặng hoa cho tôi."
             }
           ]
@@ -95,11 +95,11 @@
           "detail": "Ghép với thể て để nói người trên đã làm giúp mình việc gì.",
           "examples": [
             {
-              "japanese": "ぶちょうが えきまで おくって くださいました。",
+              "japanese": "{部長|ぶちょう}が {駅|えき}まで {送|おく}って くださいました。",
               "vietnamese": "Trưởng phòng đã tiễn tôi ra tận ga."
             },
             {
-              "japanese": "ぶちょうの おくさんが おちゃを おしえて くださいました。",
+              "japanese": "{部長|ぶちょう}の {奥|おく}さんが お{茶|ちゃ}を {教|おし}えて くださいました。",
               "vietnamese": "Vợ trưởng phòng đã dạy tôi trà đạo."
             }
           ]
@@ -121,7 +121,7 @@
           "detail": "N を いただきます／もらいます.",
           "examples": [
             {
-              "japanese": "わたしは しゃちょうに とけいを いただきました。",
+              "japanese": "{私|わたし}は {社長|しゃちょう}に {時計|とけい}を いただきました。",
               "vietnamese": "Tôi nhận được cái đồng hồ từ giám đốc."
             }
           ]
@@ -131,11 +131,11 @@
           "detail": "V て ＋ いただきます／もらいます.",
           "examples": [
             {
-              "japanese": "わたしは ともだちに ケーキを つくって もらいました。",
+              "japanese": "{私|わたし}は {友達|ともだち}に ケーキを {作|つく}って もらいました。",
               "vietnamese": "Tôi được bạn làm cho cái bánh."
             },
             {
-              "japanese": "わたしは すずきさんに にほんごを おしえて いただきました。",
+              "japanese": "{私|わたし}は {鈴木|すずき}さんに {日本語|にほんご}を {教|おし}えて いただきました。",
               "vietnamese": "Tôi được cô Suzuki dạy tiếng Nhật."
             }
           ]
@@ -157,11 +157,11 @@
           "detail": "Nêu hoàn cảnh rồi mới nhờ.",
           "examples": [
             {
-              "japanese": "えきへ いきたいんですが、みちを おしえて くださいませんか。",
+              "japanese": "{駅|えき}へ {行|い}きたいんですが、{道|みち}を {教|おし}えて くださいませんか。",
               "vietnamese": "Tôi muốn đến ga, anh chỉ đường giúp tôi được không ạ?"
             },
             {
-              "japanese": "すみませんが、もう いちど せつめいして くださいませんか。",
+              "japanese": "すみませんが、もう {一度|いちど} {説明|せつめい}して くださいませんか。",
               "vietnamese": "Xin lỗi, anh giải thích lại một lần nữa giúp tôi được không ạ?"
             }
           ]
@@ -182,11 +182,11 @@
           "detail": "Nêu mục đích của việc làm.",
           "examples": [
             {
-              "japanese": "ほっかいどうりょこうの おみやげに にんぎょうを かいました。",
+              "japanese": "{北海道旅行|ほっかいどうりょこう}の お{土産|みやげ}に {人形|にんぎょう}を {買|か}いました。",
               "vietnamese": "Tôi đã mua búp bê làm quà của chuyến du lịch Hokkaido."
             },
             {
-              "japanese": "たなかさんが けっこんいわいに この おさらを くださいました。",
+              "japanese": "{田中|たなか}さんが {結婚祝|けっこんいわ}いに この お{皿|さら}を くださいました。",
               "vietnamese": "Anh Tanaka đã tặng tôi cái đĩa này làm quà cưới."
             }
           ]

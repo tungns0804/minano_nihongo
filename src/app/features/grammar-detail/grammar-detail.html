@@ -66,6 +66,15 @@
         </nav>
       }
 
+      <!-- Một công tắc cho cả trang và phiên luyện: tắt furigana là tự đọc chữ Hán. -->
+      <label class="checkbox furigana-toggle">
+        <input type="checkbox" [checked]="showFurigana()" (change)="toggleFurigana($event)" />
+        <span>
+          <strong>{{ t('translate.option.furigana') }}</strong>
+          <span class="hint"><app-t key="translate.option.furiganaHint" block /></span>
+        </span>
+      </label>
+
       <!-- ── Lý thuyết: từng mẫu ngữ pháp một ────────────────────────────── -->
       @for (point of points(); track point.id; let index = $index) {
         <section class="card point-card" [id]="'point-' + point.id">
@@ -164,7 +173,9 @@
                             (click)="toggleFavorite(example.id)"
                           ></button>
                           <div class="example-body">
-                            <p class="example-jp jp">{{ example.japanese }}</p>
+                            <p class="example-jp jp">
+                              <app-ruby [text]="example.japanese" [furigana]="showFurigana()" />
+                            </p>
                             @if (example.reading) {
                               <p class="example-reading jp faint small">{{ example.reading }}</p>
                             }
@@ -316,6 +327,14 @@
                 <span>
                   <strong><app-t key="grammar.option.showHint" block /></strong>
                   <span class="hint"><app-t key="grammar.option.showHintHint" block /></span>
+                </span>
+              </label>
+
+              <label class="checkbox">
+                <input type="checkbox" [checked]="showFurigana()" (change)="toggleFurigana($event)" />
+                <span>
+                  <strong>{{ t('translate.option.furigana') }}</strong>
+                  <span class="hint"><app-t key="translate.option.furiganaHint" block /></span>
                 </span>
               </label>
 

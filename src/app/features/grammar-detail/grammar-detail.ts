@@ -26,6 +26,8 @@ import { IdeaList } from '../../shared/idea-list';
 import { StarButton } from '../../shared/star-button';
 import { PracticeSetup } from '../../shared/practice-setup';
 import { LessonPager } from '../../shared/lesson-pager';
+import { RubyText } from '../../shared/ruby-text';
+import { checkedOf } from '../../core/utils/dom-events';
 
 /**
  * Trang một bài ngữ pháp: phần lý thuyết (công thức, giải thích, bảng biến đổi,
@@ -45,7 +47,7 @@ import { LessonPager } from '../../shared/lesson-pager';
  */
 @Component({
   selector: 'app-grammar-detail',
-  imports: [IdeaList, LessonPager, PracticeSetup, RouterLink, StarButton, T],
+  imports: [IdeaList, LessonPager, PracticeSetup, RouterLink, RubyText, StarButton, T],
   templateUrl: './grammar-detail.html',
   styleUrl: './grammar-detail.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -68,6 +70,16 @@ export class GrammarDetail extends PracticeScreen {
 
   // --- Thiết lập riêng của bài ngữ pháp ---
   readonly direction = signal<PracticeDirection>('vi-jp');
+  /**
+   * Furigana trên chữ Hán của câu ví dụ — cả ở phần lý thuyết lẫn câu hỏi luyện tập.
+   * Tắt đi là tự đọc chữ Hán: cách luyện kanji ngay trong câu, như khu Luyện dịch.
+   */
+  readonly showFurigana = signal(true);
+
+  toggleFurigana(event: Event): void {
+    this.showFurigana.set(checkedOf(event));
+  }
+
   /** Gõ cả câu là luyện thật; trắc nghiệm để ôn nhanh khi đã quen mẫu. */
   readonly answerMode = signal<Extract<AnswerMode, 'choice' | 'typing'>>('typing');
 
@@ -220,6 +232,7 @@ export class GrammarDetail extends PracticeScreen {
       ignoreDiacritics: this.ignoreDiacritics(),
       direction: this.direction(),
       answerMode: this.answerMode(),
+      showFurigana: this.showFurigana(),
       showGrammarHint: this.showHint(),
     });
 

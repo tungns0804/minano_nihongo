@@ -26,11 +26,11 @@
           "detail": "Ngỏ ý giúp người trên.",
           "examples": [
             {
-              "japanese": "おもそうですね。おもちしましょうか。",
+              "japanese": "{重|おも}そうですね。お{持|も}ちしましょうか。",
               "vietnamese": "Trông có vẻ nặng nhỉ. Để cháu xách giúp nhé ạ?"
             },
             {
-              "japanese": "あにが くるまで おおくりします。",
+              "japanese": "{兄|あに}が {車|くるま}で お{送|おく}りします。",
               "vietnamese": "Anh cháu sẽ đưa bác về bằng ô tô ạ."
             }
           ]
@@ -40,11 +40,11 @@
           "detail": "Dùng với danh động từ gốc Hán.",
           "examples": [
             {
-              "japanese": "わたしが きょうの よていを ごせつめいします。",
+              "japanese": "{私|わたし}が {今日|きょう}の {予定|よてい}を ご{説明|せつめい}します。",
               "vietnamese": "Tôi xin phép giải thích về lịch trình hôm nay."
             },
             {
-              "japanese": "びじゅつかんまでの いきかたを ごあんないします。",
+              "japanese": "{美術館|びじゅつかん}までの {行|い}き{方|かた}を ご{案内|あんない}します。",
               "vietnamese": "Tôi xin hướng dẫn đường đến bảo tàng mỹ thuật."
             }
           ]
@@ -83,15 +83,15 @@
           "detail": "Cách nói lịch sự nhất về hành động của mình.",
           "examples": [
             {
-              "japanese": "しゃちょうの おくさんに おめに かかりました。",
+              "japanese": "{社長|しゃちょう}の {奥|おく}さんに お{目|め}に かかりました。",
               "vietnamese": "Tôi đã được gặp phu nhân giám đốc."
             },
             {
-              "japanese": "わたしは ナムと もうします。",
+              "japanese": "{私|わたし}は ナムと {申|もう}します。",
               "vietnamese": "Tôi tên là Nam ạ."
             },
             {
-              "japanese": "せんせいの さくぶんを はいけんしました。",
+              "japanese": "{先生|せんせい}の {作文|さくぶん}を {拝見|はいけん}しました。",
               "vietnamese": "Em đã xem bài văn của thầy ạ."
             }
           ]
@@ -125,7 +125,7 @@
               "vietnamese": "Vâng, đây là công ty IMC ạ."
             },
             {
-              "japanese": "でんわは かいだんの となりに ございます。",
+              "japanese": "{電話|でんわ}は {階段|かいだん}の {隣|となり}に ございます。",
               "vietnamese": "Điện thoại ở cạnh cầu thang ạ."
             },
             {

@@ -27,7 +27,7 @@
           "detail": "Dùng thể た.",
           "examples": [
             {
-              "japanese": "びょうきですね。びょういんへ いった ほうが いいです。",
+              "japanese": "{病気|びょうき}ですね。{病院|びょういん}へ {行|い}った {方|ほう}が いいです。",
               "vietnamese": "Bị ốm rồi nhỉ. Nên đi bệnh viện đi."
             }
           ]
@@ -37,11 +37,11 @@
           "detail": "Dùng thể ない.",
           "examples": [
             {
-              "japanese": "おさけを のまない ほうが いいです。",
+              "japanese": "お{酒|さけ}を {飲|の}まない {方|ほう}が いいです。",
               "vietnamese": "Không nên uống rượu."
             },
             {
-              "japanese": "ふとって いますから、あまい ものを たくさん たべない ほうが いいです。",
+              "japanese": "{太|ふと}って いますから、{甘|あま}い {物|もの}を たくさん {食|た}べない {方|ほう}が いいです。",
               "vietnamese": "Vì đang béo nên không nên ăn nhiều đồ ngọt."
             }
           ]
@@ -66,15 +66,15 @@
           "detail": "Khoảng 70–80% chắc chắn.",
           "examples": [
             {
-              "japanese": "あした きっと あめが ふるでしょう。",
+              "japanese": "{明日|あした} きっと {雨|あめ}が {降|ふ}るでしょう。",
               "vietnamese": "Ngày mai chắc chắn trời sẽ mưa."
             },
             {
-              "japanese": "てんきが いいですから、ふじさんが みえるでしょう。",
+              "japanese": "{天気|てんき}が いいですから、{富士山|ふじさん}が {見|み}えるでしょう。",
               "vietnamese": "Vì trời đẹp nên chắc là nhìn thấy được núi Phú Sĩ."
             },
             {
-              "japanese": "たなかさんは びょうきですから、たぶん パーティーに さんかしないでしょう。",
+              "japanese": "{田中|たなか}さんは {病気|びょうき}ですから、たぶん パーティーに {参加|さんか}しないでしょう。",
               "vietnamese": "Anh Tanaka bị ốm nên chắc là sẽ không dự tiệc."
             }
           ]
@@ -102,15 +102,15 @@
           "detail": "Khả năng khoảng 50%.",
           "examples": [
             {
-              "japanese": "わたしは あした こられない かもしれません。",
+              "japanese": "{私|わたし}は {明日|あした} {来|こ}られない かもしれません。",
               "vietnamese": "Có thể ngày mai tôi không đến được."
             },
             {
-              "japanese": "もしかしたら らいねんの 3がつに そつぎょうしない かもしれません。",
+              "japanese": "もしかしたら {来年|らいねん}の 3{月|がつ}に {卒業|そつぎょう}しない かもしれません。",
               "vietnamese": "Biết đâu tháng 3 năm sau tôi không tốt nghiệp được."
             },
             {
-              "japanese": "バスに まにあわない かもしれませんね。",
+              "japanese": "バスに {間|ま}に{合|あ}わない かもしれませんね。",
               "vietnamese": "Có lẽ không kịp xe buýt rồi."
             }
           ]
@@ -129,11 +129,11 @@
           "detail": "Bao nhiêu tiền, bao lâu là đủ.",
           "examples": [
             {
-              "japanese": "20まんえんで パソコンが かえます。",
+              "japanese": "20{万円|まんえん}で パソコンが {買|か}えます。",
               "vietnamese": "Có 20 vạn yên là mua được máy tính."
             },
             {
-              "japanese": "えきまで 30ぷんで いけますか。",
+              "japanese": "{駅|えき}まで 30{分|ぷん}で {行|い}けますか。",
               "vietnamese": "30 phút có đến được ga không?"
             }
           ]
@@ -153,11 +153,11 @@
           "title": "Nhận làm giúp",
           "examples": [
             {
-              "japanese": "エンジンの おとが おかしいんですが。",
+              "japanese": "エンジンの {音|おと}が おかしいんですが。",
               "vietnamese": "Tiếng động cơ nghe lạ quá."
             },
             {
-              "japanese": "そうですね。こしょうかも しれません。ちょっと しらべましょう。",
+              "japanese": "そうですね。{故障|こしょう}かも しれません。ちょっと {調|しら}べましょう。",
               "vietnamese": "Ừ nhỉ. Có thể bị hỏng rồi. Để tôi xem thử."
             }
           ]
@@ -177,11 +177,11 @@
           "title": "Hỏi có điều gì, chỗ nào",
           "examples": [
             {
-              "japanese": "なにか しんぱいな ことが あるんですか。",
+              "japanese": "{何|なに}か {心配|しんぱい}な ことが あるんですか。",
               "vietnamese": "Anh có điều gì lo lắng à?"
             },
             {
-              "japanese": "スキーに いきたいんですが、どこか いい ところ、ありますか。",
+              "japanese": "スキーに {行|い}きたいんですが、どこか いい ところ、ありますか。",
               "vietnamese": "Tôi muốn đi trượt tuyết, có chỗ nào hay không?"
             }
           ]

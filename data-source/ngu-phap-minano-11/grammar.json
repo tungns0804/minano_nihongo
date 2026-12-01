@@ -49,21 +49,21 @@
           "detail": "Chọn hậu tố theo loại vật.",
           "examples": [
             {
-              "japanese": "みかんを みっつ かいました。",
+              "japanese": "みかんを {三|みっ}つ {買|か}いました。",
               "vietnamese": "Tôi đã mua ba quả quýt."
             },
             {
-              "japanese": "きってを ５まい ください。",
+              "japanese": "{切手|きって}を ５{枚|まい} ください。",
               "vietnamese": "Cho tôi 5 con tem.",
               "reading": "きってを ごまい ください。"
             },
             {
-              "japanese": "がいこくじんの しゃいんが ４にん います。",
+              "japanese": "{外国人|がいこくじん}の {社員|しゃいん}が ４{人|にん} います。",
               "vietnamese": "Có 4 nhân viên người nước ngoài.",
               "reading": "がいこくじんの しゃいんが よにん います。"
             },
             {
-              "japanese": "うちに くるまが ２だい あります。",
+              "japanese": "うちに {車|くるま}が ２{台|だい} あります。",
               "vietnamese": "Nhà tôi có 2 chiếc ô tô.",
               "reading": "うちに くるまが にだい あります。"
             }
@@ -89,16 +89,16 @@
           "detail": "Đặt sát động từ.",
           "examples": [
             {
-              "japanese": "りんごを よっつ かいました。",
+              "japanese": "りんごを {四|よっ}つ {買|か}いました。",
               "vietnamese": "Tôi đã mua bốn quả táo."
             },
             {
-              "japanese": "きょうしつに がくせいが １５にん います。",
+              "japanese": "{教室|きょうしつ}に {学生|がくせい}が １５{人|にん} います。",
               "vietnamese": "Trong lớp có 15 sinh viên.",
               "reading": "きょうしつに がくせいが じゅうごにん います。"
             },
             {
-              "japanese": "ビールを ２ほん のみました。",
+              "japanese": "ビールを ２{本|ほん} {飲|の}みました。",
               "vietnamese": "Tôi đã uống hai chai bia.",
               "reading": "ビールを にほん のみました。"
             }
@@ -120,17 +120,17 @@
           "detail": "Câu trả lời cho câu hỏi 'mấy lần'.",
           "examples": [
             {
-              "japanese": "１かげつに ２かい えいがを みます。",
+              "japanese": "１か{月|げつ}に ２{回|かい} {映画|えいが}を {見|み}ます。",
               "vietnamese": "Một tháng tôi xem phim hai lần.",
               "reading": "いっかげつに にかい えいがを みます。"
             },
             {
-              "japanese": "１しゅうかんに ３かい にほんごを べんきょうします。",
+              "japanese": "１{週間|しゅうかん}に ３{回|かい} {日本語|にほんご}を {勉強|べんきょう}します。",
               "vietnamese": "Một tuần tôi học tiếng Nhật ba lần.",
               "reading": "いっしゅうかんに さんかい にほんごを べんきょうします。"
             },
             {
-              "japanese": "１ねんに ２かい くにへ かえります。",
+              "japanese": "１{年|ねん}に ２{回|かい} {国|くに}へ {帰|かえ}ります。",
               "vietnamese": "Một năm tôi về nước hai lần.",
               "reading": "いちねんに にかい くにへ かえります。"
             }
@@ -152,11 +152,11 @@
           "detail": "Vị ngữ giữ nguyên thể khẳng định.",
           "examples": [
             {
-              "japanese": "やすみは にちようびだけです。",
+              "japanese": "{休|やす}みは {日曜日|にちようび}だけです。",
               "vietnamese": "Tôi chỉ nghỉ mỗi Chủ nhật."
             },
             {
-              "japanese": "パソコンが １だいだけ あります。",
+              "japanese": "パソコンが １{台|だい}だけ あります。",
               "vietnamese": "Chỉ có một chiếc máy tính thôi.",
               "reading": "パソコンが いちだいだけ あります。"
             }
@@ -178,16 +178,16 @@
           "detail": "Rất hay gặp khi hỏi đường và hỏi thời gian.",
           "examples": [
             {
-              "japanese": "うちから かいしゃまで どのくらい かかりますか。",
+              "japanese": "うちから {会社|かいしゃ}まで どのくらい かかりますか。",
               "vietnamese": "Từ nhà đến công ty mất khoảng bao lâu?"
             },
             {
-              "japanese": "１じかんぐらい かかります。",
+              "japanese": "１{時間|じかん}ぐらい かかります。",
               "vietnamese": "Mất khoảng một tiếng.",
               "reading": "いちじかんぐらい かかります。"
             },
             {
-              "japanese": "まいにち ３じかんぐらい べんきょうします。",
+              "japanese": "{毎日|まいにち} ３{時間|じかん}ぐらい {勉強|べんきょう}します。",
               "vietnamese": "Mỗi ngày tôi học khoảng ba tiếng.",
               "reading": "まいにち さんじかんぐらい べんきょうします。"
             }

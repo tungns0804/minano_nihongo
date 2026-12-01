@@ -40,16 +40,16 @@
           "detail": "Câu hỏi bằng なんじ.",
           "examples": [
             {
-              "japanese": "いま なんじですか。",
+              "japanese": "{今|いま} {何時|なんじ}ですか。",
               "vietnamese": "Bây giờ là mấy giờ?"
             },
             {
-              "japanese": "いま ７じ１０ぷんです。",
+              "japanese": "{今|いま} ７{時|じ}１０{分|ぷん}です。",
               "vietnamese": "Bây giờ là 7 giờ 10 phút.",
               "reading": "いま しちじ じゅっぷんです。"
             },
             {
-              "japanese": "ニューヨークは いま ごぜん ４じです。",
+              "japanese": "ニューヨークは {今|いま} {午前|ごぜん} ４{時|じ}です。",
               "vietnamese": "New York bây giờ là 4 giờ sáng.",
               "reading": "ニューヨークは いま ごぜん よじです。"
             }
@@ -87,16 +87,16 @@
           "detail": "Dùng đuôi ます, kèm trạng từ để rõ thời điểm.",
           "examples": [
             {
-              "japanese": "まいあさ ６じに おきます。",
+              "japanese": "{毎朝|まいあさ} ６{時|じ}に {起|お}きます。",
               "vietnamese": "Sáng nào tôi cũng dậy lúc 6 giờ.",
               "reading": "まいあさ ろくじに おきます。"
             },
             {
-              "japanese": "あした べんきょうします。",
+              "japanese": "{明日|あした} {勉強|べんきょう}します。",
               "vietnamese": "Ngày mai tôi sẽ học bài."
             },
             {
-              "japanese": "まいばん １１じに ねます。",
+              "japanese": "{毎晩|まいばん} １１{時|じ}に {寝|ね}ます。",
               "vietnamese": "Tối nào tôi cũng ngủ lúc 11 giờ.",
               "reading": "まいばん じゅういちじに ねます。"
             }
@@ -107,20 +107,20 @@
           "detail": "Đuôi ました và ませんでした.",
           "examples": [
             {
-              "japanese": "きのう １０じまで べんきょうしました。",
+              "japanese": "{昨日|きのう} １０{時|じ}まで {勉強|べんきょう}しました。",
               "vietnamese": "Hôm qua tôi đã học đến 10 giờ.",
               "reading": "きのう じゅうじまで べんきょうしました。"
             },
             {
-              "japanese": "けさ はたらきませんでした。",
+              "japanese": "{今朝|けさ} {働|はたら}きませんでした。",
               "vietnamese": "Sáng nay tôi đã không đi làm."
             },
             {
-              "japanese": "きのう はたらきましたか。",
+              "japanese": "{昨日|きのう} {働|はたら}きましたか。",
               "vietnamese": "Hôm qua anh có đi làm không?"
             },
             {
-              "japanese": "いいえ、はたらきませんでした。",
+              "japanese": "いいえ、{働|はたら}きませんでした。",
               "vietnamese": "Không, tôi đã không đi làm."
             }
           ]
@@ -156,12 +156,12 @@
           "detail": "Mốc thời gian có con số.",
           "examples": [
             {
-              "japanese": "８じはんに ねます。",
+              "japanese": "８{時半|じはん}に {寝|ね}ます。",
               "vietnamese": "Tôi ngủ lúc 8 rưỡi.",
               "reading": "はちじはんに ねます。"
             },
             {
-              "japanese": "７がつ２１にちに にほんへ きました。",
+              "japanese": "７{月|がつ}２１{日|にち}に {日本|にほん}へ {来|き}ました。",
               "vietnamese": "Tôi đã đến Nhật vào ngày 21 tháng 7.",
               "reading": "しちがつ にじゅういちにちに にほんへ きました。"
             }
@@ -172,11 +172,11 @@
           "detail": "Đứng thẳng trước động từ.",
           "examples": [
             {
-              "japanese": "きょう べんきょうします。",
+              "japanese": "{今日|きょう} {勉強|べんきょう}します。",
               "vietnamese": "Hôm nay tôi học bài."
             },
             {
-              "japanese": "まいにち はたらきます。",
+              "japanese": "{毎日|まいにち} {働|はたら}きます。",
               "vietnamese": "Ngày nào tôi cũng đi làm."
             }
           ]
@@ -198,17 +198,17 @@
           "detail": "Giờ làm việc, giờ nghỉ, giờ mở cửa.",
           "examples": [
             {
-              "japanese": "しごとは ９じから ５じまでです。",
+              "japanese": "{仕事|しごと}は ９{時|じ}から ５{時|じ}までです。",
               "vietnamese": "Công việc từ 9 giờ đến 5 giờ.",
               "reading": "しごとは くじから ごじまでです。"
             },
             {
-              "japanese": "ひるやすみは １２じはんから １じまでです。",
+              "japanese": "{昼休|ひるやす}みは １２{時半|じはん}から １{時|じ}までです。",
               "vietnamese": "Giờ nghỉ trưa từ 12 rưỡi đến 1 giờ.",
               "reading": "ひるやすみは じゅうにじはんから いちじまでです。"
             },
             {
-              "japanese": "しけんは なんじまでですか。",
+              "japanese": "{試験|しけん}は {何時|なんじ}までですか。",
               "vietnamese": "Bài thi kéo dài đến mấy giờ?"
             }
           ]
@@ -218,11 +218,11 @@
           "detail": "Cũng dùng đúng cặp から～まで.",
           "examples": [
             {
-              "japanese": "おおさかから とうきょうまで しんかんせんで いきます。",
+              "japanese": "{大阪|おおさか}から {東京|とうきょう}まで {新幹線|しんかんせん}で {行|い}きます。",
               "vietnamese": "Tôi đi từ Osaka đến Tokyo bằng tàu Shinkansen."
             },
             {
-              "japanese": "うちから かいしゃまで ３０ぷんです。",
+              "japanese": "うちから {会社|かいしゃ}まで ３０{分|ぷん}です。",
               "vietnamese": "Từ nhà đến công ty mất 30 phút.",
               "reading": "うちから かいしゃまで さんじゅっぷんです。"
             }
@@ -244,11 +244,11 @@
           "detail": "Thường gặp khi nói ngày nghỉ, giờ nghỉ.",
           "examples": [
             {
-              "japanese": "やすみは どようびと にちようびです。",
+              "japanese": "{休|やす}みは {土曜日|どようび}と {日曜日|にちようび}です。",
               "vietnamese": "Ngày nghỉ của tôi là thứ Bảy và Chủ nhật."
             },
             {
-              "japanese": "ぎんこうの やすみは どようびと にちようびと しゅくじつです。",
+              "japanese": "{銀行|ぎんこう}の {休|やす}みは {土曜日|どようび}と {日曜日|にちようび}と {祝日|しゅくじつ}です。",
               "vietnamese": "Ngân hàng nghỉ thứ Bảy, Chủ nhật và ngày lễ."
             }
           ]
@@ -269,15 +269,15 @@
           "detail": "Chờ người nghe đồng tình.",
           "examples": [
             {
-              "japanese": "たいへんですね。",
+              "japanese": "{大変|たいへん}ですね。",
               "vietnamese": "Vất vả nhỉ."
             },
             {
-              "japanese": "きょうは にちようびですね。",
+              "japanese": "{今日|きょう}は {日曜日|にちようび}ですね。",
               "vietnamese": "Hôm nay là Chủ nhật nhỉ."
             },
             {
-              "japanese": "まいにち ９じから ５じまでですか。たいへんですね。",
+              "japanese": "{毎日|まいにち} ９{時|じ}から ５{時|じ}までですか。{大変|たいへん}ですね。",
               "vietnamese": "Ngày nào cũng từ 9 giờ đến 5 giờ sao? Vất vả nhỉ.",
               "reading": "まいにち くじから ごじまでですか。たいへんですね。"
             }

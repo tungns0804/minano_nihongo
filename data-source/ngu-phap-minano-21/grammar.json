@@ -30,15 +30,15 @@
           "detail": "Điều mình cho là sẽ xảy ra.",
           "examples": [
             {
-              "japanese": "あした あめが ふると おもいます。",
+              "japanese": "{明日|あした} {雨|あめ}が {降|ふ}ると {思|おも}います。",
               "vietnamese": "Tôi nghĩ ngày mai trời sẽ mưa."
             },
             {
-              "japanese": "テレサちゃんは もう ねたと おもいます。",
+              "japanese": "テレサちゃんは もう {寝|ね}たと {思|おも}います。",
               "vietnamese": "Tôi nghĩ bé Teresa đã ngủ rồi."
             },
             {
-              "japanese": "ミラーさんは この ニュースを しらないと おもいます。",
+              "japanese": "ミラーさんは この ニュースを {知|し}らないと {思|おも}います。",
               "vietnamese": "Tôi nghĩ anh Miller không biết tin này.",
               "note": "Phủ định nằm ở vế trước と."
             }
@@ -49,19 +49,19 @@
           "detail": "Câu hỏi thường là 「どう おもいますか」.",
           "examples": [
             {
-              "japanese": "にほんの ぶっかに ついて どう おもいますか。",
+              "japanese": "{日本|にほん}の {物価|ぶっか}に ついて どう {思|おも}いますか。",
               "vietnamese": "Anh nghĩ thế nào về giá cả ở Nhật?"
             },
             {
-              "japanese": "たかいと おもいます。",
+              "japanese": "{高|たか}いと {思|おも}います。",
               "vietnamese": "Tôi nghĩ là đắt."
             },
             {
-              "japanese": "この まちは べんりだと おもいます。",
+              "japanese": "この {町|まち}は {便利|べんり}だと {思|おも}います。",
               "vietnamese": "Tôi nghĩ thành phố này tiện lợi."
             },
             {
-              "japanese": "わたしも そう おもいます。",
+              "japanese": "{私|わたし}も そう {思|おも}います。",
               "vietnamese": "Tôi cũng nghĩ vậy."
             }
           ]
@@ -94,16 +94,16 @@
           "detail": "Chọn một trong hai kiểu.",
           "examples": [
             {
-              "japanese": "やまださんは「あした ７じに いきます」と いいました。",
+              "japanese": "{山田|やまだ}さんは「{明日|あした} ７{時|じ}に {行|い}きます」と {言|い}いました。",
               "vietnamese": "Anh Yamada nói rằng 7 giờ ngày mai anh ấy sẽ đi.",
               "reading": "やまださんは「あした しちじに いきます」と いいました。"
             },
             {
-              "japanese": "ミラーさんは あした やすむと いいました。",
+              "japanese": "ミラーさんは {明日|あした} {休|やす}むと {言|い}いました。",
               "vietnamese": "Anh Miller nói rằng ngày mai anh ấy nghỉ."
             },
             {
-              "japanese": "ちちに りゅうがくしたいと いいました。",
+              "japanese": "{父|ちち}に {留学|りゅうがく}したいと {言|い}いました。",
               "vietnamese": "Tôi đã nói với bố là tôi muốn đi du học."
             }
           ]
@@ -113,11 +113,11 @@
           "detail": "Cụm cố định hay dùng.",
           "examples": [
             {
-              "japanese": "わたしは ミラーと いいます。",
+              "japanese": "{私|わたし}は ミラーと {言|い}います。",
               "vietnamese": "Tôi tên là Miller."
             },
             {
-              "japanese": "にほんでは しょくじの まえに「いただきます」と いいます。",
+              "japanese": "{日本|にほん}では {食事|しょくじ}の {前|まえ}に「いただきます」と {言|い}います。",
               "vietnamese": "Ở Nhật, trước bữa ăn người ta nói 'itadakimasu'."
             }
           ]
@@ -142,15 +142,15 @@
           "detail": "Lên giọng ở cuối.",
           "examples": [
             {
-              "japanese": "あした パーティーに いくでしょう？",
+              "japanese": "{明日|あした} パーティーに {行|い}くでしょう？",
               "vietnamese": "Ngày mai anh đi dự tiệc đúng không?"
             },
             {
-              "japanese": "この しごとは たいへんでしょう？",
+              "japanese": "この {仕事|しごと}は {大変|たいへん}でしょう？",
               "vietnamese": "Công việc này vất vả đúng không?"
             },
             {
-              "japanese": "きのうは しけんだったでしょう？",
+              "japanese": "{昨日|きのう}は {試験|しけん}だったでしょう？",
               "vietnamese": "Hôm qua có bài thi đúng không?",
               "note": "Danh từ ở thì quá khứ là だった, không phải でした."
             }
@@ -172,15 +172,15 @@
           "detail": "Trước động từ chỉ nói, nghĩ, viết.",
           "examples": [
             {
-              "japanese": "にほんの けいざいに ついて はなします。",
+              "japanese": "{日本|にほん}の {経済|けいざい}に ついて {話|はな}します。",
               "vietnamese": "Tôi sẽ nói về kinh tế Nhật Bản."
             },
             {
-              "japanese": "この ことに ついて どう おもいますか。",
+              "japanese": "この ことに ついて どう {思|おも}いますか。",
               "vietnamese": "Anh nghĩ thế nào về chuyện này?"
             },
             {
-              "japanese": "にほんの れきしに ついて しらべました。",
+              "japanese": "{日本|にほん}の {歴史|れきし}に ついて {調|しら}べました。",
               "vietnamese": "Tôi đã tìm hiểu về lịch sử Nhật Bản."
             }
           ]
@@ -211,11 +211,11 @@
           "detail": "Nơi chốn đi với で.",
           "examples": [
             {
-              "japanese": "とうきょうで にほんごの かいぎが あります。",
+              "japanese": "{東京|とうきょう}で {日本語|にほんご}の {会議|かいぎ}が あります。",
               "vietnamese": "Ở Tokyo có một hội nghị về tiếng Nhật."
             },
             {
-              "japanese": "こうえんで おまつりが あります。",
+              "japanese": "{公園|こうえん}で お{祭|まつ}りが あります。",
               "vietnamese": "Ở công viên có lễ hội."
             }
           ]
@@ -236,11 +236,11 @@
           "detail": "Đưa ra một gợi ý không bắt buộc.",
           "examples": [
             {
-              "japanese": "ちょっと ビールでも のみませんか。",
+              "japanese": "ちょっと ビールでも {飲|の}みませんか。",
               "vietnamese": "Mình uống chút bia hay gì đó không?"
             },
             {
-              "japanese": "こんど えいがでも みませんか。",
+              "japanese": "{今度|こんど} {映画|えいが}でも {見|み}ませんか。",
               "vietnamese": "Lần tới mình đi xem phim hay gì đó nhé?"
             }
           ]
@@ -259,11 +259,11 @@
           "title": "Trong cuộc họp, trong buổi tiệc",
           "examples": [
             {
-              "japanese": "かいぎで なにか いけんを いいましたか。",
+              "japanese": "{会議|かいぎ}で {何|なに}か {意見|いけん}を {言|い}いましたか。",
               "vietnamese": "Trong cuộc họp anh có phát biểu ý kiến gì không?"
             },
             {
-              "japanese": "パーティーで おもしろい ひとに あいました。",
+              "japanese": "パーティーで {面白|おもしろ}い {人|ひと}に {会|あ}いました。",
               "vietnamese": "Ở bữa tiệc tôi đã gặp một người thú vị."
             }
           ]
@@ -284,11 +284,11 @@
           "detail": "Hay nói khi xin phép ra về.",
           "examples": [
             {
-              "japanese": "もう かえらないと……。",
+              "japanese": "もう {帰|かえ}らないと……。",
               "vietnamese": "Tôi phải về rồi…"
             },
             {
-              "japanese": "あしたは はやく おきないと……。",
+              "japanese": "{明日|あした}は {早|はや}く {起|お}きないと……。",
               "vietnamese": "Mai tôi phải dậy sớm…"
             }
           ]

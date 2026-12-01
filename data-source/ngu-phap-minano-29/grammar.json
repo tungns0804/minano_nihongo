@@ -43,12 +43,12 @@
           "detail": "Cùng một sự việc, nhìn từ người làm hay nhìn từ vật.",
           "examples": [
             {
-              "japanese": "わたしは ドアを しめました。",
+              "japanese": "{私|わたし}は ドアを {閉|し}めました。",
               "vietnamese": "Tôi đã đóng cửa.",
               "note": "Tha động từ — có người ra tay."
             },
             {
-              "japanese": "かぜで ドアが しまりました。",
+              "japanese": "{風|かぜ}で ドアが {閉|し}まりました。",
               "vietnamese": "Cửa đóng lại vì gió.",
               "note": "Tự động từ — việc tự xảy ra."
             }
@@ -59,11 +59,11 @@
           "detail": "Cách dùng thứ hai của を, không liên quan tới tha động từ.",
           "examples": [
             {
-              "japanese": "きょう かいしゃを やすみます。",
+              "japanese": "{今日|きょう} {会社|かいしゃ}を {休|やす}みます。",
               "vietnamese": "Hôm nay tôi nghỉ làm."
             },
             {
-              "japanese": "つぎの えきで バスを おります。",
+              "japanese": "{次|つぎ}の {駅|えき}で バスを {降|お}ります。",
               "vietnamese": "Tôi xuống xe buýt ở ga tiếp theo."
             }
           ]
@@ -85,15 +85,15 @@
           "detail": "Cái đang nhìn thấy trước mắt.",
           "examples": [
             {
-              "japanese": "かみが やぶれて います。",
+              "japanese": "{紙|かみ}が {破|やぶ}れて います。",
               "vietnamese": "Giấy bị rách."
             },
             {
-              "japanese": "まどが われて います。",
+              "japanese": "{窓|まど}が {割|わ}れて います。",
               "vietnamese": "Cửa sổ bị vỡ."
             },
             {
-              "japanese": "ドアが しまって います。",
+              "japanese": "ドアが {閉|し}まって います。",
               "vietnamese": "Cửa đang đóng."
             }
           ]
@@ -103,7 +103,7 @@
           "detail": "Lúc đó nó ở trạng thái như vậy.",
           "examples": [
             {
-              "japanese": "けさ、みちが こんで いました。",
+              "japanese": "{今朝|けさ}、{道|みち}が {込|こ}んで いました。",
               "vietnamese": "Sáng nay đường rất đông."
             }
           ]
@@ -137,7 +137,7 @@
           "detail": "Việc chưa làm nhưng định làm dứt điểm.",
           "examples": [
             {
-              "japanese": "ねる まえに、しゅくだいを して しまいます。",
+              "japanese": "{寝|ね}る {前|まえ}に、{宿題|しゅくだい}を して しまいます。",
               "vietnamese": "Trước khi đi ngủ tôi sẽ làm cho xong bài tập."
             }
           ]
@@ -147,11 +147,11 @@
           "detail": "Làm hết sạch, không còn sót.",
           "examples": [
             {
-              "japanese": "N5の ことばを ぜんぶ おぼえて しまいました。",
+              "japanese": "N5の {言葉|ことば}を {全部|ぜんぶ} {覚|おぼ}えて しまいました。",
               "vietnamese": "Tôi đã học thuộc hết toàn bộ từ vựng N5."
             },
             {
-              "japanese": "ははが つくった りょうりを たべて しまいました。",
+              "japanese": "{母|はは}が {作|つく}った {料理|りょうり}を {食|た}べて しまいました。",
               "vietnamese": "Tôi đã ăn hết sạch món mẹ tôi nấu."
             }
           ]
@@ -161,15 +161,15 @@
           "detail": "Việc xảy ra ngoài ý muốn.",
           "examples": [
             {
-              "japanese": "さいふを おとして しまいました。",
+              "japanese": "{財布|さいふ}を {落|お}として しまいました。",
               "vietnamese": "Tôi trót đánh rơi mất ví rồi."
             },
             {
-              "japanese": "かのじょの なまえを わすれて しまった。",
+              "japanese": "{彼女|かのじょ}の {名前|なまえ}を {忘|わす}れて しまった。",
               "vietnamese": "Tôi trót quên mất tên cô ấy rồi."
             },
             {
-              "japanese": "すてて しまった。",
+              "japanese": "{捨|す}てて しまった。",
               "vietnamese": "Tôi lỡ vứt mất rồi."
             }
           ]
@@ -188,11 +188,11 @@
           "title": "Đi tới đâu",
           "examples": [
             {
-              "japanese": "どこかで さいふを おとして しまったんです。",
+              "japanese": "どこかで {財布|さいふ}を {落|お}として しまったんです。",
               "vietnamese": "Tôi đã đánh rơi ví ở đâu đó rồi."
             },
             {
-              "japanese": "それは たいへんですね。すぐ こうばんに いかないと。",
+              "japanese": "それは {大変|たいへん}ですね。すぐ {交番|こうばん}に {行|い}かないと。",
               "vietnamese": "Thế thì gay nhỉ. Anh phải đến đồn cảnh sát báo ngay thôi."
             }
           ]
@@ -211,7 +211,7 @@
           "title": "Đáp lại điều vừa nghe",
           "examples": [
             {
-              "japanese": "らいげつから おおさかの ほんしゃに てんきんなんです。",
+              "japanese": "{来月|らいげつ}から {大阪|おおさか}の {本社|ほんしゃ}に {転勤|てんきん}なんです。",
               "vietnamese": "Từ tháng sau tôi chuyển về làm ở trụ sở chính tại Osaka."
             },
             {
@@ -219,7 +219,7 @@
               "vietnamese": "Chúc mừng anh nhé."
             },
             {
-              "japanese": "きょうは はやく かえって、やすんで ください。",
+              "japanese": "{今日|きょう}は {早|はや}く {帰|かえ}って、{休|やす}んで ください。",
               "vietnamese": "Hôm nay anh về sớm nghỉ ngơi đi."
             },
             {
@@ -246,7 +246,7 @@
               "vietnamese": "A, tìm thấy cái cặp rồi đây này."
             },
             {
-              "japanese": "かぎが ありました。いすの したに おちて いました。",
+              "japanese": "{鍵|かぎ}が ありました。いすの {下|した}に {落|お}ちて いました。",
               "vietnamese": "Tìm thấy chìa khóa rồi. Nó rơi dưới ghế."
             }
           ]
@@ -265,11 +265,11 @@
           "title": "Ở đâu đó",
           "examples": [
             {
-              "japanese": "どこかで さいふを なくして しまいました。",
+              "japanese": "どこかで {財布|さいふ}を なくして しまいました。",
               "vietnamese": "Tôi đã đánh mất ví ở đâu đó rồi."
             },
             {
-              "japanese": "どこかに でんわが ありますか。",
+              "japanese": "どこかに {電話|でんわ}が ありますか。",
               "vietnamese": "Có chỗ nào có điện thoại không?"
             }
           ]

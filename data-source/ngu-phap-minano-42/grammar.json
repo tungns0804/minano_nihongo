@@ -36,11 +36,11 @@
           "detail": "Trước ために là động từ có ý chí.",
           "examples": [
             {
-              "japanese": "コンサートの チケットを かう ために、ならんで いるんです。",
+              "japanese": "コンサートの チケットを {買|か}う ために、{並|なら}んで いるんです。",
               "vietnamese": "Tôi đang xếp hàng để mua vé buổi hoà nhạc."
             },
             {
-              "japanese": "けんこうの ために、やさいを たくさん たべます。",
+              "japanese": "{健康|けんこう}の ために、{野菜|やさい}を たくさん {食|た}べます。",
               "vietnamese": "Tôi ăn nhiều rau để cho khoẻ."
             }
           ]
@@ -50,15 +50,15 @@
           "detail": "Trước ために là Nの.",
           "examples": [
             {
-              "japanese": "かぞくの ために、おいしい りょうりを つくります。",
+              "japanese": "{家族|かぞく}の ために、おいしい {料理|りょうり}を {作|つく}ります。",
               "vietnamese": "Tôi nấu món ngon cho gia đình."
             },
             {
-              "japanese": "しょうらいの ために、ちょきんして います。",
+              "japanese": "{将来|しょうらい}の ために、{貯金|ちょきん}して います。",
               "vietnamese": "Tôi tiết kiệm tiền vì tương lai."
             },
             {
-              "japanese": "ひっこしの ために、くるまを かります。",
+              "japanese": "{引|ひ}っ{越|こ}しの ために、{車|くるま}を {借|か}ります。",
               "vietnamese": "Tôi thuê xe để chuyển nhà."
             }
           ]
@@ -77,15 +77,15 @@
           "detail": "Vật này dùng vào việc gì.",
           "examples": [
             {
-              "japanese": "これは はを みがくのに つかいます。",
+              "japanese": "これは {歯|は}を {磨|みが}くのに {使|つか}います。",
               "vietnamese": "Cái này dùng để đánh răng."
             },
             {
-              "japanese": "この フォークは カニを たべるのに つかいます。",
+              "japanese": "この フォークは カニを {食|た}べるのに {使|つか}います。",
               "vietnamese": "Cái nĩa này dùng để ăn cua."
             },
             {
-              "japanese": "たいおんけいは ねつを はかるのに つかいます。",
+              "japanese": "{体温計|たいおんけい}は {熱|ねつ}を {測|はか}るのに {使|つか}います。",
               "vietnamese": "Nhiệt kế dùng để đo nhiệt độ."
             }
           ]
@@ -106,23 +106,23 @@
           "detail": "Đưa ra nhận xét.",
           "examples": [
             {
-              "japanese": "パソコンは しごとに ひつようです。",
+              "japanese": "パソコンは {仕事|しごと}に {必要|ひつよう}です。",
               "vietnamese": "Máy tính thì cần thiết cho công việc."
             },
             {
-              "japanese": "この こうえんは みどりが おおくて、さんぽに いいです。",
+              "japanese": "この {公園|こうえん}は {緑|みどり}が {多|おお}くて、{散歩|さんぽ}に いいです。",
               "vietnamese": "Công viên này nhiều cây xanh, tốt cho việc đi dạo."
             },
             {
-              "japanese": "デパートは かいものに べんりです。",
+              "japanese": "デパートは {買|か}い{物|もの}に {便利|べんり}です。",
               "vietnamese": "Cửa hàng bách hoá thì tiện cho việc mua sắm."
             },
             {
-              "japanese": "この じしょは にほんごの べんきょうに やくに たちます。",
+              "japanese": "この {辞書|じしょ}は {日本語|にほんご}の {勉強|べんきょう}に {役|やく}に {立|た}ちます。",
               "vietnamese": "Cuốn từ điển này có ích cho việc học tiếng Nhật."
             },
             {
-              "japanese": "でんわばんごうを しらべるのに じかんが かかりました。",
+              "japanese": "{電話番号|でんわばんごう}を {調|しら}べるのに {時間|じかん}が かかりました。",
               "vietnamese": "Tôi đã mất thời gian để tìm số điện thoại."
             }
           ]
@@ -141,7 +141,7 @@
           "detail": "Nhấn mức tối thiểu.",
           "examples": [
             {
-              "japanese": "えきまで いくのに 30ぷんは かかります。",
+              "japanese": "{駅|えき}まで {行|い}くのに 30{分|ぷん}は かかります。",
               "vietnamese": "Đi đến ga mất ít nhất 30 phút."
             }
           ]
@@ -151,7 +151,7 @@
           "detail": "Nhấn số lượng nhiều bất ngờ.",
           "examples": [
             {
-              "japanese": "かれは ビールを １０ぽんも のみました。",
+              "japanese": "{彼|かれ}は ビールを １０{本|ぽん}も {飲|の}みました。",
               "vietnamese": "Anh ấy uống tận 10 chai bia.",
               "reading": "かれは ビールを じゅっぽんも のみました。"
             }
@@ -173,11 +173,11 @@
           "detail": "によって thay cho に.",
           "examples": [
             {
-              "japanese": "この えは ピカソに よって かかれました。",
+              "japanese": "この {絵|え}は ピカソに よって {描|か}かれました。",
               "vietnamese": "Bức tranh này được vẽ bởi Picasso."
             },
             {
-              "japanese": "でんわは ベルに よって はつめいされました。",
+              "japanese": "{電話|でんわ}は ベルに よって {発明|はつめい}されました。",
               "vietnamese": "Điện thoại được phát minh bởi Bell."
             }
           ]

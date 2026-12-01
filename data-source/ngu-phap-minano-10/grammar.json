@@ -34,15 +34,15 @@
               "vietnamese": "Có một chiếc máy tính."
             },
             {
-              "japanese": "おとこの ひとが います。",
+              "japanese": "{男|おとこ}の {人|ひと}が います。",
               "vietnamese": "Có một người đàn ông."
             },
             {
-              "japanese": "きょうしつに だれも いません。",
+              "japanese": "{教室|きょうしつ}に だれも いません。",
               "vietnamese": "Trong lớp học không có ai cả."
             },
             {
-              "japanese": "つくえの うえに なにも ありません。",
+              "japanese": "{机|つくえ}の {上|うえ}に {何|なに}も ありません。",
               "vietnamese": "Trên bàn không có gì cả."
             }
           ]
@@ -76,19 +76,19 @@
           "detail": "Nơi chốn đứng đầu câu.",
           "examples": [
             {
-              "japanese": "へやに つくえが あります。",
+              "japanese": "{部屋|へや}に {机|つくえ}が あります。",
               "vietnamese": "Trong phòng có một cái bàn."
             },
             {
-              "japanese": "うけつけに おんなの ひとが います。",
+              "japanese": "{受付|うけつけ}に {女|おんな}の {人|ひと}が います。",
               "vietnamese": "Ở quầy lễ tân có một người phụ nữ."
             },
             {
-              "japanese": "この へやに なにが ありますか。",
+              "japanese": "この {部屋|へや}に {何|なに}が ありますか。",
               "vietnamese": "Trong căn phòng này có gì vậy?"
             },
             {
-              "japanese": "にわに だれが いますか。",
+              "japanese": "{庭|にわ}に だれが いますか。",
               "vietnamese": "Ở ngoài vườn có ai vậy?"
             }
           ]
@@ -123,19 +123,19 @@
           "detail": "Câu hỏi dùng どこに.",
           "examples": [
             {
-              "japanese": "とうきょうディズニーランドは ちばけんに あります。",
+              "japanese": "{東京|とうきょう}ディズニーランドは {千葉県|ちばけん}に あります。",
               "vietnamese": "Tokyo Disneyland nằm ở tỉnh Chiba."
             },
             {
-              "japanese": "やまださんは どこに いますか。",
+              "japanese": "{山田|やまだ}さんは どこに いますか。",
               "vietnamese": "Anh Yamada đang ở đâu?"
             },
             {
-              "japanese": "かいぎしつに います。",
+              "japanese": "{会議室|かいぎしつ}に います。",
               "vietnamese": "Anh ấy đang ở phòng họp."
             },
             {
-              "japanese": "わたしの かぎは かばんの なかに あります。",
+              "japanese": "{私|わたし}の {鍵|かぎ}は かばんの {中|なか}に あります。",
               "vietnamese": "Chìa khóa của tôi ở trong cặp."
             }
           ]
@@ -181,19 +181,19 @@
           "detail": "Vật mốc, の, từ chỉ vị trí, に.",
           "examples": [
             {
-              "japanese": "つくえの うえに ほんが あります。",
+              "japanese": "{机|つくえ}の {上|うえ}に {本|ほん}が あります。",
               "vietnamese": "Trên bàn có một quyển sách."
             },
             {
-              "japanese": "いすの したに ねこが います。",
+              "japanese": "いすの {下|した}に {猫|ねこ}が います。",
               "vietnamese": "Dưới ghế có một con mèo."
             },
             {
-              "japanese": "ゆうびんきょくは ぎんこうの となりに あります。",
+              "japanese": "{郵便局|ゆうびんきょく}は {銀行|ぎんこう}の {隣|となり}に あります。",
               "vietnamese": "Bưu điện nằm bên cạnh ngân hàng."
             },
             {
-              "japanese": "ぎんこうと ゆうびんきょくの あいだに コンビニが あります。",
+              "japanese": "{銀行|ぎんこう}と {郵便局|ゆうびんきょく}の {間|あいだ}に コンビニが あります。",
               "vietnamese": "Giữa ngân hàng và bưu điện có một cửa hàng tiện lợi."
             }
           ]
@@ -224,11 +224,11 @@
           "detail": "Rất hay dùng khi tả một nơi chốn.",
           "examples": [
             {
-              "japanese": "はこの なかに てがみや しゃしんが あります。",
+              "japanese": "{箱|はこ}の {中|なか}に {手紙|てがみ}や {写真|しゃしん}が あります。",
               "vietnamese": "Trong hộp có thư, ảnh và mấy thứ khác nữa."
             },
             {
-              "japanese": "つくえの うえに ペンや じしょなどが あります。",
+              "japanese": "{机|つくえ}の {上|うえ}に ペンや {辞書|じしょ}などが あります。",
               "vietnamese": "Trên bàn có bút, từ điển và nhiều thứ khác."
             }
           ]

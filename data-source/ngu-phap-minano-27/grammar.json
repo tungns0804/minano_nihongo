@@ -49,11 +49,11 @@
           "detail": "Nói mình có đủ khả năng để làm việc đó.",
           "examples": [
             {
-              "japanese": "にほんの しんぶんが よめます。",
+              "japanese": "{日本|にほん}の {新聞|しんぶん}が {読|よ}めます。",
               "vietnamese": "Tôi đọc được báo tiếng Nhật."
             },
             {
-              "japanese": "コンピューターが じぶんで しゅうりできます。",
+              "japanese": "コンピューターが {自分|じぶん}で {修理|しゅうり}できます。",
               "vietnamese": "Tôi tự sửa được máy tính."
             }
           ]
@@ -63,7 +63,7 @@
           "detail": "Không nói về năng lực của người mà nói hoàn cảnh cho phép.",
           "examples": [
             {
-              "japanese": "この マンションで いぬが かえます。",
+              "japanese": "この マンションで {犬|いぬ}が {飼|か}えます。",
               "vietnamese": "Ở chung cư này nuôi chó được."
             }
           ]
@@ -73,7 +73,7 @@
           "detail": "Cùng nghĩa nhưng lịch sự hơn, hay dùng trong văn viết.",
           "examples": [
             {
-              "japanese": "わたしは ピアノを ひくことが できます。",
+              "japanese": "{私|わたし}は ピアノを {弾|ひ}くことが できます。",
               "vietnamese": "Tôi chơi được đàn piano."
             }
           ]
@@ -105,11 +105,11 @@
           "detail": "Không có chủ ý của người nói.",
           "examples": [
             {
-              "japanese": "くらいですね、なにも みえません。",
+              "japanese": "{暗|くら}いですね、{何|なに}も {見|み}えません。",
               "vietnamese": "Tối quá nhỉ, tôi chẳng nhìn thấy gì cả."
             },
             {
-              "japanese": "へやから あめの おとが きこえます。",
+              "japanese": "{部屋|へや}から {雨|あめ}の {音|おと}が {聞|き}こえます。",
               "vietnamese": "Từ trong phòng nghe thấy tiếng mưa."
             }
           ]
@@ -119,11 +119,11 @@
           "detail": "Hoàn cảnh cho phép mình xem, nghe.",
           "examples": [
             {
-              "japanese": "テレビで えいがが みられます。",
+              "japanese": "テレビで {映画|えいが}が {見|み}られます。",
               "vietnamese": "Xem phim bằng tivi được."
             },
             {
-              "japanese": "ラジオで おんがくが きけます。",
+              "japanese": "ラジオで {音楽|おんがく}が {聞|き}けます。",
               "vietnamese": "Nghe nhạc bằng radio được."
             }
           ]
@@ -144,15 +144,15 @@
           "detail": "Việc gì đó vừa xong hoặc vừa mới có.",
           "examples": [
             {
-              "japanese": "あさごはんが できました。",
+              "japanese": "{朝|あさ}ご{飯|はん}が できました。",
               "vietnamese": "Bữa sáng xong rồi đấy."
             },
             {
-              "japanese": "かのじょは こどもが できました。",
+              "japanese": "{彼女|かのじょ}は {子|こ}どもが できました。",
               "vietnamese": "Cô ấy đã có em bé."
             },
             {
-              "japanese": "えきの まえに ビルが できました。",
+              "japanese": "{駅|えき}の {前|まえ}に ビルが できました。",
               "vietnamese": "Trước ga đã mọc lên một toà nhà."
             }
           ]
@@ -175,7 +175,7 @@
           "detail": "Chuyển N cần nhấn ra đầu câu.",
           "examples": [
             {
-              "japanese": "にもつは ここに おいては いけない。",
+              "japanese": "{荷物|にもつ}は ここに {置|お}いては いけない。",
               "vietnamese": "Hành lý thì không được để ở đây."
             }
           ]
@@ -185,11 +185,11 @@
           "detail": "Hai は đối nhau trong cùng một câu.",
           "examples": [
             {
-              "japanese": "にほんごは はなせますが、えいごは はなせません。",
+              "japanese": "{日本語|にほんご}は {話|はな}せますが、{英語|えいご}は {話|はな}せません。",
               "vietnamese": "Tiếng Nhật thì tôi nói được nhưng tiếng Anh thì không."
             },
             {
-              "japanese": "こどもは ミルクは のみますが、ジュースは のみません。",
+              "japanese": "{子|こ}どもは ミルクは {飲|の}みますが、ジュースは {飲|の}みません。",
               "vietnamese": "Con tôi sữa thì uống còn nước ép thì không."
             }
           ]
@@ -199,11 +199,11 @@
           "detail": "が và を bị thay hẳn, còn các trợ từ khác thì giữ lại và thêm は.",
           "examples": [
             {
-              "japanese": "てんきの いい ひには うみが みえるんです。",
+              "japanese": "{天気|てんき}の いい {日|ひ}には {海|うみ}が {見|み}えるんです。",
               "vietnamese": "Vào ngày trời đẹp thì có thể nhìn thấy biển."
             },
             {
-              "japanese": "ここからは とうきょうスカイツリーが みえません。",
+              "japanese": "ここからは {東京|とうきょう}スカイツリーが {見|み}えません。",
               "vietnamese": "Từ đây thì không nhìn thấy Tokyo Skytree."
             }
           ]
@@ -225,15 +225,15 @@
           "detail": "Nhấn vào chuyện số lượng ít hơn mong đợi.",
           "examples": [
             {
-              "japanese": "れいぞうこの なかに すいかしか ありません。",
+              "japanese": "{冷蔵庫|れいぞうこ}の {中|なか}に すいかしか ありません。",
               "vietnamese": "Trong tủ lạnh chỉ có mỗi quả dưa hấu."
             },
             {
-              "japanese": "さいふの なかに 100えんしか ありません。",
+              "japanese": "{財布|さいふ}の {中|なか}に 100{円|えん}しか ありません。",
               "vietnamese": "Trong ví chỉ còn có 100 yên."
             },
             {
-              "japanese": "この へやでは にほんごしか はなせません。",
+              "japanese": "この {部屋|へや}では {日本語|にほんご}しか {話|はな}せません。",
               "vietnamese": "Trong phòng này chỉ được nói tiếng Nhật."
             }
           ]

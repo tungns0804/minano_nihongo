@@ -29,19 +29,19 @@
           "detail": "Câu đầu tiên ai cũng phải nói được.",
           "examples": [
             {
-              "japanese": "わたしは マイク・ミラーです。",
+              "japanese": "{私|わたし}は マイク・ミラーです。",
               "vietnamese": "Tôi là Mike Miller."
             },
             {
-              "japanese": "わたしは かいしゃいんです。",
+              "japanese": "{私|わたし}は {会社員|かいしゃいん}です。",
               "vietnamese": "Tôi là nhân viên công ty."
             },
             {
-              "japanese": "あの ひとは やまださんです。",
+              "japanese": "あの {人|ひと}は {山田|やまだ}さんです。",
               "vietnamese": "Người kia là anh Yamada."
             },
             {
-              "japanese": "サントスさんは ブラジルじんです。",
+              "japanese": "サントスさんは ブラジル{人|じん}です。",
               "vietnamese": "Anh Santos là người Brazil."
             }
           ]
@@ -51,20 +51,20 @@
           "detail": "Ba thông tin xuất hiện nhiều nhất ở bài 1.",
           "examples": [
             {
-              "japanese": "ワンさんは いしゃです。",
+              "japanese": "ワンさんは {医者|いしゃ}です。",
               "vietnamese": "Anh Wang là bác sĩ."
             },
             {
-              "japanese": "カリナさんは がくせいです。",
+              "japanese": "カリナさんは {学生|がくせい}です。",
               "vietnamese": "Chị Karina là sinh viên."
             },
             {
-              "japanese": "テレサちゃんは ９さいです。",
+              "japanese": "テレサちゃんは ９{歳|さい}です。",
               "vietnamese": "Bé Teresa 9 tuổi.",
               "reading": "テレサちゃんは きゅうさいです。"
             },
             {
-              "japanese": "せんもんは でんきです。",
+              "japanese": "{専門|せんもん}は {電気|でんき}です。",
               "vietnamese": "Chuyên môn của tôi là điện."
             }
           ]
@@ -88,15 +88,15 @@
           "detail": "Thường đi sau いいえ để trả lời câu hỏi.",
           "examples": [
             {
-              "japanese": "サントスさんは がくせいじゃ ありません。",
+              "japanese": "サントスさんは {学生|がくせい}じゃ ありません。",
               "vietnamese": "Anh Santos không phải là sinh viên."
             },
             {
-              "japanese": "わたしは にほんじんじゃ ありません。",
+              "japanese": "{私|わたし}は {日本人|にほんじん}じゃ ありません。",
               "vietnamese": "Tôi không phải là người Nhật."
             },
             {
-              "japanese": "ワンさんは ぎんこういんでは ありません。",
+              "japanese": "ワンさんは {銀行員|ぎんこういん}では ありません。",
               "vietnamese": "Anh Wang không phải là nhân viên ngân hàng.",
               "note": "では ありません nghe trang trọng hơn じゃ ありません."
             }
@@ -134,15 +134,15 @@
           "detail": "Người hỏi đã đoán được câu trả lời, chỉ muốn kiểm chứng.",
           "examples": [
             {
-              "japanese": "ミラーさんは かいしゃいんですか。",
+              "japanese": "ミラーさんは {会社員|かいしゃいん}ですか。",
               "vietnamese": "Anh Miller có phải là nhân viên công ty không?"
             },
             {
-              "japanese": "はい、かいしゃいんです。",
+              "japanese": "はい、{会社員|かいしゃいん}です。",
               "vietnamese": "Vâng, tôi là nhân viên công ty."
             },
             {
-              "japanese": "いいえ、がくせいじゃ ありません。",
+              "japanese": "いいえ、{学生|がくせい}じゃ ありません。",
               "vietnamese": "Không, tôi không phải là sinh viên."
             }
           ]
@@ -152,15 +152,15 @@
           "detail": "どなた lịch sự hơn だれ; おいくつ lịch sự hơn なんさい.",
           "examples": [
             {
-              "japanese": "あの かたは どなたですか。",
+              "japanese": "あの {方|かた}は どなたですか。",
               "vietnamese": "Vị kia là ai vậy ạ?"
             },
             {
-              "japanese": "ワットさんです。さくらだいがくの せんせいです。",
+              "japanese": "ワットさんです。さくら{大学|だいがく}の {先生|せんせい}です。",
               "vietnamese": "Đó là thầy Watt. Thầy là giảng viên trường Đại học Sakura."
             },
             {
-              "japanese": "しつれいですが、おいくつですか。",
+              "japanese": "{失礼|しつれい}ですが、おいくつですか。",
               "vietnamese": "Xin lỗi cho hỏi, anh bao nhiêu tuổi ạ?",
               "note": "しつれいですが là câu rào đón trước khi hỏi chuyện riêng tư."
             }
@@ -182,15 +182,15 @@
           "detail": "Câu trước đã nêu đặc điểm, câu sau chỉ đổi chủ đề.",
           "examples": [
             {
-              "japanese": "ミラーさんは かいしゃいんです。グプタさんも かいしゃいんです。",
+              "japanese": "ミラーさんは {会社員|かいしゃいん}です。グプタさんも {会社員|かいしゃいん}です。",
               "vietnamese": "Anh Miller là nhân viên công ty. Anh Gupta cũng là nhân viên công ty."
             },
             {
-              "japanese": "カリナさんも がくせいですか。",
+              "japanese": "カリナさんも {学生|がくせい}ですか。",
               "vietnamese": "Chị Karina cũng là sinh viên phải không?"
             },
             {
-              "japanese": "いいえ、カリナさんは がくせいじゃ ありません。",
+              "japanese": "いいえ、カリナさんは {学生|がくせい}じゃ ありません。",
               "vietnamese": "Không, chị Karina không phải là sinh viên.",
               "note": "Trả lời phủ định thì も quay về thành は."
             }
@@ -223,15 +223,15 @@
           "detail": "Tên công ty, tên trường đứng trước の.",
           "examples": [
             {
-              "japanese": "ミラーさんは IMCの しゃいんです。",
+              "japanese": "ミラーさんは IMCの {社員|しゃいん}です。",
               "vietnamese": "Anh Miller là nhân viên công ty IMC."
             },
             {
-              "japanese": "ワットさんは さくらだいがくの せんせいです。",
+              "japanese": "ワットさんは さくら{大学|だいがく}の {先生|せんせい}です。",
               "vietnamese": "Thầy Watt là giảng viên trường Đại học Sakura."
             },
             {
-              "japanese": "サントスさんは ブラジルエアーの しゃいんです。",
+              "japanese": "サントスさんは ブラジルエアーの {社員|しゃいん}です。",
               "vietnamese": "Anh Santos là nhân viên hãng hàng không Brazil Air."
             }
           ]
@@ -256,16 +256,16 @@
           "detail": "Tiếng Nhật gọi thẳng tên ở chỗ tiếng Việt dùng 'anh, chị, bạn'.",
           "examples": [
             {
-              "japanese": "ミラーさんは がくせいですか。",
+              "japanese": "ミラーさんは {学生|がくせい}ですか。",
               "vietnamese": "Anh Miller có phải là sinh viên không?",
               "note": "Hỏi thẳng người tên Miller, không dùng あなた."
             },
             {
-              "japanese": "テレサちゃんは なんさいですか。",
+              "japanese": "テレサちゃんは {何歳|なんさい}ですか。",
               "vietnamese": "Bé Teresa mấy tuổi rồi?"
             },
             {
-              "japanese": "たろうくんは しょうがくせいです。",
+              "japanese": "{太郎|たろう}くんは {小学生|しょうがくせい}です。",
               "vietnamese": "Bé Taro là học sinh tiểu học."
             }
           ]
@@ -290,15 +290,15 @@
               "vietnamese": "Rất hân hạnh được gặp anh."
             },
             {
-              "japanese": "どうぞ よろしく おねがいします。",
+              "japanese": "どうぞ よろしく お{願|ねが}いします。",
               "vietnamese": "Rất mong nhận được sự giúp đỡ của anh."
             },
             {
-              "japanese": "アメリカから きました。",
+              "japanese": "アメリカから {来|き}ました。",
               "vietnamese": "Tôi đến từ Mỹ."
             },
             {
-              "japanese": "しつれいですが、おなまえは。",
+              "japanese": "{失礼|しつれい}ですが、お{名前|なまえ}は。",
               "vietnamese": "Xin lỗi, cho hỏi tên anh là gì ạ?",
               "note": "Bỏ lửng sau は nghe lịch sự hơn là hỏi trọn câu."
             }
