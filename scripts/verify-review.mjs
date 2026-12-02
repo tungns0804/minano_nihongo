@@ -192,6 +192,21 @@ expect(
   ) && areaOfKey('kq:n5-17-1-5') === 'kanji',
   'trac nghiem Kanji theo bai -> kq, on cung khu Kanji',
 );
+{
+  const n3 = (exerciseMode, id) =>
+    ref({ lessonKind: 'exercise', lessonId: 'luyen-thi-n3', exercise: 'luyen-thi-n3', exerciseMode, answerMode: 'choice' }, id);
+  expect(
+    ['n3k-reading', 'n3k-writing', 'n3k-meaning'].every((mode) => n3(mode, 'kanji-1')?.key === 'jk:kanji-1') &&
+      ['n3v-meaning', 'n3v-word', 'n3v-reading'].every((mode) => n3(mode, 'vocab-1')?.key === 'jv:vocab-1') &&
+      ['n3g-blank', 'n3g-meaning', 'n3g-pattern'].every((mode) => n3(mode, 'grammar-1')?.key === 'jg:grammar-1'),
+    'luyen thi N3 -> jk / jv / jg theo phan, khong theo dang bai',
+  );
+  expect(
+    areaOfKey('jk:kanji-1') === 'kanji' && areaOfKey('jv:vocab-1') === 'vocab' && areaOfKey('jg:grammar-1') === 'grammar',
+    'luyen thi N3 on cung khu cua tung phan',
+  );
+  expect(n3('n3k-reading', 'kanji-1')?.source === 'luyen-thi-n3', 'nguon cua muc luyen thi N3 la id bai tap (cung la khoa ★)');
+}
 expect(ref({ lessonKind: 'kanji', lessonId: 'nhu-6fe1', answerMode: 'draw' }, 'x') === null, 'phien viet chu khong vao lich');
 expect(
   ref({ lessonKind: 'radical', lessonId: 'bo-thu', radicalMode: 'radical-hanviet' }, 'x')?.key === 'rc:x',

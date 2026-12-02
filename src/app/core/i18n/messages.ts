@@ -27,6 +27,7 @@ import { RADICAL_MESSAGES } from './messages/radical';
 import { PRACTICE_MESSAGES } from './messages/practice';
 import { IMPORT_MESSAGES } from './messages/import';
 import { REVIEW_MESSAGES } from './messages/review';
+import { N3EXAM_MESSAGES } from './messages/n3exam';
 
 export const LANGUAGES = ['vi', 'ja'] as const;
 export type Language = (typeof LANGUAGES)[number];
@@ -57,6 +58,7 @@ export const MESSAGE_PARTS = [
   PRACTICE_MESSAGES,
   IMPORT_MESSAGES,
   REVIEW_MESSAGES,
+  N3EXAM_MESSAGES,
 ] as const;
 
 export const MESSAGES = {
@@ -73,6 +75,7 @@ export const MESSAGES = {
   ...PRACTICE_MESSAGES,
   ...IMPORT_MESSAGES,
   ...REVIEW_MESSAGES,
+  ...N3EXAM_MESSAGES,
 };
 
 export type MessageKey = keyof typeof MESSAGES;

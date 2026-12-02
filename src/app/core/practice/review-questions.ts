@@ -57,6 +57,8 @@ const GRAMMAR_BOOK_TYPES: ReadonlySet<string> = new Set(['ne', 'nm']);
  */
 const KANJI_TYPES: ReadonlySet<string> = new Set(['kc', 'kw']);
 const RADICAL_TYPES: ReadonlySet<string> = new Set(['rc']);
+/** Dữ liệu tab Luyện thi N3 (~240 kB) — cũng chỉ tải khi phiên ôn có thẻ của nó. */
+const N3_EXAM_TYPES: ReadonlySet<string> = new Set(['jk', 'jv', 'jg']);
 
 /** Dữ liệu đã tải cho một phiên ôn — phần nào phiên không cần thì rỗng. */
 interface ReviewData {
@@ -64,6 +66,7 @@ interface ReviewData {
   books: readonly GrammarBook[];
   kanji: typeof import('../kanji/kanji-entries') | null;
   radical: typeof import('../radical/radical-entries') | null;
+  n3exam: typeof import('./n3-exam-questions') | null;
 }
 
 /**
@@ -97,12 +100,13 @@ export async function buildReviewQuestions(
 
   const has = (types: ReadonlySet<string>) =>
     refs.some((ref) => types.has(parseReviewKey(ref.key)?.type ?? ''));
-  const [books, kanji, radical] = await Promise.all([
+  const [books, kanji, radical, n3exam] = await Promise.all([
     has(GRAMMAR_BOOK_TYPES) ? loadGrammarBooks() : [],
     has(KANJI_TYPES) ? import('../kanji/kanji-entries') : null,
     has(RADICAL_TYPES) ? import('../radical/radical-entries') : null,
+    has(N3_EXAM_TYPES) ? import('./n3-exam-questions') : null,
   ]);
-  const data: ReviewData = { lessons, books, kanji, radical };
+  const data: ReviewData = { lessons, books, kanji, radical, n3exam };
 
   return refs.flatMap((ref) => {
     const question = buildOne(ref, data, options);
@@ -115,7 +119,7 @@ function buildOne(
   data: ReviewData,
   options: ReviewQuestionOptions,
 ): PracticeQuestion | null {
-  const { lessons, books, kanji, radical } = data;
+  const { lessons, books, kanji, radical, n3exam } = data;
   const parsed = parseReviewKey(ref.key);
   if (!parsed) return null;
 
@@ -285,6 +289,27 @@ function buildOne(
             answerMode: 'choice',
             showFurigana: true,
           }),
+        )[0] ?? null
+      );
+    }
+
+    case 'jk':
+    case 'jv':
+    case 'jg': {
+      const item = n3exam?.n3ItemById(id);
+      if (!n3exam || !item) return null;
+      // Chiều Việt → Nhật hỏi ra chữ / từ / mẫu; chiều kia hỏi cách đọc hoặc nghĩa. Ngữ pháp
+      // ưu tiên câu điền chỗ trống — đúng dạng của đề — khi câu ví dụ khoét được.
+      const exerciseMode: ExerciseMode =
+        type === 'jk'
+          ? toJapanese ? 'n3k-writing' : 'n3k-reading'
+          : type === 'jv'
+            ? toJapanese ? 'n3v-word' : 'n3v-meaning'
+            : toJapanese ? 'n3g-pattern' : item.blank ? 'n3g-blank' : 'n3g-meaning';
+      return (
+        n3exam.buildN3ExamQuestions(
+          [item],
+          configOf({ lessonKind: 'exercise', exercise: n3exam.N3_EXAM_ID, exerciseMode, answerMode: 'choice' }),
         )[0] ?? null
       );
     }

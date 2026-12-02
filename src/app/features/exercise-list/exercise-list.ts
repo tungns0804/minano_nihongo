@@ -270,6 +270,7 @@ function itemCountOf(id: ExerciseId): number {
       return KANJI_BOARD_CHAR_COUNT;
     // Sách ngữ pháp và trắc nghiệm Kanji không có thẻ ở trang này (xem `allExercises`).
     case 'trac-nghiem-kanji':
+    case 'luyen-thi-n3':
     case 'ngu-phap-n4':
     case 'ngu-phap-n3':
       return 0;

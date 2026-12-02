@@ -22,7 +22,7 @@ Các nguồn trong cùng một kỹ năng là **hàng tab con** ở đầu trang
 | **Từ vựng** | Minano · Theo chủ đề | `/tu-vung` · `/tu-vung/chu-de` |
 | **Ngữ pháp** | Minano (không có tab con) | `/ngu-phap` |
 | **Kanji** | Kanji · Bộ thủ · Trắc nghiệm · Âm On/Kun | `/kanji` · `/kanji/bo-thu` · `/kanji/trac-nghiem` · `/kanji/am-on-kun` |
-| **Luyện tập** | Luyện dịch · Bài tập bổ trợ · Ngữ pháp N4 · Ngữ pháp N3 | `/luyen-tap/dich` · `/luyen-tap/bai-tap` · `/luyen-tap/ngu-phap-n4` · `/luyen-tap/ngu-phap-n3` |
+| **Luyện tập** | Luyện dịch · Bài tập bổ trợ · Ngữ pháp N4 · Ngữ pháp N3 · Luyện thi N3 | `/luyen-tap/dich` · `/luyen-tap/bai-tap` · `/luyen-tap/ngu-phap-n4` · `/luyen-tap/ngu-phap-n3` · `/luyen-tap/luyen-thi-n3` |
 
 **Đường dẫn đọc y như menu** ([`core/paths.ts`](src/app/core/paths.ts)): nhóm → tab → bài, tiếng Việt
 không dấu — `/tu-vung/bai-12`, `/ngu-phap/bai-12`, `/luyen-tap/dich/bai-12`,

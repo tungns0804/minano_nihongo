@@ -200,6 +200,12 @@ export const routes: Routes = [
     resolve: { book: () => loadGrammarBook('ngu-phap-n3') },
     loadComponent: () => import('./features/n4-grammar/n4-grammar').then((m) => m.N4Grammar),
   },
+  // Luyện thi N3: Kanji, Từ vựng, Ngữ pháp đã ra trong đề JLPT N3 — chọn phần, chia nhóm 20 mục.
+  {
+    path: r(PATH.n3exam),
+    title: 'route.n3exam',
+    loadComponent: () => import('./features/n3-exam/n3-exam').then((m) => m.N3Exam),
+  },
   // Tab "Đề N4" đã gỡ (02/12/2026). Link cũ về tab ngữ pháp N4 — cùng cấp, cùng nhóm.
   { path: 'luyen-tap/de-n4', redirectTo: PATH.n4grammar },
 

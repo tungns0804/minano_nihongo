@@ -1,0 +1,251 @@
+<div class="container page">
+  <div class="stack stack-xl">
+    <!-- ── Tiêu đề ─────────────────────────────────────────────────────── -->
+    <header class="stack stack-sm">
+      <h1><app-t key="n3exam.name" /></h1>
+      <p class="muted">{{ t('n3exam.desc', { size: groupSize }) }}</p>
+      <div class="row">
+        @for (item of parts; track item) {
+          <span class="badge">{{ partName(item) }} · {{ partCount(item) }}</span>
+        }
+        <span class="badge badge-warning">{{ t('home.favoriteCount', { count: favoriteTotal() }) }}</span>
+      </div>
+    </header>
+
+    <!-- ── Ba phần ─────────────────────────────────────────────────────── -->
+    <section class="stack stack-sm" [attr.aria-label]="t('n3exam.partTitle')">
+      <h2 class="part-title">{{ t('n3exam.partTitle') }}</h2>
+      <div class="part-grid">
+        @for (item of parts; track item) {
+          <button
+            type="button"
+            class="part-card"
+            [class.is-active]="part() === item"
+            [attr.aria-pressed]="part() === item"
+            (click)="setPart(item)"
+          >
+            <span class="part-name">{{ partName(item) }}</span>
+            <span class="part-count">{{ partCount(item) }}</span>
+            <span class="part-desc">{{ partDesc(item) }}</span>
+          </button>
+        }
+      </div>
+    </section>
+
+    <!-- ── Thiết lập luyện tập ────────────────────────────────────────── -->
+    <app-practice-setup [historyId]="favoriteSessionId()">
+      <h2>{{ t('lesson.setup') }} · {{ partName(part()) }}</h2>
+
+      <div class="field">
+        <span class="label">{{ t('n3exam.category') }}</span>
+        <div class="options">
+          @for (item of categories(); track item.id) {
+            <button
+              type="button"
+              class="option"
+              [class.is-active]="category().id === item.id"
+              [attr.aria-pressed]="category().id === item.id"
+              (click)="setCategory(item)"
+            >
+              {{ categoryLabel(item) }}
+            </button>
+          }
+        </div>
+      </div>
+
+      <div class="field">
+        <span class="label">{{ t('n3exam.groups') }}</span>
+        <div class="options">
+          @for (group of category().groups; track group.index) {
+            <button
+              type="button"
+              class="option"
+              [class.is-active]="isGroupSelected(group)"
+              [attr.aria-pressed]="isGroupSelected(group)"
+              (click)="toggleGroup(group)"
+            >
+              {{ groupLabel(group) }}
+            </button>
+          }
+          @if (category().groups.length > 1) {
+            <button type="button" class="option" [class.is-active]="allGroupsSelected()" (click)="toggleAllGroups()">
+              {{ t('n3exam.groups.all') }}
+            </button>
+          }
+        </div>
+        <span class="hint">{{ t('n3exam.groups.hint', { size: groupSize }) }}</span>
+      </div>
+
+      <div class="field">
+        <span class="label">{{ t('n3exam.modeTitle') }}</span>
+        <div class="options">
+          @for (item of modes(); track item.id) {
+            <button
+              type="button"
+              class="option option-stacked"
+              [class.is-active]="mode() === item.id"
+              [disabled]="modeCount(item.id) === 0"
+              (click)="setMode(item.id)"
+            >
+              <strong><app-t [key]="item.labelKey" block /></strong>
+              <span class="option-example jp"><app-t [key]="item.exampleKey" block /></span>
+              <span class="option-example">{{ t('n3exam.mode.count', { count: modeCount(item.id) }) }}</span>
+            </button>
+          }
+        </div>
+        @if (mode() === 'n3g-blank') {
+          <span class="hint">{{ t('n3exam.blankNote') }}</span>
+        }
+        @if (questions().length === 0) {
+          <span class="hint">{{ t('n3exam.mode.empty') }}</span>
+        }
+      </div>
+
+      <div class="field">
+        <span class="label">{{ t('lesson.scope') }}</span>
+        <div class="options">
+          <button type="button" class="option" [class.is-active]="scope() === 'all'" (click)="setScope('all')">
+            {{ t('exercise.scope.all', { count: questions().length }) }}
+          </button>
+          <button
+            type="button"
+            class="option"
+            [class.is-active]="scope() === 'favorite'"
+            [disabled]="favoriteCount() === 0"
+            (click)="setScope('favorite')"
+          >
+            {{ t('lesson.scope.favorite', { count: favoriteCount() }) }}
+          </button>
+        </div>
+        @if (favoriteCount() === 0) {
+          <span class="hint"><app-t key="lesson.scope.hint" block /></span>
+        }
+      </div>
+
+      <ng-container ngProjectAs="[setupAdvanced]">
+        <div class="field">
+          <span class="label">{{ t('lesson.answerMode') }}</span>
+          <p class="muted small">{{ t('n3exam.answerNote') }}</p>
+        </div>
+
+        <div class="field">
+          <span class="label">{{ t('lesson.questionCount') }}</span>
+          <div class="options">
+            <button
+              type="button"
+              class="option"
+              [class.is-active]="questionLimit() === null"
+              (click)="setQuestionLimit(null)"
+            >
+              {{ t('common.all') }}
+            </button>
+            @for (limit of limitChoices(); track limit) {
+              <button
+                type="button"
+                class="option"
+                [class.is-active]="questionLimit() === limit"
+                (click)="setQuestionLimit(limit)"
+              >
+                {{ t('lesson.questionCount.n', { count: limit }) }}
+              </button>
+            }
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="label">{{ t('lesson.options') }}</span>
+          <div class="options">
+            <label class="checkbox">
+              <input type="checkbox" [checked]="shuffleQuestions()" (change)="toggleShuffle($event)" />
+              <span>
+                <strong><app-t key="lesson.option.shuffle" block /></strong>
+                <span class="hint"><app-t key="lesson.option.shuffleHint" block /></span>
+              </span>
+            </label>
+          </div>
+        </div>
+      </ng-container>
+
+      <ng-container ngProjectAs="[setupActions]">
+        <div class="start-bar">
+          <div class="small muted">
+            <app-t
+              key="lesson.plan"
+              block
+              [params]="{
+                count: plannedQuestionCount(),
+                mode: modeShort(),
+                answer: t('lesson.plan.choice'),
+                max: planMax
+              }"
+            />
+          </div>
+          <button type="button" class="btn btn-primary btn-lg" [disabled]="!canStart()" (click)="start()">
+            {{ t('lesson.start') }}
+          </button>
+        </div>
+
+        @if (!canStart()) {
+          <div class="notice notice-warning">{{ t('lesson.emptyScope') }}</div>
+        }
+      </ng-container>
+    </app-practice-setup>
+
+    <!-- ── Danh sách học ──────────────────────────────────────────────── -->
+    <!-- Chỉ các nhóm đang chọn: đọc qua đúng những gì sắp bị hỏi, không phải cả trăm mục. -->
+    <section class="card">
+      <div class="card-body stack">
+        <div class="row">
+          <h2>{{ t('n3exam.study') }}</h2>
+          <span class="spacer"></span>
+          <label class="checkbox filter-check">
+            <input type="checkbox" [checked]="hideMeaning()" (change)="toggleHideMeaning($event)" />
+            <span>{{ t('n3exam.study.hideMeaning') }}</span>
+          </label>
+          @if (favoriteCount() > 0) {
+            <button type="button" class="btn btn-sm" (click)="clearFavorites()">
+              {{ t('lesson.clearFavorites') }}
+            </button>
+          }
+        </div>
+        <p class="muted small">{{ t('n3exam.study.desc') }}</p>
+
+        <div class="scroll-x">
+          <table class="word-table n3-table" [class.is-grammar]="isGrammar()" [class.hide-meaning]="hideMeaning()">
+            <thead>
+              <tr>
+                <th class="col-star"><span class="sr-only">{{ t('lesson.col.star') }}</span>★</th>
+                <th class="col-no">{{ t('n3exam.col.no') }}</th>
+                <th>{{ isGrammar() ? t('n3exam.col.pattern') : t('lesson.col.japanese') }}</th>
+                @if (!isGrammar()) {
+                  <th>{{ t('lesson.col.reading') }}</th>
+                }
+                <th>{{ t('lesson.col.meaning') }}</th>
+                <th class="col-example">{{ t('lesson.col.example') }}</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (item of items(); track item.id) {
+                <tr [class.is-favorite]="isFavorite(item.id)">
+                  <td class="col-star">
+                    <button app-star [on]="isFavorite(item.id)" [name]="starName(item)" (click)="toggleFavorite(item.id)"></button>
+                  </td>
+                  <td class="col-no muted">{{ item.no }}</td>
+                  <td class="col-word jp">{{ item.word }}</td>
+                  @if (!isGrammar()) {
+                    <td class="col-reading jp">{{ item.reading === item.word ? '' : item.reading }}</td>
+                  }
+                  <td class="col-meaning"><span class="meaning-text">{{ item.meaning }}</span></td>
+                  <td class="col-example">
+                    <span class="jp">{{ item.exampleJp }}</span>
+                    <span class="example-vi meaning-text">{{ item.exampleVi }}</span>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>

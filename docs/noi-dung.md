@@ -16,6 +16,7 @@ Từng khu của ứng dụng: học gì, luyện thế nào, dữ liệu lấy 
 | **Kanji** | Danh sách 2.123 chữ Hán N5→N1 + từ dùng chữ đó | Danh sách JLPT + kho từ có sẵn | **Kanji → Kanji** |
 | **Bộ thủ** | 214 bộ thủ + các chữ Hán N5→N1 ghép từ bộ đó | Bảng bộ thủ + chiết tự + kho chữ khu Kanji | **Kanji → Bộ thủ** |
 | **Trắc nghiệm Kanji** | Đề trắc nghiệm theo bài (N5 · Bài 17…): đọc chữ Hán, chọn cách viết | Chép tay từ đề người dùng đưa | **Kanji → Trắc nghiệm** |
+| **Luyện thi N3** | Kanji, từ vựng, ngữ pháp đã ra trong đề JLPT N3 (2010 – 2026), chia nhóm 20 mục | Chép từ 3 tài liệu PDF | **Luyện tập → Luyện thi N3** |
 
 Ranh giới giữa hai tab đầu là **nhớ nghĩa** hay **luyện một kỹ năng**. Tab **Từ vựng minano**
 chỉ có bài từ vựng: mở ra là để nhớ nghĩa của một kho từ. Tab **Bài tập bổ trợ** gom mọi thứ
@@ -1147,3 +1148,32 @@ kia.
 Mỗi lần luyện là một lần mới, không lưu lịch sử. Kết thúc phiên sẽ hiện tỉ lệ đúng, số câu đúng
 ngay lần đầu / đúng sau khi thử lại / sai, thời gian làm, danh sách chi tiết từng câu, kèm nút
 “Luyện lại các câu sai” và “Đánh dấu ★ tất cả câu sai”.
+
+## Luyện thi N3
+
+Tab con **Luyện thi N3** trong nhóm Luyện tập (`/luyen-tap/luyen-thi-n3`). Dữ liệu chép từ ba
+tài liệu "Tổng hợp … đã xuất hiện trong đề JLPT N3 (2010 – 2026)" (Kanji, Từ vựng, Ngữ pháp) vào
+[`n3-exam.data.ts`](../src/app/core/n3-exam/n3-exam.data.ts):
+
+| Phần | Số mục | Loại (theo tiêu đề tài liệu) | Dạng bài |
+|---|---|---|---|
+| Kanji | 368 | Danh từ · Động từ · Tính từ い · Tính từ な | Đọc chữ Hán · Chọn cách viết · Chữ → nghĩa |
+| Từ vựng | 916 | Danh từ · Động từ · Tính từ い · Tính từ な · Phó từ · Katakana | Từ → nghĩa · Nghĩa → từ · Cách đọc |
+| Ngữ pháp | 240 | Ngữ pháp N3 · Kính ngữ · Liên từ · Phó từ · Ngữ pháp N4 trong đề N3 | Điền vào chỗ trống · Mẫu → ý nghĩa · Ý nghĩa → mẫu |
+
+**Chia nhỏ để học**: chọn một phần (ba thẻ lớn đầu trang) → một loại → một hay vài **nhóm 20 mục**
+liền nhau theo thứ tự tài liệu. Bảng "Danh sách học" chỉ liệt kê các nhóm đang chọn, có nút "Ẩn
+nghĩa" để tự kiểm tra trước khi luyện. Lựa chọn của từng phần được nhớ riêng.
+
+**Mọi câu đều bốn lựa chọn** như đề thi. Đáp án nhiễu lấy trong cùng loại trước; không bao giờ là
+mục cùng chữ, cùng cách đọc (熱い / 厚い), chung một ý nghĩa (やっと / ようやく — "Cuối cùng") hay
+chung một đoạn mẫu (～てしまう / Vてしまう) với đáp án đúng. Dạng đọc / viết ưu tiên đáp án nhiễu
+trông giống đáp án đúng (chung chữ, cùng đuôi okurigana). Câu điền chỗ trống khoét mẫu ra khỏi câu
+ví dụ — chỉ làm được với **193 / 240** mẫu có mặt nguyên văn trong câu (mẫu đã chia thể như
+てしまいました, và kính ngữ dạng động từ, chỉ luyện ở hai dạng kia).
+
+Id mục là `kanji-12`, `vocab-305`, `grammar-7` — phần + **STT của tài liệu** — và là khoá ★ lẫn
+khoá lịch ôn (thẻ `jk` / `jv` / `jg`, ôn cùng khu Kanji / Từ vựng / Ngữ pháp). Mục đã bỏ khỏi tài
+liệu (trùng lặp, sai) để trống số, không đánh số lại. Những chỗ đã sửa so với tài liệu ghi ở đầu
+file dữ liệu. `npm run verify:n3-exam` soát dữ liệu và thử dựng đáp án nhiễu cho mọi mục ở mọi
+dạng bài.

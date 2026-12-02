@@ -64,6 +64,7 @@ for (const id of new Set([
   ...EXERCISES.map((item) => item.id),
   ...GRAMMAR_BOOK_IDS,
   'trac-nghiem-kanji',
+  'luyen-thi-n3',
   'am-on-kun',
 ])) {
   items.push(['exercise', id]);

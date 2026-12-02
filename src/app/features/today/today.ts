@@ -45,6 +45,7 @@ const STAGE_EXTRAS: Record<StudyLevel, readonly { path: string; labelKey: Messag
   N4: [{ path: PATH.n4grammar, labelKey: 'app.sub.n4grammar' }],
   N3: [
     { path: PATH.n3grammar, labelKey: 'app.sub.n3grammar' },
+    { path: PATH.n3exam, labelKey: 'app.sub.n3exam' },
     { path: PATH.kanjiOnKun, labelKey: 'app.sub.kanjiOnKun' },
   ],
 };

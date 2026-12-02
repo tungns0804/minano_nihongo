@@ -94,6 +94,8 @@ export const NAV_GROUPS: readonly NavGroup[] = [
       { path: PATH.n4grammar, labelKey: 'app.sub.n4grammar' },
       // Sách "Tổng hợp ngữ pháp N3" (14/11/2026) — cùng màn hình, cùng lộ trình 5 bậc với N4.
       { path: PATH.n3grammar, labelKey: 'app.sub.n3grammar' },
+      // Luyện thi N3 (02/12/2026): Kanji, Từ vựng, Ngữ pháp đã ra trong đề, chia nhóm nhỏ.
+      { path: PATH.n3exam, labelKey: 'app.sub.n3exam' },
     ],
   },
 ];

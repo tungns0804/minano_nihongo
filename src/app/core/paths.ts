@@ -54,6 +54,7 @@ export const PATH = {
   counters: '/luyen-tap/bai-tap/so-dem',
   n4grammar: '/luyen-tap/ngu-phap-n4',
   n3grammar: '/luyen-tap/ngu-phap-n3',
+  n3exam: '/luyen-tap/luyen-thi-n3',
 
   /** Đang làm một phiên luyện — không thuộc nhóm menu nào. */
   session: '/lam-bai',
@@ -133,6 +134,7 @@ const EXERCISE_PAGE: Readonly<Record<string, string>> = {
   'so-dem': PATH.counters,
   'ngu-phap-n4': PATH.n4grammar,
   'ngu-phap-n3': PATH.n3grammar,
+  'luyen-thi-n3': PATH.n3exam,
   // Trắc nghiệm Kanji theo bài là một tab của khu Kanji, không phải của nhóm Luyện tập.
   'trac-nghiem-kanji': PATH.kanjiQuiz,
   // Bảng chữ bài giảng (âm On / Kun, Hán Việt) — cũng là một tab của khu Kanji.

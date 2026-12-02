@@ -1,0 +1,114 @@
+/** Tab "Luyện thi N3" của nhóm Luyện tập (`core/n3-exam/`). Quy ước chung: xem `../messages.ts`. */
+
+import type { Entry } from './entry';
+
+export const N3EXAM_MESSAGES = {
+  'n3exam.name': { vi: 'Luyện thi JLPT N3', ja: 'JLPT N3 対策' },
+  'n3exam.desc': {
+    vi: 'Kanji, từ vựng và ngữ pháp đã xuất hiện trong đề JLPT N3 (2010 – 2026). Chọn một phần, rồi học từng nhóm {size} mục — xong nhóm này mới sang nhóm sau. Mọi câu đều bốn lựa chọn như đề thi.',
+    ja: 'JLPT N3（2010〜2026）に出た漢字・語彙・文法。分野を一つ選び、{size}項目ずつのグループで学びます。すべて本試験と同じ四択です。',
+  },
+
+  // ── Ba phần ────────────────────────────────────────────────────────────
+  'n3exam.partTitle': { vi: 'Chọn phần học', ja: '分野を選ぶ' },
+  'n3exam.part.kanji': { vi: 'Kanji', ja: '漢字' },
+  'n3exam.part.vocab': { vi: 'Từ vựng', ja: '語彙' },
+  'n3exam.part.grammar': { vi: 'Ngữ pháp', ja: '文法' },
+  'n3exam.part.kanji.desc': {
+    vi: 'Đọc chữ Hán, chọn cách viết đúng — 問題1 và 問題2 của đề.',
+    ja: '漢字の読み・表記（問題1・問題2）。',
+  },
+  'n3exam.part.vocab.desc': {
+    vi: 'Nghĩa của từ, từ nào hợp nghĩa — phần 文脈規定 và 言い換え.',
+    ja: '語の意味と使い方（文脈規定・言い換え類義）。',
+  },
+  'n3exam.part.grammar.desc': {
+    vi: 'Điền mẫu vào chỗ trống, nhận ra ý nghĩa của mẫu — phần 文法形式の判断.',
+    ja: '文の文法（文法形式の判断）。',
+  },
+  'n3exam.part.count.kanji': { vi: '{count} chữ', ja: '{count}語' },
+  'n3exam.part.count.vocab': { vi: '{count} từ', ja: '{count}語' },
+  'n3exam.part.count.grammar': { vi: '{count} mẫu', ja: '{count}文型' },
+
+  // ── Loại và nhóm ───────────────────────────────────────────────────────
+  'n3exam.category': { vi: 'Loại', ja: '品詞・種類' },
+  'n3exam.cat.noun': { vi: 'Danh từ', ja: '名詞' },
+  'n3exam.cat.verb': { vi: 'Động từ', ja: '動詞' },
+  'n3exam.cat.i-adj': { vi: 'Tính từ đuôi い', ja: 'い形容詞' },
+  'n3exam.cat.na-adj': { vi: 'Tính từ đuôi な', ja: 'な形容詞' },
+  'n3exam.cat.adverb': { vi: 'Phó từ', ja: '副詞' },
+  'n3exam.cat.katakana': { vi: 'Katakana', ja: 'カタカナ語' },
+  'n3exam.cat.n3': { vi: 'Ngữ pháp N3', ja: 'N3文法' },
+  'n3exam.cat.keigo': { vi: 'Kính ngữ', ja: '敬語' },
+  'n3exam.cat.conjunction': { vi: 'Liên từ', ja: '接続詞' },
+  'n3exam.cat.n4': { vi: 'Ngữ pháp N4 trong đề N3', ja: 'N3に出たN4文法' },
+  'n3exam.catOption': { vi: '{name} ({count})', ja: '{name}（{count}）' },
+  'n3exam.groups': { vi: 'Nhóm (chọn nhiều được)', ja: 'グループ（複数選択可）' },
+  'n3exam.group': { vi: '{from}–{to}', ja: '{from}〜{to}' },
+  'n3exam.groups.all': { vi: 'Chọn cả loại', ja: 'すべて選ぶ' },
+  'n3exam.groups.hint': {
+    vi: 'Mỗi nhóm {size} mục theo thứ tự của tài liệu. Học chắc một nhóm rồi hãy thêm nhóm sau.',
+    ja: '資料の順に{size}項目ずつ。一つのグループに慣れてから次を加えましょう。',
+  },
+
+  // ── Dạng bài ───────────────────────────────────────────────────────────
+  'n3exam.modeTitle': { vi: 'Dạng bài', ja: '問題の種類' },
+  'n3exam.mode.k.reading': { vi: 'Đọc chữ Hán', ja: '漢字の読み' },
+  'n3exam.mode.k.reading.short': { vi: 'Đọc chữ Hán', ja: '漢字の読み' },
+  'n3exam.mode.k.reading.example': { vi: '規則 → きそく', ja: '規則 → きそく' },
+  'n3exam.mode.k.writing': { vi: 'Chọn cách viết', ja: '表記' },
+  'n3exam.mode.k.writing.short': { vi: 'Chọn cách viết', ja: '表記' },
+  'n3exam.mode.k.writing.example': { vi: 'きそく → 規則', ja: 'きそく → 規則' },
+  'n3exam.mode.k.meaning': { vi: 'Chữ → nghĩa', ja: '漢字 → 意味' },
+  'n3exam.mode.k.meaning.short': { vi: 'Chữ → nghĩa', ja: '漢字 → 意味' },
+  'n3exam.mode.k.meaning.example': { vi: '規則 → Quy tắc', ja: '規則 → Quy tắc' },
+  'n3exam.mode.v.meaning': { vi: 'Từ → nghĩa', ja: '語 → 意味' },
+  'n3exam.mode.v.meaning.short': { vi: 'Từ → nghĩa', ja: '語 → 意味' },
+  'n3exam.mode.v.meaning.example': { vi: '栄養 → Dinh dưỡng', ja: '栄養 → Dinh dưỡng' },
+  'n3exam.mode.v.word': { vi: 'Nghĩa → từ', ja: '意味 → 語' },
+  'n3exam.mode.v.word.short': { vi: 'Nghĩa → từ', ja: '意味 → 語' },
+  'n3exam.mode.v.word.example': { vi: 'Dinh dưỡng → 栄養', ja: 'Dinh dưỡng → 栄養' },
+  'n3exam.mode.v.reading': { vi: 'Cách đọc', ja: '読み方' },
+  'n3exam.mode.v.reading.short': { vi: 'Cách đọc', ja: '読み方' },
+  'n3exam.mode.v.reading.example': { vi: '栄養 → えいよう', ja: '栄養 → えいよう' },
+  'n3exam.mode.g.blank': { vi: 'Điền vào chỗ trống', ja: '空所補充' },
+  'n3exam.mode.g.blank.short': { vi: 'Điền chỗ trống', ja: '空所補充' },
+  'n3exam.mode.g.blank.example': { vi: '受ける（　）注意される → たびに', ja: '受ける（　）注意される → たびに' },
+  'n3exam.mode.g.meaning': { vi: 'Mẫu → ý nghĩa', ja: '文型 → 意味' },
+  'n3exam.mode.g.meaning.short': { vi: 'Mẫu → ý nghĩa', ja: '文型 → 意味' },
+  'n3exam.mode.g.meaning.example': { vi: '～たびに → Cứ mỗi khi…', ja: '～たびに → Cứ mỗi khi…' },
+  'n3exam.mode.g.pattern': { vi: 'Ý nghĩa → mẫu', ja: '意味 → 文型' },
+  'n3exam.mode.g.pattern.short': { vi: 'Ý nghĩa → mẫu', ja: '意味 → 文型' },
+  'n3exam.mode.g.pattern.example': { vi: 'Cứ mỗi khi… → ～たびに', ja: 'Cứ mỗi khi… → ～たびに' },
+  'n3exam.mode.count': { vi: '{count} câu', ja: '{count}問' },
+  'n3exam.mode.empty': {
+    vi: 'Nhóm đang chọn không có mục nào hợp dạng bài này (ví dụ từ không có chữ Hán thì không hỏi cách đọc).',
+    ja: '選んだグループにはこの形式で出せる項目がありません。',
+  },
+  'n3exam.blankNote': {
+    vi: 'Chỉ những mẫu có mặt nguyên văn trong câu ví dụ mới khoét được thành chỗ trống — các mẫu còn lại luyện ở hai dạng kia.',
+    ja: '例文に文型がそのまま出てくるものだけ空所にできます。',
+  },
+
+  // ── Câu hỏi ────────────────────────────────────────────────────────────
+  'n3exam.label.reading': { vi: 'Từ này đọc thế nào?', ja: 'このことばの読み方は？' },
+  'n3exam.label.writing': { vi: 'Viết bằng chữ Hán thế nào?', ja: '漢字でどう書く？' },
+  'n3exam.label.meaning': { vi: 'Từ này nghĩa là gì?', ja: 'このことばの意味は？' },
+  'n3exam.label.word': { vi: 'Từ nào có nghĩa này?', ja: 'この意味のことばは？' },
+  'n3exam.label.blank': { vi: 'Chọn mẫu điền vào chỗ trống', ja: '（　）に入るものは？' },
+  'n3exam.col.exampleVi': { vi: 'Dịch câu ví dụ', ja: '例文の訳' },
+  'n3exam.answerNote': {
+    vi: 'Mọi câu đều trắc nghiệm bốn lựa chọn như đề thi. Đáp án nhiễu lấy trong cùng loại, và không bao giờ là một từ cùng cách đọc hay cùng nghĩa với đáp án đúng.',
+    ja: 'すべて本試験と同じ四択です。',
+  },
+
+  // ── Bảng học ───────────────────────────────────────────────────────────
+  'n3exam.study': { vi: 'Danh sách học', ja: '学習リスト' },
+  'n3exam.study.desc': {
+    vi: 'Các mục của nhóm đang chọn. Đọc qua một lượt, ẩn nghĩa để tự kiểm tra, rồi bấm Bắt đầu.',
+    ja: '選んだグループの項目。一度目を通し、意味を隠して確かめてから始めましょう。',
+  },
+  'n3exam.study.hideMeaning': { vi: 'Ẩn nghĩa', ja: '意味を隠す' },
+  'n3exam.col.no': { vi: 'STT', ja: '番号' },
+  'n3exam.col.pattern': { vi: 'Mẫu', ja: '文型' },
+} as const satisfies Record<string, Entry>;

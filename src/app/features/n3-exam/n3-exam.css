@@ -1,0 +1,117 @@
+/* Khung thiết lập, bảng từ (.word-table) và nút lựa chọn dùng chung ở `src/styles/shared.css`
+   và `components.css`. File này chỉ giữ ba thẻ chọn phần và độ rộng cột của bảng học. */
+
+.part-title {
+  font-size: var(--fs-md);
+}
+
+/* Ba phần là quyết định đầu tiên của trang, nên to hơn các nút trong khung thiết lập:
+   ba thẻ ngang nhau trên màn rộng, xếp dọc trên điện thoại. */
+.part-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--sp-3);
+}
+
+.part-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-elevated);
+  text-align: left;
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--dur) var(--ease), background-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
+}
+
+.part-card:hover {
+  border-color: var(--border-strong);
+}
+
+.part-card.is-active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 3px var(--accent-ring);
+}
+
+.part-name {
+  font-size: var(--fs-lg);
+  font-weight: 680;
+}
+
+.part-card.is-active .part-name {
+  color: var(--accent);
+}
+
+.part-count {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.part-desc {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+/* --- Bảng học ------------------------------------------------------------ */
+
+.n3-table .col-no {
+  width: 56px;
+}
+
+.n3-table .col-word {
+  width: 16%;
+  font-size: 1.05rem;
+}
+
+.n3-table .col-reading {
+  width: 14%;
+}
+
+.n3-table .col-meaning {
+  width: 20%;
+}
+
+.n3-table .col-example {
+  width: 40%;
+}
+
+/* Mẫu ngữ pháp dài hơn một từ và không có cột cách đọc. */
+.n3-table.is-grammar .col-word {
+  width: 24%;
+  font-size: 0.98rem;
+}
+
+.n3-table.is-grammar .col-meaning {
+  width: 26%;
+}
+
+.example-vi {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+/* "Ẩn nghĩa": che nghĩa và lời dịch để tự kiểm tra; rê chuột (hoặc chạm) vào ô thì hiện. */
+.hide-meaning .meaning-text {
+  filter: blur(5px);
+  transition: filter var(--dur) var(--ease);
+  user-select: none;
+}
+
+.hide-meaning td:hover .meaning-text,
+.hide-meaning td:active .meaning-text {
+  filter: none;
+}
+
+@media (max-width: 720px) {
+  .n3-table {
+    min-width: 680px;
+  }
+}

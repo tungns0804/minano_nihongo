@@ -38,6 +38,7 @@ scripts/
   verify-retry-queue.mjs         Kiểm quy tắc câu sai quay lại ngay trong phiên
   verify-split-ideas.mjs         Kiểm cách tách lời giải thích thành từng ý
   verify-kanji-quiz.mjs          Kiểm đề trắc nghiệm Kanji (đáp án, id câu)
+  verify-n3-exam.mjs             Kiểm dữ liệu Luyện thi N3 và đáp án nhiễu (không có câu hai đáp án đúng)
   verify-kanji-readings.mjs      Kiểm âm On / Kun và cách căn cách đọc vào từng chữ
   verify-example-highlight.mjs   Kiểm tô từ đang học trong câu ví dụ
   generate-images.mjs            Kiểm / sinh ảnh minh họa từ vựng (Wikimedia Commons)
@@ -98,6 +99,9 @@ src/app/
       onkun-study.ts             Dựng thẻ chữ (bài N3, bảng bài giảng) — NẠP ĐỘNG
       kanji-boards.data.ts       300 chữ trên 8 bảng bài giảng — CHÉP TAY
       kanji-board-examples.data.ts  Từ ví dụ viết tay cho chữ trên bảng — CHÉP TAY
+    n3-exam/
+      n3-exam.data.ts            368 chữ Hán + 916 từ + 240 mẫu đã ra trong đề N3 — chép từ 3 tài liệu PDF
+      n3-exam.ts                 Ba phần → loại → nhóm 20 mục; dạng bài; luật chọn đáp án nhiễu
     topics/
       topic.model.ts             Kiểu dữ liệu + hàm dựng bài học của khu Chủ đề
       topic-list.ts              Các chủ đề: tên + danh sách từ — KHAI TAY, chỉ script đọc
@@ -137,6 +141,7 @@ src/app/
       counter-questions.ts       Câu hỏi cho bài Số đếm & trợ số từ
       translation-questions.ts   Câu hỏi cho khu Luyện dịch
       kanji-quiz-questions.ts    Câu hỏi cho tab Kanji › Trắc nghiệm
+      n3-exam-questions.ts       Câu hỏi cho tab Luyện tập › Luyện thi N3 (bốn lựa chọn)
       n4-grammar-questions.ts    Câu hỏi cho bài ngữ pháp N4: năm bậc + lộ trình dễ → khó
       kanji-questions.ts         Câu hỏi cho khu Kanji
       onkun-questions.ts         Câu hỏi âm On / Kun của chữ trong bài N3
@@ -176,6 +181,7 @@ src/app/
     translation-list/            Tab Luyện dịch — danh sách bài
     translation-detail/          Một bài luyện dịch: câu + thiết lập luyện
     kanji-quiz/                  Tab Kanji › Trắc nghiệm — đề theo bài
+    n3-exam/                     Tab Luyện tập › Luyện thi N3 — ba phần, chia loại và nhóm 20 mục
     kanji-list/                  Tab Kanji — lưới chữ Hán + luyện âm Hán Việt
     kanji-onkun/                 Tab Kanji › Âm On/Kun — chọn bảng chữ bài giảng (thẻ + luyện ở shared/kanji-study)
     kanji-detail/                Một chữ: các từ dùng chữ đó + luyện từ

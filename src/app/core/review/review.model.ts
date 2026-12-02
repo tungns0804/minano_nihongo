@@ -42,6 +42,9 @@ export const REVIEW_AREAS: readonly ReviewArea[] = ['vocab', 'kanji', 'grammar',
  *  nm  ý nghĩa một mẫu của bài ngữ pháp N4  nguồn: id bài tập
  *  ct  một cách đếm của bài "Số đếm"       nguồn: id bài tập
  *  kq  câu trắc nghiệm Kanji theo bài       nguồn: id bài tập
+ *  jk  chữ Hán của tab Luyện thi N3          nguồn: id bài tập
+ *  jv  từ vựng của tab Luyện thi N3          nguồn: id bài tập
+ *  jg  mẫu ngữ pháp của tab Luyện thi N3     nguồn: id bài tập
  *
  * Nguồn cũng chính là khoá ★ của mục đó, nên phiên ôn gom câu từ nhiều bài vẫn
  * đánh dấu ★ đúng về bài chứa mục.
@@ -58,7 +61,10 @@ export type ReviewItemType =
   | 'ne'
   | 'nm'
   | 'ct'
-  | 'kq';
+  | 'kq'
+  | 'jk'
+  | 'jv'
+  | 'jg';
 
 const AREA_OF_TYPE: Record<ReviewItemType, ReviewArea> = {
   w: 'vocab',
@@ -75,6 +81,10 @@ const AREA_OF_TYPE: Record<ReviewItemType, ReviewArea> = {
   ct: 'vocab',
   // Đọc / viết chữ Hán: ôn cùng khu Kanji.
   kq: 'kanji',
+  // Tab Luyện thi N3: mỗi phần ôn cùng khu của nó.
+  jk: 'kanji',
+  jv: 'vocab',
+  jg: 'grammar',
 };
 
 /** Một mục trong lịch ôn: khoá để tra lịch, nguồn để dựng lại câu hỏi. */
@@ -150,6 +160,11 @@ function itemTypeOf(
       if (config.exercise === 'tu-tha-dong-tu') return 'tp';
       if (config.exercise === 'so-dem') return 'ct';
       if (config.exercise === 'trac-nghiem-kanji') return 'kq';
+      // Luyện thi N3: thẻ đi theo MỤC (chữ, từ, mẫu), không theo dạng bài — đọc hay viết
+      // 規則 cũng là nhớ cùng một chữ. Phần suy từ tiền tố dạng bài (n3k- / n3v- / n3g-).
+      if (config.exercise === 'luyen-thi-n3') {
+        return config.exerciseMode.startsWith('n3k-') ? 'jk' : config.exerciseMode.startsWith('n3v-') ? 'jv' : 'jg';
+      }
       // Bài ngữ pháp N4 hỏi trên CÂU khi dịch ví dụ, trên MẪU khi luyện ý nghĩa.
       //
       // Bậc "Điền vào chỗ trống" và "Sắp xếp câu" không vào lịch: chúng là nấc trung

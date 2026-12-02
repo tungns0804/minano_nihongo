@@ -34,6 +34,8 @@ export type ExerciseId =
   // "Kanji luyện tập 320 từ có trong JLPT N3" — bảng chữ bài giảng, trang ở khu Kanji
   // (`core/kanji/kanji-boards.data.ts`, `features/kanji-onkun`). Có thẻ ở trang Bài tập.
   | 'am-on-kun'
+  // Tab "Luyện thi N3" của nhóm Luyện tập (`core/n3-exam/n3-exam.ts`).
+  | 'luyen-thi-n3'
   | GrammarBookId;
 
 /**
@@ -84,7 +86,17 @@ export type ExerciseMode =
   // Bài 6 — trắc nghiệm Kanji theo bài: cả đề, hoặc riêng 問題1 / 問題2
   | 'kq-all'
   | 'kq-reading'
-  | 'kq-writing';
+  | 'kq-writing'
+  // Tab "Luyện thi N3" (`core/n3-exam/`): mỗi phần một bộ dạng bài — Kanji, Từ vựng, Ngữ pháp
+  | 'n3k-reading'
+  | 'n3k-writing'
+  | 'n3k-meaning'
+  | 'n3v-meaning'
+  | 'n3v-word'
+  | 'n3v-reading'
+  | 'n3g-blank'
+  | 'n3g-meaning'
+  | 'n3g-pattern';
 
 export interface ExerciseModeInfo {
   id: ExerciseMode;
@@ -284,12 +296,83 @@ export const KANJI_QUIZ_MODES: readonly ExerciseModeInfo[] = [
   },
 ];
 
+/**
+ * Dạng bài của tab "Luyện thi N3", đủ ba phần. Trang chỉ hiện những dạng của phần đang
+ * chọn (`N3_PART_MODES` ở core/n3-exam/n3-exam.ts).
+ */
+export const N3_EXAM_MODES: readonly ExerciseModeInfo[] = [
+  {
+    id: 'n3k-reading',
+    labelKey: 'n3exam.mode.k.reading',
+    shortKey: 'n3exam.mode.k.reading.short',
+    exampleKey: 'n3exam.mode.k.reading.example',
+    step: 0,
+  },
+  {
+    id: 'n3k-writing',
+    labelKey: 'n3exam.mode.k.writing',
+    shortKey: 'n3exam.mode.k.writing.short',
+    exampleKey: 'n3exam.mode.k.writing.example',
+    step: 0,
+  },
+  {
+    id: 'n3k-meaning',
+    labelKey: 'n3exam.mode.k.meaning',
+    shortKey: 'n3exam.mode.k.meaning.short',
+    exampleKey: 'n3exam.mode.k.meaning.example',
+    step: 0,
+  },
+  {
+    id: 'n3v-meaning',
+    labelKey: 'n3exam.mode.v.meaning',
+    shortKey: 'n3exam.mode.v.meaning.short',
+    exampleKey: 'n3exam.mode.v.meaning.example',
+    step: 0,
+  },
+  {
+    id: 'n3v-word',
+    labelKey: 'n3exam.mode.v.word',
+    shortKey: 'n3exam.mode.v.word.short',
+    exampleKey: 'n3exam.mode.v.word.example',
+    step: 0,
+  },
+  {
+    id: 'n3v-reading',
+    labelKey: 'n3exam.mode.v.reading',
+    shortKey: 'n3exam.mode.v.reading.short',
+    exampleKey: 'n3exam.mode.v.reading.example',
+    step: 0,
+  },
+  {
+    id: 'n3g-blank',
+    labelKey: 'n3exam.mode.g.blank',
+    shortKey: 'n3exam.mode.g.blank.short',
+    exampleKey: 'n3exam.mode.g.blank.example',
+    step: 0,
+  },
+  {
+    id: 'n3g-meaning',
+    labelKey: 'n3exam.mode.g.meaning',
+    shortKey: 'n3exam.mode.g.meaning.short',
+    exampleKey: 'n3exam.mode.g.meaning.example',
+    step: 0,
+  },
+  {
+    id: 'n3g-pattern',
+    labelKey: 'n3exam.mode.g.pattern',
+    shortKey: 'n3exam.mode.g.pattern.short',
+    exampleKey: 'n3exam.mode.g.pattern.example',
+    step: 0,
+  },
+];
+
 const ALL_MODES: readonly ExerciseModeInfo[] = [
   ...TRANSITIVITY_MODES,
   ...FORM_MODES,
   ...N4_GRAMMAR_MODES,
   ...COUNTER_MODES,
   ...KANJI_QUIZ_MODES,
+  ...N3_EXAM_MODES,
 ];
 
 export function exerciseModeInfo(id: ExerciseMode): ExerciseModeInfo {
@@ -308,6 +391,8 @@ export const DEFAULT_MODE: Record<Exclude<ExerciseId, 'am-on-kun'>, ExerciseMode
   // Trắc nghiệm trước: luật biến âm phải nhìn thấy đúng/sai cạnh nhau vài lần mới ngấm.
   'so-dem': 'counter-choice',
   'trac-nghiem-kanji': 'kq-all',
+  // Phần mở sẵn là Kanji, dạng dễ nhất của nó: nhìn chữ chọn cách đọc.
+  'luyen-thi-n3': 'n3k-reading',
   // Lộ trình chứ không phải bậc khó nhất: người mới mở bài ra mà gặp ngay dạng gõ cả
   // câu tiếng Nhật thì chỉ thấy mình chưa biết gì.
   'ngu-phap-n4': 'grammar-path',
