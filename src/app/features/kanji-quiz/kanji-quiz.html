@@ -32,7 +32,7 @@
       </div>
 
       <div class="field">
-        <span class="label">{{ t('taisaku.mode') }}</span>
+        <span class="label">{{ t('kanjiQuiz.modeTitle') }}</span>
         <div class="options">
           @for (item of modes; track item.id) {
             <button
@@ -108,7 +108,7 @@
             <label class="checkbox">
               <input type="checkbox" [checked]="showFurigana()" (change)="toggleFurigana($event)" />
               <span>
-                <strong>{{ t('taisaku.option.furigana') }}</strong>
+                <strong>{{ t('kanjiQuiz.option.furigana') }}</strong>
                 <span class="hint">{{ t('kanjiQuiz.option.furiganaHint') }}</span>
               </span>
             </label>
@@ -213,11 +213,11 @@
     <section class="card">
       <div class="card-body stack">
         <div class="row">
-          <h2>{{ t('taisaku.view') }}</h2>
+          <h2>{{ t('kanjiQuiz.view') }}</h2>
           <span class="spacer"></span>
           <label class="checkbox filter-check">
             <input type="checkbox" [checked]="showAnswers()" (change)="toggleShowAnswers($event)" />
-            <span>{{ t('taisaku.view.showAnswers') }}</span>
+            <span>{{ t('kanjiQuiz.view.showAnswers') }}</span>
           </label>
           @if (favoriteCount() > 0) {
             <button type="button" class="btn btn-sm" (click)="clearFavorites()">
@@ -255,7 +255,7 @@
 
                   @if (showAnswers()) {
                     <p class="view-answer small">
-                      {{ t('taisaku.view.answer') }} <strong>{{ answerNumber(q) }}</strong>
+                      {{ t('kanjiQuiz.view.answer') }} <strong>{{ answerNumber(q) }}</strong>
                       <span class="view-note">{{ q.meaning }} — {{ q.tip }}</span>
                     </p>
                   }

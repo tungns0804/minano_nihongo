@@ -232,7 +232,7 @@ main:focus-visible {
   color: var(--text-faint);
 }
 
-/* Mắt xích bậc trên mờ đi, trang đang mở đậm lên. Tên bài dài (総まとめ N3…) thì cắt
+/* Mắt xích bậc trên mờ đi, trang đang mở đậm lên. Tên bài dài (耳から N3…) thì cắt
    bằng dấu … chứ không đẩy hai nút bên phải ra khỏi thanh. */
 .crumb {
   color: var(--text-muted);

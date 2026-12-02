@@ -24,6 +24,7 @@ import { NAV_GROUPS, NavGroupId } from '../../core/navigation';
 import { PATH, lessonPath } from '../../core/paths';
 import { ReviewStore } from '../../core/review/review-store';
 import { RecentStore } from '../../core/services/recent-store';
+import { TOPIC_CATALOG } from '../../core/topics/topic-catalog.generated';
 import { Icon, type IconName } from '../../shared/icon';
 
 /** Một việc trong "Kế hoạch hôm nay". */
@@ -41,10 +42,7 @@ interface PlanItem {
 /** Phần bổ trợ của từng chặng — đường dẫn đi kèm, không tính vào phần trăm. */
 const STAGE_EXTRAS: Record<StudyLevel, readonly { path: string; labelKey: MessageKey }[]> = {
   N5: [{ path: PATH.kanji, labelKey: 'path.extra.kanji' }],
-  N4: [
-    { path: PATH.n4grammar, labelKey: 'app.sub.n4grammar' },
-    { path: PATH.taisaku, labelKey: 'path.extra.taisaku' },
-  ],
+  N4: [{ path: PATH.n4grammar, labelKey: 'app.sub.n4grammar' }],
   N3: [
     { path: PATH.n3grammar, labelKey: 'app.sub.n3grammar' },
     { path: PATH.kanjiOnKun, labelKey: 'app.sub.kanjiOnKun' },
@@ -107,6 +105,8 @@ export class Today {
   protected readonly skills = NAV_GROUPS.filter((group) => group.id !== 'today').map((group) => ({
     ...group,
     descKey: SKILL_DESC[group.id as Exclude<NavGroupId, 'today'>],
+    // Số chủ đề đọc từ dữ liệu, không viết cứng vào câu: thêm chủ đề là câu tự đúng.
+    descParams: { topics: TOPIC_CATALOG.length },
   }));
 
   // ── Chuỗi ngày & kế hoạch ───────────────────────────────────────────────

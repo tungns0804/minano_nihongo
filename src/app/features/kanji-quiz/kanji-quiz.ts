@@ -62,9 +62,8 @@ interface ViewGroup {
  * Tab "Trắc nghiệm" của khu Kanji: chọn bài và phần (問題1 / 問題2), luyện trên màn hình
  * luyện tập chung, xem lại đề kèm đáp án ngay dưới khung thiết lập.
  *
- * Màn hình riêng chứ không dùng chung với đề luyện N4: đề này chỉ có hai dạng câu và
- * chọn theo BÀI, không có phần / đề / chủ đề của một quyển sách. Phần chung (dựng câu
- * đề thi có gạch chân, khối "Xem đề") đã nằm ở chỗ dùng chung.
+ * Đề chỉ có hai dạng câu và chọn theo BÀI. Câu đề thi có gạch chân và furigana dựng
+ * bằng `ExamExtras` (core/practice/practice.model.ts).
  */
 @Component({
   selector: 'app-kanji-quiz',

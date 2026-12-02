@@ -152,8 +152,8 @@ export interface N4Section {
   /** "Bài luyện tập" kèm đáp án — của tài liệu (N4), hoặc soạn thêm (mục phân biệt của N3). */
   quiz: N4Quiz | null;
   /**
-   * Trang gốc khi mục chỉ là phần tóm lược của một trang web (bộ vnjpclub): màn hình
-   * hiện link "xem giải thích đầy đủ". Rỗng với tài liệu chép đủ.
+   * Trang gốc khi mục chỉ là phần tóm lược của một trang web: màn hình hiện link "xem
+   * giải thích đầy đủ". Rỗng với tài liệu chép đủ (cả hai sách hiện có).
    */
   source: string;
 }

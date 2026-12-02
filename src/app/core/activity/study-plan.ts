@@ -9,7 +9,7 @@
  * sức (1 bài 皆の日本語 mỗi 2 ngày, 1 bài 耳から N3 mỗi 3 ngày).
  *
  * Mỗi chặng chỉ đếm các bài có số thứ tự trong giáo trình — phần bổ trợ (ngữ pháp N4
- * theo bậc, đề N4, Kanji N3…) là đường dẫn đi kèm, không tính vào phần trăm, vì
+ * theo bậc, Kanji N3…) là đường dẫn đi kèm, không tính vào phần trăm, vì
  * chúng không có đơn vị "bài" để đếm cho công bằng.
  */
 

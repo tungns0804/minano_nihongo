@@ -182,19 +182,6 @@ expect(
   expect(n4('example-vi-jp')?.source === 'ngu-phap-n4', 'nguon cua muc N4 la id bai tap (cung la khoa ★)');
   expect(parseReviewKey('ne:abc')?.type === 'ne' && parseReviewKey('nm:nagara')?.type === 'nm', 'nhan ra khoa ne / nm');
 }
-{
-  const tk = (exerciseMode) =>
-    ref({ lessonKind: 'exercise', lessonId: 'taisaku-n4', exercise: 'taisaku-n4', exerciseMode, answerMode: 'choice' }, 'm1-3');
-  expect(
-    ['tk-kanji-reading', 'tk-usage', 'tk-moji-test', 'tk-word-meaning', 'tk-book'].every((mode) => tk(mode)?.key === 'tv:m1-3'),
-    'de luyen N4: phan tu vung va 付録 -> tv',
-  );
-  expect(
-    ['tk-grammar', 'tk-star', 'tk-order', 'tk-passage', 'tk-bunpo-test'].every((mode) => tk(mode)?.key === 'tg:m1-3'),
-    'de luyen N4: phan ngu phap -> tg',
-  );
-  expect(areaOfKey('tv:f1-w1') === 'vocab' && areaOfKey('tg:b1-16') === 'grammar', 'tv on chung tu vung, tg on chung ngu phap');
-}
 expect(
   ['kq-all', 'kq-reading', 'kq-writing'].every(
     (exerciseMode) =>
@@ -269,6 +256,16 @@ expect(parseReviewKey('zz:x') === null && parseReviewKey('w:') === null, 'khoa l
     retired['w:giu-nguyen']?.source === 'minano-nihongo-47' && retired['w:constructor']?.source === 'constructor',
     'the cua bai con ton tai khong duoc dong toi',
   );
+
+  // Hai tab go ngay 02/12/2026: "De N4" (the tv / tg) va sach vnjpclub (nguon ngu-phap-vnjpclub).
+  // The cua chung khong dung lai duoc cau hoi, de lai thi bi dem la den han mai mai.
+  const gone = unpackCards({
+    'tv:m1-3': [2, 9, 0, 1, 5, 'taisaku-n4'],
+    'tg:b1-16': [2, 9, 0, 1, 5, 'taisaku-n4'],
+    'nm:vj-joshi-de-n4': [2, 9, 0, 1, 5, 'ngu-phap-vnjpclub'],
+    'nm:con-lai': [2, 9, 0, 1, 5, 'ngu-phap-n4'],
+  });
+  expect(Object.keys(gone).join() === 'nm:con-lai', `the cua De N4 / vnjpclub phai bi bo, con lai: ${Object.keys(gone).join()}`);
 }
 
 // ── Thiết lập ─────────────────────────────────────────────────────────────

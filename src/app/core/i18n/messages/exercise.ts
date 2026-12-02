@@ -7,8 +7,8 @@ export const EXERCISE_MESSAGES = {
   // (core/exercises/), gom động từ của nhiều cấp theo một chủ đề ngữ pháp.
   'exercise.title': { vi: 'Bài tập bổ trợ', ja: '補助練習' },
   'exercise.subtitle': {
-    vi: 'Luyện kỹ năng thay vì nhớ nghĩa: tự/tha và chuyển thể động từ, số đếm & ngày tháng, chia thể theo bài, dịch hội thoại Việt ↔ Nhật. Ngữ pháp N4 và đề luyện N4 ở hai tab bên cạnh.',
-    ja: '意味の暗記ではなくスキルの練習：自動詞・他動詞と動詞の活用、数・助数詞と日付、課ごとの活用、越↔日の会話翻訳。N4文法とN4模試は隣のタブにあります。',
+    vi: 'Luyện kỹ năng thay vì nhớ nghĩa: tự/tha và chuyển thể động từ, số đếm & ngày tháng, chia thể theo bài, dịch hội thoại Việt ↔ Nhật. Ngữ pháp N4 và N3 theo 5 bậc ở hai tab bên cạnh.',
+    ja: '意味の暗記ではなくスキルの練習：自動詞・他動詞と動詞の活用、数・助数詞と日付、課ごとの活用、越↔日の会話翻訳。5段階のN4・N3文法は隣のタブにあります。',
   },
   'exercise.search': {
     vi: 'Tìm bài tập theo tên hoặc số bài…',
@@ -219,11 +219,6 @@ export const EXERCISE_MESSAGES = {
   'exercise.answerNote': {
     vi: 'Hai bài tập động từ chỉ có gõ đáp án: mục tiêu là tự viết ra được dạng đúng, mà bày sẵn bốn đáp án thì chỉ còn là nhận mặt chữ.',
     ja: '動詞の2つの練習は入力解答のみです。狙いは正しい形を自分で書けることで、4択にすると見比べるだけになってしまいます。',
-  },
-  'exercise.vnjpclub.name': { vi: 'Ngữ pháp N4 · vnjpclub', ja: 'N4文法・vnjpclub' },
-  'exercise.vnjpclub.subtitle': {
-    vi: 'Các mẫu ngữ pháp N4 theo vnjpclub.com: công thức, ý nghĩa và câu ví dụ để luyện theo 5 bậc. Mỗi mục có link tới trang gốc để đọc giải thích đầy đủ.',
-    ja: 'vnjpclub.comのN4文法：文型・意味・例文を5段階で練習できます。詳しい解説は各項目のリンクから元のページへ。',
   },
   'exercise.n4.subtitle': {
     vi: 'Theo tài liệu “TỔNG HỢP NGỮ PHÁP N4”: mỗi mục mô tả mẫu ngữ pháp, câu ví dụ và lời giải thích. Đọc xong mục nào thì học ngay mục đó theo 5 bậc từ dễ đến khó.',

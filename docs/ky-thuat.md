@@ -31,7 +31,18 @@ scripts/
   verify-n4-grammar.mjs          Kiểm mọi sách ngữ pháp: cú pháp câu, chỗ trống, mảnh câu, id
   verify-i18n.mjs                Kiểm từ điển giao diện: đủ hai thứ tiếng, không trùng khoá
   verify-streak.mjs              Kiểm cách tính chuỗi ngày học
-  import-vnjpclub.mjs            Tải + giải mã vnjpclub N4 → core/exercises/vnjpclub-n4.generated.ts
+  verify-paths.mjs               Kiểm mọi bài có đường dẫn đi hai chiều, đúng tab; link cũ vẫn mở đúng
+  verify-review.mjs              Kiểm lịch ôn ngắt quãng (nấc, ngày hẹn, thẻ của bài đã gỡ)
+  verify-practice-history.mjs    Kiểm cách đếm lượt luyện của từng bài
+  verify-study-plan.mjs          Kiểm lộ trình N5 → N4 → N3 và kế hoạch hôm nay
+  verify-retry-queue.mjs         Kiểm quy tắc câu sai quay lại ngay trong phiên
+  verify-split-ideas.mjs         Kiểm cách tách lời giải thích thành từng ý
+  verify-kanji-quiz.mjs          Kiểm đề trắc nghiệm Kanji (đáp án, id câu)
+  verify-kanji-readings.mjs      Kiểm âm On / Kun và cách căn cách đọc vào từng chữ
+  verify-example-highlight.mjs   Kiểm tô từ đang học trong câu ví dụ
+  generate-images.mjs            Kiểm / sinh ảnh minh họa từ vựng (Wikimedia Commons)
+  translation-core.mjs           Lõi đọc bài luyện dịch (Node)
+  script-utils.mjs               Hàm dùng chung của các script (màu, ghi file sinh)
 public/lessons/                  Dữ liệu JSON do script sinh ra (không sửa tay, không commit)
   index.json
   minano-nihongo-33.json
@@ -48,6 +59,10 @@ src/app/
     activity/
       activity.model.ts          Số câu mỗi ngày, mục tiêu, chuỗi ngày học — toán thuần
       activity-store.ts          Nhật ký hoạt động trong localStorage; ghi từ PracticeSessionStore
+      day.ts                     Số ngày theo giờ máy — đơn vị chung của chuỗi ngày, lịch ôn
+      practice-history.model.ts  Đếm lượt luyện của từng bài — toán thuần
+      practice-history-store.ts  Lượt luyện từng bài trong localStorage
+      study-plan.ts              Lộ trình N5 → N4 → N3 + kế hoạch hôm nay, tính từ tiến độ thật
     i18n/
       messages.ts                Gộp từ điển giao diện; MessageKey
       messages/                  Mỗi khu vực một file: shell, today, home, lesson, grammar…
@@ -57,7 +72,8 @@ src/app/
     japanese/
       conjugation.ts             Luật chia động từ — bản cài đặt DUY NHẤT
     exercises/
-      exercise.model.ts          Kiểu dữ liệu + danh sách ba bài tập + các dạng luyện
+      exercise.model.ts          Kiểu dữ liệu + danh sách bài tập + các dạng luyện
+      counters.ts                Số đếm & trợ số từ: quy tắc biến âm + bảng tra
       transitive-pairs.ts        58 cặp tự động từ / tha động từ (N5→N3)
       exercise-verbs.ts          293 động từ cho bài chuyển thể (N5→N2)
       n4-grammar.model.ts        Kiểu dữ liệu bài ngữ pháp N4 (mục → mẫu → câu ví dụ)
@@ -67,8 +83,7 @@ src/app/
       grammar-book-n4.ts         Sách Tổng hợp N4 (dữ liệu ở n4-grammar.ts)
       n3-grammar.ts              13 mục: tài liệu "TỔNG HỢP NGỮ PHÁP N3" (110 mẫu) + 35 câu phân biệt
       grammar-book-n3.ts         Sách Tổng hợp N3 (dữ liệu ở n3-grammar.ts)
-      grammar-book-vnjpclub.ts   Sách vnjpclub N4 (dữ liệu ở vnjpclub-n4.generated.ts)
-      vnjpclub-n4.generated.ts   Các mẫu N4 của vnjpclub — DO MÁY SINH (import-vnjpclub.mjs)
+      n3-grammar-practice.ts     Câu luyện soạn thêm cho mục phân biệt của sách N3
     kanji/
       kanji.model.ts             Kiểu dữ liệu + chiều hỏi của khu Kanji
       kanji-levels.ts            Danh sách JLPT N5→N1 — quyết định chữ nào, cấp nào
@@ -85,9 +100,9 @@ src/app/
       kanji-board-examples.data.ts  Từ ví dụ viết tay cho chữ trên bảng — CHÉP TAY
     topics/
       topic.model.ts             Kiểu dữ liệu + hàm dựng bài học của khu Chủ đề
-      topic-list.ts              20 chủ đề: tên + danh sách từ — KHAI TAY, chỉ script đọc
+      topic-list.ts              Các chủ đề: tên + danh sách từ — KHAI TAY, chỉ script đọc
       topic-catalog.generated.ts  Danh mục nhẹ (id, tên, số từ) — DO MÁY SINH
-      topic-words.generated.ts   1.097 lượt từ đã tra từ kho — DO MÁY SINH
+      topic-words.generated.ts   Từ của mọi chủ đề đã tra từ kho — DO MÁY SINH
       topic-entries.ts           Dựng bài học từ hai file trên — NẠP ĐỘNG
     radical/
       radical.model.ts           Kiểu dữ liệu + chiều hỏi của khu Bộ thủ
@@ -109,7 +124,8 @@ src/app/
       lesson-search.ts           Tìm bài / mục theo từ khoá, bỏ dấu tiếng Việt
     practice/
       practice.model.ts          Kiểu dữ liệu phiên luyện tập và câu hỏi
-      practice-session-store.ts  Chạy phiên và chấm điểm
+      practice-session-store.ts  Chạy phiên và chấm điểm; chèn lại câu sai (retry-queue.ts)
+      retry-queue.ts             Câu sai quay lại ngay trong phiên — toán thuần
       answer-check.ts            So khớp đáp án gõ tay
       batch.ts                   Chia phạm vi thành từng cụm liền nhau (học theo cụm)
       build-questions.ts         Điều phối: dựng câu hỏi, trộn, cắt theo số câu
@@ -118,6 +134,9 @@ src/app/
       conversation-questions.ts  Câu hỏi cho bài hội thoại
       grammar-questions.ts       Câu hỏi cho bài ngữ pháp
       exercise-questions.ts      Câu hỏi cho hai bài tập động từ
+      counter-questions.ts       Câu hỏi cho bài Số đếm & trợ số từ
+      translation-questions.ts   Câu hỏi cho khu Luyện dịch
+      kanji-quiz-questions.ts    Câu hỏi cho tab Kanji › Trắc nghiệm
       n4-grammar-questions.ts    Câu hỏi cho bài ngữ pháp N4: năm bậc + lộ trình dễ → khó
       kanji-questions.ts         Câu hỏi cho khu Kanji
       onkun-questions.ts         Câu hỏi âm On / Kun của chữ trong bài N3
@@ -142,17 +161,21 @@ src/app/
       random.ts                  Trộn, bốc ngẫu nhiên
     guards/                      Chặn /lam-bai, /ket-qua khi không có phiên; chuẩn hoá + chuyển tiếp đường dẫn cũ
   features/
-    today/                       Trang Hôm nay (/) — ôn tập đến hạn, học tiếp, tiến độ N3
+    today/                       Trang Hôm nay (/) — chuỗi ngày, kế hoạch hôm nay, lộ trình N5 → N4 → N3, học tiếp
+    review/                      Trang Ôn tập (/on-tap) — lịch ôn ngắt quãng + sổ lỗi sai
     lesson-list/                 Từ vựng → Minano (/tu-vung) — chỉ bài từ vựng
     lesson-detail/               Bảng từ vựng + thiết lập luyện tập (dùng cho cả chủ đề, bài động từ, bài hội thoại);
                                  khối "Chữ Hán trong bài" của bài N3 là shared/kanji-study.*
-    topic-list/                  Tab Từ vựng chủ đề — lưới 20 chủ đề
+    topic-list/                  Tab Từ vựng chủ đề — lưới chủ đề
     grammar-list/                Tab Ngữ pháp — danh sách bài
     grammar-detail/              Lý thuyết một bài ngữ pháp + thiết lập luyện tập
     exercise-list/               Tab Bài tập bổ trợ — bài tập chuyên đề + bài động từ + bài hội thoại
     exercise-detail/             Một bài tập động từ: thiết lập luyện + bảng tra cứu
     n4-grammar/                  Màn hình của mọi sách ngữ pháp: lý thuyết + lộ trình năm bậc
-    n3-progress/                 Tab Tiến độ N3 — phần trăm, nhịp học mỗi ngày, bảng kiểm soát
+    counter-exercise/            Bài Số đếm & trợ số từ: quy tắc ghi nhớ + bảng biến âm
+    translation-list/            Tab Luyện dịch — danh sách bài
+    translation-detail/          Một bài luyện dịch: câu + thiết lập luyện
+    kanji-quiz/                  Tab Kanji › Trắc nghiệm — đề theo bài
     kanji-list/                  Tab Kanji — lưới chữ Hán + luyện âm Hán Việt
     kanji-onkun/                 Tab Kanji › Âm On/Kun — chọn bảng chữ bài giảng (thẻ + luyện ở shared/kanji-study)
     kanji-detail/                Một chữ: các từ dùng chữ đó + luyện từ
@@ -179,7 +202,7 @@ npm run verify:parser    # hai bản parser cho kết quả giống nhau
 npm run verify:paths     # mọi bài có đường dẫn đi hai chiều, đúng tab; link cũ vẫn mở đúng bài
 npm run verify:answer    # dấu câu / khoảng trắng không làm sai kết quả chấm
 npm run verify:conjugation  # engine chia động từ + dữ liệu động từ thật
-npm run verify:topics    # 20 chủ đề khớp kho từ, không chủ đề nào bịa ra từ mới
+npm run verify:topics    # mọi chủ đề khớp kho từ, không chủ đề nào bịa ra từ mới
 npm run verify:audio     # mọi từ vựng đều có file phát âm
 ```
 

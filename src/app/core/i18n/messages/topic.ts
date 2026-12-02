@@ -6,8 +6,8 @@ export const TOPIC_MESSAGES = {
   // Danh sách chữ Hán từ N5 tới N3, mỗi chữ kèm các từ dùng chữ đó (xem core/kanji/).
   'topic.title': { vi: 'Từ vựng theo chủ đề', ja: 'テーマ別 単語' },
   'topic.subtitle': {
-    vi: '20 chủ đề hay ra trong đề JLPT N3. Cùng kho từ với các bài minano — chỉ gom lại theo tình huống, nên một từ gặp ở đây là gặp lần thứ hai trong ngữ cảnh khác.',
-    ja: 'JLPT N3でよく出る20のテーマ。皆の日本語の単語と同じものを場面別にまとめ直したので、ここで出会う単語は別の文脈での二度目の出会いになります。',
+    vi: '{count} chủ đề hay ra trong đề JLPT N3. Cùng kho từ với các bài minano — chỉ gom lại theo tình huống, nên một từ gặp ở đây là gặp lần thứ hai trong ngữ cảnh khác.',
+    ja: 'JLPT N3でよく出る{count}のテーマ。皆の日本語の単語と同じものを場面別にまとめ直したので、ここで出会う単語は別の文脈での二度目の出会いになります。',
   },
   'topic.search': { vi: 'Tìm chủ đề…', ja: 'テーマを検索…' },
   'topic.count': { vi: '{count} chủ đề', ja: '{count}テーマ' },

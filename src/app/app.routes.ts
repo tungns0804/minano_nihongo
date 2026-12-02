@@ -35,9 +35,6 @@ export const routes: Routes = [
     title: 'route.review',
     loadComponent: () => import('./features/review/review').then((m) => m.Review),
   },
-  // Tab "Tiến độ N3" là khu ĐO ĐẠC chứ không phải khu nội dung: nó nói về toàn bộ các
-  // khu kia, cộng thêm ba quyển 総まとめ chưa nạp vào app mà vẫn phải học trên sách.
-
   // ── Từ vựng ───────────────────────────────────────────────────────────────
   {
     path: r(PATH.vocab),
@@ -89,14 +86,9 @@ export const routes: Routes = [
     title: 'route.grammar',
     loadComponent: () => import('./features/grammar-list/grammar-list').then((m) => m.GrammarList),
   },
-  // Mỗi "sách ngữ pháp" (core/exercises/grammar-books.ts) dùng chung màn hình
-  // `N4Grammar`; `resolve.book` nạp đúng gói dữ liệu của sách đó trước khi mở.
-  {
-    path: r(PATH.vnjpclub),
-    title: 'route.vnjpclub',
-    resolve: { book: () => loadGrammarBook('ngu-phap-vnjpclub') },
-    loadComponent: () => import('./features/n4-grammar/n4-grammar').then((m) => m.N4Grammar),
-  },
+  // Tab "vnjpclub" đã gỡ (02/12/2026). Link cũ về danh sách ngữ pháp — phải khai trước
+  // /ngu-phap/:slug, không thì "vnjpclub" bị coi là tên một bài và ra trang không tìm thấy.
+  { path: 'ngu-phap/vnjpclub', redirectTo: PATH.grammar },
   {
     path: `${r(PATH.grammar)}/:slug`,
     title: 'route.grammarLesson',
@@ -208,12 +200,8 @@ export const routes: Routes = [
     resolve: { book: () => loadGrammarBook('ngu-phap-n3') },
     loadComponent: () => import('./features/n4-grammar/n4-grammar').then((m) => m.N4Grammar),
   },
-  // Đề luyện N4 · 直前対策: chọn phần, dạng câu và đề của một quyển sách luyện thi.
-  {
-    path: r(PATH.taisaku),
-    title: 'route.taisaku',
-    loadComponent: () => import('./features/taisaku-n4/taisaku-n4').then((m) => m.TaisakuN4),
-  },
+  // Tab "Đề N4" đã gỡ (02/12/2026). Link cũ về tab ngữ pháp N4 — cùng cấp, cùng nhóm.
+  { path: 'luyen-tap/de-n4', redirectTo: PATH.n4grammar },
 
   // ── Phiên luyện ───────────────────────────────────────────────────────────
   {

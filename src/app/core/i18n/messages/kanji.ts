@@ -183,6 +183,12 @@ export const KANJI_MESSAGES = {
   'kanjiQuiz.study.on': { vi: 'Âm On', ja: '音読み' },
   'kanjiQuiz.study.kun': { vi: 'Âm Kun', ja: '訓読み' },
   'kanjiQuiz.study.open': { vi: 'Mở trang chữ {char}', ja: '「{char}」のページを開く' },
+  'kanjiQuiz.modeTitle': { vi: 'Dạng bài', ja: '問題の種類' },
+  'kanjiQuiz.answerPrompt': { vi: 'Chọn đáp án đúng', ja: '正しいものを選ぶ' },
+  'kanjiQuiz.view': { vi: 'Xem đề', ja: '問題を見る' },
+  'kanjiQuiz.view.showAnswers': { vi: 'Hiện đáp án', ja: '答えを表示' },
+  'kanjiQuiz.view.answer': { vi: 'Đáp án', ja: '答え' },
+  'kanjiQuiz.option.furigana': { vi: 'Hiện furigana', ja: 'ふりがなを表示' },
   'kanjiQuiz.option.furiganaHint': {
     vi: 'Chỉ có ở vài chữ ngoài bài (将来, 夢, 世界…). Tắt đi để tự đọc.',
     ja: '課の範囲外の漢字（将来・夢・世界など）にだけ付いています。消すと自分で読む練習になります。',

@@ -201,7 +201,7 @@
               <app-icon class="skill-icon" [name]="skill.icon" />
               <h3 class="lesson-name">{{ t(skill.labelKey) }}</h3>
             </div>
-            <p class="lesson-desc muted small">{{ t(skill.descKey) }}</p>
+            <p class="lesson-desc muted small">{{ t(skill.descKey, skill.descParams) }}</p>
             <div class="lesson-card-bottom">
               <span class="spacer"></span>
               <span class="lesson-go" aria-hidden="true">→</span>

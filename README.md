@@ -20,35 +20,41 @@ Các nguồn trong cùng một kỹ năng là **hàng tab con** ở đầu trang
 | --- | --- | --- |
 | **Hôm nay** | Hôm nay · Ôn tập | `/` · `/on-tap` |
 | **Từ vựng** | Minano · Theo chủ đề | `/tu-vung` · `/tu-vung/chu-de` |
-| **Ngữ pháp** | Minano · vnjpclub | `/ngu-phap` · `/ngu-phap/vnjpclub` |
-| **Kanji** | Kanji · Bộ thủ | `/kanji` · `/kanji/bo-thu` |
-| **Luyện tập** | Luyện dịch · Bài tập bổ trợ · Ngữ pháp N4 · Ngữ pháp N3 · Đề N4 | `/luyen-tap/dich` · `/luyen-tap/bai-tap` · `/luyen-tap/ngu-phap-n4` · `/luyen-tap/ngu-phap-n3` · `/luyen-tap/de-n4` |
+| **Ngữ pháp** | Minano (không có tab con) | `/ngu-phap` |
+| **Kanji** | Kanji · Bộ thủ · Trắc nghiệm · Âm On/Kun | `/kanji` · `/kanji/bo-thu` · `/kanji/trac-nghiem` · `/kanji/am-on-kun` |
+| **Luyện tập** | Luyện dịch · Bài tập bổ trợ · Ngữ pháp N4 · Ngữ pháp N3 | `/luyen-tap/dich` · `/luyen-tap/bai-tap` · `/luyen-tap/ngu-phap-n4` · `/luyen-tap/ngu-phap-n3` |
 
 **Đường dẫn đọc y như menu** ([`core/paths.ts`](src/app/core/paths.ts)): nhóm → tab → bài, tiếng Việt
 không dấu — `/tu-vung/bai-12`, `/ngu-phap/bai-12`, `/luyen-tap/dich/bai-12`,
 `/luyen-tap/bai-tap/hoi-thoai-bai-26`, `/kanji/bo-thu/nhan-4eba`. Bài luôn nằm ngay dưới danh sách
 liệt kê nó, nên menu, tab con, breadcrumb (*Ngữ pháp / Minano / Bài 12 · Ngữ pháp*) và nút quay lại
 đều suy ra từ URL; tiêu đề tab trình duyệt mang tên bài. Đường dẫn cũ (`/lesson/…`, `/grammar/…`,
-`/exercise/…`, trước 07/11/2026) tự chuyển sang chỗ mới. `npm run verify:paths` kiểm cả ba điều đó
+`/exercise/…`, trước 07/11/2026) tự chuyển sang chỗ mới; hai tab đã gỡ ngày 02/12/2026
+(`/ngu-phap/vnjpclub`, `/luyen-tap/de-n4`) chuyển về danh sách ngữ pháp và tab Ngữ pháp N4. `npm run verify:paths` kiểm cả ba điều đó
 cho mọi bài.
 
 - **Máy tính:** thanh bên trái, có nhãn nhỏ dưới biểu tượng khi màn hình hẹp hơn 1480px.
   **Điện thoại:** thanh menu năm nút ở đáy màn hình, ẩn đi lúc đang luyện và ở màn kết quả.
 - **Trang Hôm nay** (`/`) trả lời "hôm nay học gì": số mục đến hạn ôn kèm nút *Ôn ngay*, ba bài
-  mở gần nhất (*Học tiếp*), phần trăm và nhịp học của lộ trình N3, rồi lối tắt tới bốn kỹ năng.
+  mở gần nhất (*Học tiếp*), **lộ trình N5 → N4 → N3** tính từ tiến độ thật (bài kế tiếp, phần
+  trăm từng chặng, số ngày còn lại), rồi lối tắt tới bốn kỹ năng.
   Danh sách bài từ vựng — trước đây là trang chủ — nay ở `/tu-vung`.
 - **Chuỗi ngày học (streak) và kế hoạch hôm nay** ([`core/activity/`](src/app/core/activity/)):
   mỗi câu trả lời xong (đúng hay sai, ở bất kỳ bài nào) được đếm; đủ mục tiêu trong ngày
   (10 / 20 / 30 / 50 câu, mặc định 20) là giữ chuỗi. Hôm nay chưa học thì chuỗi vẫn còn tới
   hết ngày; hạ mục tiêu không bơm được ngày cũ. Trang Hôm nay có thẻ chuỗi (dải 7 ngày, kỷ lục)
-  và **Kế hoạch hôm nay** — đủ số câu, ôn hết mục đến hạn, tích đủ buổi lộ trình N3 — mỗi việc
-  một nút làm ngay. Chip 🔥 trên thanh trên cùng luôn hiện chuỗi; màn kết quả báo còn bao nhiêu
+  và **Kế hoạch hôm nay** — ôn mục đến hạn, học bài kế tiếp của lộ trình, luyện lại bài lâu chưa
+  đụng tới — mỗi việc kèm số phút ước tính và một nút làm ngay. Chip 🔥 trên thanh trên cùng luôn hiện chuỗi; màn kết quả báo còn bao nhiêu
   câu và chúc mừng đúng lần đạt mục tiêu. `npm run verify:streak` kiểm cách tính.
 - **Tiến độ trên từng thẻ bài** ([`shared/lesson-progress.ts`](src/app/shared/lesson-progress.ts)) ở
   Từ vựng, Ngữ pháp, Luyện tập: nhãn *Đang học* cho bài mở gần nhất, thanh *Đã học x/y* (số mục
   của bài đã vào lịch ôn) và *z đến hạn ôn*. Lưới Kanji chấm xanh chữ đã luyện, chấm cam chữ có
   mục đến hạn. Cuối trang chi tiết có **trước / sau** ([`shared/sibling-pager.ts`](src/app/shared/sibling-pager.ts)):
   bài cùng loại, chủ đề, chữ cùng cấp JLPT, bộ thủ theo số thứ tự — học tiếp mà không quay về danh sách.
+- **Câu sai quay lại ngay trong phiên** ([`core/practice/retry-queue.ts`](src/app/core/practice/retry-queue.ts)):
+  câu bị lộ đáp án (hết lượt hoặc bấm xem đáp án) được chèn lại sau 4 câu nữa, gắn nhãn *Làm lại
+  câu sai*; phiên chỉ xong khi mọi câu đã đúng ít nhất một lần (mỗi câu quay lại tối đa 3 lần).
+  Điểm của phiên và lịch ôn vẫn tính theo lần trả lời đầu. `npm run verify:retry` kiểm quy tắc.
 - **Cấp độ chọn một lần cho cả app** ([`LevelPreference`](src/app/core/services/level-preference.ts)):
   bấm N4 ở tab nào thì mọi tab danh sách đều lọc N4. Tab không có bài ở cấp đó thì tạm hiện
   "Tất cả" mà không xoá lựa chọn.
@@ -60,7 +66,7 @@ cho mọi bài.
 ## Tài liệu
 
 - [docs/noi-dung.md](docs/noi-dung.md) — từng khu của ứng dụng: các loại bài học, từ vựng chủ đề,
-  tiến độ N3, ngữ pháp, kanji, bộ thủ, luyện viết, bài tập bổ trợ, đề luyện N4, tính năng chung.
+  lộ trình N5 → N4 → N3, ngữ pháp, kanji, bộ thủ, luyện viết, bài tập bổ trợ, tính năng chung.
 - [docs/du-lieu.md](docs/du-lieu.md) — định dạng file bài học và cách thêm bài mới.
 - [docs/ky-thuat.md](docs/ky-thuat.md) — cấu trúc dự án và các lưu ý kỹ thuật.
 - [CODING.md](CODING.md) — quy ước viết code.

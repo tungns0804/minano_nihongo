@@ -2,7 +2,7 @@
   <div class="stack stack-xl">
     <section class="page-head">
       <h1>{{ t('topic.title') }}</h1>
-      <p><app-t key="topic.subtitle" block /></p>
+      <p><app-t key="topic.subtitle" [params]="{ count: allTopicCount }" block /></p>
     </section>
 
     <!-- Thanh công cụ: tìm kiếm bên trái, số liệu bên phải — cùng bố cục với

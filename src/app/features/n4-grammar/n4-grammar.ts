@@ -171,8 +171,8 @@ export class N4Grammar extends PracticeScreen {
 
   /**
    * Sách đang mở, do route nạp sẵn trước khi mở màn hình (`resolve.book` ở
-   * app.routes.ts). Một màn hình cho mọi sách ngữ pháp: tài liệu tổng hợp N4, bộ
-   * vnjpclub… — xem `grammar-books.ts`.
+   * app.routes.ts). Một màn hình cho mọi sách ngữ pháp: tài liệu tổng hợp N4 và
+   * N3 — xem `grammar-books.ts`.
    */
   readonly book: GrammarBook = inject(ActivatedRoute).snapshot.data['book'];
   private readonly allPools = poolsOf(this.book.sections);

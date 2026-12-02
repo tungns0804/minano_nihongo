@@ -235,7 +235,7 @@ for (const file of readdirSync(lessonsDir).filter((name) => name.endsWith('.json
   }
 }
 
-// ── Câu ví dụ của mọi "sách ngữ pháp" (Tổng hợp N4, vnjpclub…) ────────────
+// ── Câu ví dụ của mọi "sách ngữ pháp" (Tổng hợp N4, Tổng hợp N3) ────────────
 // Cùng cú pháp câu mẫu với khu Luyện dịch, nên thử đúng các cách gõ như trên: chữ
 // Hán, kana, gõ lẫn, từng lựa chọn của mỗi [...] — và gõ thiếu nửa câu phải bị chấm sai.
 // Dữ liệu nằm trong mã nguồn chứ không ở public/lessons/, nên nạp thẳng file .ts.

@@ -14,7 +14,7 @@ import { limitAttempts } from './vocabulary-questions';
 /**
  * Dựng câu hỏi cho tab "Trắc nghiệm" của khu Kanji.
  *
- * Giữ NGUYÊN đề và thứ tự bốn lựa chọn như đề gốc (giống đề luyện N4): người học dò lại
+ * Giữ NGUYÊN đề và thứ tự bốn lựa chọn như đề gốc: người học dò lại
  * "đáp án 4" trên đề giấy thì trong app cũng phải là lựa chọn thứ tư. Câu nào cũng là
  * trắc nghiệm — đề chỉ có lựa chọn, đổi sang gõ thì không còn là đề này nữa.
  */
@@ -60,7 +60,7 @@ export function buildKanjiQuizQuestions(
       correctAnswer: question.answer,
       acceptedAnswers: [question.answer],
       answerIsJapanese: true,
-      answerPromptKey: 'taisaku.answerPrompt',
+      answerPromptKey: 'kanjiQuiz.answerPrompt',
       choices: [...question.options],
       isSentence: true,
       maxWrongAttempts: limitAttempts(config.maxWrongAttempts, 'choice', question.options.length),

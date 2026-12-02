@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Kiểm tra dữ liệu mọi "sách ngữ pháp" (`grammar-books.ts`): Tổng hợp N4 (n4-grammar.ts),
- * Tổng hợp N3 (n3-grammar.ts) và vnjpclub N4.
+ * Tổng hợp N3 (n3-grammar.ts).
  *
  * Vì sao cần một script riêng: hơn ba trăm câu ví dụ chép tay từ tài liệu, mỗi câu
  * viết theo cú pháp furigana {漢字|かな}. Sai một dấu ngoặc thì giao diện vẫn vẽ ra

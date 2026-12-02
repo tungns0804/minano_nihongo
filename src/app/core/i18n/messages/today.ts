@@ -11,19 +11,22 @@ export const TODAY_MESSAGES = {
   'today.continue.title': { vi: 'Học tiếp', ja: '続きから' },
   'today.skills.title': { vi: 'Học theo kỹ năng', ja: 'スキル別に学ぶ' },
   'today.skill.vocab.desc': {
-    vi: '50 bài minano, bài N3 và 20 chủ đề hay ra thi',
-    ja: '皆の日本語50課、N3、試験頻出の20テーマ',
+    vi: '50 bài minano, các bài 耳から N3 và {topics} chủ đề hay ra thi',
+    ja: '皆の日本語50課、耳から覚えるN3、試験頻出の{topics}テーマ',
   },
-  // Hai mô tả dưới phải khớp các tab con trong core/navigation.ts: sách tổng hợp N4
-  // nằm ở nhóm Luyện tập (cạnh đề N4), sách vnjpclub ở nhóm Ngữ pháp.
+  // Các mô tả dưới phải khớp các tab con trong core/navigation.ts: sách tổng hợp N4 / N3
+  // nằm ở nhóm Luyện tập, nhóm Ngữ pháp chỉ còn ngữ pháp từng bài minano.
   'today.skill.grammar.desc': {
-    vi: 'Ngữ pháp từng bài minano và sách N4 của vnjpclub',
-    ja: '各課の文法とvnjpclubのN4文法',
+    vi: 'Mẫu ngữ pháp kèm giải thích của 50 bài minano',
+    ja: '皆の日本語50課の文型と解説',
   },
-  'today.skill.kanji.desc': { vi: 'Chữ Hán N5–N1 và 214 bộ thủ', ja: 'N5〜N1の漢字と214部首' },
+  'today.skill.kanji.desc': {
+    vi: 'Chữ Hán N5–N1, 214 bộ thủ, trắc nghiệm theo bài và âm On/Kun',
+    ja: 'N5〜N1の漢字、214部首、課ごとのテスト、音訓',
+  },
   'today.skill.practice.desc': {
-    vi: 'Luyện dịch, động từ, ngữ pháp N4 và N3 theo 5 bậc, đề N4',
-    ja: '翻訳、動詞、5段階のN4・N3文法、N4模試',
+    vi: 'Luyện dịch, bài tập động từ, ngữ pháp N4 và N3 theo 5 bậc',
+    ja: '翻訳、動詞の練習、5段階のN4・N3文法',
   },
   // ── Chuỗi ngày học (core/activity) ─────────────────────────────────────
   'streak.title': { vi: 'Chuỗi ngày học', ja: '連続学習' },
@@ -105,7 +108,6 @@ export const TODAY_MESSAGES = {
   'path.next': { vi: 'Bài kế tiếp', ja: '次の課' },
   'path.extras': { vi: 'Bổ trợ:', ja: '補助：' },
   'path.extra.kanji': { vi: 'Kanji N5', ja: 'N5漢字' },
-  'path.extra.taisaku': { vi: 'Đề N4', ja: 'N4模試' },
   'path.note': {
     vi: 'App luyện từ vựng, ngữ pháp và Kanji. Đề thi còn phần Đọc hiểu và Nghe — mỗi khối có điểm liệt riêng — nên mỗi ngày cần thêm 15–20 phút nghe và đọc ngoài app.',
     ja: 'このアプリは語彙・文法・漢字の練習用です。試験には読解と聴解もあり、各区分に基準点があるため、毎日15〜20分はアプリ外で聴解・読解を。',

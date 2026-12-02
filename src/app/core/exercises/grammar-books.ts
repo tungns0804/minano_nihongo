@@ -38,7 +38,6 @@ export interface GrammarBook {
  */
 const LOADERS: Record<GrammarBookId, () => Promise<GrammarBook>> = {
   'ngu-phap-n4': () => import('./grammar-book-n4').then((m) => m.N4_BOOK),
-  'ngu-phap-vnjpclub': () => import('./grammar-book-vnjpclub').then((m) => m.VNJPCLUB_BOOK),
   'ngu-phap-n3': () => import('./grammar-book-n3').then((m) => m.N3_BOOK),
 };
 

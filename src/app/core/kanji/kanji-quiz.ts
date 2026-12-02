@@ -6,8 +6,8 @@
  * riêng thay vì nhét vào trang một chữ (một câu hỏi nhiều chữ một lúc).
  *
  * Về mặt phiên luyện, đây là một "bài tập" (`lessonKind: 'exercise'`, id
- * `KANJI_QUIZ_ID`) có trang riêng `/kanji/trac-nghiem` — cùng cách với đề luyện N4 và
- * sách ngữ pháp vnjpclub: màn kết quả quay về đúng trang, ★ và lịch ôn lưu theo id này.
+ * `KANJI_QUIZ_ID`) có trang riêng `/kanji/trac-nghiem` — cùng cách với các sách ngữ
+ * pháp N4 / N3: màn kết quả quay về đúng trang, ★ và lịch ôn lưu theo id này.
  *
  * Id câu `n5-17-1-6` = cấp · bài · 問題 · câu. KHÔNG đổi cách đặt: đó là khoá ★ và khoá
  * lịch ôn.

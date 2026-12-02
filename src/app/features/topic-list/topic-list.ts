@@ -54,6 +54,9 @@ export class TopicList extends LessonBrowser {
    * Không phải `computed`: nguồn của nó là hằng số ở tầng module nên không có gì
    * để tính lại. Chỉ phần lọc theo từ khoá bên dưới mới cần tính lại.
    */
+  /** Số chủ đề cho phụ đề — đọc từ dữ liệu để câu chữ không lệch khi thêm chủ đề. */
+  readonly allTopicCount = TOPIC_CATALOG.length;
+
   private readonly allTopics: readonly TopicRow[] = TOPIC_CATALOG.map((topic): TopicRow => ({
     id: topic.id,
     icon: topic.icon,

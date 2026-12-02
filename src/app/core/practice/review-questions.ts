@@ -47,9 +47,6 @@ export interface ReviewQuestionOptions {
 /** Loại mục nằm trong file bài học — phải tải bài về mới dựng lại được câu hỏi. */
 const LESSON_TYPES: ReadonlySet<string> = new Set(['w', 'g', 'v']);
 
-/** Loại mục của bài "Đề luyện N4" — dữ liệu sách nặng nên chỉ tải khi phiên ôn có mục đó. */
-const TAISAKU_TYPES: ReadonlySet<string> = new Set(['tv', 'tg']);
-
 /** Loại mục của các "sách ngữ pháp" — mỗi sách một gói tải riêng, chỉ nạp khi phiên ôn cần. */
 const GRAMMAR_BOOK_TYPES: ReadonlySet<string> = new Set(['ne', 'nm']);
 
@@ -64,7 +61,6 @@ const RADICAL_TYPES: ReadonlySet<string> = new Set(['rc']);
 /** Dữ liệu đã tải cho một phiên ôn — phần nào phiên không cần thì rỗng. */
 interface ReviewData {
   lessons: ReadonlyMap<string, Lesson | null>;
-  taisaku: typeof import('./taisaku-questions') | null;
   books: readonly GrammarBook[];
   kanji: typeof import('../kanji/kanji-entries') | null;
   radical: typeof import('../radical/radical-entries') | null;
@@ -101,13 +97,12 @@ export async function buildReviewQuestions(
 
   const has = (types: ReadonlySet<string>) =>
     refs.some((ref) => types.has(parseReviewKey(ref.key)?.type ?? ''));
-  const [taisaku, books, kanji, radical] = await Promise.all([
-    has(TAISAKU_TYPES) ? import('./taisaku-questions') : null,
+  const [books, kanji, radical] = await Promise.all([
     has(GRAMMAR_BOOK_TYPES) ? loadGrammarBooks() : [],
     has(KANJI_TYPES) ? import('../kanji/kanji-entries') : null,
     has(RADICAL_TYPES) ? import('../radical/radical-entries') : null,
   ]);
-  const data: ReviewData = { lessons, taisaku, books, kanji, radical };
+  const data: ReviewData = { lessons, books, kanji, radical };
 
   return refs.flatMap((ref) => {
     const question = buildOne(ref, data, options);
@@ -120,7 +115,7 @@ function buildOne(
   data: ReviewData,
   options: ReviewQuestionOptions,
 ): PracticeQuestion | null {
-  const { lessons, taisaku, books, kanji, radical } = data;
+  const { lessons, books, kanji, radical } = data;
   const parsed = parseReviewKey(ref.key);
   if (!parsed) return null;
 
@@ -276,24 +271,8 @@ function buildOne(
       );
     }
 
-    case 'tv':
-    case 'tg':
-      // Mọi câu của bài này là trắc nghiệm, kể cả khi người học chọn "gõ": đề luyện thi
-      // chỉ có lựa chọn, và gõ lại cả một câu lựa chọn thì không còn là đề thi nữa.
-      return (
-        taisaku?.buildTaisakuReviewQuestion(id, toJapanese, (exerciseMode) =>
-          configOf({
-            lessonKind: 'exercise',
-            exercise: 'taisaku-n4',
-            exerciseMode,
-            answerMode: 'choice',
-            showFurigana: true,
-          }),
-        ) ?? null
-      );
-
     case 'kq': {
-      // Đề trắc nghiệm chỉ có lựa chọn, như đề luyện N4: hỏi lại đúng câu đó.
+      // Đề trắc nghiệm chỉ có lựa chọn: hỏi lại đúng câu đó.
       const question = kanjiQuizQuestionById(id);
       if (!question) return null;
       return (

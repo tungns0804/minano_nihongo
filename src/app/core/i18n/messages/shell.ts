@@ -35,8 +35,6 @@ export const SHELL_MESSAGES = {
   // Tên tab ngắn: hàng tab đã nằm trong nhóm Ngữ pháp, nên chỉ cần tên nguồn.
   'app.sub.n4grammar': { vi: 'Ngữ pháp N4', ja: 'N4文法' },
   'app.sub.n3grammar': { vi: 'Ngữ pháp N3', ja: 'N3文法' },
-  'app.sub.vnjpclub': { vi: 'vnjpclub', ja: 'vnjpclub' },
-  'app.sub.taisaku': { vi: 'Đề N4', ja: 'N4模試' },
   'app.sub.kanjiQuiz': { vi: 'Trắc nghiệm', ja: 'テスト' },
   'app.sub.kanjiOnKun': { vi: 'Luyện 320 chữ N3', ja: 'N3漢字320' },
   'app.subnav': { vi: 'Các trang trong mục này', ja: 'このセクションのページ' },
@@ -168,8 +166,6 @@ export const SHELL_MESSAGES = {
   'route.n4grammar': { vi: 'Luyện tập ngữ pháp N4', ja: 'N4文法の練習' },
   'route.n3grammar': { vi: 'Luyện tập ngữ pháp N3', ja: 'N3文法の練習' },
   'route.counters': { vi: 'Số đếm & trợ số từ', ja: '数と助数詞' },
-  'route.taisaku': { vi: 'Đề luyện N4 · 直前対策', ja: 'N4 直前対策' },
-  'route.vnjpclub': { vi: 'Ngữ pháp N4 · vnjpclub', ja: 'N4文法・vnjpclub' },
   'route.kanji': { vi: 'Danh sách Kanji', ja: '漢字一覧' },
   'route.kanjiDetail': { vi: 'Chữ Kanji', ja: '漢字' },
   'route.radical': { vi: 'Danh sách bộ thủ', ja: '部首一覧' },

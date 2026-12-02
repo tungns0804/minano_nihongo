@@ -2,8 +2,8 @@
  * Dựng dữ liệu của một "sách ngữ pháp" từ dạng viết tay / sinh tự động sang kiểu dùng
  * lúc chạy (`n4-grammar.model.ts`): bóc dấu 《chỗ trống》, băm id câu, cắt mảnh câu.
  *
- * Dùng chung cho mọi sách (`grammar-books.ts`): tài liệu "TỔNG HỢP NGỮ PHÁP N4" viết
- * tay ở `n4-grammar.ts`, và bộ vnjpclub sinh bằng `scripts/import-vnjpclub.mjs`.
+ * Dùng chung cho mọi sách (`grammar-books.ts`): tài liệu "TỔNG HỢP NGỮ PHÁP N4" ở
+ * `n4-grammar.ts` và "TỔNG HỢP NGỮ PHÁP N3" ở `n3-grammar.ts`, đều viết tay.
  */
 
 import type { GrammarTable } from '../lessons/vocabulary.model';

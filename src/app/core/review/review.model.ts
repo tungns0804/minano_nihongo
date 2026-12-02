@@ -15,7 +15,6 @@ import type { DayNumber } from '../activity/day';
 import {
   isGrammarBookId,
   isMeaningMode,
-  isTaisakuGrammarMode,
   isTranslationMode,
 } from '../exercises/exercise.model';
 import { KANJI_SESSION_ID } from '../kanji/kanji.model';
@@ -42,8 +41,6 @@ export const REVIEW_AREAS: readonly ReviewArea[] = ['vocab', 'kanji', 'grammar',
  *  ne  câu ví dụ của bài ngữ pháp N4        nguồn: id bài tập
  *  nm  ý nghĩa một mẫu của bài ngữ pháp N4  nguồn: id bài tập
  *  ct  một cách đếm của bài "Số đếm"       nguồn: id bài tập
- *  tv  câu từ vựng / từ của "Đề luyện N4"  nguồn: id bài tập
- *  tg  câu ngữ pháp của "Đề luyện N4"     nguồn: id bài tập
  *  kq  câu trắc nghiệm Kanji theo bài       nguồn: id bài tập
  *
  * Nguồn cũng chính là khoá ★ của mục đó, nên phiên ôn gom câu từ nhiều bài vẫn
@@ -61,8 +58,6 @@ export type ReviewItemType =
   | 'ne'
   | 'nm'
   | 'ct'
-  | 'tv'
-  | 'tg'
   | 'kq';
 
 const AREA_OF_TYPE: Record<ReviewItemType, ReviewArea> = {
@@ -78,9 +73,6 @@ const AREA_OF_TYPE: Record<ReviewItemType, ReviewArea> = {
   nm: 'grammar',
   // Cách đọc số đếm là chuyện nhớ TỪ, nên ôn chung với từ vựng.
   ct: 'vocab',
-  // Đề luyện N4: phần 文字・語彙 và bảng từ 付録 là nhớ từ, phần 文法 là ngữ pháp.
-  tv: 'vocab',
-  tg: 'grammar',
   // Đọc / viết chữ Hán: ôn cùng khu Kanji.
   kq: 'kanji',
 };
@@ -104,6 +96,8 @@ export function reviewKey(type: ReviewItemType, id: string): string {
  * Tách ở dấu `:` ĐẦU TIÊN: tiền tố không bao giờ chứa `:`, còn id thì có thể chứa
  * (id từ của khu Kanji ghép cả cách đọc).
  */
+// Thẻ "tv" / "tg" của tab "Đề N4" (gỡ ngày 02/12/2026) không còn là loại hợp lệ, nên
+// `unpackCards` tự bỏ chúng khi đọc kho — không còn mục đến hạn nào không ôn được.
 export function parseReviewKey(key: string): { type: ReviewItemType; id: string } | null {
   const at = key.indexOf(':');
   if (at <= 0) return null;
@@ -155,7 +149,6 @@ function itemTypeOf(
     case 'exercise':
       if (config.exercise === 'tu-tha-dong-tu') return 'tp';
       if (config.exercise === 'so-dem') return 'ct';
-      if (config.exercise === 'taisaku-n4') return isTaisakuGrammarMode(config.exerciseMode) ? 'tg' : 'tv';
       if (config.exercise === 'trac-nghiem-kanji') return 'kq';
       // Bài ngữ pháp N4 hỏi trên CÂU khi dịch ví dụ, trên MẪU khi luyện ý nghĩa.
       //
@@ -435,6 +428,9 @@ const RETIRED_SOURCES: ReadonlyMap<string, Readonly<Record<string, string>>> = n
   ['btvn-n3-co-ban-1', { 'w:1ndkdxg': 'minano-nihongo-47', 'w:1rb8g7y': 'minano-nihongo-47' }],
   ['btvn-n3-co-ban-2', {}],
   ['btvn-n3-co-ban-3', { 'w:178j9xs': 'minano-nihongo-8', 'w:0z81o89': 'minano-nihongo-28' }],
+  // Tab "vnjpclub" gỡ ngày 02/12/2026. Mọi mục của sách này mang id "vj-…" riêng, không
+  // trùng sách N4 / N3, nên không có thẻ nào để chuyển nguồn.
+  ['ngu-phap-vnjpclub', {}],
 ]);
 
 /** Nguồn của một thẻ sau khi xét `RETIRED_SOURCES`; null nghĩa là bỏ thẻ. */

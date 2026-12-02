@@ -29,7 +29,6 @@ export type ExerciseId =
   | 'tu-tha-dong-tu'
   | 'chuyen-the-dong-tu'
   | 'so-dem'
-  | 'taisaku-n4'
   // Tab "Trắc nghiệm" của khu Kanji (`core/kanji/kanji-quiz.ts`).
   | 'trac-nghiem-kanji'
   // "Kanji luyện tập 320 từ có trong JLPT N3" — bảng chữ bài giảng, trang ở khu Kanji
@@ -42,7 +41,7 @@ export type ExerciseId =
  * chỗ chỉ cần hỏi "đây có phải bài ngữ pháp không" (lịch ôn, nạp lúc khởi động) không
  * phải kéo theo toàn bộ dữ liệu ngữ pháp vào bundle.
  */
-export const GRAMMAR_BOOK_IDS = ['ngu-phap-n4', 'ngu-phap-vnjpclub', 'ngu-phap-n3'] as const;
+export const GRAMMAR_BOOK_IDS = ['ngu-phap-n4', 'ngu-phap-n3'] as const;
 export type GrammarBookId = (typeof GRAMMAR_BOOK_IDS)[number];
 
 export function isGrammarBookId(id: string | null | undefined): id is GrammarBookId {
@@ -82,21 +81,6 @@ export type ExerciseMode =
   | 'counter-choice'
   | 'counter-reading'
   | 'counter-vi-jp'
-  // Bài 5 — đề luyện N4 (直前対策): mỗi dạng câu của sách là một chiều hỏi
-  | 'tk-kanji-reading'
-  | 'tk-kanji-writing'
-  | 'tk-context'
-  | 'tk-paraphrase'
-  | 'tk-usage'
-  | 'tk-moji-test'
-  | 'tk-grammar'
-  | 'tk-star'
-  | 'tk-order'
-  | 'tk-passage'
-  | 'tk-bunpo-test'
-  | 'tk-word-meaning'
-  | 'tk-meaning-word'
-  | 'tk-book'
   // Bài 6 — trắc nghiệm Kanji theo bài: cả đề, hoặc riêng 問題1 / 問題2
   | 'kq-all'
   | 'kq-reading'
@@ -273,122 +257,6 @@ export const COUNTER_MODES: readonly ExerciseModeInfo[] = [
 ];
 
 /**
- * Dạng luyện của bài "Đề luyện N4 · 直前対策", chia theo ba phần của sách. Mỗi dạng câu
- * của đề (もんだい1–5 phần 文字・語彙, もんだい1–3 phần 文法) là một dạng luyện riêng,
- * thêm một dạng "cả đề" đi đúng thứ tự sách như ngồi thi thật.
- *
- * Câu ★ có hai dạng: chọn mảnh ở ô ★ như đề thi, và xếp cả bốn mảnh — xếp được cả câu
- * mới chắc là hiểu, chứ chọn ô ★ thì đôi khi loại trừ là ra.
- */
-export const TAISAKU_MOJI_MODES: readonly ExerciseModeInfo[] = [
-  {
-    id: 'tk-kanji-reading',
-    labelKey: 'taisaku.mode.kanjiReading',
-    shortKey: 'taisaku.mode.kanjiReading.short',
-    exampleKey: 'taisaku.mode.kanjiReading.example',
-    step: 0,
-  },
-  {
-    id: 'tk-kanji-writing',
-    labelKey: 'taisaku.mode.kanjiWriting',
-    shortKey: 'taisaku.mode.kanjiWriting.short',
-    exampleKey: 'taisaku.mode.kanjiWriting.example',
-    step: 0,
-  },
-  {
-    id: 'tk-context',
-    labelKey: 'taisaku.mode.context',
-    shortKey: 'taisaku.mode.context.short',
-    exampleKey: 'taisaku.mode.context.example',
-    step: 0,
-  },
-  {
-    id: 'tk-paraphrase',
-    labelKey: 'taisaku.mode.paraphrase',
-    shortKey: 'taisaku.mode.paraphrase.short',
-    exampleKey: 'taisaku.mode.paraphrase.example',
-    step: 0,
-  },
-  {
-    id: 'tk-usage',
-    labelKey: 'taisaku.mode.usage',
-    shortKey: 'taisaku.mode.usage.short',
-    exampleKey: 'taisaku.mode.usage.example',
-    step: 0,
-  },
-  {
-    id: 'tk-moji-test',
-    labelKey: 'taisaku.mode.mojiTest',
-    shortKey: 'taisaku.mode.mojiTest.short',
-    exampleKey: 'taisaku.mode.mojiTest.example',
-    step: 0,
-  },
-];
-
-export const TAISAKU_BUNPO_MODES: readonly ExerciseModeInfo[] = [
-  {
-    id: 'tk-grammar',
-    labelKey: 'taisaku.mode.grammar',
-    shortKey: 'taisaku.mode.grammar.short',
-    exampleKey: 'taisaku.mode.grammar.example',
-    step: 0,
-  },
-  {
-    id: 'tk-star',
-    labelKey: 'taisaku.mode.star',
-    shortKey: 'taisaku.mode.star.short',
-    exampleKey: 'taisaku.mode.star.example',
-    step: 0,
-  },
-  {
-    id: 'tk-order',
-    labelKey: 'taisaku.mode.order',
-    shortKey: 'taisaku.mode.order.short',
-    exampleKey: 'taisaku.mode.order.example',
-    step: 0,
-  },
-  {
-    id: 'tk-passage',
-    labelKey: 'taisaku.mode.passage',
-    shortKey: 'taisaku.mode.passage.short',
-    exampleKey: 'taisaku.mode.passage.example',
-    step: 0,
-  },
-  {
-    id: 'tk-bunpo-test',
-    labelKey: 'taisaku.mode.bunpoTest',
-    shortKey: 'taisaku.mode.bunpoTest.short',
-    exampleKey: 'taisaku.mode.bunpoTest.example',
-    step: 0,
-  },
-];
-
-/** Phần 付録: bảng từ theo chủ đề luyện hai chiều, cộng bài tập chữ của sách. */
-export const TAISAKU_FUROKU_MODES: readonly ExerciseModeInfo[] = [
-  {
-    id: 'tk-word-meaning',
-    labelKey: 'taisaku.mode.wordMeaning',
-    shortKey: 'taisaku.mode.wordMeaning.short',
-    exampleKey: 'taisaku.mode.wordMeaning.example',
-    step: 0,
-  },
-  {
-    id: 'tk-meaning-word',
-    labelKey: 'taisaku.mode.meaningWord',
-    shortKey: 'taisaku.mode.meaningWord.short',
-    exampleKey: 'taisaku.mode.meaningWord.example',
-    step: 0,
-  },
-  {
-    id: 'tk-book',
-    labelKey: 'taisaku.mode.book',
-    shortKey: 'taisaku.mode.book.short',
-    exampleKey: 'taisaku.mode.book.example',
-    step: 0,
-  },
-];
-
-/**
  * Dạng luyện của tab "Trắc nghiệm" khu Kanji: cả đề đi đúng thứ tự như làm bài thật,
  * hoặc luyện riêng một 問題 cho phần mình yếu.
  */
@@ -416,19 +284,11 @@ export const KANJI_QUIZ_MODES: readonly ExerciseModeInfo[] = [
   },
 ];
 
-/** Câu của phần 文法 ôn chung với ngữ pháp; hai phần kia là chuyện nhớ từ. */
-export function isTaisakuGrammarMode(mode: ExerciseMode): boolean {
-  return TAISAKU_BUNPO_MODES.some((info) => info.id === mode);
-}
-
 const ALL_MODES: readonly ExerciseModeInfo[] = [
   ...TRANSITIVITY_MODES,
   ...FORM_MODES,
   ...N4_GRAMMAR_MODES,
   ...COUNTER_MODES,
-  ...TAISAKU_MOJI_MODES,
-  ...TAISAKU_BUNPO_MODES,
-  ...TAISAKU_FUROKU_MODES,
   ...KANJI_QUIZ_MODES,
 ];
 
@@ -447,12 +307,10 @@ export const DEFAULT_MODE: Record<Exclude<ExerciseId, 'am-on-kun'>, ExerciseMode
   'chuyen-the-dong-tu': 'masu-to-form',
   // Trắc nghiệm trước: luật biến âm phải nhìn thấy đúng/sai cạnh nhau vài lần mới ngấm.
   'so-dem': 'counter-choice',
-  'taisaku-n4': 'tk-kanji-reading',
   'trac-nghiem-kanji': 'kq-all',
   // Lộ trình chứ không phải bậc khó nhất: người mới mở bài ra mà gặp ngay dạng gõ cả
   // câu tiếng Nhật thì chỉ thấy mình chưa biết gì.
   'ngu-phap-n4': 'grammar-path',
-  'ngu-phap-vnjpclub': 'grammar-path',
   'ngu-phap-n3': 'grammar-path',
 };
 

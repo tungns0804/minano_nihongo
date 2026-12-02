@@ -1,7 +1,7 @@
 /**
  * Đề trắc nghiệm Kanji theo bài — chép tay từ đề người dùng đưa vào, mỗi bài một mục.
  *
- * Cú pháp chữ giống đề luyện N4 (`exercises/taisaku-n4.data.ts`):
+ * Cú pháp chữ:
  *
  *   〈…〉        phần gạch chân — chữ đang hỏi
  *   {漢字|かな}  furigana, chỉ ghi cho chữ ngoài phạm vi bài mà câu bắt buộc phải có

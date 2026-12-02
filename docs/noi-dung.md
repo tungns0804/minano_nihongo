@@ -7,12 +7,12 @@ Từng khu của ứng dụng: học gì, luyện thế nào, dữ liệu lấy 
 | Loại | Nội dung | Dữ liệu | Nằm ở đâu |
 | --- | --- | --- | --- |
 | **Từ vựng** | Nghĩa từ vựng, Kanji, âm Hán Việt | 3 cột | **Từ vựng → Minano** |
-| **Từ vựng theo chủ đề** | 20 chủ đề hay ra trong đề N3, cắt lại từ chính kho từ trên | Danh sách từ + kho từ có sẵn | **Từ vựng → Theo chủ đề** |
+| **Từ vựng theo chủ đề** | 26 chủ đề hay ra trong đề N3, cắt lại từ chính kho từ trên | Danh sách từ + kho từ có sẵn | **Từ vựng → Theo chủ đề** |
 | **Chia động từ** | Thể Te / Ta / Ru / Nai, nhận diện nhóm | 4 cột (thêm cột nhóm) | **Luyện tập → Bài tập bổ trợ** |
 | **Dịch hội thoại** | Dịch từng câu Việt ↔ Nhật | `câu Nhật \| câu Việt` | **Luyện tập → Bài tập bổ trợ** |
 | **Bài tập chuyên đề** | Tự/tha động từ, chuyển thể động từ (N5→N2) | Cài sẵn trong mã nguồn | **Luyện tập → Bài tập bổ trợ** |
 | **Ngữ pháp** | Mẫu ngữ pháp + giải thích + luyện viết câu | JSON | **Ngữ pháp → Minano** |
-| **Sách ngữ pháp** | Tổng hợp N4 (tài liệu), Tổng hợp N3 (tài liệu), vnjpclub N4 — lý thuyết + lộ trình 5 bậc | Cài sẵn / sinh bằng script | **Luyện tập → Ngữ pháp N4 / Ngữ pháp N3** / **Ngữ pháp → vnjpclub** |
+| **Sách ngữ pháp** | Tổng hợp N4 (tài liệu), Tổng hợp N3 (tài liệu) — lý thuyết + lộ trình 5 bậc | Cài sẵn trong mã nguồn | **Luyện tập → Ngữ pháp N4 / Ngữ pháp N3** |
 | **Kanji** | Danh sách 2.123 chữ Hán N5→N1 + từ dùng chữ đó | Danh sách JLPT + kho từ có sẵn | **Kanji → Kanji** |
 | **Bộ thủ** | 214 bộ thủ + các chữ Hán N5→N1 ghép từ bộ đó | Bảng bộ thủ + chiết tự + kho chữ khu Kanji | **Kanji → Bộ thủ** |
 | **Trắc nghiệm Kanji** | Đề trắc nghiệm theo bài (N5 · Bài 17…): đọc chữ Hán, chọn cách viết | Chép tay từ đề người dùng đưa | **Kanji → Trắc nghiệm** |
@@ -78,24 +78,32 @@ Lý do: giáo trình xếp từ theo thứ tự **DẠY** (bài 7 có 父 và �
 恋人), còn đề JLPT N3 hỏi theo **TÌNH HUỐNG** — một bài đọc về gia đình dùng cả ba nhóm đó cùng
 lúc. Học theo bài thì tới lúc thi phải tự ghép lại trong đầu; khu này ghép sẵn.
 
-### 20 chủ đề
+### Các chủ đề
 
 | # | Chủ đề | # | Chủ đề |
 | --- | --- | --- | --- |
-| 1 | 家族・人間関係 — Gia đình & quan hệ | 11 | 仕事・会社 — Công việc & công ty |
-| 2 | 体・健康・病気 — Cơ thể, sức khoẻ & bệnh tật | 12 | 学校・勉強 — Trường học & học tập |
-| 3 | 自然・天気 — Thiên nhiên & thời tiết | 13 | 買い物・お金 — Mua sắm & tiền bạc |
-| 4 | 動物・植物 — Động vật & cây cỏ | 14 | 町・公共施設 — Phố xá & nơi công cộng |
-| 5 | 家・家具・日用品 — Nhà cửa & đồ dùng trong nhà | 15 | 時間・日付 — Thời gian & ngày tháng |
-| 6 | 食べ物・料理 — Ăn uống & nấu nướng | 16 | 数・量・単位 — Số lượng & đơn vị |
-| 7 | 衣類・持ち物 — Quần áo & đồ mang theo | 17 | 気持ち・性格 — Cảm xúc & tính cách |
-| 8 | 方向・位置 — Phương hướng & vị trí | 18 | 自動詞・他動詞 — Tự động từ & tha động từ |
-| 9 | 交通・乗り物 — Giao thông & đi lại | 19 | 副詞・表現 — Trạng từ & cách nói |
-| 10 | 旅行・レジャー — Du lịch & giải trí | 20 | あいさつ・敬語 — Chào hỏi & kính ngữ |
+| 1 | 家族・人間関係 — Gia đình & quan hệ | 14 | 町・公共施設 — Phố xá & nơi công cộng |
+| 2 | 体・健康・病気 — Cơ thể, sức khoẻ & bệnh tật | 15 | 時間・日付 — Thời gian & ngày tháng |
+| 3 | 自然・天気 — Thiên nhiên & thời tiết | 16 | 数・量・単位 — Số lượng & đơn vị |
+| 4 | 動物・植物 — Động vật & cây cỏ | 17 | 気持ち・性格 — Cảm xúc & tính cách |
+| 5 | 家・家具・日用品 — Nhà cửa & đồ dùng trong nhà | 18 | 自動詞・他動詞 — Tự động từ & tha động từ · N5–N4 |
+| 6 | 食べ物・料理 — Ăn uống & nấu nướng | 19 | 副詞・表現 — Trạng từ & cách nói |
+| 7 | 衣類・持ち物 — Quần áo & đồ mang theo | 20 | あいさつ・敬語 — Chào hỏi & kính ngữ |
+| 8 | 方向・位置 — Phương hướng & vị trí | 21 | 自動詞・他動詞（N3） — Tự động từ & tha động từ · N3 |
+| 9 | 交通・乗り物 — Giao thông & đi lại | 22 | 四季 — Bốn mùa |
+| 10 | 旅行・レジャー — Du lịch & giải trí | 23 | 形容詞（大きさ・長さ・高さ） — Tính từ: cao thấp, rộng hẹp, dài ngắn |
+| 11 | 仕事・会社 — Công việc & công ty | 24 | 色 — Màu sắc |
+| 12 | 学校・勉強 — Trường học & học tập | 25 | 副詞 — Phó từ |
+| 13 | 買い物・お金 — Mua sắm & tiền bạc | 26 | 位置を表す言葉 — Từ chỉ hướng & vị trí |
 
 Mười bảy chủ đề đầu bám vào **tình huống** (nhà cửa, giao thông, mua sắm…) vì phần 読解 và 聴解
-của đề N3 đều là bài đọc và hội thoại theo tình huống. Ba chủ đề cuối bám vào **từ loại**, vì đó
+của đề N3 đều là bài đọc và hội thoại theo tình huống. Chủ đề 18–20 bám vào **từ loại**, vì đó
 đúng là ba nhóm mà chính đề thi tách riêng ra hỏi: cặp tự/tha động từ, trạng từ, và kính ngữ.
+Chủ đề 21–26 thêm sau: cặp tự/tha của phần N3, và các nhóm từ hay học theo cặp đối lập hoặc theo
+bảng (mùa, tính từ kích thước, màu sắc, phó từ, từ chỉ vị trí đặt cạnh nhau).
+
+Số liệu trên màn hình (số chủ đề ở trang Hôm nay, số từ trên thẻ) đọc thẳng từ dữ liệu, nên thêm
+chủ đề không phải sửa chữ ở đâu cả.
 
 ### Không có từ nào được soạn thêm
 
@@ -112,7 +120,7 @@ Ba hệ quả, đều là lý do chọn cách này:
 - **Phát âm dùng lại được ngay.** File mp3 đặt tên theo chuỗi đem đọc, mà chuỗi đó y hệt bài gốc,
   nên không phải sinh thêm file nào.
 
-Hiện có **1.097 lượt từ** trên 20 chủ đề (1.011 từ khác nhau, rút từ kho 1.515 từ). Một từ có mặt
+Hiện có **1.583 lượt từ** trên 26 chủ đề (1.384 từ khác nhau). Một từ có mặt
 ở nhiều chủ đề là **chủ ý**: gặp lại một từ trong ngữ cảnh khác chính là cách nhớ nó.
 
 #### Ghim bài nguồn khi một từ có hai nghĩa
@@ -171,13 +179,13 @@ npm run verify:topics      # kiểm tra file sinh có khớp nguồn không (n�
 | --- | --- |
 | [`topic.model.ts`](../src/app/core/topics/topic.model.ts) | Kiểu + hàm dựng. Không chứa dữ liệu. |
 | [`topic-list.ts`](../src/app/core/topics/topic-list.ts) | **Khai tay**: tên, mô tả, biểu tượng, danh sách từ. Chỉ script đọc file này. |
-| `topic-catalog.generated.ts` | **Sinh tự động, nhẹ (~7 KB)**: id + tên + số từ của 20 chủ đề. |
-| `topic-words.generated.ts` | **Sinh tự động, nặng (~130 KB)**: toàn bộ từ. |
+| `topic-catalog.generated.ts` | **Sinh tự động, nhẹ (~9 KB)**: id + tên + số từ của mọi chủ đề. |
+| `topic-words.generated.ts` | **Sinh tự động, nặng (~280 KB mã nguồn)**: toàn bộ từ kèm ví dụ. |
 | [`topic-entries.ts`](../src/app/core/topics/topic-entries.ts) | Dựng `Lesson` từ hai file sinh. **Nạp động**, chỉ khi mở một chủ đề. |
 
 Tách nhẹ/nặng là có chủ ý: `LessonStore` là service gốc, nên nhập thẳng phần nặng vào đó sẽ kéo
-130 KB từ vựng chủ đề vào **mọi trang** — kể cả trang chủ, nơi không hiện chủ đề nào cả. Lưới
-chủ đề chỉ tốn 6,8 KB; 179 KB kia chỉ tải khi thật sự bấm vào một chủ đề.
+toàn bộ từ vựng chủ đề vào **mọi trang** — kể cả trang chủ, nơi không hiện chủ đề nào cả. Lưới
+chủ đề chỉ cần danh mục nhẹ; phần từ chỉ tải khi thật sự bấm vào một chủ đề.
 
 ### Màn hình chi tiết dùng chung với bài học thường
 
@@ -843,8 +851,8 @@ phải chia được, không có id nào trùng.
 
 ## Luyện tập ngữ pháp N4
 
-Tab con **Ngữ pháp N4** trong nhóm Luyện tập. Sách vnjpclub N4 dùng chung màn hình này, ở tab con
-**vnjpclub** của nhóm Ngữ pháp (`/ngu-phap/vnjpclub`).
+Tab con **Ngữ pháp N4** trong nhóm Luyện tập. Sách N3 dùng chung màn hình này (xem phần dưới).
+Tab vnjpclub từng dùng chung màn hình này đã gỡ ngày 02/12/2026.
 
 Chép từ tài liệu **“TỔNG HỢP NGỮ PHÁP N4”**, giữ đúng thứ tự và cách chia mục của tài liệu
 (49 mục), thêm mục 50 **Trợ từ「で」** chép từ bài
@@ -960,44 +968,6 @@ Bước 1 của khối "Cách học hiệu quả" có lời riêng (`GrammarBook
 một nhóm 6–15 mẫu, nên gợi ý khoảng 5 mẫu mới mỗi ngày và chọn "Số câu" để học một nhóm dài làm
 vài chặng. Id mẫu đều mang đầu `n3-` vì khoá lịch ôn `nm:<id mẫu>` dùng chung cho mọi sách.
 
-## Đề luyện N4 · 直前対策
-
-Tab con **Đề N4** trong nhóm Luyện tập (`/luyen-tap/de-n4`) nạp toàn bộ bài tập của sách
-「日本語能力試験 直前対策 N4 文字・語彙・文法」 (国書刊行会, 2018), chép tay từ bản scan và đối chiếu
-từng câu với phần đáp án của sách. Trang chia ba lớp: **phần** → **dạng bài** → **đề / chủ đề**.
-
-| Phần | Dạng bài | Đề / chủ đề | Số câu |
-| --- | --- | --- | --- |
-| **文字・語彙** | もんだい1 đọc chữ Hán · 2 viết chữ Hán · 3 điền từ · 4 câu đồng nghĩa · 5 cách dùng từ · cả đề | 第1回 → 第10回 | 340 (34 câu × 10 đề) |
-| **文法** | もんだい1 chọn ngữ pháp · 2 mảnh ở chỗ ★ · 2 xếp cả câu · 3 điền vào đoạn văn · cả đề | 第1回 → 第10回 | 250 (25 câu × 10 đề) |
-| **付録** | Nhật → Việt · Việt → Nhật · bài tập trong sách | 16 chủ đề | 297 từ, 151 câu bài tập |
-
-- **Đề, lựa chọn và thứ tự lựa chọn giữ đúng sách**, kể cả furigana: "đáp án 3" dò lại trong
-  sách vẫn là đáp án 3. Phần gạch chân của sách hiện thành chữ gạch chân (`〈…〉` trong dữ liệu,
-  `RubyText.underline`); hội thoại A「…」B「…」 xuống dòng như sách. Tắt furigana để tự đọc chữ Hán.
-- **Dạng "cả đề"** đi đúng thứ tự sách, không trộn — như ngồi làm một đề thi. Các dạng khác
-  luyện riêng một đề hoặc gộp nhiều đề; số trên nút chọn đề là số câu của dạng đang chọn.
-- **Câu ★** có hai dạng: chọn mảnh ở ô ★ như đề thi, và bấm xếp cả bốn mảnh (dùng lại khu bấm
-  mảnh của bài ngữ pháp N4). Phản hồi luôn hiện cả câu đã ghép, mảnh ★ gạch chân.
-- **Bài đọc** (もんだい3 phần 文法): cả đoạn văn đứng trên, chỗ đang hỏi gạch chân; câu hỏi chỉ
-  là câu chứa chỗ trống, để khỏi dò lại cả đoạn ở mỗi câu.
-- **付録**: bảng từ luyện hai chiều, đáp án nhiễu lấy trong cùng chủ đề. Chủ đề kính ngữ (16)
-  không có bảng từ mà có bảng ba cột, nên mỗi động từ thành hai câu: tôn kính ngữ và khiêm nhường
-  ngữ, nhiễu đầu tiên luôn là vế còn lại của chính động từ đó. Bài nhìn tranh (chủ đề 1–7 và bài 1
-  của chủ đề 8) **không** đưa vào — tranh không có trong ứng dụng; từ của các chủ đề đó vẫn luyện
-  được ở hai chiều.
-- **Xem đề** ngay dưới khung thiết lập: câu của dạng và đề đang chọn, in theo từng もんだい như sách,
-  bật "Hiện đáp án" để dò lại; bảng từ thay cho phần này ở hai dạng luyện từ.
-- Câu đã chấm vào lịch **Ôn tập**: `tv:<id>` (từ vựng — phần 文字・語彙 và 付録) và `tg:<id>` (phần
-  文法). Dữ liệu sách chỉ được tải khi phiên ôn có mục loại đó. Dấu ★ lưu chung cho cả bài.
-
-Dữ liệu thô ở `src/app/core/exercises/taisaku-n4.data.ts` (đáp án ghi bằng **số thứ tự 1–4** như
-sách, không chép lại chữ), `taisaku-n4.ts` trải ra thành từng mục có id ổn định — `m<đề>-<câu>`,
-`b<đề>-<câu>`, `f<chủ đề>-w<n>`… — đổi cách đặt id là mất ★ và lịch ôn. `npm run verify:taisaku`
-soát: đủ số câu từng dạng, lựa chọn không trùng, đáp án nằm trong lựa chọn, ★ là hoán vị của 1–4,
-dấu của đề (`〈…〉`, `（　）`, `【★】`, `【21】…【25】`) đúng chỗ, cú pháp furigana, id không trùng và
-tra lại được.
-
 ## Tính năng chung
 
 **Câu ví dụ tô sẵn từ đang học**
@@ -1009,7 +979,6 @@ tra lại được.
 | --- | --- |
 | Cột **Ví dụ** của bảng từ | mọi bài có câu ví dụ: N3, 皆の日本語 26–50, chủ đề |
 | Phần ôn lại sau mỗi câu **luyện từ vựng** | dòng **Ví dụ** kèm bản dịch, trọn một hàng — luyện theo bài, theo chủ đề và phiên ôn tập (cùng dựng câu ở `vocabulary-questions.ts`) |
-| Bảng từ 付録 của **直前対策 N4** và phần ôn lại khi luyện bảng đó | câu có furigana: chữ Hán có furigana không cắt đôi được nên chạm vào là tô cả chữ (`highlight` của `app-ruby`) |
 | Bảng xem trước ở trang **Nạp bài** | để thấy trước câu nào máy không tìm ra từ |
 
 Máy đoán gốc của từ rồi đi qua đuôi chia
@@ -1017,7 +986,7 @@ Máy đoán gốc của từ rồi đi qua đuôi chia
 thuộc từ (渇いた|ので, 預かって|くれました) để chỉ sáng đúng từ đó. Không tìm ra thì hiện nguyên
 câu — tô nhầm chỗ còn tệ hơn không tô. Kiểu tô `.example-word` nằm ở `styles/shared.css` để mọi
 màn hình dùng chung. `npm run verify:example-highlight` chốt 25 ca khó và đòi **mọi câu ví dụ của
-bài N3** (1.095 câu) và **của bảng từ 直前対策 N4** (61 câu) đều tô được; 皆の日本語 tô được 804/805
+bài N3** (1.095 câu) đều tô được; 皆の日本語 tô được 804/805
 câu (câu sót là kính ngữ お掛けください).
 
 **Bốn chiều luyện tập (bài từ vựng)**

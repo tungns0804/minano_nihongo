@@ -13,18 +13,16 @@ import type { LessonKind } from './lessons/vocabulary.model';
  *   /tu-vung/bai-12                       Từ vựng › Minano › Bài 12
  *   /tu-vung/chu-de/gia-dinh              Từ vựng › Chủ đề › Gia đình
  *   /ngu-phap/bai-12                      Ngữ pháp › Minano › Bài 12
- *   /ngu-phap/vnjpclub                    Ngữ pháp › vnjpclub
  *   /kanji/nhat-65e5                      Kanji › 日
  *   /kanji/bo-thu/nhan-4eba               Kanji › Bộ thủ › 人
  *   /luyen-tap/dich/bai-12                Luyện tập › Dịch › Bài 12
  *   /luyen-tap/bai-tap/hoi-thoai-bai-26   Luyện tập › Bài tập › Hội thoại bài 26
- *   /luyen-tap/de-n4                      Luyện tập › Đề N4
  *
  * Vì sao như vậy:
  *  - Một bài luôn nằm NGAY DƯỚI danh sách đang liệt kê nó. Chỉ nhìn URL là biết menu
  *    nào sáng, tab nào, nút quay lại về đâu — `navigation.ts` không cần bảng tra riêng.
  *    Trước đây bài hội thoại liệt kê ở tab Bài tập nhưng mở ở /lesson/… nên menu nhảy
- *    sang Từ vựng, còn sách vnjpclub thuộc Ngữ pháp mà nằm ở /exercise/….
+ *    sang Từ vựng.
  *  - Tiếng Việt không dấu, cùng thứ tiếng với id bài (ngu-phap-n4, so-dem, gia-dinh).
  *    Trước đây URL trộn hai thứ tiếng và nói một ý hai lần: /grammar/ngu-phap-minano-12.
  *  - Bỏ phần id lặp lại tên khu (xem `SLUG_RULES`). Id bài GIỮ NGUYÊN — nó là khoá ★
@@ -43,7 +41,6 @@ export const PATH = {
   importLesson: '/tu-vung/nap-bai',
 
   grammar: '/ngu-phap',
-  vnjpclub: '/ngu-phap/vnjpclub',
 
   kanji: '/kanji',
   radicals: '/kanji/bo-thu',
@@ -57,7 +54,6 @@ export const PATH = {
   counters: '/luyen-tap/bai-tap/so-dem',
   n4grammar: '/luyen-tap/ngu-phap-n4',
   n3grammar: '/luyen-tap/ngu-phap-n3',
-  taisaku: '/luyen-tap/de-n4',
 
   /** Đang làm một phiên luyện — không thuộc nhóm menu nào. */
   session: '/lam-bai',
@@ -137,8 +133,6 @@ const EXERCISE_PAGE: Readonly<Record<string, string>> = {
   'so-dem': PATH.counters,
   'ngu-phap-n4': PATH.n4grammar,
   'ngu-phap-n3': PATH.n3grammar,
-  'ngu-phap-vnjpclub': PATH.vnjpclub,
-  'taisaku-n4': PATH.taisaku,
   // Trắc nghiệm Kanji theo bài là một tab của khu Kanji, không phải của nhóm Luyện tập.
   'trac-nghiem-kanji': PATH.kanjiQuiz,
   // Bảng chữ bài giảng (âm On / Kun, Hán Việt) — cũng là một tab của khu Kanji.

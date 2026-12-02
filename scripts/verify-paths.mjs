@@ -58,19 +58,18 @@ try {
   fail('Khong doc duoc public/lessons/index.json. Chay "npm run generate" truoc.');
 }
 for (const topic of TOPIC_CATALOG) items.push(['topic', topic.id]);
-// Sách ngữ pháp, đề luyện N4, trắc nghiệm Kanji và bảng chữ âm On / Kun cũng là "bài tập"
+// Sách ngữ pháp, trắc nghiệm Kanji và bảng chữ âm On / Kun cũng là "bài tập"
 // (lessonKind của phiên luyện), dù không nằm trong danh sách thẻ `EXERCISES`.
 for (const id of new Set([
   ...EXERCISES.map((item) => item.id),
   ...GRAMMAR_BOOK_IDS,
-  'taisaku-n4',
   'trac-nghiem-kanji',
   'am-on-kun',
 ])) {
   items.push(['exercise', id]);
 }
 
-// Bài tập có trang riêng (/luyen-tap/de-n4, /ngu-phap/vnjpclub) là chính một tab, không
+// Bài tập có trang riêng (/luyen-tap/ngu-phap-n4, /kanji/trac-nghiem) là chính một tab, không
 // nằm dưới danh sách bài tập — phần "nằm dưới danh sách" chỉ xét bài còn lại.
 const ownPage = (path) => locate(path)?.isPage === true;
 
@@ -87,7 +86,7 @@ for (const [kind, id] of items) {
 
   const back = lessonIdOfPath(path);
   if (back !== id) fail(`${label}: "${path}" doc nguoc ra "${back}"`);
-  // Bài tập có màn hình riêng (số đếm, sách ngữ pháp, đề N4) có route cố định của nó;
+  // Bài tập có màn hình riêng (số đếm, sách ngữ pháp, trắc nghiệm Kanji) có route cố định của nó;
   // mọi bài khác mà trùng một trang cố định thì route của trang kia sẽ nuốt mất bài.
   if (kind !== 'exercise' && isStaticPath(path)) {
     fail(`${label}: "${path}" trung mot trang co dinh`);
