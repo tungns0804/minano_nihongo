@@ -12,6 +12,7 @@ import { batchCount, sliceBatch } from './batch';
 import type { PracticePlan } from './build-questions';
 import { gradeOf, reviewRefOf } from '../review/review.model';
 import { isAnswerCorrect, isPatternCorrect } from './answer-check';
+import { insertAt, retryPosition, shouldRetry } from './retry-queue';
 import { shuffle } from '../utils/random';
 import { ReviewStore } from '../review/review-store';
 import { ActivityStore } from '../activity/activity-store';
@@ -72,13 +73,28 @@ export class PracticeSessionStore {
   /** Phiên đang chạy (đã bắt đầu và chưa kết thúc) — dùng cho route guard. */
   readonly isRunning = computed(() => this.total() > 0 && !this.finishedRef());
 
+  // Hai số đếm dưới đây chỉ tính lượt đầu của mỗi câu: làm lại một câu sai cho tới
+  // đúng không biến nó thành câu đúng trong điểm của phiên.
   readonly answeredCount = computed(
-    () => this.stateList().filter((state) => state.status !== 'pending').length,
+    () => this.stateList().filter((state) => state.round === 0 && state.status !== 'pending').length,
   );
   readonly correctCount = computed(
-    () => this.stateList().filter((state) => state.status === 'correct').length,
+    () => this.stateList().filter((state) => state.round === 0 && state.status === 'correct').length,
   );
-  readonly isLastQuestion = computed(() => this.indexRef() >= this.total() - 1);
+
+  /** Câu đang hỏi là lượt làm lại của một câu đã sai trước đó. */
+  readonly isRetry = computed(() => (this.currentState()?.round ?? 0) > 0);
+
+  /** Câu hiện tại vừa lộ đáp án và sẽ quay lại sau vài câu nữa. */
+  readonly willRetry = computed(() => {
+    const state = this.currentState();
+    return !!state && shouldRetry(state.status, state.round);
+  });
+
+  /** Câu cuối thật sự: hết danh sách và không còn câu sai nào sắp quay lại. */
+  readonly isLastQuestion = computed(
+    () => this.indexRef() >= this.total() - 1 && !this.willRetry(),
+  );
 
   /** Bài đang luyện có bao nhiêu cụm; 0 khi phiên này không học theo cụm. */
   readonly batchTotal = computed(() => {
@@ -118,7 +134,14 @@ export class PracticeSessionStore {
     this.questionList.set(questions);
     this.planList.set(plan.all.map(tag));
     this.stateList.set(
-      questions.map(() => ({ status: 'pending', wrongAttempts: 0, attempts: [], selfGraded: false })),
+      questions.map((_, origin) => ({
+        status: 'pending',
+        wrongAttempts: 0,
+        attempts: [],
+        selfGraded: false,
+        round: 0,
+        origin,
+      })),
     );
     this.indexRef.set(0);
     this.finishedRef.set(false);
@@ -161,6 +184,40 @@ export class PracticeSessionStore {
           isPatternCorrect(answer, question.acceptedPatterns, options);
 
     return this.record(correct, question, state, [...state.attempts, answer]);
+  }
+
+  /**
+   * Chèn lại câu vừa lộ đáp án vào sau vài câu nữa (xem `retry-queue.ts`).
+   *
+   * Gọi lúc SANG CÂU chứ không lúc chấm: giữa hai lúc đó người học còn có thể tự xác
+   * nhận câu dịch của mình là đúng (`acceptOwnAnswer`), và khi ấy câu không phải quay lại.
+   *
+   * Bản làm lại là một object mới — màn hình luyện dựa vào đổi object để trộn lại
+   * mảnh câu, xoá khung vẽ — và trắc nghiệm thì đảo thứ tự lựa chọn, để không nhớ
+   * vị trí thay cho nhớ đáp án. Lựa chọn của đề thi giữ nguyên: đề đánh số 1–4.
+   */
+  private queueRetry(): void {
+    const index = this.indexRef();
+    const question = this.current();
+    const state = this.currentState();
+    if (!question || !state || !shouldRetry(state.status, state.round)) return;
+
+    const copy: PracticeQuestion = {
+      ...question,
+      choices: question.exam ? question.choices : shuffle(question.choices),
+    };
+    const at = retryPosition(index, this.total());
+    this.questionList.update((list) => insertAt(list, at, copy));
+    this.stateList.update((list) =>
+      insertAt(list, at, {
+        status: 'pending',
+        wrongAttempts: 0,
+        attempts: [],
+        selfGraded: false,
+        round: state.round + 1,
+        origin: state.origin,
+      }),
+    );
   }
 
   /**
@@ -213,7 +270,7 @@ export class PracticeSessionStore {
   ): QuestionStatus {
     if (correct) {
       this.patchCurrentState({ status: 'correct', attempts });
-      this.remember(question, 'correct', state.wrongAttempts);
+      this.remember(question, state, 'correct', state.wrongAttempts);
       return 'correct';
     }
 
@@ -221,7 +278,7 @@ export class PracticeSessionStore {
     const status: QuestionStatus =
       wrongAttempts >= question.maxWrongAttempts ? 'revealed' : 'pending';
     this.patchCurrentState({ status, attempts, wrongAttempts });
-    this.remember(question, status, wrongAttempts);
+    this.remember(question, state, status, wrongAttempts);
     return status;
   }
 
@@ -233,18 +290,27 @@ export class PracticeSessionStore {
 
     const wrongAttempts = Math.max(1, state.wrongAttempts);
     this.patchCurrentState({ status: 'revealed', wrongAttempts });
-    this.remember(question, 'revealed', wrongAttempts);
+    this.remember(question, state, 'revealed', wrongAttempts);
     return 'revealed';
   }
 
   /**
    * Ghi kết quả một câu vào lịch ôn và vào số câu đã làm hôm nay (chuỗi ngày học).
    * Câu còn đang mở (còn lượt trả lời) thì chưa ghi gì.
+   *
+   * Lượt làm lại vẫn đếm vào số câu hôm nay — đó là công sức thật — nhưng không vào
+   * lịch ôn: lịch ôn đã nhận kết quả lần đầu, và đúng ngay sau khi vừa thấy đáp án
+   * không có nghĩa là đã nhớ.
    */
-  private remember(question: PracticeQuestion, status: QuestionStatus, wrongAttempts: number): void {
+  private remember(
+    question: PracticeQuestion,
+    state: QuestionState,
+    status: QuestionStatus,
+    wrongAttempts: number,
+  ): void {
     if (status === 'pending') return;
     const grade = gradeOf(status, wrongAttempts);
-    if (grade && question.review) this.reviews.record(question.review, grade);
+    if (grade && question.review && state.round === 0) this.reviews.record(question.review, grade);
     this.activity.recordAnswer(status === 'correct');
   }
 
@@ -252,6 +318,8 @@ export class PracticeSessionStore {
   next(): NextOutcome {
     const state = this.currentState();
     if (!state || state.status === 'pending') return 'blocked';
+
+    this.queueRetry();
 
     if (this.indexRef() < this.total() - 1) {
       this.indexRef.update((i) => i + 1);
@@ -312,9 +380,15 @@ export class PracticeSessionStore {
     const config = this.configRef();
     if (!lesson || !config) return;
 
+    // Kết quả phiên là kết quả LẦN ĐẦU của mỗi câu, theo thứ tự ban đầu: lượt làm lại
+    // để sửa sai chứ không để gỡ điểm. Nút "Luyện lại câu sai" vì vậy vẫn mời đúng các
+    // câu đã sai lần đầu.
     const states = this.stateList();
-    const results: QuestionResult[] = this.questionList().map((question, i) => {
-      const state = states[i];
+    const questions = this.questionList();
+    const firstRounds = states
+      .map((state, i) => ({ state, question: questions[i] }))
+      .filter(({ state }) => state.round === 0);
+    const results: QuestionResult[] = firstRounds.map(({ state, question }) => {
       return {
         question,
         isCorrect: state.status === 'correct',

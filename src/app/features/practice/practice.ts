@@ -68,6 +68,8 @@ export class Practice {
   readonly lesson = this.session.lesson;
   readonly correctSoFar = this.session.correctCount;
   readonly isLastQuestion = this.session.isLastQuestion;
+  readonly isRetry = this.session.isRetry;
+  readonly willRetry = this.session.willRetry;
 
   /** Nội dung đang gõ ở chế độ gõ đáp án. */
   readonly typedAnswer = signal('');
@@ -396,7 +398,9 @@ export class Practice {
   private readonly retryCount = signal(0);
 
   /** Khoá nhận diện lượt vẽ hiện tại: đổi câu, hoặc bấm viết lại. */
-  readonly drawKey = computed(() => `${this.question()?.subject.id ?? ''}#${this.retryCount()}`);
+  readonly drawKey = computed(
+    () => `${this.index()}:${this.question()?.subject.id ?? ''}#${this.retryCount()}`,
+  );
 
   /** Đang viết lại cho quen tay sau khi câu đã chấm xong — không tính điểm nữa. */
   readonly isRedrawing = computed(() => this.isResolved() && this.retryCount() > 0);

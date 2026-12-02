@@ -10,6 +10,9 @@
         @if (batchLabel()) {
           <span class="badge">{{ batchLabel() }}</span>
         }
+        @if (isRetry()) {
+          <span class="badge badge-warning">{{ t('practice.retryBadge') }}</span>
+        }
         <span class="badge">{{ modeLabel() }}</span>
         <span class="spacer"></span>
         <button type="button" class="btn btn-sm btn-ghost" (click)="quit()">{{ t('practice.quit') }}</button>
@@ -378,6 +381,11 @@
                 </ul>
               </section>
             }
+          }
+
+          @if (willRetry()) {
+            <!-- Báo trước câu vừa sai sẽ quay lại, để người học chịu nhìn kỹ đáp án lần này. -->
+            <p class="notice notice-warning">{{ t('practice.willRetry') }}</p>
           }
 
           <div class="feedback-actions">

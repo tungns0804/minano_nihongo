@@ -6,6 +6,11 @@ export const PRACTICE_MESSAGES = {
   'practice.progress': { vi: 'Câu {current}/{total}', ja: '{current}/{total}問' },
   'practice.batch': { vi: 'Cụm {index}/{total}', ja: '第{index}/{total}組' },
   'practice.correctSoFar': { vi: 'Đúng {count}', ja: '正解{count}' },
+  'practice.retryBadge': { vi: 'Làm lại câu sai', ja: '間違えた問題の再挑戦' },
+  'practice.willRetry': {
+    vi: 'Câu này sẽ quay lại sau vài câu nữa — nhìn kỹ đáp án nhé.',
+    ja: 'この問題は数問後にもう一度出ます。答えをよく見ておきましょう。',
+  },
   'practice.quit': { vi: 'Thoát', ja: '中断' },
   'practice.progressAria': {
     vi: 'Tiến độ: câu {current} trên {total}',

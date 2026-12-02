@@ -484,7 +484,7 @@ export interface SentenceExtras {
 }
 
 /**
- * Phần riêng của câu đề thi (bài "Đề luyện N4 · 直前対策"): đề và lựa chọn của sách có
+ * Phần riêng của câu đề thi (tab "Trắc nghiệm" khu Kanji, luyện âm On/Kun): đề và lựa chọn có
  * furigana, chữ gạch chân và chỗ trống — vẽ bằng chữ thường thì mất cả ba.
  *
  * Viết theo cú pháp furigana của khu Luyện dịch (`core/translation/markup.ts`), thêm
@@ -705,6 +705,13 @@ export interface QuestionState {
   attempts: string[];
   /** Đúng là do người học tự xác nhận chứ không phải máy chấm (xem `selfGradable`). */
   selfGraded: boolean;
+  /**
+   * Lượt hỏi: 0 là lần đầu, 1, 2… là lần câu sai quay lại (xem `retry-queue.ts`).
+   * Kết quả phiên và lịch ôn chỉ tính lượt 0.
+   */
+  round: number;
+  /** Vị trí ban đầu của câu trong phiên — nối lượt làm lại về đúng câu gốc. */
+  origin: number;
 }
 
 export interface QuestionResult {
