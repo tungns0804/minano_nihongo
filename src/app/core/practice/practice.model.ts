@@ -403,6 +403,13 @@ export interface RecapItem {
   highlight?: ExampleParts | null;
   /** Dòng phụ dưới giá trị, nhạt hơn: bản dịch của câu ví dụ. */
   note?: string;
+  /**
+   * Khối riêng ở phần phản hồi; không có thì nằm ở hàng thông tin chính.
+   *  - example : khung câu ví dụ (từ tô màu, lời dịch ngay dưới);
+   *  - tip     : khung "Gợi ý nhớ" — mỗi dòng một hàng nhãn / nội dung.
+   * Tách khối cho dễ nhìn: hơn chục ô xếp chung một hàng thì mắt không biết đọc gì trước.
+   */
+  section?: 'example' | 'tip';
 }
 
 /**

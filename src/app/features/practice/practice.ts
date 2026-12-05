@@ -14,7 +14,7 @@ import { Router } from '@angular/router';
 import { LanguageStore } from '../../core/i18n/language-store';
 import { T } from '../../core/i18n/t';
 import type { MessageKey } from '../../core/i18n/messages';
-import { QuestionStatus, examText, sessionShortKey } from '../../core/practice/practice.model';
+import { QuestionStatus, examText, sessionShortKey, RecapItem } from '../../core/practice/practice.model';
 import { PATH } from '../../core/paths';
 import { FavoriteStore } from '../../core/services/favorite-store';
 import { FeedbackSound } from '../../core/services/feedback-sound';
@@ -61,6 +61,11 @@ export class Practice {
   private readonly feedbackPanel = viewChild<ElementRef<HTMLElement>>('feedbackPanel');
 
   readonly question = this.session.current;
+
+  /** Dòng phần phản hồi của một khối (xem `RecapItem.section`); không truyền là hàng chính. */
+  recapIn(items: readonly RecapItem[], section?: RecapItem['section']): RecapItem[] {
+    return items.filter((item) => item.section === section);
+  }
   readonly state = this.session.currentState;
   readonly index = this.session.index;
   readonly total = this.session.total;

@@ -331,9 +331,9 @@
             </div>
           }
 
-          @if (q.subject.recap.length > 0) {
+          @if (recapIn(q.subject.recap).length > 0) {
             <dl class="word-recap">
-              @for (item of q.subject.recap; track item.labelKey) {
+              @for (item of recapIn(q.subject.recap); track item.labelKey) {
                 <!-- Câu ví dụ (có `note` — bản dịch, dù rỗng) chiếm trọn một hàng: xếp cạnh
                      các ô ngắn như nghĩa, âm Hán Việt thì câu bị bẻ thành cột hẹp. -->
                 <div class="recap-item" [class.recap-sentence]="item.note !== undefined">
@@ -353,6 +353,37 @@
                 </div>
               }
             </dl>
+          }
+
+          <!-- Câu ví dụ và gợi ý nhớ: mỗi thứ một khung riêng có màu, tách khỏi hàng ô ngắn. -->
+          @for (item of recapIn(q.subject.recap, 'example'); track item.labelKey) {
+            <div class="recap-example">
+              <span class="recap-block-title"><app-t [key]="item.labelKey" /></span>
+              <p class="jp">
+                @if (item.highlight; as parts) {
+                  {{ parts[0] }}<mark class="example-word">{{ parts[1] }}</mark>{{ parts[2] }}
+                } @else {
+                  {{ item.value }}
+                }
+              </p>
+              @if (item.note) {
+                <p class="recap-example-vi">{{ item.note }}</p>
+              }
+            </div>
+          }
+
+          @if (recapIn(q.subject.recap, 'tip'); as tips) {
+            @if (tips.length > 0) {
+              <section class="recap-tips" [attr.aria-label]="t('practice.recap.tips')">
+                <h3 class="recap-block-title">💡 {{ t('practice.recap.tips') }}</h3>
+                <dl>
+                  @for (item of tips; track item.labelKey; let first = $first) {
+                    <dt><app-t [key]="item.labelKey" /></dt>
+                    <dd [class.is-lead]="first">{{ item.value }}</dd>
+                  }
+                </dl>
+              </section>
+            }
           }
 
           <!-- Giải thích từng mẫu ngữ pháp có trong câu — hiện dù đúng hay sai, vì đúng

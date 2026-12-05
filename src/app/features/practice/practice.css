@@ -607,6 +607,88 @@
   line-height: 1.55;
 }
 
+/* --- Khối câu ví dụ / gợi ý nhớ của phần phản hồi (RecapItem.section) --- */
+
+.recap-block-title {
+  display: block;
+  margin: 0 0 4px;
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.recap-example {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent-soft);
+}
+
+.recap-example .recap-block-title {
+  color: var(--accent-text);
+}
+
+.recap-example p {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.6;
+}
+
+.recap-example .recap-example-vi {
+  margin-top: 2px;
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+.recap-tips {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--warning-border);
+  border-radius: 8px;
+  background: var(--warning-soft);
+}
+
+.recap-tips .recap-block-title {
+  color: var(--warning);
+}
+
+.recap-tips dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 6px 16px;
+  margin: 0;
+}
+
+.recap-tips dt {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+.recap-tips dd {
+  margin: 0;
+  line-height: 1.5;
+  white-space: pre-line;
+}
+
+/* Dòng đầu (âm Hán Việt, hay chiết tự khi từ không có âm cả từ) là móc nhớ chính. */
+.recap-tips dd.is-lead {
+  font-weight: 700;
+  color: var(--warning);
+}
+
+@media (max-width: 560px) {
+  .recap-tips dl {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .recap-tips dd {
+    margin-bottom: 6px;
+  }
+}
+
 .feedback-actions {
   display: flex;
   align-items: center;

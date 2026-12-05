@@ -2,6 +2,7 @@ import type { ExerciseMode } from '../exercises/exercise.model';
 import type { MessageKey } from '../i18n/messages';
 import { N3Item, itemFitsMode, n3DistractorPool, n3Source } from '../n3-exam/n3-exam';
 import { kanjiTipText, n3MemoryTip, relatedText } from '../n3-exam/n3-memory';
+import { exampleParts } from '../japanese/example-highlight';
 import { toHiragana } from '../utils/kana';
 import { shuffle } from '../utils/random';
 import { acceptedAnswersOf, acceptedMeaningsOf } from './answer-check';
@@ -179,15 +180,29 @@ function distractorsOf(item: N3Item, mode: ExerciseMode, spec: ModeSpec): string
   return [...picked];
 }
 
+/**
+ * Phần phản hồi chia ba khối: hàng thông tin (từ, cách đọc, nghĩa, nguồn), khung câu ví dụ
+ * (từ tô màu, lời dịch ngay dưới) và khung gợi ý nhớ — xem `RecapItem.section`.
+ */
 function recapOf(item: N3Item): RecapItem[] {
   const lines: RecapItem[] = [
     recapJp(item.part === 'grammar' ? 'grammar.recap.pattern' : 'kanjiQuiz.col.word', item.word),
   ];
   if (item.reading && item.reading !== item.word) lines.push(recapJp('lesson.col.reading', item.reading));
   lines.push(recap('lesson.col.meaningShort', item.meaning));
-  if (item.exampleJp) lines.push(recapJp('exercise.n4.example', item.exampleJp));
-  if (item.exampleVi) lines.push(recap('n3exam.col.exampleVi', item.exampleVi));
   lines.push(recapJp('kanjiQuiz.col.source', n3Source(item)));
+  if (item.exampleJp) {
+    // Mẫu ngữ pháp tô đúng đoạn đã khoét; từ thì để `exampleParts` tìm cả dạng đã chia.
+    const highlight = item.blank
+      ? ([item.blank.before, item.blank.target, item.blank.after] as const)
+      : exampleParts(item.exampleJp, item.word, item.reading);
+    lines.push({
+      ...recapJp('exercise.n4.example', item.exampleJp),
+      highlight,
+      note: item.exampleVi,
+      section: 'example',
+    });
+  }
   return lines;
 }
 
@@ -198,20 +213,22 @@ function recapOf(item: N3Item): RecapItem[] {
 function memoryRecap(item: N3Item): RecapItem[] {
   const tip = n3MemoryTip(item);
   const lines: RecapItem[] = [];
-  if (tip.hanViet) lines.push(recap('n3exam.tip.hanViet', tip.hanViet));
-  if (tip.kanji.length > 0) lines.push(recap('n3exam.tip.kanji', tip.kanji.map(kanjiTipText).join(' · ')));
+  // Mỗi chữ, mỗi từ một dòng (khung gợi ý giữ xuống dòng): nối bằng · thì thành một dải khó đọc.
+  const tipLine = (key: MessageKey, value: string): RecapItem => ({ ...recap(key, value), section: 'tip' });
+  if (tip.hanViet) lines.push(tipLine('n3exam.tip.hanViet', tip.hanViet));
+  if (tip.kanji.length > 0) lines.push(tipLine('n3exam.tip.kanji', tip.kanji.map(kanjiTipText).join('\n')));
   if (tip.sameReading.length > 0) {
-    lines.push(recap('n3exam.tip.sameReading', tip.sameReading.map(relatedText).join(' / ')));
+    lines.push(tipLine('n3exam.tip.sameReading', tip.sameReading.map(relatedText).join('\n')));
   }
   if (tip.similar.length > 0) {
     lines.push(
-      recap(
+      tipLine(
         item.part === 'grammar' ? 'n3exam.tip.similarPattern' : 'n3exam.tip.similar',
-        tip.similar.map(relatedText).join(' / '),
+        tip.similar.map(relatedText).join('\n'),
       ),
     );
   }
-  if (tip.sameKanji.length > 0) lines.push(recap('n3exam.tip.sameKanji', tip.sameKanji.map(relatedText).join(' / ')));
+  if (tip.sameKanji.length > 0) lines.push(tipLine('n3exam.tip.sameKanji', tip.sameKanji.map(relatedText).join('\n')));
   return lines;
 }
 

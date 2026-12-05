@@ -126,7 +126,6 @@ export const N3EXAM_MESSAGES = {
   'n3exam.label.meaning': { vi: 'Từ này nghĩa là gì?', ja: 'このことばの意味は？' },
   'n3exam.label.word': { vi: 'Từ nào có nghĩa này?', ja: 'この意味のことばは？' },
   'n3exam.label.blank': { vi: 'Chọn mẫu điền vào chỗ trống', ja: '（　）に入るものは？' },
-  'n3exam.col.exampleVi': { vi: 'Dịch câu ví dụ', ja: '例文の訳' },
   'n3exam.answerNote.choice': {
     vi: 'Bốn lựa chọn như đề thi. Đáp án nhiễu lấy trong cùng loại, và không bao giờ là một từ cùng cách đọc hay cùng nghĩa với đáp án đúng.',
     ja: '本試験と同じ四択。誤答は同じ品詞から選び、読みや意味が同じ語は入れません。',
