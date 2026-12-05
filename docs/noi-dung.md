@@ -1176,7 +1176,24 @@ mục) mỗi ngày. Ngày xong = ⌈mục chưa học / nhịp⌉ + 11 ngày (1 
 lên nấc 4 nếu ôn đúng hạn và trả lời đúng) — tính trong
 [`n3-progress.ts`](../src/app/core/n3-exam/n3-progress.ts).
 
-**Mọi câu đều bốn lựa chọn** như đề thi. Đáp án nhiễu lấy trong cùng loại trước; không bao giờ là
+**Cách trả lời**: mặc định **bốn lựa chọn** như đề thi; trong "Tuỳ chỉnh thêm" đổi được sang
+**gõ đáp án** (lựa chọn được nhớ). Ở chế độ gõ: cách đọc gõ hiragana hay katakana đều được; hỏi
+nghĩa thì gõ một nghĩa là đủ (chấm như nghĩa từ vựng, có tuỳ chọn bỏ qua dấu); "nghĩa → từ" nhận cả
+cách đọc kana, còn "chọn cách viết" thì không (đề đã cho cách đọc); mẫu ngữ pháp không cần gõ ～ hay
+V/N, gõ một vế của mẫu nhiều cách (～によって・により) cũng được — trừ vế chỉ một chữ (に); câu điền
+chỗ trống còn nhận đúng đoạn chữ trong câu (đã chia thể). Phiên Ôn tập hỏi thẻ `jk` / `jv` / `jg`
+theo cách trả lời đã chọn ở trang Ôn tập.
+
+**Gợi ý nhớ** ([`n3-memory.ts`](../src/app/core/n3-exam/n3-memory.ts)) — dựng từ dữ liệu có sẵn,
+không viết tay: **âm Hán Việt** cả từ (規則 → QUY TẮC; chỉ ghép khi đủ âm từng chữ), **chiết tự**
+từng chữ theo bảng của khu Bộ thủ (規 QUY = 夫 PHU + 見 KIẾN, chữ bấm sang trang Kanji), và các mục
+**dễ nhầm**: cùng cách đọc (熱い / 厚い), gần nghĩa (やっと / ようやく), mẫu chung một đoạn
+(～だけでなく / ～だけ), cùng chữ Hán (期待 / 期限 / 延期) — mỗi danh sách tối đa ba mục. Hiện ở
+bảng "Danh sách học" (nút 💡 Hiện gợi ý nhớ) và ở phần phản hồi sau mỗi câu. Tuỳ chọn "Hiện gợi ý
+dưới câu hỏi" (tắt sẵn) đưa một gợi ý lên đề: âm Hán Việt với Kanji / Từ vựng; với Ngữ pháp là thứ
+đề chưa cho — nghĩa của mẫu (câu điền), câu ví dụ (mẫu → nghĩa) hoặc lời dịch (nghĩa → mẫu).
+
+**Câu trắc nghiệm**: đáp án nhiễu lấy trong cùng loại trước; không bao giờ là
 mục cùng chữ, cùng cách đọc (熱い / 厚い), chung một ý nghĩa (やっと / ようやく — "Cuối cùng") hay
 chung một đoạn mẫu (～てしまう / Vてしまう) với đáp án đúng. Dạng đọc / viết ưu tiên đáp án nhiễu
 trông giống đáp án đúng (chung chữ, cùng đuôi okurigana). Câu điền chỗ trống khoét mẫu ra khỏi câu

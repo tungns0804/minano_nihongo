@@ -212,7 +212,29 @@
       <ng-container ngProjectAs="[setupAdvanced]">
         <div class="field">
           <span class="label">{{ t('lesson.answerMode') }}</span>
-          <p class="muted small">{{ t('n3exam.answerNote') }}</p>
+          <div class="options">
+            <button
+              type="button"
+              class="option"
+              [class.is-active]="answerMode() === 'choice'"
+              [attr.aria-pressed]="answerMode() === 'choice'"
+              (click)="setAnswerMode('choice')"
+            >
+              {{ t('lesson.answerMode.choice') }}
+            </button>
+            <button
+              type="button"
+              class="option"
+              [class.is-active]="answerMode() === 'typing'"
+              [attr.aria-pressed]="answerMode() === 'typing'"
+              (click)="setAnswerMode('typing')"
+            >
+              {{ t('lesson.answerMode.typing') }}
+            </button>
+          </div>
+          <span class="hint">
+            {{ answerMode() === 'choice' ? t('n3exam.answerNote.choice') : t('n3exam.answerNote.typing') }}
+          </span>
         </div>
 
         <div class="field">
@@ -243,6 +265,24 @@
           <span class="label">{{ t('lesson.options') }}</span>
           <div class="options">
             <label class="checkbox">
+              <input type="checkbox" [checked]="showHint()" (change)="toggleShowHint($event)" />
+              <span>
+                <strong>{{ t('n3exam.option.hint') }}</strong>
+                <span class="hint">{{ t('n3exam.option.hintDesc') }}</span>
+              </span>
+            </label>
+
+            @if (answerMode() === 'typing' && answersMeaning()) {
+              <label class="checkbox">
+                <input type="checkbox" [checked]="ignoreDiacritics()" (change)="toggleIgnoreDiacritics($event)" />
+                <span>
+                  <strong><app-t key="lesson.option.ignoreDiacritics" block /></strong>
+                  <span class="hint"><app-t key="lesson.option.ignoreDiacriticsHint" block /></span>
+                </span>
+              </label>
+            }
+
+            <label class="checkbox">
               <input type="checkbox" [checked]="shuffleQuestions()" (change)="toggleShuffle($event)" />
               <span>
                 <strong><app-t key="lesson.option.shuffle" block /></strong>
@@ -262,8 +302,8 @@
               [params]="{
                 count: plannedQuestionCount(),
                 mode: modeShort(),
-                answer: t('lesson.plan.choice'),
-                max: planMax
+                answer: planAnswer(),
+                max: planMax()
               }"
             />
           </div>
@@ -286,6 +326,10 @@
           <h2>{{ t('n3exam.study') }}</h2>
           <span class="spacer"></span>
           <label class="checkbox filter-check">
+            <input type="checkbox" [checked]="showTips()" (change)="toggleShowTips($event)" />
+            <span>💡 {{ t('n3exam.tip.show') }}</span>
+          </label>
+          <label class="checkbox filter-check">
             <input type="checkbox" [checked]="hideMeaning()" (change)="toggleHideMeaning($event)" />
             <span>{{ t('n3exam.study.hideMeaning') }}</span>
           </label>
@@ -296,6 +340,9 @@
           }
         </div>
         <p class="muted small">{{ t('n3exam.study.desc') }}</p>
+        @if (showTips()) {
+          <p class="muted small">{{ t('n3exam.tip.desc') }}</p>
+        }
 
         <div class="scroll-x">
           <table class="word-table n3-table" [class.is-grammar]="isGrammar()" [class.hide-meaning]="hideMeaning()">
@@ -328,6 +375,59 @@
                     <span class="example-vi meaning-text">{{ item.exampleVi }}</span>
                   </td>
                 </tr>
+                @if (showTips()) {
+                  <tr class="tip-row" [class.is-favorite]="isFavorite(item.id)">
+                    <td></td>
+                    <td [attr.colspan]="isGrammar() ? 4 : 5">
+                      @if (hasTip(item)) {
+                        @let tip = tipOf(item);
+                        <dl class="tip">
+                          @if (tip.hanViet) {
+                            <dt>{{ t('n3exam.tip.hanViet') }}</dt>
+                            <dd><strong>{{ tip.hanViet }}</strong></dd>
+                          }
+                          @if (tip.kanji.length > 0) {
+                            <dt>{{ t('n3exam.tip.kanji') }}</dt>
+                            <dd class="tip-kanji">
+                              @for (k of tip.kanji; track k.char) {
+                                <span class="tip-char">
+                                  @if (k.link) {
+                                    <a class="jp" [routerLink]="k.link">{{ k.char }}</a>
+                                  } @else {
+                                    <span class="jp">{{ k.char }}</span>
+                                  }
+                                  @if (k.hanViet) { {{ k.hanViet }} }
+                                  @if (k.parts.length > 0) {
+                                    <span class="muted">
+                                      =
+                                      @for (part of k.parts; track $index; let last = $last) {
+                                        <span class="jp">{{ part.char }}</span>@if (part.hanViet) { {{ part.hanViet }}}@if (!last) { + }
+                                      }
+                                    </span>
+                                  }
+                                </span>
+                              }
+                            </dd>
+                          }
+                          @if (tip.sameReading.length > 0) {
+                            <dt>{{ t('n3exam.tip.sameReading') }}</dt>
+                            <dd class="meaning-text">{{ relatedList(tip.sameReading) }}</dd>
+                          }
+                          @if (tip.similar.length > 0) {
+                            <dt>{{ isGrammar() ? t('n3exam.tip.similarPattern') : t('n3exam.tip.similar') }}</dt>
+                            <dd class="meaning-text">{{ relatedList(tip.similar) }}</dd>
+                          }
+                          @if (tip.sameKanji.length > 0) {
+                            <dt>{{ t('n3exam.tip.sameKanji') }}</dt>
+                            <dd class="meaning-text">{{ relatedList(tip.sameKanji) }}</dd>
+                          }
+                        </dl>
+                      } @else {
+                        <span class="muted small">{{ t('n3exam.tip.none') }}</span>
+                      }
+                    </td>
+                  </tr>
+                }
               }
             </tbody>
           </table>

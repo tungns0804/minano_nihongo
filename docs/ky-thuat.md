@@ -103,6 +103,7 @@ src/app/
       n3-exam.data.ts            368 chữ Hán + 916 từ + 240 mẫu đã ra trong đề N3 — chép từ 3 tài liệu PDF
       n3-exam.ts                 Ba phần → loại → nhóm 20 mục; dạng bài; luật chọn đáp án nhiễu
       n3-progress.ts             Tiến độ từng phần/loại từ lịch ôn, nhịp học và ngày dự kiến xong
+      n3-memory.ts               Gợi ý nhớ: âm Hán Việt cả từ, chiết tự từng chữ, mục dễ nhầm
     topics/
       topic.model.ts             Kiểu dữ liệu + hàm dựng bài học của khu Chủ đề
       topic-list.ts              Các chủ đề: tên + danh sách từ — KHAI TAY, chỉ script đọc
@@ -142,7 +143,7 @@ src/app/
       counter-questions.ts       Câu hỏi cho bài Số đếm & trợ số từ
       translation-questions.ts   Câu hỏi cho khu Luyện dịch
       kanji-quiz-questions.ts    Câu hỏi cho tab Kanji › Trắc nghiệm
-      n3-exam-questions.ts       Câu hỏi cho tab Luyện tập › Luyện thi N3 (bốn lựa chọn)
+      n3-exam-questions.ts       Câu hỏi cho tab Luyện tập › Luyện thi N3 (bốn lựa chọn / gõ đáp án)
       n4-grammar-questions.ts    Câu hỏi cho bài ngữ pháp N4: năm bậc + lộ trình dễ → khó
       kanji-questions.ts         Câu hỏi cho khu Kanji
       onkun-questions.ts         Câu hỏi âm On / Kun của chữ trong bài N3

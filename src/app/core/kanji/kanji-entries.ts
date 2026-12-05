@@ -5,7 +5,8 @@
  * bị ghi đè mỗi lần chạy lại script sinh.
  */
 
-import { KanjiEntry, buildKanjiEntries } from './kanji.model';
+import { buildKanjiEntries } from './kanji.model';
+import type { KanjiEntry } from './kanji.model';
 import { KANJI_SEEDS } from './kanji-words.generated';
 
 export const KANJI_ENTRIES: readonly KanjiEntry[] = buildKanjiEntries(KANJI_SEEDS);

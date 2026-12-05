@@ -235,6 +235,13 @@ function keysOf(item: N3Item): Set<string> {
   return keys;
 }
 
+/** Hai mục chung ít nhất một ý nghĩa: やっと, ようやく, とうとう đều là "Cuối cùng". */
+export function n3SharesMeaning(a: N3Item, b: N3Item): boolean {
+  const keys = keysOf(b);
+  for (const key of keysOf(a)) if (keys.has(key)) return true;
+  return false;
+}
+
 /**
  * Hai mục mà đặt cạnh nhau trong một câu hỏi thì có thể thành hai đáp án đúng.
  *
@@ -246,8 +253,7 @@ function keysOf(item: N3Item): Set<string> {
 export function n3Conflicts(a: N3Item, b: N3Item): boolean {
   if (a.id === b.id || a.word === b.word) return true;
   if (a.reading && a.reading === b.reading) return true;
-  const keys = keysOf(b);
-  for (const key of keysOf(a)) if (keys.has(key)) return true;
+  if (n3SharesMeaning(a, b)) return true;
   if (a.part === 'grammar') {
     const mine = patternCores(a.word).filter((core) => core.length >= 2);
     const theirs = patternCores(b.word).filter((core) => core.length >= 2);

@@ -1,7 +1,10 @@
 import type { ExerciseMode } from '../exercises/exercise.model';
 import type { MessageKey } from '../i18n/messages';
 import { N3Item, itemFitsMode, n3DistractorPool, n3Source } from '../n3-exam/n3-exam';
+import { kanjiTipText, n3MemoryTip, relatedText } from '../n3-exam/n3-memory';
+import { toHiragana } from '../utils/kana';
 import { shuffle } from '../utils/random';
+import { acceptedAnswersOf, acceptedMeaningsOf } from './answer-check';
 import {
   CHOICE_COUNT,
   PracticeConfig,
@@ -16,9 +19,9 @@ import { limitAttempts } from './vocabulary-questions';
 /**
  * Dựng câu hỏi cho tab "Luyện thi N3" (`core/n3-exam/`).
  *
- * Mọi câu đều bốn lựa chọn như đề thi thật: đề JLPT không có câu gõ, và người học dùng
- * tab này để quen với cách đề đánh lừa — chọn giữa bốn từ trông gần giống nhau — hơn là
- * để nhớ cách viết.
+ * Mặc định bốn lựa chọn như đề thi thật: người học dùng tab này để quen với cách đề đánh
+ * lừa — chọn giữa bốn từ trông gần giống nhau. Chế độ gõ đáp án (`answerMode: 'typing'`)
+ * là để nhớ chủ động: không có bốn lựa chọn làm điểm tựa thì phải tự nhớ ra từ.
  */
 
 interface ModeSpec {
@@ -33,7 +36,24 @@ interface ModeSpec {
    * đúng — đáp án nhiễu đã loại từ cùng cách đọc, nhưng người học không biết điều đó.
    */
   hint?: (item: N3Item) => string;
+  /** Đáp án là gì — quyết định cách chấm và nhãn ô nhập ở chế độ gõ. */
+  answerKind: AnswerKind;
 }
+
+/**
+ * - reading : cách đọc kana
+ * - word    : từ viết bằng chữ Hán (gõ qua bộ gõ tiếng Nhật)
+ * - meaning : nghĩa tiếng Việt
+ * - pattern : mẫu ngữ pháp
+ */
+type AnswerKind = 'reading' | 'word' | 'meaning' | 'pattern';
+
+const ANSWER_PROMPT_KEY: Record<AnswerKind, MessageKey> = {
+  reading: 'practice.answerPrompt.reading',
+  word: 'n3exam.answerPrompt.word',
+  meaning: 'practice.answerPrompt.vietnamese',
+  pattern: 'n3exam.answerPrompt.pattern',
+};
 
 const SPEC: Partial<Record<ExerciseMode, ModeSpec>> = {
   'n3k-reading': {
@@ -42,6 +62,7 @@ const SPEC: Partial<Record<ExerciseMode, ModeSpec>> = {
     answer: (item) => item.reading,
     promptIsJapanese: true,
     answerIsJapanese: true,
+    answerKind: 'reading',
   },
   'n3k-writing': {
     labelKey: 'n3exam.label.writing',
@@ -50,6 +71,7 @@ const SPEC: Partial<Record<ExerciseMode, ModeSpec>> = {
     promptIsJapanese: true,
     answerIsJapanese: true,
     hint: (item) => item.meaning,
+    answerKind: 'word',
   },
   'n3k-meaning': {
     labelKey: 'n3exam.label.meaning',
@@ -57,6 +79,7 @@ const SPEC: Partial<Record<ExerciseMode, ModeSpec>> = {
     answer: (item) => item.meaning,
     promptIsJapanese: true,
     answerIsJapanese: false,
+    answerKind: 'meaning',
   },
   'n3v-meaning': {
     labelKey: 'n3exam.label.meaning',
@@ -64,6 +87,7 @@ const SPEC: Partial<Record<ExerciseMode, ModeSpec>> = {
     answer: (item) => item.meaning,
     promptIsJapanese: true,
     answerIsJapanese: false,
+    answerKind: 'meaning',
   },
   'n3v-word': {
     labelKey: 'n3exam.label.word',
@@ -71,6 +95,7 @@ const SPEC: Partial<Record<ExerciseMode, ModeSpec>> = {
     answer: (item) => item.word,
     promptIsJapanese: false,
     answerIsJapanese: true,
+    answerKind: 'word',
   },
   'n3v-reading': {
     labelKey: 'n3exam.label.reading',
@@ -78,6 +103,7 @@ const SPEC: Partial<Record<ExerciseMode, ModeSpec>> = {
     answer: (item) => item.reading,
     promptIsJapanese: true,
     answerIsJapanese: true,
+    answerKind: 'reading',
   },
   'n3g-blank': {
     labelKey: 'n3exam.label.blank',
@@ -85,6 +111,7 @@ const SPEC: Partial<Record<ExerciseMode, ModeSpec>> = {
     answer: (item) => item.word,
     promptIsJapanese: true,
     answerIsJapanese: true,
+    answerKind: 'pattern',
   },
   'n3g-meaning': {
     labelKey: 'exercise.label.patternToMeaning',
@@ -92,6 +119,7 @@ const SPEC: Partial<Record<ExerciseMode, ModeSpec>> = {
     answer: (item) => item.meaning,
     promptIsJapanese: true,
     answerIsJapanese: false,
+    answerKind: 'meaning',
   },
   'n3g-pattern': {
     labelKey: 'exercise.label.meaningToPattern',
@@ -99,6 +127,7 @@ const SPEC: Partial<Record<ExerciseMode, ModeSpec>> = {
     answer: (item) => item.word,
     promptIsJapanese: false,
     answerIsJapanese: true,
+    answerKind: 'pattern',
   },
 };
 
@@ -162,13 +191,96 @@ function recapOf(item: N3Item): RecapItem[] {
   return lines;
 }
 
+/**
+ * Gợi ý nhớ ở phần phản hồi: âm Hán Việt, chiết tự từng chữ, rồi các mục dễ nhầm — xem
+ * `core/n3-exam/n3-memory.ts`. Dòng nào rỗng thì bỏ.
+ */
+function memoryRecap(item: N3Item): RecapItem[] {
+  const tip = n3MemoryTip(item);
+  const lines: RecapItem[] = [];
+  if (tip.hanViet) lines.push(recap('n3exam.tip.hanViet', tip.hanViet));
+  if (tip.kanji.length > 0) lines.push(recap('n3exam.tip.kanji', tip.kanji.map(kanjiTipText).join(' · ')));
+  if (tip.sameReading.length > 0) {
+    lines.push(recap('n3exam.tip.sameReading', tip.sameReading.map(relatedText).join(' / ')));
+  }
+  if (tip.similar.length > 0) {
+    lines.push(
+      recap(
+        item.part === 'grammar' ? 'n3exam.tip.similarPattern' : 'n3exam.tip.similar',
+        tip.similar.map(relatedText).join(' / '),
+      ),
+    );
+  }
+  if (tip.sameKanji.length > 0) lines.push(recap('n3exam.tip.sameKanji', tip.sameKanji.map(relatedText).join(' / ')));
+  return lines;
+}
+
+/**
+ * Gợi ý hiện dưới đề khi bật "Hiện gợi ý" — thứ giúp nhớ ra mà không đọc thẳng đáp án.
+ * Từ có chữ Hán: âm Hán Việt. Ngữ pháp: thứ còn thiếu ở đề — nghĩa của mẫu khi đề là câu
+ * khoét, câu ví dụ khi đề là mẫu, lời dịch câu ví dụ khi đề là nghĩa.
+ */
+function extraHintOf(item: N3Item, mode: ExerciseMode): { text: string; japanese: boolean } | null {
+  if (mode === 'n3g-blank') return { text: item.meaning, japanese: false };
+  if (mode === 'n3g-meaning') return item.exampleJp ? { text: item.exampleJp, japanese: true } : null;
+  if (mode === 'n3g-pattern') return item.exampleVi ? { text: item.exampleVi, japanese: false } : null;
+  const hanViet = n3MemoryTip(item).hanViet;
+  return hanViet ? { text: hanViet, japanese: false } : null;
+}
+
+/** Ký hiệu chỗ đặt từ trong mẫu — người gõ không gõ chúng. Cùng bảng với `n3-exam.ts`. */
+const PLACEHOLDER = /Vます|Vる|Vて|V|N/g;
+
+/**
+ * Các cách gõ một mẫu ngữ pháp được tính đúng: nguyên mẫu, bỏ dấu ～, bỏ ký hiệu V/N, và
+ * từng vế khi mẫu ghi nhiều cách bằng ・ hay /.
+ * "～によって・により" → [..., "によって", "により"]; "Vる + といい" → [..., "といい"].
+ *
+ * Vế ngắn hơn hai chữ thì không nhận riêng: "～に・と比べて" tách ra có vế "に", gõ mỗi
+ * "に" mà được tính đúng thì câu hỏi hết nghĩa. Cả mẫu ngắn ("（疑問詞）か") vẫn nhận.
+ */
+function patternAnswers(pattern: string): string[] {
+  const base = pattern.replace(/[（(][^）)]*[）)]/g, '').replace(/\s*\+\s*/g, '').trim();
+  const bareOf = (side: string) => side.replace(/[～〜~]/g, '');
+  const variants = (side: string) => [side, bareOf(side), bareOf(side).replace(PLACEHOLDER, '')];
+  const whole = variants(base);
+  const sides = base
+    .split(/[・/]/)
+    .flatMap((side) => variants(side.trim()))
+    .filter((side) => bareOf(side).length >= 2);
+  return [pattern, ...whole, ...sides];
+}
+
+/** Mọi cách trả lời được tính đúng ở chế độ gõ. */
+function acceptedOf(item: N3Item, mode: ExerciseMode, kind: AnswerKind): string[] {
+  let accepted: string[];
+  if (kind === 'meaning') {
+    accepted = acceptedMeaningsOf(item.meaning);
+  } else if (kind === 'reading') {
+    accepted = acceptedAnswersOf(item.reading).flatMap((reading) => [reading, toHiragana(reading)]);
+  } else if (kind === 'pattern') {
+    // Câu khoét: đoạn chữ đúng như trong câu (đã chia thể) là cách gõ tự nhiên nhất.
+    accepted = [...(mode === 'n3g-blank' && item.blank ? [item.blank.target] : []), ...patternAnswers(item.word)];
+  } else {
+    accepted = acceptedAnswersOf(item.word);
+    // Hỏi "từ nào có nghĩa này" thì gõ cách đọc cũng là nhớ ra từ — chữ Hán hiếm không phải
+    // bộ gõ nào cũng ra (như khu từ vựng). Câu hỏi CÁCH VIẾT thì không: đề đã cho cách đọc.
+    if (mode === 'n3v-word' && item.reading) accepted.push(item.reading);
+  }
+  return [...new Set(accepted.filter((answer) => answer.length > 0))];
+}
+
 function questionOf(item: N3Item, mode: ExerciseMode, config: PracticeConfig): PracticeQuestion | null {
   const spec = SPEC[mode];
   if (!spec || !itemFitsMode(item, mode)) return null;
 
   const correctAnswer = spec.answer(item);
-  const choices = shuffle([correctAnswer, ...distractorsOf(item, mode, spec)]);
+  const typing = config.answerMode === 'typing';
+  const choices = typing ? [] : shuffle([correctAnswer, ...distractorsOf(item, mode, spec)]);
   const blank = mode === 'n3g-blank' ? item.blank : null;
+  const baseHint = spec.hint?.(item) ?? null;
+  const extra = config.showHanViet ? extraHintOf(item, mode) : null;
+  const hint = [baseHint, extra?.text].filter(Boolean).join(' · ') || null;
 
   return makeQuestion({
     subject: {
@@ -178,18 +290,23 @@ function questionOf(item: N3Item, mode: ExerciseMode, config: PracticeConfig): P
       subtitle: item.reading !== item.word ? item.reading : '',
       detail: item.meaning,
       detailSuffixKey: null,
-      recap: recapOf(item),
+      recap: [...recapOf(item), ...memoryRecap(item)],
     },
     labelKey: spec.labelKey,
     prompt: spec.prompt(item),
     promptIsJapanese: spec.promptIsJapanese,
-    hint: spec.hint?.(item) ?? null,
+    hint,
+    // Chỉ gợi ý câu ví dụ tiếng Nhật mới cần font Nhật; ghép với nghĩa thì không xảy ra
+    // (dạng có `spec.hint` không có gợi ý chữ Nhật).
+    hintIsJapanese: !baseHint && extra?.japanese === true,
     correctAnswer,
+    acceptedAnswers: acceptedOf(item, mode, spec.answerKind),
+    looseMeaning: spec.answerKind === 'meaning',
     answerIsJapanese: spec.answerIsJapanese,
-    answerPromptKey: 'kanjiQuiz.answerPrompt',
+    answerPromptKey: typing ? ANSWER_PROMPT_KEY[spec.answerKind] : 'kanjiQuiz.answerPrompt',
     choices,
     isSentence: blank !== null,
-    maxWrongAttempts: limitAttempts(config.maxWrongAttempts, 'choice', choices.length),
+    maxWrongAttempts: limitAttempts(config.maxWrongAttempts, config.answerMode, choices.length),
     // Câu điền chỗ trống vẽ chỗ trống gạch chân như đề thi, và phần phản hồi hiện lại câu
     // đã điền với đoạn vừa khoét được gạch chân.
     exam: blank

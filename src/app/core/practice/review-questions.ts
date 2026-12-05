@@ -299,7 +299,8 @@ function buildOne(
       const item = n3exam?.n3ItemById(id);
       if (!n3exam || !item) return null;
       // Chiều Việt → Nhật hỏi ra chữ / từ / mẫu; chiều kia hỏi cách đọc hoặc nghĩa. Ngữ pháp
-      // ưu tiên câu điền chỗ trống — đúng dạng của đề — khi câu ví dụ khoét được.
+      // ưu tiên câu điền chỗ trống — đúng dạng của đề — khi câu ví dụ khoét được. Cách trả lời
+      // theo lựa chọn của trang Ôn tập, như mọi khu khác.
       const exerciseMode: ExerciseMode =
         type === 'jk'
           ? toJapanese ? 'n3k-writing' : 'n3k-reading'
@@ -309,7 +310,7 @@ function buildOne(
       return (
         n3exam.buildN3ExamQuestions(
           [item],
-          configOf({ lessonKind: 'exercise', exercise: n3exam.N3_EXAM_ID, exerciseMode, answerMode: 'choice' }),
+          configOf({ lessonKind: 'exercise', exercise: n3exam.N3_EXAM_ID, exerciseMode, answerMode: options.answerMode }),
         )[0] ?? null
       );
     }

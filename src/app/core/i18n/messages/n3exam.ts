@@ -5,8 +5,8 @@ import type { Entry } from './entry';
 export const N3EXAM_MESSAGES = {
   'n3exam.name': { vi: 'Luyện thi JLPT N3', ja: 'JLPT N3 対策' },
   'n3exam.desc': {
-    vi: 'Kanji, từ vựng và ngữ pháp đã xuất hiện trong đề JLPT N3 (2010 – 2026). Chọn một phần, rồi học từng nhóm {size} mục — xong nhóm này mới sang nhóm sau. Mọi câu đều bốn lựa chọn như đề thi.',
-    ja: 'JLPT N3（2010〜2026）に出た漢字・語彙・文法。分野を一つ選び、{size}項目ずつのグループで学びます。すべて本試験と同じ四択です。',
+    vi: 'Kanji, từ vựng và ngữ pháp đã xuất hiện trong đề JLPT N3 (2010 – 2026). Chọn một phần, rồi học từng nhóm {size} mục — xong nhóm này mới sang nhóm sau. Trả lời bằng bốn lựa chọn như đề thi, hoặc tự gõ đáp án.',
+    ja: 'JLPT N3（2010〜2026）に出た漢字・語彙・文法。分野を一つ選び、{size}項目ずつのグループで学びます。本試験と同じ四択か、自分で入力して解答します。',
   },
 
   // ── Ba phần ────────────────────────────────────────────────────────────
@@ -127,10 +127,36 @@ export const N3EXAM_MESSAGES = {
   'n3exam.label.word': { vi: 'Từ nào có nghĩa này?', ja: 'この意味のことばは？' },
   'n3exam.label.blank': { vi: 'Chọn mẫu điền vào chỗ trống', ja: '（　）に入るものは？' },
   'n3exam.col.exampleVi': { vi: 'Dịch câu ví dụ', ja: '例文の訳' },
-  'n3exam.answerNote': {
-    vi: 'Mọi câu đều trắc nghiệm bốn lựa chọn như đề thi. Đáp án nhiễu lấy trong cùng loại, và không bao giờ là một từ cùng cách đọc hay cùng nghĩa với đáp án đúng.',
-    ja: 'すべて本試験と同じ四択です。',
+  'n3exam.answerNote.choice': {
+    vi: 'Bốn lựa chọn như đề thi. Đáp án nhiễu lấy trong cùng loại, và không bao giờ là một từ cùng cách đọc hay cùng nghĩa với đáp án đúng.',
+    ja: '本試験と同じ四択。誤答は同じ品詞から選び、読みや意味が同じ語は入れません。',
   },
+  'n3exam.answerNote.typing': {
+    vi: 'Tự gõ đáp án — khó hơn, nhớ lâu hơn. Cách đọc gõ hiragana hay katakana đều được; hỏi nghĩa thì gõ một nghĩa là đủ; mẫu ngữ pháp không cần gõ ～, câu điền chỗ trống gõ đúng đoạn trong câu cũng được.',
+    ja: '自分で入力（難しいが記憶に残る）。読みはひらがな・カタカナどちらでも可。意味は一つ書けば正解。文型の「～」は不要で、空所問題は文中の形のままでも正解です。',
+  },
+  'n3exam.answerPrompt.word': { vi: 'Nhập từ bằng chữ Hán', ja: '漢字で入力' },
+  'n3exam.answerPrompt.pattern': { vi: 'Nhập mẫu ngữ pháp (không cần ～)', ja: '文型を入力（～は不要）' },
+  'n3exam.option.hint': { vi: 'Hiện gợi ý dưới câu hỏi', ja: '問題の下にヒントを表示' },
+  'n3exam.option.hintDesc': {
+    vi: 'Kanji, từ vựng: âm Hán Việt. Ngữ pháp: nghĩa của mẫu, câu ví dụ hoặc lời dịch — thứ đề chưa cho. Tắt đi để tăng độ khó.',
+    ja: '漢字・語彙は漢越音、文法は意味・例文・訳を表示。オフにすると難しくなります。',
+  },
+
+  // ── Gợi ý nhớ ──────────────────────────────────────────────────────────
+  'n3exam.tip.title': { vi: 'Gợi ý nhớ', ja: '覚え方のヒント' },
+  'n3exam.tip.show': { vi: 'Hiện gợi ý nhớ', ja: '覚え方を表示' },
+  'n3exam.tip.desc': {
+    vi: 'Gợi ý nhớ dựng từ âm Hán Việt và chiết tự của từng chữ, kèm những mục dễ nhầm — cùng cách đọc, gần nghĩa, cùng chữ Hán. Cũng hiện lại sau mỗi câu trả lời.',
+    ja: '漢越音と漢字の成り立ち、間違えやすい項目（同じ読み・近い意味・同じ漢字）。解答後にも表示されます。',
+  },
+  'n3exam.tip.hanViet': { vi: 'Âm Hán Việt', ja: '漢越音' },
+  'n3exam.tip.kanji': { vi: 'Chiết tự', ja: '漢字の成り立ち' },
+  'n3exam.tip.sameReading': { vi: 'Cùng cách đọc', ja: '同じ読み' },
+  'n3exam.tip.similar': { vi: 'Gần nghĩa, dễ nhầm', ja: '意味が近い語' },
+  'n3exam.tip.similarPattern': { vi: 'Mẫu dễ nhầm', ja: '紛らわしい文型' },
+  'n3exam.tip.sameKanji': { vi: 'Cùng chữ Hán', ja: '同じ漢字の語' },
+  'n3exam.tip.none': { vi: 'Không có gợi ý cho mục này.', ja: 'この項目のヒントはありません。' },
 
   // ── Bảng học ───────────────────────────────────────────────────────────
   'n3exam.study': { vi: 'Danh sách học', ja: '学習リスト' },

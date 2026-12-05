@@ -110,6 +110,42 @@
   filter: none;
 }
 
+/* "Gợi ý nhớ": một dòng phụ dưới mỗi mục, liền với dòng trên (không kẻ ngăn giữa hai dòng). */
+.n3-table tr:has(+ .tip-row) td {
+  border-bottom: none;
+}
+
+.tip-row td {
+  padding-top: 0;
+  background: var(--bg-subtle);
+}
+
+.tip {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 2px 12px;
+  margin: 0;
+  font-size: var(--fs-sm);
+}
+
+.tip dt {
+  color: var(--text-muted);
+}
+
+.tip dd {
+  margin: 0;
+}
+
+.tip-kanji {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+}
+
+.tip-char .jp {
+  font-size: 1.05rem;
+}
+
 @media (max-width: 720px) {
   .n3-table {
     min-width: 680px;

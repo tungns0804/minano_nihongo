@@ -13,6 +13,8 @@
  *  - MỌI mục ở MỌI dạng bài hợp với nó đều gom đủ ba đáp án nhiễu khác chữ nhau, và không
  *    đáp án nhiễu nào "mâu thuẫn" với đáp án đúng (cùng cách đọc, cùng nghĩa, cùng mẫu);
  *  - chỗ trống của câu điền ngữ pháp nằm đúng trong câu ví dụ;
+ *  - gợi ý nhớ (`n3-memory.ts`): âm Hán Việt cả từ chỉ ghép khi đủ âm từng chữ, danh sách
+ *    "dễ nhầm" không chứa chính từ đang học, không lặp một từ ở hai danh sách;
  *  - bảng tiến độ (`n3-progress.ts`): khoá thẻ trùng khoá lịch ôn ghi thật, số ngày "tới
  *    lúc thuộc" khớp đúng lịch `schedule()`, nhịp học và ngày dự kiến tính đúng.
  *
@@ -176,6 +178,39 @@ for (const part of N3_PARTS) {
   expect('nhip sau khi nghi', paceOf(log, 120, 'kanji'), 0.5);
 }
 
+// ── Gợi ý nhớ ────────────────────────────────────────────────────────────
+
+const { n3MemoryTip, kanjiTipText } = await import(
+  pathToFileURL(join(ROOT, 'src', 'app', 'core', 'n3-exam', 'n3-memory.ts'))
+);
+
+let tipCount = 0;
+for (const part of N3_PARTS) {
+  for (const item of N3_ITEMS[part]) {
+    const where = `goi y/${item.id}`;
+    const tip = n3MemoryTip(item);
+    // Âm cả từ chỉ có khi đủ âm từng chữ — thiếu một chữ mà vẫn ghép là dạy sai âm.
+    if (tip.hanViet && tip.kanji.some((k) => !k.hanViet)) fail(where, `âm cả từ "${tip.hanViet}" mà có chữ thiếu âm`);
+    if (tip.hanViet && tip.hanViet.split(' ').length !== tip.kanji.length) fail(where, 'âm cả từ lệch số chữ Hán');
+    if (part === 'grammar' && (tip.hanViet || tip.sameReading.length || tip.sameKanji.length)) {
+      fail(where, 'mẫu ngữ pháp có âm cả từ / cùng cách đọc / cùng chữ Hán');
+    }
+    const related = [...tip.sameReading, ...tip.similar, ...tip.sameKanji];
+    if (related.some((other) => other.word === item.word)) fail(where, 'gợi ý "dễ nhầm" chứa chính từ đang học');
+    if (new Set(related.map((other) => other.word)).size !== related.length) fail(where, 'một từ hiện ở hai danh sách');
+    for (const other of tip.sameReading) if (other.reading !== item.reading) fail(where, `${other.id} không cùng cách đọc`);
+    if (related.length > 0 || tip.kanji.length > 0) tipCount++;
+  }
+}
+
+// Mẫu: dòng chiết tự của 規則 lấy đúng bảng chiết tự của khu Bộ thủ.
+{
+  const sample = N3_ITEMS.kanji.find((item) => item.word === '規則');
+  const tip = sample && n3MemoryTip(sample);
+  expect('goi y 規則', tip?.hanViet, 'QUY TẮC');
+  expect('chiet tu 規', tip && kanjiTipText(tip.kanji[0]), '規 QUY = 夫 PHU + 見 KIẾN');
+}
+
 log(`${c.bold}Kiem tra Luyen thi N3${c.reset}`);
 if (problems.length > 0) {
   for (const problem of problems.slice(0, 60)) log(`${c.red}[LOI] ${problem}${c.reset}`);
@@ -186,4 +221,5 @@ if (problems.length > 0) {
   const modes = Object.entries(modeCounts).map(([mode, count]) => `${mode} ${count}`).join(', ');
   log(`${c.green}OK: ${total} muc (${counts}).${c.reset}`);
   log(`${c.dim ?? ''}So cau moi dang bai: ${modes}${c.reset}`);
+  log(`${c.dim ?? ''}Muc co goi y nho: ${tipCount}/${total}${c.reset}`);
 }

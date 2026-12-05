@@ -1,5 +1,6 @@
 import { NgTemplateOutlet } from '@angular/common';
 import { ChangeDetectionStrategy, Component, computed, effect, inject, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 import { formatDay } from '../../core/activity/day';
 
@@ -37,10 +38,12 @@ import {
   started,
   sumProgress,
 } from '../../core/n3-exam/n3-progress';
+import { N3MemoryTip, hasMemoryTip, n3MemoryTip, relatedText } from '../../core/n3-exam/n3-memory';
 import { ReviewStore } from '../../core/review/review-store';
 import { orderQuestions } from '../../core/practice/build-questions';
 import { buildN3ExamQuestions } from '../../core/practice/n3-exam-questions';
 import { CHOICE_COUNT, LIMIT_CHOICES, practiceConfig } from '../../core/practice/practice.model';
+import type { AnswerMode } from '../../core/practice/practice.model';
 import { PracticeScreen } from '../../core/screens/practice-screen';
 import { readJson, writeJson } from '../../core/services/local-storage';
 import { checkedOf } from '../../core/utils/dom-events';
@@ -73,10 +76,16 @@ interface PartChoice {
   mode: ExerciseMode;
 }
 
+/** Trắc nghiệm như đề thi (mặc định) hoặc tự gõ đáp án. */
+export type N3AnswerMode = Extract<AnswerMode, 'choice' | 'typing'>;
+
 interface Saved {
   part: N3Part;
   choices: Record<N3Part, PartChoice>;
   hideMeaning: boolean;
+  answerMode: N3AnswerMode;
+  /** Bảng học hiện dòng "Gợi ý nhớ" dưới mỗi mục. */
+  showTips: boolean;
 }
 
 function defaultChoice(part: N3Part): PartChoice {
@@ -101,7 +110,13 @@ function restore(): Saved {
   const choices = Object.fromEntries(
     N3_PARTS.map((item) => [item, validChoice(item, raw?.choices?.[item])]),
   ) as Record<N3Part, PartChoice>;
-  return { part, choices, hideMeaning: raw?.hideMeaning === true };
+  return {
+    part,
+    choices,
+    hideMeaning: raw?.hideMeaning === true,
+    answerMode: raw?.answerMode === 'typing' ? 'typing' : 'choice',
+    showTips: raw?.showTips === true,
+  };
 }
 
 /** Tên loại theo id nhóm của dữ liệu (`RawN3Section.category`). */
@@ -145,7 +160,7 @@ const PART_COUNT_KEY: Record<N3Part, MessageKey> = {
  */
 @Component({
   selector: 'app-n3-exam',
-  imports: [NgTemplateOutlet, PracticeSetup, StarButton, T],
+  imports: [NgTemplateOutlet, PracticeSetup, RouterLink, StarButton, T],
   templateUrl: './n3-exam.html',
   styleUrl: './n3-exam.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -158,6 +173,8 @@ export class N3Exam extends PracticeScreen {
   readonly part = signal<N3Part>(this.saved.part);
   private readonly choices = signal<Record<N3Part, PartChoice>>(this.saved.choices);
   readonly hideMeaning = signal(this.saved.hideMeaning);
+  readonly answerMode = signal<N3AnswerMode>(this.saved.answerMode);
+  readonly showTips = signal(this.saved.showTips);
 
   private readonly review = inject(ReviewStore);
 
@@ -202,7 +219,14 @@ export class N3Exam extends PracticeScreen {
   readonly canStart = computed(() => this.plannedQuestionCount() > 0);
   readonly limitChoices = computed(() => LIMIT_CHOICES.filter((limit) => limit < this.pool().length));
   /** Câu bốn lựa chọn chỉ có ba lượt sai — dòng tóm tắt phải nói đúng con số đó. */
-  readonly planMax = Math.min(this.maxWrongAttempts, CHOICE_COUNT - 1);
+  readonly planMax = computed(() =>
+    this.answerMode() === 'choice' ? Math.min(this.maxWrongAttempts, CHOICE_COUNT - 1) : this.maxWrongAttempts,
+  );
+  readonly planAnswer = computed(() =>
+    this.t(this.answerMode() === 'choice' ? 'lesson.plan.choice' : 'lesson.plan.typing'),
+  );
+  /** Dạng bài đang chọn có đáp án là nghĩa tiếng Việt — chỉ khi đó mới cần "bỏ qua dấu". */
+  readonly answersMeaning = computed(() => ['n3k-meaning', 'n3v-meaning', 'n3g-meaning'].includes(this.mode()));
 
   readonly allGroupsSelected = computed(
     () => this.choice().groups.length === this.category().groups.length,
@@ -346,6 +370,18 @@ export class N3Exam extends PracticeScreen {
     return this.choice().groups.includes(group.index);
   }
 
+  tipOf(item: N3Item): N3MemoryTip {
+    return n3MemoryTip(item);
+  }
+
+  hasTip(item: N3Item): boolean {
+    return hasMemoryTip(n3MemoryTip(item));
+  }
+
+  relatedList(items: readonly N3Item[]): string {
+    return items.map(relatedText).join(' / ');
+  }
+
   starName(item: N3Item): string {
     return `${item.word} — ${n3Source(item)}`;
   }
@@ -389,6 +425,16 @@ export class N3Exam extends PracticeScreen {
     this.save();
   }
 
+  toggleShowTips(event: Event): void {
+    this.showTips.set(checkedOf(event));
+    this.save();
+  }
+
+  setAnswerMode(mode: N3AnswerMode): void {
+    this.answerMode.set(mode);
+    this.save();
+  }
+
   private update(patch: Partial<PartChoice>): void {
     const part = this.part();
     this.choices.update((all) => ({ ...all, [part]: { ...all[part], ...patch } }));
@@ -406,6 +452,8 @@ export class N3Exam extends PracticeScreen {
       part: this.part(),
       choices: this.choices(),
       hideMeaning: this.hideMeaning(),
+      answerMode: this.answerMode(),
+      showTips: this.showTips(),
     } satisfies Saved);
   }
 
@@ -418,7 +466,10 @@ export class N3Exam extends PracticeScreen {
       scope: this.scope(),
       questionLimit: this.questionLimit(),
       shuffle: this.shuffleQuestions(),
-      answerMode: 'choice',
+      answerMode: this.answerMode(),
+      ignoreDiacritics: this.ignoreDiacritics(),
+      // Cờ "gợi ý dưới câu hỏi" của tab này — xem `extraHintOf` trong n3-exam-questions.ts.
+      showHanViet: this.showHint(),
       exercise: N3_EXAM_ID,
       exerciseMode: this.mode(),
     });
