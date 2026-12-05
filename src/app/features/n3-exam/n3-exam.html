@@ -188,6 +188,21 @@
         }
       </div>
 
+      <!-- Gợi ý dưới đề nằm ở vùng luôn hiện, không gập vào "Tuỳ chỉnh thêm": người học tìm nó
+           ngay khi chọn dạng bài (bản đầu giấu trong vùng gập, người dùng tưởng không có). -->
+      <div class="field">
+        <span class="label">{{ t('n3exam.option.hintTitle') }}</span>
+        <div class="options">
+          <label class="checkbox">
+            <input type="checkbox" [checked]="showHint()" (change)="toggleHint($event)" />
+            <span>
+              <strong>{{ isGrammar() ? t('n3exam.option.hint') : t('lesson.option.showHanViet') }}</strong>
+              <span class="hint">{{ isGrammar() ? t('n3exam.option.hintDesc.grammar') : t('n3exam.option.hintDesc.word') }}</span>
+            </span>
+          </label>
+        </div>
+      </div>
+
       <div class="field">
         <span class="label">{{ t('lesson.scope') }}</span>
         <div class="options">
@@ -264,14 +279,6 @@
         <div class="field">
           <span class="label">{{ t('lesson.options') }}</span>
           <div class="options">
-            <label class="checkbox">
-              <input type="checkbox" [checked]="showHint()" (change)="toggleShowHint($event)" />
-              <span>
-                <strong>{{ t('n3exam.option.hint') }}</strong>
-                <span class="hint">{{ t('n3exam.option.hintDesc') }}</span>
-              </span>
-            </label>
-
             @if (answerMode() === 'typing' && answersMeaning()) {
               <label class="checkbox">
                 <input type="checkbox" [checked]="ignoreDiacritics()" (change)="toggleIgnoreDiacritics($event)" />

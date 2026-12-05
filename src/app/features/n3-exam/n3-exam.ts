@@ -86,6 +86,8 @@ interface Saved {
   answerMode: N3AnswerMode;
   /** Bảng học hiện dòng "Gợi ý nhớ" dưới mỗi mục. */
   showTips: boolean;
+  /** Gợi ý dưới câu hỏi (âm Hán Việt / nghĩa của mẫu…) — nhớ để khỏi bật lại mỗi lần mở tab. */
+  showHint: boolean;
 }
 
 function defaultChoice(part: N3Part): PartChoice {
@@ -116,6 +118,7 @@ function restore(): Saved {
     hideMeaning: raw?.hideMeaning === true,
     answerMode: raw?.answerMode === 'typing' ? 'typing' : 'choice',
     showTips: raw?.showTips === true,
+    showHint: raw?.showHint === true,
   };
 }
 
@@ -321,6 +324,7 @@ export class N3Exam extends PracticeScreen {
 
   constructor() {
     super();
+    this.showHint.set(this.saved.showHint);
     effect(() => writeJson(STARTED_LOG_KEY, this.startedLog()));
     this.rememberRecent({
       title: this.t('n3exam.name'),
@@ -430,6 +434,11 @@ export class N3Exam extends PracticeScreen {
     this.save();
   }
 
+  toggleHint(event: Event): void {
+    this.toggleShowHint(event);
+    this.save();
+  }
+
   setAnswerMode(mode: N3AnswerMode): void {
     this.answerMode.set(mode);
     this.save();
@@ -454,6 +463,7 @@ export class N3Exam extends PracticeScreen {
       hideMeaning: this.hideMeaning(),
       answerMode: this.answerMode(),
       showTips: this.showTips(),
+      showHint: this.showHint(),
     } satisfies Saved);
   }
 

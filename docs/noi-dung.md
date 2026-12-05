@@ -1189,8 +1189,9 @@ không viết tay: **âm Hán Việt** cả từ (規則 → QUY TẮC; chỉ gh
 từng chữ theo bảng của khu Bộ thủ (規 QUY = 夫 PHU + 見 KIẾN, chữ bấm sang trang Kanji), và các mục
 **dễ nhầm**: cùng cách đọc (熱い / 厚い), gần nghĩa (やっと / ようやく), mẫu chung một đoạn
 (～だけでなく / ～だけ), cùng chữ Hán (期待 / 期限 / 延期) — mỗi danh sách tối đa ba mục. Hiện ở
-bảng "Danh sách học" (nút 💡 Hiện gợi ý nhớ) và ở phần phản hồi sau mỗi câu. Tuỳ chọn "Hiện gợi ý
-dưới câu hỏi" (tắt sẵn) đưa một gợi ý lên đề: âm Hán Việt với Kanji / Từ vựng; với Ngữ pháp là thứ
+bảng "Danh sách học" (nút 💡 Hiện gợi ý nhớ) và ở phần phản hồi sau mỗi câu. Tuỳ chọn "Gợi ý" ở
+khung thiết lập (vùng luôn hiện, tắt sẵn, được nhớ; Kanji / Từ vựng ghi "Hiện âm Hán Việt kèm câu
+hỏi") đưa một gợi ý lên đề: âm Hán Việt với Kanji / Từ vựng; với Ngữ pháp là thứ
 đề chưa cho — nghĩa của mẫu (câu điền), câu ví dụ (mẫu → nghĩa) hoặc lời dịch (nghĩa → mẫu).
 
 **Câu trắc nghiệm**: đáp án nhiễu lấy trong cùng loại trước; không bao giờ là
