@@ -336,7 +336,10 @@
               @for (item of recapIn(q.subject.recap); track item.labelKey) {
                 <!-- Câu ví dụ (có `note` — bản dịch, dù rỗng) chiếm trọn một hàng: xếp cạnh
                      các ô ngắn như nghĩa, âm Hán Việt thì câu bị bẻ thành cột hẹp. -->
-                <div class="recap-item" [class.recap-sentence]="item.note !== undefined">
+                <div
+                  class="recap-item"
+                  [class.recap-sentence]="item.note !== undefined || item.value.includes('\n')"
+                >
                   <dt><app-t [key]="item.labelKey" /></dt>
                   <dd [class.jp]="item.japanese">
                     @if (item.valueKey; as valueKey) {
@@ -353,6 +356,21 @@
                 </div>
               }
             </dl>
+          }
+
+          <!-- Giải thích (mẫu ngữ pháp): mỗi ý một dòng, nhãn đầu dòng in đậm. -->
+          @for (item of recapIn(q.subject.recap, 'explain'); track item.labelKey) {
+            <div class="recap-explain">
+              <span class="recap-block-title"><app-t [key]="item.labelKey" /></span>
+              @for (line of explainLines(item.value); track $index) {
+                <p>
+                  @if (line.label) {
+                    <strong>{{ line.label }}:</strong>
+                  }
+                  {{ line.text }}
+                </p>
+              }
+            </div>
           }
 
           <!-- Câu ví dụ và gợi ý nhớ: mỗi thứ một khung riêng có màu, tách khỏi hàng ô ngắn. -->

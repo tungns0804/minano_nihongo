@@ -96,12 +96,26 @@
 
 /* Mẫu ngữ pháp dài hơn một từ và không có cột cách đọc. */
 .n3-table.is-grammar .col-word {
-  width: 24%;
+  width: 20%;
   font-size: 0.98rem;
 }
 
 .n3-table.is-grammar .col-meaning {
-  width: 26%;
+  width: 34%;
+}
+
+/* Lời giảng cách dùng của mẫu ngữ pháp, dưới nghĩa ngắn. */
+.n3-table .col-meaning .meaning-text {
+  white-space: pre-line;
+}
+
+.explain {
+  display: block;
+  margin-top: 4px;
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: var(--text-muted);
+  white-space: pre-line;
 }
 
 .example-vi {
@@ -147,6 +161,7 @@
 
 .tip dd {
   margin: 0;
+  white-space: pre-line;
 }
 
 .tip-kanji {

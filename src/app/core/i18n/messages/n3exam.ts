@@ -143,6 +143,7 @@ export const N3EXAM_MESSAGES = {
     ja: '文脈から推測：問われている語・文型に下線。語・文型を答える問題ではその部分を空欄に。訳は解答後に表示。',
   },
   'n3exam.passage': { vi: 'Câu ví dụ', ja: '例文' },
+  'n3exam.explain': { vi: 'Giải thích', ja: '使い方' },
   'n3exam.option.hint': { vi: 'Hiện gợi ý dưới câu hỏi', ja: '問題の下にヒントを表示' },
   'n3exam.option.hintDesc.word': {
     vi: 'Âm Hán Việt của cả từ hiện ngay dưới đề (駐車 → TRÚ XA). Chiết tự và từ dễ nhầm hiện sau khi trả lời. Tắt đi để tăng độ khó.',

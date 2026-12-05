@@ -1202,6 +1202,18 @@ khung thiết lập (vùng luôn hiện, tắt sẵn, được nhớ; Kanji / T�
 hỏi") đưa một gợi ý lên đề: âm Hán Việt với Kanji / Từ vựng; với Ngữ pháp là thứ
 đề chưa cho — nghĩa của mẫu (câu điền), câu ví dụ (mẫu → nghĩa) hoặc lời dịch (nghĩa → mẫu).
 
+**Giải thích ngữ pháp** ([`n3-grammar-explain.ts`](../src/app/core/n3-exam/n3-grammar-explain.ts))
+— nghĩa ngắn của tài liệu ("Đối với…", "Nhờ có…") vẫn là đáp án để chọn / gõ; cả 240 mẫu có thêm
+một lời giảng viết tay: **cách nối, dùng khi nào, dễ nhầm với mẫu nào** (おかげで /
+せいで, 間 / 間に, まで / までに, にとって / に対して…; kính ngữ ghi rõ tôn kính hay khiêm nhường).
+Mỗi ý một dòng ("Cách nối: …", từng nghĩa đánh số, "Phân biệt: …"). Hiện dưới nghĩa ở bảng học
+(bị che cùng nghĩa khi "Ẩn nghĩa") và thành khung "Giải thích" riêng ở phần phản hồi, nhãn đầu
+dòng in đậm.
+
+**Nghĩa nhiều ý** (～てくる, ～によって, ～ぐらい…) cũng viết mỗi ý một dòng ("1. …", "2. …") thay vì
+dồn một hàng; đáp án trắc nghiệm, phần phản hồi và bảng học đều giữ xuống dòng. Khi gõ đáp án,
+gõ một ý (không cần số thứ tự) là đủ.
+
 **Câu trắc nghiệm**: đáp án nhiễu lấy trong cùng loại trước; không bao giờ là
 mục cùng chữ, cùng cách đọc (熱い / 厚い), chung một ý nghĩa (やっと / ようやく — "Cuối cùng") hay
 chung một đoạn mẫu (～てしまう / Vてしまう) với đáp án đúng. Dạng đọc / viết ưu tiên đáp án nhiễu

@@ -66,6 +66,17 @@ export class Practice {
   recapIn(items: readonly RecapItem[], section?: RecapItem['section']): RecapItem[] {
     return items.filter((item) => item.section === section);
   }
+
+  /**
+   * Lời giảng nhiều dòng, tách từng dòng; nhãn đầu dòng ("Cách nối:", "Phân biệt:") tách riêng
+   * để in đậm — mắt tìm được ngay dòng cách nối và dòng so sánh với mẫu dễ nhầm.
+   */
+  explainLines(value: string): { label: string; text: string }[] {
+    return value.split('\n').map((line) => {
+      const match = /^(Cách nối|Phân biệt):\s*/.exec(line);
+      return match ? { label: match[1], text: line.slice(match[0].length) } : { label: '', text: line };
+    });
+  }
   readonly state = this.session.currentState;
   readonly index = this.session.index;
   readonly total = this.session.total;

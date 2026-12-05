@@ -240,6 +240,8 @@
 
 .choice-text {
   flex: 1;
+  /* Nghĩa nhiều ý (Luyện thi N3) viết mỗi ý một dòng. */
+  white-space: pre-line;
   font-size: var(--fs-md);
   font-weight: 550;
   line-height: 1.4;
@@ -480,6 +482,7 @@
 .right-answer {
   font-size: 1.1rem;
   color: var(--text);
+  white-space: pre-line;
 }
 
 .right-answer.jp {
@@ -589,6 +592,8 @@
   margin: 0;
   font-size: 0.98rem;
   font-weight: 550;
+  /* Nghĩa nhiều ý (Luyện thi N3) viết mỗi ý một dòng. */
+  white-space: pre-line;
 }
 
 .recap-item dd.jp {
@@ -616,6 +621,27 @@
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+}
+
+.recap-explain {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-subtle);
+}
+
+.recap-explain .recap-block-title {
+  color: var(--text-muted);
+}
+
+.recap-explain p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.recap-explain p + p {
+  margin-top: 3px;
 }
 
 .recap-example {

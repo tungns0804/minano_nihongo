@@ -81,6 +81,8 @@ for (const part of N3_PARTS) {
     if ([item.exampleJp, item.word, item.meaning].some((text) => MARKUP.test(text))) {
       fail(where, `có ký hiệu cú pháp furigana — ${item.word} / ${item.meaning} / ${item.exampleJp}`);
     }
+    // Mẫu nào cũng phải có lời giảng; từ thì không (lời giảng chỉ dựng cho Ngữ pháp).
+    if (part === 'grammar' ? !item.explain?.trim() : item.explain) fail(where, 'lời giảng (explain) sai phần');
     if (part !== 'grammar') {
       if (!item.reading) fail(where, 'thiếu cách đọc');
       else if (!KANA_ONLY.test(item.reading)) fail(where, `cách đọc không phải kana — ${item.reading}`);

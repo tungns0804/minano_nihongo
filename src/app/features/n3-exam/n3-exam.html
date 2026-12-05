@@ -386,7 +386,12 @@
                     <!-- Che cùng nghĩa khi "Ẩn nghĩa": âm Hán Việt gần như đọc ra nghĩa (規則 → QUY TẮC). -->
                     <td class="col-hanviet"><span class="meaning-text">{{ tipOf(item).hanViet }}</span></td>
                   }
-                  <td class="col-meaning"><span class="meaning-text">{{ item.meaning }}</span></td>
+                  <td class="col-meaning">
+                    <span class="meaning-text">{{ item.meaning }}</span>
+                    @if (item.explain) {
+                      <span class="explain meaning-text">{{ item.explain }}</span>
+                    }
+                  </td>
                   <td class="col-example">
                     <span class="jp">{{ item.exampleJp }}</span>
                     <span class="example-vi meaning-text">{{ item.exampleVi }}</span>

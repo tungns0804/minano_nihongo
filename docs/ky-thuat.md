@@ -104,6 +104,7 @@ src/app/
       n3-exam.ts                 Ba phần → loại → nhóm 20 mục; dạng bài; luật chọn đáp án nhiễu
       n3-progress.ts             Tiến độ từng phần/loại từ lịch ôn, nhịp học và ngày dự kiến xong
       n3-memory.ts               Gợi ý nhớ: âm Hán Việt cả từ, chiết tự từng chữ, mục dễ nhầm
+      n3-grammar-explain.ts      Lời giảng cách dùng từng mẫu ngữ pháp (khoá theo STT)
     topics/
       topic.model.ts             Kiểu dữ liệu + hàm dựng bài học của khu Chủ đề
       topic-list.ts              Các chủ đề: tên + danh sách từ — KHAI TAY, chỉ script đọc

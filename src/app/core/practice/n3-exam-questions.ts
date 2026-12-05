@@ -190,6 +190,8 @@ function recapOf(item: N3Item): RecapItem[] {
   ];
   if (item.reading && item.reading !== item.word) lines.push(recapJp('lesson.col.reading', item.reading));
   lines.push(recap('lesson.col.meaningShort', item.meaning));
+  // Nghĩa ngắn chỉ là chữ dịch; lời giảng nói mẫu nối với gì, dùng khi nào, khác mẫu na ná ra sao.
+  if (item.explain) lines.push({ ...recap('n3exam.explain', item.explain), section: 'explain' });
   lines.push(recapJp('kanjiQuiz.col.source', n3Source(item)));
   if (item.exampleJp) {
     // Mẫu ngữ pháp tô đúng đoạn đã khoét; từ thì để `exampleParts` tìm cả dạng đã chia.

@@ -16,6 +16,7 @@
 
 import type { ExerciseMode } from '../exercises/exercise.model';
 import { N3_GRAMMAR_DATA, N3_KANJI_DATA, N3_VOCAB_DATA } from './n3-exam.data';
+import { N3_GRAMMAR_EXPLAIN } from './n3-grammar-explain';
 // `import type` riêng: `npm run verify:n3-exam` nạp file này bằng --experimental-strip-types,
 // chế độ đó không bóc được tên kiểu lẫn trong import giá trị.
 import type { RawN3Grammar, RawN3Section, RawN3Word } from './n3-exam.data';
@@ -43,6 +44,8 @@ export interface N3Item {
   /** Cách đọc; rỗng với mẫu ngữ pháp. Từ katakana thì chính là từ đó. */
   reading: string;
   meaning: string;
+  /** Lời giảng cách dùng của mẫu ngữ pháp (`n3-grammar-explain.ts`); rỗng với từ. */
+  explain: string;
   exampleJp: string;
   exampleVi: string;
   /**
@@ -115,6 +118,7 @@ function wordItems(part: N3Part, data: readonly RawN3Section<RawN3Word>[]): N3It
       word,
       reading,
       meaning,
+      explain: '',
       exampleJp,
       exampleVi,
       blank: null,
@@ -132,6 +136,7 @@ function grammarItems(data: readonly RawN3Section<RawN3Grammar>[]): N3Item[] {
       word: pattern,
       reading: '',
       meaning,
+      explain: N3_GRAMMAR_EXPLAIN[no] ?? '',
       exampleJp,
       exampleVi,
       blank: blankOf(pattern, exampleJp),

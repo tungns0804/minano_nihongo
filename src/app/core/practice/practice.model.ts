@@ -406,10 +406,11 @@ export interface RecapItem {
   /**
    * Khối riêng ở phần phản hồi; không có thì nằm ở hàng thông tin chính.
    *  - example : khung câu ví dụ (từ tô màu, lời dịch ngay dưới);
+   *  - explain : khung "Giải thích" — lời giảng nhiều dòng, mỗi ý một dòng;
    *  - tip     : khung "Gợi ý nhớ" — mỗi dòng một hàng nhãn / nội dung.
    * Tách khối cho dễ nhìn: hơn chục ô xếp chung một hàng thì mắt không biết đọc gì trước.
    */
-  section?: 'example' | 'tip';
+  section?: 'example' | 'explain' | 'tip';
 }
 
 /**
