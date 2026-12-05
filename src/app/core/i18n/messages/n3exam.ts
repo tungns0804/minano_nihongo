@@ -30,6 +30,36 @@ export const N3EXAM_MESSAGES = {
   'n3exam.part.count.vocab': { vi: '{count} từ', ja: '{count}語' },
   'n3exam.part.count.grammar': { vi: '{count} mẫu', ja: '{count}文型' },
 
+  // ── Tiến độ ────────────────────────────────────────────────────────────
+  'n3exam.progress.title': { vi: 'Tiến độ học', ja: '学習の進み具合' },
+  'n3exam.progress.mastered': { vi: 'Đã thuộc', ja: '定着' },
+  'n3exam.progress.learning': { vi: 'Đang học', ja: '学習中' },
+  'n3exam.progress.new': { vi: 'Chưa học', ja: '未学習' },
+  'n3exam.progress.total': { vi: 'Tổng', ja: '合計' },
+  'n3exam.progress.col.part': { vi: 'Phần', ja: '分野' },
+  'n3exam.progress.col.bar': { vi: 'Tiến độ', ja: '進み具合' },
+  'n3exam.progress.col.due': { vi: 'Đến hạn ôn', ja: '復習期限' },
+  'n3exam.progress.col.pace': { vi: 'Nhịp học', ja: 'ペース' },
+  'n3exam.progress.col.finish': { vi: 'Dự kiến xong', ja: '完了予定' },
+  'n3exam.progress.barLabel': {
+    vi: 'Đã thuộc {mastered}, đang học {learning}, tổng {total}',
+    ja: '定着 {mastered}・学習中 {learning}・全 {total}',
+  },
+  'n3exam.progress.pace.value': { vi: '{count} mục mới/ngày', ja: '1日 {count} 項目' },
+  'n3exam.progress.pace.none': { vi: 'Chưa đo được', ja: '計測中' },
+  'n3exam.progress.finish.value': { vi: '{date} (còn {days} ngày)', ja: '{date}（あと {days} 日）' },
+  'n3exam.progress.finish.none': { vi: '—', ja: '—' },
+  'n3exam.progress.done': { vi: 'Đã xong 🎉', ja: '完了 🎉' },
+  'n3exam.progress.reference': {
+    vi: 'Chưa đủ dữ liệu để đo nhịp học (cần ít nhất hai ngày mở tab này). Nếu mỗi ngày học {pace} mục mới — một nhóm — thì dự kiến xong: {finish}.',
+    ja: 'ペースを測るにはデータが足りません（2日以上このタブを開く必要があります）。1日 {pace} 項目（1グループ）なら完了予定：{finish}。',
+  },
+  'n3exam.progress.byCategory': { vi: 'Chi tiết theo loại · {part}', ja: '種類別の内訳・{part}' },
+  'n3exam.progress.note': {
+    vi: '“Đã thuộc” = mục đã nhớ qua khoảng ôn 14 ngày trong lịch Ôn tập. Mục mới cần ít nhất 11 ngày ôn đúng hạn và trả lời đúng mới thành “đã thuộc”, nên ngày dự kiến đã tính cả phần đó. Nhịp học đo theo số mục mới bắt đầu trong 14 ngày gần nhất; trả lời sai hoặc ôn trễ hạn thì ngày xong lùi lại.',
+    ja: '「定着」＝復習で14日間隔まで覚えられた項目。新しい項目が定着するまで最短11日（期限どおりに復習し正解した場合）かかり、完了予定はそれも含みます。ペースは直近14日間に始めた新項目の数で計測します。間違えたり復習が遅れたりすると完了は後ろにずれます。',
+  },
+
   // ── Loại và nhóm ───────────────────────────────────────────────────────
   'n3exam.category': { vi: 'Loại', ja: '品詞・種類' },
   'n3exam.cat.noun': { vi: 'Danh từ', ja: '名詞' },

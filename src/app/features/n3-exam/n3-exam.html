@@ -12,6 +12,93 @@
       </div>
     </header>
 
+    <!-- ── Tiến độ ─────────────────────────────────────────────────────── -->
+    <!-- Trả lời "còn bao lâu nữa thì xong": số đã thuộc / đang học / chưa học của từng phần,
+         nhịp mục mới mỗi ngày đo được, và ngày dự kiến mọi mục đều thuộc. -->
+    <section class="card" [attr.aria-label]="t('n3exam.progress.title')">
+      <div class="card-body stack">
+        <div class="row">
+          <h2 class="part-title">{{ t('n3exam.progress.title') }}</h2>
+          <span class="spacer"></span>
+          <span class="legend">
+            <span class="legend-item"><span class="dot is-mastered"></span>{{ t('n3exam.progress.mastered') }}</span>
+            <span class="legend-item"><span class="dot is-learning"></span>{{ t('n3exam.progress.learning') }}</span>
+            <span class="legend-item"><span class="dot"></span>{{ t('n3exam.progress.new') }}</span>
+          </span>
+        </div>
+
+        <div class="scroll-x">
+          <table class="progress-table">
+            <thead>
+              <tr>
+                <th>{{ t('n3exam.progress.col.part') }}</th>
+                <th class="col-bar">{{ t('n3exam.progress.col.bar') }}</th>
+                <th class="num">{{ t('n3exam.progress.mastered') }}</th>
+                <th class="num">{{ t('n3exam.progress.learning') }}</th>
+                <th class="num">{{ t('n3exam.progress.new') }}</th>
+                <th class="num">{{ t('n3exam.progress.col.due') }}</th>
+                <th>{{ t('n3exam.progress.col.pace') }}</th>
+                <th>{{ t('n3exam.progress.col.finish') }}</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (row of partRows(); track row.label; let i = $index) {
+                <tr [class.is-current]="parts[i] === part()">
+                  <th scope="row">{{ row.label }}</th>
+                  <ng-container *ngTemplateOutlet="cells; context: { $implicit: row }" />
+                  <td class="muted">{{ paceText(row) }}</td>
+                  <td>{{ finishText(row.days, row.progress) }}</td>
+                </tr>
+              }
+              <tr class="is-total">
+                <th scope="row">{{ totalRow().label }}</th>
+                <ng-container *ngTemplateOutlet="cells; context: { $implicit: totalRow() }" />
+                <td class="muted">{{ paceText(totalRow()) }}</td>
+                <td><strong>{{ finishText(totalRow().days, totalRow().progress) }}</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        @if (totalRow().pace === null && remainingOf(totalRow()) > 0) {
+          <p class="muted small">
+            {{ t('n3exam.progress.reference', { pace: referencePace, finish: finishText(referenceDays(), totalRow().progress) }) }}
+          </p>
+        }
+
+        <details class="category-progress">
+          <summary>{{ t('n3exam.progress.byCategory', { part: partName(part()) }) }}</summary>
+          <div class="scroll-x">
+            <table class="progress-table">
+              <tbody>
+                @for (row of categoryRows(); track row.label) {
+                  <tr>
+                    <th scope="row">{{ row.label }}</th>
+                    <ng-container *ngTemplateOutlet="cells; context: { $implicit: row }" />
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+        </details>
+
+        <p class="muted small">{{ t('n3exam.progress.note') }}</p>
+      </div>
+    </section>
+
+    <ng-template #cells let-row>
+      <td class="col-bar">
+        <span class="bar" role="img" [attr.aria-label]="t('n3exam.progress.barLabel', { mastered: row.progress.mastered, learning: row.progress.learning, total: row.progress.total })">
+          <span class="bar-mastered" [style.width.%]="row.masteredPercent"></span>
+          <span class="bar-learning" [style.width.%]="row.learningPercent"></span>
+        </span>
+      </td>
+      <td class="num"><strong>{{ row.progress.mastered }}</strong>/{{ row.progress.total }}</td>
+      <td class="num">{{ row.progress.learning }}</td>
+      <td class="num">{{ remainingOf(row) }}</td>
+      <td class="num" [class.is-due]="row.progress.due > 0">{{ row.progress.due }}</td>
+    </ng-template>
+
     <!-- ── Ba phần ─────────────────────────────────────────────────────── -->
     <section class="stack stack-sm" [attr.aria-label]="t('n3exam.partTitle')">
       <h2 class="part-title">{{ t('n3exam.partTitle') }}</h2>
@@ -64,7 +151,7 @@
               [attr.aria-pressed]="isGroupSelected(group)"
               (click)="toggleGroup(group)"
             >
-              {{ groupLabel(group) }}
+              {{ groupLabel(group) }}@if (isGroupMastered(group)) { ✓ }
             </button>
           }
           @if (category().groups.length > 1) {

@@ -56,6 +56,7 @@ export class ReviewStore {
    * số mục đến hạn phải tăng lên. Được làm mới mỗi lần ghi và mỗi lần mở trang Ôn tập.
    */
   private readonly todayRef = signal(todayDay());
+  readonly today = this.todayRef.asReadonly();
 
   private readonly settingsRef = signal<ReviewSettings>(
     sanitizeReviewSettings(readJson<unknown>(SETTINGS_KEY, null)),

@@ -1,4 +1,7 @@
-import { ChangeDetectionStrategy, Component, computed, signal } from '@angular/core';
+import { NgTemplateOutlet } from '@angular/common';
+import { ChangeDetectionStrategy, Component, computed, effect, inject, signal } from '@angular/core';
+
+import { formatDay } from '../../core/activity/day';
 
 import {
   ExerciseMode,
@@ -22,6 +25,19 @@ import {
   itemFitsMode,
   n3Source,
 } from '../../core/n3-exam/n3-exam';
+import {
+  N3Progress,
+  N3StartedLog,
+  daysToFinish,
+  paceOf,
+  progressOf,
+  recordStarted,
+  remaining,
+  sanitizeStartedLog,
+  started,
+  sumProgress,
+} from '../../core/n3-exam/n3-progress';
+import { ReviewStore } from '../../core/review/review-store';
 import { orderQuestions } from '../../core/practice/build-questions';
 import { buildN3ExamQuestions } from '../../core/practice/n3-exam-questions';
 import { CHOICE_COUNT, LIMIT_CHOICES, practiceConfig } from '../../core/practice/practice.model';
@@ -32,6 +48,23 @@ import { PracticeSetup } from '../../shared/practice-setup';
 import { StarButton } from '../../shared/star-button';
 
 const STORAGE_KEY = 'jp-practice:n3-exam';
+/** Nhật ký số mục đã bắt đầu theo ngày — để đo nhịp học, xem `core/n3-exam/n3-progress.ts`. */
+const STARTED_LOG_KEY = 'jp-practice:n3-exam-started';
+
+/** Nhịp tham khảo khi chưa đo được nhịp thật: mỗi ngày một nhóm. */
+const REFERENCE_PACE = N3_GROUP_SIZE;
+
+/** Một dòng của bảng tiến độ — một phần, một loại, hoặc dòng tổng. */
+export interface ProgressRow {
+  label: string;
+  progress: N3Progress;
+  masteredPercent: number;
+  learningPercent: number;
+  /** Mục mới mỗi ngày đo được; null khi chưa đủ dữ liệu. */
+  pace: number | null;
+  /** Còn bao nhiêu ngày thì xong theo `pace`; null khi chưa ước được. */
+  days: number | null;
+}
 
 /** Lựa chọn trong MỘT phần — mỗi phần nhớ riêng, đổi qua lại không mất chỗ đang học. */
 interface PartChoice {
@@ -112,7 +145,7 @@ const PART_COUNT_KEY: Record<N3Part, MessageKey> = {
  */
 @Component({
   selector: 'app-n3-exam',
-  imports: [PracticeSetup, StarButton, T],
+  imports: [NgTemplateOutlet, PracticeSetup, StarButton, T],
   templateUrl: './n3-exam.html',
   styleUrl: './n3-exam.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -125,6 +158,8 @@ export class N3Exam extends PracticeScreen {
   readonly part = signal<N3Part>(this.saved.part);
   private readonly choices = signal<Record<N3Part, PartChoice>>(this.saved.choices);
   readonly hideMeaning = signal(this.saved.hideMeaning);
+
+  private readonly review = inject(ReviewStore);
 
   protected favoriteSessionId(): string {
     return N3_EXAM_ID;
@@ -173,8 +208,96 @@ export class N3Exam extends PracticeScreen {
     () => this.choice().groups.length === this.category().groups.length,
   );
 
+  // ── Tiến độ ─────────────────────────────────────────────────────────────
+
+  readonly referencePace = REFERENCE_PACE;
+
+  private readonly partProgress = computed(() => {
+    const today = this.review.today();
+    const cardOf = (key: string) => this.review.cardOf(key);
+    return Object.fromEntries(
+      N3_PARTS.map((part) => [part, progressOf(N3_ITEMS[part], cardOf, today)]),
+    ) as Record<N3Part, N3Progress>;
+  });
+
+  /** Nhật ký kèm số của hôm nay — ghi xuống localStorage bằng effect trong constructor. */
+  private readonly startedLog = computed<N3StartedLog>(() => {
+    const progress = this.partProgress();
+    // Đọc lại kho mỗi lần tính chứ không giữ bản lúc mở trang: tab để qua đêm thì số của
+    // hôm qua (vừa ghi trong phiên này) phải còn đó làm mốc so.
+    const saved = sanitizeStartedLog(readJson<unknown>(STARTED_LOG_KEY, {}));
+    return recordStarted(saved, this.review.today(), {
+      kanji: started(progress.kanji),
+      vocab: started(progress.vocab),
+      grammar: started(progress.grammar),
+    });
+  });
+
+  readonly partRows = computed<ProgressRow[]>(() => {
+    const today = this.review.today();
+    const log = this.startedLog();
+    return N3_PARTS.map((part) => this.row(this.partName(part), this.partProgress()[part], paceOf(log, today, part)));
+  });
+
+  readonly totalRow = computed<ProgressRow>(() =>
+    this.row(
+      this.t('n3exam.progress.total'),
+      sumProgress(N3_PARTS.map((part) => this.partProgress()[part])),
+      paceOf(this.startedLog(), this.review.today(), null),
+    ),
+  );
+
+  /** Các loại của phần đang chọn — nhịp đo theo phần, nên dòng loại không có ngày dự kiến. */
+  readonly categoryRows = computed<ProgressRow[]>(() => {
+    const today = this.review.today();
+    const cardOf = (key: string) => this.review.cardOf(key);
+    return this.categories().map((category) =>
+      this.row(this.categoryName(category), progressOf(category.items, cardOf, today), null),
+    );
+  });
+
+  /** Ước tính ở dòng tổng khi chưa đo được nhịp: theo nhịp tham khảo một nhóm mỗi ngày. */
+  readonly referenceDays = computed(() => daysToFinish(this.totalRow().progress, REFERENCE_PACE));
+
+  private row(label: string, progress: N3Progress, pace: number | null): ProgressRow {
+    const percent = (count: number) => (progress.total ? (count / progress.total) * 100 : 0);
+    return {
+      label,
+      progress,
+      masteredPercent: percent(progress.mastered),
+      learningPercent: percent(progress.learning),
+      pace,
+      days: daysToFinish(progress, pace),
+    };
+  }
+
+  remainingOf(row: ProgressRow): number {
+    return remaining(row.progress);
+  }
+
+  paceText(row: ProgressRow): string {
+    if (row.pace === null) return this.t('n3exam.progress.pace.none');
+    // Một chữ số lẻ khi dưới 10: "0,4 mục/ngày" khác hẳn "0 mục/ngày".
+    const value = row.pace < 10 ? Math.round(row.pace * 10) / 10 : Math.round(row.pace);
+    return this.t('n3exam.progress.pace.value', { count: value.toLocaleString(this.locale()) });
+  }
+
+  finishText(days: number | null, progress: N3Progress): string {
+    if (progress.total > 0 && progress.mastered === progress.total) return this.t('n3exam.progress.done');
+    if (days === null) return this.t('n3exam.progress.finish.none');
+    return this.t('n3exam.progress.finish.value', {
+      date: formatDay(this.review.today() + days, this.locale()),
+      days,
+    });
+  }
+
+  private locale(): string {
+    return this.lang.language() === 'ja' ? 'ja-JP' : 'vi-VN';
+  }
+
   constructor() {
     super();
+    effect(() => writeJson(STARTED_LOG_KEY, this.startedLog()));
     this.rememberRecent({
       title: this.t('n3exam.name'),
       titleKey: 'n3exam.name',
@@ -196,11 +319,18 @@ export class N3Exam extends PracticeScreen {
     return this.t(PART_COUNT_KEY[part], { count: N3_ITEMS[part].length });
   }
 
+  categoryName(category: N3Category): string {
+    return CATEGORY_KEY[category.id] ? this.t(CATEGORY_KEY[category.id]) : category.id;
+  }
+
   categoryLabel(category: N3Category): string {
-    return this.t('n3exam.catOption', {
-      name: CATEGORY_KEY[category.id] ? this.t(CATEGORY_KEY[category.id]) : category.id,
-      count: category.items.length,
-    });
+    return this.t('n3exam.catOption', { name: this.categoryName(category), count: category.items.length });
+  }
+
+  /** Nhóm mà mọi mục đã thuộc — nút nhóm được đánh dấu ✓ để biết nên sang nhóm sau. */
+  isGroupMastered(group: N3Group): boolean {
+    const progress = progressOf(group.items, (key) => this.review.cardOf(key), this.review.today());
+    return progress.total > 0 && progress.mastered === progress.total;
   }
 
   groupLabel(group: N3Group): string {

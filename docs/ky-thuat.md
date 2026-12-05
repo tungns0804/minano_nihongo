@@ -102,6 +102,7 @@ src/app/
     n3-exam/
       n3-exam.data.ts            368 chữ Hán + 916 từ + 240 mẫu đã ra trong đề N3 — chép từ 3 tài liệu PDF
       n3-exam.ts                 Ba phần → loại → nhóm 20 mục; dạng bài; luật chọn đáp án nhiễu
+      n3-progress.ts             Tiến độ từng phần/loại từ lịch ôn, nhịp học và ngày dự kiến xong
     topics/
       topic.model.ts             Kiểu dữ liệu + hàm dựng bài học của khu Chủ đề
       topic-list.ts              Các chủ đề: tên + danh sách từ — KHAI TAY, chỉ script đọc

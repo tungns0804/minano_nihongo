@@ -12,7 +12,9 @@
  *  - mỗi loại có ít nhất một nhóm, nhóm không vượt cỡ;
  *  - MỌI mục ở MỌI dạng bài hợp với nó đều gom đủ ba đáp án nhiễu khác chữ nhau, và không
  *    đáp án nhiễu nào "mâu thuẫn" với đáp án đúng (cùng cách đọc, cùng nghĩa, cùng mẫu);
- *  - chỗ trống của câu điền ngữ pháp nằm đúng trong câu ví dụ.
+ *  - chỗ trống của câu điền ngữ pháp nằm đúng trong câu ví dụ;
+ *  - bảng tiến độ (`n3-progress.ts`): khoá thẻ trùng khoá lịch ôn ghi thật, số ngày "tới
+ *    lúc thuộc" khớp đúng lịch `schedule()`, nhịp học và ngày dự kiến tính đúng.
  *
  * Chạy: npm run verify:n3-exam
  */
@@ -108,6 +110,70 @@ for (const part of N3_PARTS) {
       }
     }
   }
+}
+
+// ── Tiến độ ──────────────────────────────────────────────────────────────
+
+const { DAYS_TO_MASTER, daysToFinish, daysToMasterFrom, n3CardKey, paceOf, progressOf, recordStarted } =
+  await import(pathToFileURL(join(ROOT, 'src', 'app', 'core', 'n3-exam', 'n3-progress.ts')));
+const { MASTERED_STAGE, reviewRefOf, schedule } = await import(
+  pathToFileURL(join(ROOT, 'src', 'app', 'core', 'review', 'review.model.ts'))
+);
+
+const expect = (where, actual, wanted) => {
+  if (actual !== wanted) fail(`tien do/${where}`, `được ${actual}, cần ${wanted}`);
+};
+
+// Khoá bảng tiến độ đọc phải đúng khoá phiên luyện ghi, không thì bảng mãi 0.
+for (const part of N3_PARTS) {
+  const item = N3_ITEMS[part][0];
+  const ref = reviewRefOf(
+    { lessonKind: 'exercise', lessonId: 'luyen-thi-n3', answerMode: 'choice', exercise: 'luyen-thi-n3', exerciseMode: N3_PART_MODES[part][0] },
+    item.id,
+  );
+  expect(`khoa ${part}`, n3CardKey(item), ref?.key);
+}
+
+// Học lần đầu ngày 0, ôn đúng hạn và đúng ngay: ngày thành "đã thuộc" phải là DAYS_TO_MASTER.
+{
+  let day = 0;
+  let card = schedule(null, 'good', day, 'x');
+  while (card.stage < MASTERED_STAGE) {
+    // Còn lại tính từ hôm nay = chờ tới hạn + phần của các nấc sau — phải khớp lịch thật.
+    expect(`con lai o nac ${card.stage}`, card.due - day + daysToMasterFrom(card.stage), DAYS_TO_MASTER - day);
+    day = card.due;
+    card = schedule(card, 'good', day, 'x');
+  }
+  expect('ngay thuoc', day, DAYS_TO_MASTER);
+}
+
+{
+  const items = N3_ITEMS.kanji.slice(0, 4);
+  const today = 100;
+  const cards = {
+    [n3CardKey(items[0])]: { stage: MASTERED_STAGE, due: 130, lapses: 0, streak: 4, last: 90, source: 'x' },
+    [n3CardKey(items[1])]: { stage: 1, due: 102, lapses: 0, streak: 1, last: 99, source: 'x' },
+    [n3CardKey(items[2])]: { stage: 0, due: 99, lapses: 1, streak: 0, last: 98, source: 'x' },
+  };
+  const progress = progressOf(items, (key) => cards[key] ?? null, today);
+  expect('mastered', progress.mastered, 1);
+  expect('learning', progress.learning, 2);
+  expect('due', progress.due, 1);
+  // Mục nấc 1 hẹn ngày 102: còn 2 ngày chờ + 3 + 7.
+  expect('daysToMaster', progress.daysToMaster, 12);
+  expect('chua co nhip', daysToFinish(progress, null), null);
+  // Còn 1 mục mới, nhịp 1/ngày: 1 + 11 = 12, bằng mục đang học chậm nhất.
+  expect('ngay xong', daysToFinish(progress, 1), 12);
+
+  let log = recordStarted({}, 90, { kanji: 10, vocab: 0, grammar: 0 });
+  expect('mot ngay chua do duoc', paceOf(log, 90, 'kanji'), null);
+  log = recordStarted(log, 95, { kanji: 30, vocab: 5, grammar: 0 });
+  log = recordStarted(log, 100, { kanji: 50, vocab: 5, grammar: 0 });
+  expect('nhip kanji', paceOf(log, 100, 'kanji'), 4);
+  expect('nhip tong', paceOf(log, 100, null), 4.5);
+  // Bỏ tab ba tuần: không còn ngày nào trong cửa sổ 14 ngày, mốc là ngày gần nhất (100).
+  log = recordStarted(log, 120, { kanji: 60, vocab: 5, grammar: 0 });
+  expect('nhip sau khi nghi', paceOf(log, 120, 'kanji'), 0.5);
 }
 
 log(`${c.bold}Kiem tra Luyen thi N3${c.reset}`);

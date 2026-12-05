@@ -19,3 +19,14 @@ const MS_PER_DAY = 86_400_000;
 export function todayDay(now: Date = new Date()): DayNumber {
   return Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / MS_PER_DAY);
 }
+
+/** Ngày `day` thành chữ theo ngôn ngữ giao diện (`vi-VN`, `ja-JP`…), ví dụ "12/02/2027". */
+export function formatDay(day: DayNumber, locale: string): string {
+  // Ngày đã là nửa đêm UTC (xem `todayDay`) nên định dạng cũng phải theo UTC, không thì lùi một ngày.
+  return new Date(day * MS_PER_DAY).toLocaleDateString(locale, {
+    timeZone: 'UTC',
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric',
+  });
+}

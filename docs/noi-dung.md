@@ -1165,6 +1165,17 @@ tài liệu "Tổng hợp … đã xuất hiện trong đề JLPT N3 (2010 – 2
 liền nhau theo thứ tự tài liệu. Bảng "Danh sách học" chỉ liệt kê các nhóm đang chọn, có nút "Ẩn
 nghĩa" để tự kiểm tra trước khi luyện. Lựa chọn của từng phần được nhớ riêng.
 
+**Tiến độ học** (khối đầu trang): mỗi phần một dòng — thanh hai màu, số **đã thuộc / đang học /
+chưa học**, số mục đến hạn ôn, **nhịp học** (mục mới mỗi ngày) và **ngày dự kiến xong**; thêm dòng
+Tổng cho cả 1.524 mục, và phần "Chi tiết theo loại" cho phần đang chọn. Nút nhóm có ✓ khi mọi mục
+trong nhóm đã thuộc. Không có kho riêng: số liệu đọc từ lịch ôn — có thẻ là đã học, thẻ ở nấc 4
+(khoảng ôn 14 ngày) là đã thuộc. Nhịp học đo bằng nhật ký nhỏ (`jp-practice:n3-exam-started`, số
+mục đã bắt đầu theo ngày, giữ 60 ngày) so hôm nay với ngày cũ nhất trong 14 ngày gần nhất, nên cần
+mở tab ít nhất hai ngày khác nhau mới có nhịp; trước đó trang ước theo nhịp tham khảo một nhóm (20
+mục) mỗi ngày. Ngày xong = ⌈mục chưa học / nhịp⌉ + 11 ngày (1 + 3 + 7, thời gian ít nhất để mục mới
+lên nấc 4 nếu ôn đúng hạn và trả lời đúng) — tính trong
+[`n3-progress.ts`](../src/app/core/n3-exam/n3-progress.ts).
+
 **Mọi câu đều bốn lựa chọn** như đề thi. Đáp án nhiễu lấy trong cùng loại trước; không bao giờ là
 mục cùng chữ, cùng cách đọc (熱い / 厚い), chung một ý nghĩa (やっと / ようやく — "Cuối cùng") hay
 chung một đoạn mẫu (～てしまう / Vてしまう) với đáp án đúng. Dạng đọc / viết ưu tiên đáp án nhiễu

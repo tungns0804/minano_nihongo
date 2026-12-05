@@ -115,3 +115,108 @@
     min-width: 680px;
   }
 }
+
+/* ── Tiến độ ──────────────────────────────────────────────────────────────
+   Thanh hai màu: phần đã thuộc (đậm) rồi phần đang học (nhạt), nền là phần chưa học. */
+.legend {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+}
+
+.dot.is-mastered,
+.bar-mastered {
+  background: var(--accent);
+}
+
+.dot.is-learning,
+.bar-learning {
+  background: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.progress-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-sm);
+}
+
+.progress-table th,
+.progress-table td {
+  padding: 7px 10px;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border);
+}
+
+.progress-table thead th {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.progress-table tbody th {
+  font-weight: 650;
+}
+
+.progress-table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-table .is-due {
+  color: var(--warning);
+  font-weight: 700;
+}
+
+.progress-table tr.is-current th {
+  color: var(--accent);
+}
+
+.progress-table tr.is-total th,
+.progress-table tr.is-total td {
+  border-bottom: none;
+  border-top: 2px solid var(--border-strong);
+}
+
+.col-bar {
+  width: 32%;
+  min-width: 140px;
+}
+
+.bar {
+  display: flex;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  overflow: hidden;
+}
+
+.bar > span {
+  height: 100%;
+}
+
+.category-progress summary {
+  cursor: pointer;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.category-progress[open] summary {
+  margin-bottom: var(--sp-2);
+}
