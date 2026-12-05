@@ -387,7 +387,7 @@ export class N3Exam extends PracticeScreen {
   }
 
   relatedList(items: readonly N3Item[]): string {
-    return items.map(relatedText).join(' / ');
+    return items.map(relatedText).join('\n');
   }
 
   starName(item: N3Item): string {

@@ -120,6 +120,9 @@ export function acceptedAnswersOf(answer: string): string[] {
   return [...new Set(accepted)].filter((item) => item.length > 0);
 }
 
+/** Số thứ tự đầu dòng của nghĩa nhiều ý: "1. ", "2. ". */
+const NUMBERED_LINE = /^\d+\.\s*/;
+
 /** Ranh giới giữa các nghĩa tương đương trong cột nghĩa của một từ. */
 const MEANING_SEPARATORS = new Set([ALTERNATIVE_SEPARATOR, ',', '，', ';', '；']);
 
@@ -213,11 +216,24 @@ function optionalGroupVariants(value: string): string[] {
  */
 export function acceptedMeaningsOf(answer: string): string[] {
   const full = answer.trim();
-  const slashParts = full
-    .split(ALTERNATIVE_SEPARATOR)
-    .map((part) => part.trim())
-    .filter((part) => part.length > 0);
-  const accepted = [full, ...slashParts, ...splitMeanings(full)].flatMap(optionalGroupVariants);
+  // Nghĩa nhiều ý viết mỗi ý một dòng ("1. Vì…\n2. Bằng…"): mỗi dòng, bỏ số thứ tự, là một
+  // nghĩa riêng — gõ một ý là đủ, như với các nghĩa ngăn bằng dấu phẩy.
+  const lines = full
+    .split('\n')
+    .map((line) => line.replace(NUMBERED_LINE, '').trim())
+    .filter((line) => line.length > 0);
+  const sources = lines.length > 1 ? lines : [full];
+  const accepted = [
+    full,
+    ...sources.flatMap((source) => [
+      source,
+      ...source
+        .split(ALTERNATIVE_SEPARATOR)
+        .map((part) => part.trim())
+        .filter((part) => part.length > 0),
+      ...splitMeanings(source),
+    ]),
+  ].flatMap(optionalGroupVariants);
   // Cách viết chỉ còn toàn dấu (vd. "～") thì không thành đáp án.
   return [...new Set(accepted)].filter((item) => item.replace(MEANING_PUNCTUATION, '').trim().length > 0);
 }

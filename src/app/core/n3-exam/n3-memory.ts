@@ -170,8 +170,11 @@ export function kanjiTipText(tip: N3KanjiTip): string {
   return `${head} = ${tip.parts.map((part) => (part.hanViet ? `${part.char} ${part.hanViet}` : part.char)).join(' + ')}`;
 }
 
-/** "厚い（あつい）dày" — mẫu ngữ pháp và từ katakana không có cách đọc riêng. */
+/**
+ * "厚い（あつい）dày" — mẫu ngữ pháp và từ katakana không có cách đọc riêng. Nghĩa nhiều ý
+ * (mỗi ý một dòng) thì xuống dòng ngay sau mẫu, để các ý thẳng hàng với nhau.
+ */
 export function relatedText(item: N3Item): string {
   const reading = item.reading && item.reading !== item.word ? `（${item.reading}）` : '';
-  return `${item.word}${reading} ${item.meaning}`;
+  return `${item.word}${reading}${item.meaning.includes('\n') ? '\n' : ' '}${item.meaning}`;
 }
