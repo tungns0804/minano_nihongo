@@ -1158,7 +1158,7 @@ tài liệu "Tổng hợp … đã xuất hiện trong đề JLPT N3 (2010 – 2
 | Phần | Số mục | Loại (theo tiêu đề tài liệu) | Dạng bài |
 |---|---|---|---|
 | Kanji | 367 | Danh từ · Động từ · Tính từ い · Tính từ な | Đọc chữ Hán · Chọn cách viết · Chữ → nghĩa |
-| Từ vựng | 916 | Danh từ · Động từ · Tính từ い · Tính từ な · Phó từ · Katakana | Từ → nghĩa · Nghĩa → từ · Cách đọc |
+| Từ vựng | 915 | Danh từ · Động từ · Tính từ い · Tính từ な · Phó từ · Katakana | Từ → nghĩa · Nghĩa → từ · Cách đọc |
 | Ngữ pháp | 240 | Ngữ pháp N3 · Kính ngữ · Liên từ · Phó từ · Ngữ pháp N4 trong đề N3 | Điền vào chỗ trống · Mẫu → ý nghĩa · Ý nghĩa → mẫu |
 
 **Chia nhỏ để học**: chọn một phần (ba thẻ lớn đầu trang) → một loại → một hay vài **nhóm 20 mục**
@@ -1168,7 +1168,7 @@ trước khi luyện. Lựa chọn của từng phần được nhớ riêng.
 
 **Tiến độ học** (khối đầu trang): mỗi phần một dòng — thanh hai màu, số **đã thuộc / đang học /
 chưa học**, số mục đến hạn ôn, **nhịp học** (mục mới mỗi ngày) và **ngày dự kiến xong**; thêm dòng
-Tổng cho cả 1.523 mục, và phần "Chi tiết theo loại" cho phần đang chọn. Nút nhóm có ✓ khi mọi mục
+Tổng cho cả 1.522 mục, và phần "Chi tiết theo loại" cho phần đang chọn. Nút nhóm có ✓ khi mọi mục
 trong nhóm đã thuộc. Không có kho riêng: số liệu đọc từ lịch ôn — có thẻ là đã học, thẻ ở nấc 4
 (khoảng ôn 14 ngày) là đã thuộc. Nhịp học đo bằng nhật ký nhỏ (`jp-practice:n3-exam-started`, số
 mục đã bắt đầu theo ngày, giữ 60 ngày) so hôm nay với ngày cũ nhất trong 14 ngày gần nhất, nên cần
@@ -1199,7 +1199,7 @@ hỏi") đưa một gợi ý lên đề: âm Hán Việt với Kanji / Từ vự
 mục cùng chữ, cùng cách đọc (熱い / 厚い), chung một ý nghĩa (やっと / ようやく — "Cuối cùng") hay
 chung một đoạn mẫu (～てしまう / Vてしまう) với đáp án đúng. Dạng đọc / viết ưu tiên đáp án nhiễu
 trông giống đáp án đúng (chung chữ, cùng đuôi okurigana). Câu điền chỗ trống khoét mẫu ra khỏi câu
-ví dụ — chỉ làm được với **193 / 240** mẫu có mặt nguyên văn trong câu (mẫu đã chia thể như
+ví dụ — chỉ làm được với **194 / 240** mẫu có mặt nguyên văn trong câu (mẫu đã chia thể như
 てしまいました, và kính ngữ dạng động từ, chỉ luyện ở hai dạng kia).
 
 Id mục là `kanji-12`, `vocab-305`, `grammar-7` — phần + **STT của tài liệu** — và là khoá ★ lẫn
