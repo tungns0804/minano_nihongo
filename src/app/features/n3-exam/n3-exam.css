@@ -60,25 +60,38 @@
 
 /* --- Bảng học ------------------------------------------------------------ */
 
+/* Trang rộng hơn mặc định: bảng học có thêm cột âm Hán Việt, ở khổ 1240px thì cột câu ví dụ
+   bị ép xuống ba bốn dòng. */
+.n3-page {
+  max-width: 1440px;
+}
+
 .n3-table .col-no {
   width: 56px;
 }
 
 .n3-table .col-word {
-  width: 16%;
+  width: 13%;
   font-size: 1.05rem;
 }
 
 .n3-table .col-reading {
-  width: 14%;
+  width: 12%;
+}
+
+.n3-table .col-hanviet {
+  width: 12%;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
 }
 
 .n3-table .col-meaning {
-  width: 20%;
+  width: 18%;
 }
 
 .n3-table .col-example {
-  width: 40%;
+  width: 37%;
 }
 
 /* Mẫu ngữ pháp dài hơn một từ và không có cột cách đọc. */
@@ -148,7 +161,7 @@
 
 @media (max-width: 720px) {
   .n3-table {
-    min-width: 680px;
+    min-width: 780px;
   }
 }
 

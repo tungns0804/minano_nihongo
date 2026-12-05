@@ -1162,8 +1162,9 @@ tài liệu "Tổng hợp … đã xuất hiện trong đề JLPT N3 (2010 – 2
 | Ngữ pháp | 240 | Ngữ pháp N3 · Kính ngữ · Liên từ · Phó từ · Ngữ pháp N4 trong đề N3 | Điền vào chỗ trống · Mẫu → ý nghĩa · Ý nghĩa → mẫu |
 
 **Chia nhỏ để học**: chọn một phần (ba thẻ lớn đầu trang) → một loại → một hay vài **nhóm 20 mục**
-liền nhau theo thứ tự tài liệu. Bảng "Danh sách học" chỉ liệt kê các nhóm đang chọn, có nút "Ẩn
-nghĩa" để tự kiểm tra trước khi luyện. Lựa chọn của từng phần được nhớ riêng.
+liền nhau theo thứ tự tài liệu. Bảng "Danh sách học" chỉ liệt kê các nhóm đang chọn, có cột
+**Âm Hán Việt** (Kanji, Từ vựng) và nút "Ẩn nghĩa" (che cả nghĩa lẫn âm Hán Việt) để tự kiểm tra
+trước khi luyện. Lựa chọn của từng phần được nhớ riêng.
 
 **Tiến độ học** (khối đầu trang): mỗi phần một dòng — thanh hai màu, số **đã thuộc / đang học /
 chưa học**, số mục đến hạn ôn, **nhịp học** (mục mới mỗi ngày) và **ngày dự kiến xong**; thêm dòng

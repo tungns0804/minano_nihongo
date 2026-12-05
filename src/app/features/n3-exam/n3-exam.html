@@ -1,4 +1,4 @@
-<div class="container page">
+<div class="container page n3-page">
   <div class="stack stack-xl">
     <!-- ── Tiêu đề ─────────────────────────────────────────────────────── -->
     <header class="stack stack-sm">
@@ -360,6 +360,7 @@
                 <th>{{ isGrammar() ? t('n3exam.col.pattern') : t('lesson.col.japanese') }}</th>
                 @if (!isGrammar()) {
                   <th>{{ t('lesson.col.reading') }}</th>
+                  <th>{{ t('lesson.col.hanViet') }}</th>
                 }
                 <th>{{ t('lesson.col.meaning') }}</th>
                 <th class="col-example">{{ t('lesson.col.example') }}</th>
@@ -375,6 +376,8 @@
                   <td class="col-word jp">{{ item.word }}</td>
                   @if (!isGrammar()) {
                     <td class="col-reading jp">{{ item.reading === item.word ? '' : item.reading }}</td>
+                    <!-- Che cùng nghĩa khi "Ẩn nghĩa": âm Hán Việt gần như đọc ra nghĩa (規則 → QUY TẮC). -->
+                    <td class="col-hanviet"><span class="meaning-text">{{ tipOf(item).hanViet }}</span></td>
                   }
                   <td class="col-meaning"><span class="meaning-text">{{ item.meaning }}</span></td>
                   <td class="col-example">
@@ -385,7 +388,7 @@
                 @if (showTips()) {
                   <tr class="tip-row" [class.is-favorite]="isFavorite(item.id)">
                     <td></td>
-                    <td [attr.colspan]="isGrammar() ? 4 : 5">
+                    <td [attr.colspan]="isGrammar() ? 4 : 6">
                       @if (hasTip(item)) {
                         @let tip = tipOf(item);
                         <dl class="tip">
