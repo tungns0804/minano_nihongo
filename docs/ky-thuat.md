@@ -100,7 +100,7 @@ src/app/
       kanji-boards.data.ts       300 chữ trên 8 bảng bài giảng — CHÉP TAY
       kanji-board-examples.data.ts  Từ ví dụ viết tay cho chữ trên bảng — CHÉP TAY
     n3-exam/
-      n3-exam.data.ts            368 chữ Hán + 916 từ + 240 mẫu đã ra trong đề N3 — chép từ 3 tài liệu PDF
+      n3-exam.data.ts            367 chữ Hán + 916 từ + 240 mẫu đã ra trong đề N3 — chép từ 3 tài liệu PDF
       n3-exam.ts                 Ba phần → loại → nhóm 20 mục; dạng bài; luật chọn đáp án nhiễu
       n3-progress.ts             Tiến độ từng phần/loại từ lịch ôn, nhịp học và ngày dự kiến xong
       n3-memory.ts               Gợi ý nhớ: âm Hán Việt cả từ, chiết tự từng chữ, mục dễ nhầm

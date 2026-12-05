@@ -1157,7 +1157,7 @@ tài liệu "Tổng hợp … đã xuất hiện trong đề JLPT N3 (2010 – 2
 
 | Phần | Số mục | Loại (theo tiêu đề tài liệu) | Dạng bài |
 |---|---|---|---|
-| Kanji | 368 | Danh từ · Động từ · Tính từ い · Tính từ な | Đọc chữ Hán · Chọn cách viết · Chữ → nghĩa |
+| Kanji | 367 | Danh từ · Động từ · Tính từ い · Tính từ な | Đọc chữ Hán · Chọn cách viết · Chữ → nghĩa |
 | Từ vựng | 916 | Danh từ · Động từ · Tính từ い · Tính từ な · Phó từ · Katakana | Từ → nghĩa · Nghĩa → từ · Cách đọc |
 | Ngữ pháp | 240 | Ngữ pháp N3 · Kính ngữ · Liên từ · Phó từ · Ngữ pháp N4 trong đề N3 | Điền vào chỗ trống · Mẫu → ý nghĩa · Ý nghĩa → mẫu |
 
@@ -1168,7 +1168,7 @@ trước khi luyện. Lựa chọn của từng phần được nhớ riêng.
 
 **Tiến độ học** (khối đầu trang): mỗi phần một dòng — thanh hai màu, số **đã thuộc / đang học /
 chưa học**, số mục đến hạn ôn, **nhịp học** (mục mới mỗi ngày) và **ngày dự kiến xong**; thêm dòng
-Tổng cho cả 1.524 mục, và phần "Chi tiết theo loại" cho phần đang chọn. Nút nhóm có ✓ khi mọi mục
+Tổng cho cả 1.523 mục, và phần "Chi tiết theo loại" cho phần đang chọn. Nút nhóm có ✓ khi mọi mục
 trong nhóm đã thuộc. Không có kho riêng: số liệu đọc từ lịch ôn — có thẻ là đã học, thẻ ở nấc 4
 (khoảng ôn 14 ngày) là đã thuộc. Nhịp học đo bằng nhật ký nhỏ (`jp-practice:n3-exam-started`, số
 mục đã bắt đầu theo ngày, giữ 60 ngày) so hôm nay với ngày cũ nhất trong 14 ngày gần nhất, nên cần
