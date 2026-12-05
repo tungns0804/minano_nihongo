@@ -220,12 +220,59 @@ function memoryRecap(item: N3Item): RecapItem[] {
  * Từ có chữ Hán: âm Hán Việt. Ngữ pháp: thứ còn thiếu ở đề — nghĩa của mẫu khi đề là câu
  * khoét, câu ví dụ khi đề là mẫu, lời dịch câu ví dụ khi đề là nghĩa.
  */
-function extraHintOf(item: N3Item, mode: ExerciseMode): { text: string; japanese: boolean } | null {
+function extraHintOf(
+  item: N3Item,
+  mode: ExerciseMode,
+  exampleShown: boolean,
+): { text: string; japanese: boolean } | null {
   if (mode === 'n3g-blank') return { text: item.meaning, japanese: false };
-  if (mode === 'n3g-meaning') return item.exampleJp ? { text: item.exampleJp, japanese: true } : null;
+  // Câu ví dụ đã đứng trên đề thì nhắc lại ở dòng gợi ý là thừa.
+  if (mode === 'n3g-meaning') return item.exampleJp && !exampleShown ? { text: item.exampleJp, japanese: true } : null;
   if (mode === 'n3g-pattern') return item.exampleVi ? { text: item.exampleVi, japanese: false } : null;
   const hanViet = n3MemoryTip(item).hanViet;
   return hanViet ? { text: hanViet, japanese: false } : null;
+}
+
+/**
+ * Dạng bài mà đáp án là chính chữ / mẫu nằm trong câu ví dụ: hiện câu thì phải khoét chỗ đó
+ * đi, không thì câu ví dụ đọc thẳng ra đáp án.
+ */
+const MASKED_MODES: ReadonlySet<ExerciseMode> = new Set(['n3k-writing', 'n3v-word', 'n3g-pattern']);
+
+/**
+ * Đoạn của câu ví dụ là chính từ đang hỏi. Động từ, tính từ trong câu thường đã chia
+ * (包む → 包んだ), nên lùi dần từ cả từ về phần đầu — đoạn đầu ngắn nhất được nhận phải có
+ * chữ Hán hoặc dài từ hai chữ, kẻo một chữ kana như "の" khớp bừa. Mẫu ngữ pháp thì lấy
+ * đúng đoạn đã khoét (`blank.target`).
+ */
+function wordInSentence(item: N3Item): { at: number; length: number } | null {
+  const sentence = item.exampleJp;
+  if (item.part === 'grammar') {
+    return item.blank ? { at: item.blank.before.length, length: item.blank.target.length } : null;
+  }
+  for (let length = item.word.length; length >= 1; length--) {
+    const head = item.word.slice(0, length);
+    if (length < 2 && !/[一-鿿]/.test(head)) break;
+    const at = sentence.indexOf(head);
+    if (at >= 0) return { at, length };
+  }
+  return null;
+}
+
+/**
+ * Câu ví dụ hiện trên đề (cú pháp của `RubyText`): từ đang hỏi gạch chân 〈…〉 để đoán nghĩa
+ * từ ngữ cảnh; dạng hỏi ra chính từ đó thì mọi chỗ có từ ấy thành（　　）. null khi không tìm được từ
+ * trong câu mà lại phải khoét — thà không hiện còn hơn lộ đáp án.
+ */
+function examplePassage(item: N3Item, mode: ExerciseMode): string | null {
+  const sentence = item.exampleJp;
+  if (!sentence || mode === 'n3g-blank') return null;
+  const found = wordInSentence(item);
+  if (!found) return MASKED_MODES.has(mode) ? null : sentence;
+  const word = sentence.slice(found.at, found.at + found.length);
+  // Khoét MỌI chỗ từ xuất hiện: 歯が痛いので歯医者へ… chỉ khoét chỗ đầu thì chữ thứ hai lộ đáp án.
+  if (MASKED_MODES.has(mode)) return sentence.split(word).join('〈（　　）〉');
+  return `${sentence.slice(0, found.at)}〈${word}〉${sentence.slice(found.at + found.length)}`;
 }
 
 /** Ký hiệu chỗ đặt từ trong mẫu — người gõ không gõ chúng. Cùng bảng với `n3-exam.ts`. */
@@ -279,7 +326,8 @@ function questionOf(item: N3Item, mode: ExerciseMode, config: PracticeConfig): P
   const choices = typing ? [] : shuffle([correctAnswer, ...distractorsOf(item, mode, spec)]);
   const blank = mode === 'n3g-blank' ? item.blank : null;
   const baseHint = spec.hint?.(item) ?? null;
-  const extra = config.showHanViet ? extraHintOf(item, mode) : null;
+  const passage = config.showExample ? examplePassage(item, mode) : null;
+  const extra = config.showHanViet ? extraHintOf(item, mode, passage !== null) : null;
   const hint = [baseHint, extra?.text].filter(Boolean).join(' · ') || null;
 
   return makeQuestion({
@@ -309,6 +357,10 @@ function questionOf(item: N3Item, mode: ExerciseMode, config: PracticeConfig): P
     maxWrongAttempts: limitAttempts(config.maxWrongAttempts, config.answerMode, choices.length),
     // Câu điền chỗ trống vẽ chỗ trống gạch chân như đề thi, và phần phản hồi hiện lại câu
     // đã điền với đoạn vừa khoét được gạch chân.
+    //
+    // Câu khác: khi bật "câu ví dụ", câu ví dụ đứng trên đề trong khung đoạn văn của câu đề thi.
+    // Đề lúc ấy vẽ qua `RubyText` — chữ thường của dữ liệu không có ký hiệu của cú pháp đó
+    // (`npm run verify:n3-exam` soát).
     exam: blank
       ? {
           prompt: `${blank.before}〈（　　）〉${blank.after}`,
@@ -316,7 +368,15 @@ function questionOf(item: N3Item, mode: ExerciseMode, config: PracticeConfig): P
           passage: null,
           complete: `${blank.before}〈${blank.target}〉${blank.after}`,
         }
-      : null,
+      : passage
+        ? {
+            prompt: spec.prompt(item),
+            markupChoices: false,
+            passage,
+            passageLabelKey: 'n3exam.passage',
+            complete: null,
+          }
+        : null,
   });
 }
 

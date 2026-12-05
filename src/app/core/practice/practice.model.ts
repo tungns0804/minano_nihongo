@@ -294,6 +294,10 @@ export interface PracticeConfig {
   /** Hiện furigana trên chữ Hán của câu hỏi tiếng Nhật. */
   showFurigana: boolean;
 
+  // --- Riêng tab Luyện thi N3 ---
+  /** Hiện câu ví dụ tiếng Nhật kèm câu hỏi, để đoán từ ngữ cảnh. */
+  showExample: boolean;
+
   // --- Riêng bài động từ ---
   verbMode: VerbPracticeMode;
   /** Các thể được đem ra hỏi; nhiều thể thì trộn lẫn trong một phiên. */
@@ -371,6 +375,7 @@ export function practiceConfig(
     showImages: true,
     showGrammarHint: false,
     showFurigana: false,
+    showExample: false,
     verbMode: 'masu-to-form',
     verbForms: [],
     exercise: null,
@@ -500,6 +505,11 @@ export interface ExamExtras {
   markupChoices: boolean;
   /** Cả đoạn văn của câu điền đoạn văn, chỗ đang hỏi gạch chân; null với câu khác. */
   passage: string | null;
+  /**
+   * Nhãn của khung `passage`; không có thì là "Đoạn văn". Tab Luyện thi N3 dùng khung này
+   * cho câu ví dụ của từ đang hỏi ("Câu ví dụ").
+   */
+  passageLabelKey?: MessageKey;
   /** Câu đã điền đáp án, hiện ở phần phản hồi; null với câu không có chỗ trống. */
   complete: string | null;
 }

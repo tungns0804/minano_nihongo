@@ -194,6 +194,13 @@
         <span class="label">{{ t('n3exam.option.hintTitle') }}</span>
         <div class="options">
           <label class="checkbox">
+            <input type="checkbox" [checked]="showExample()" (change)="toggleShowExample($event)" />
+            <span>
+              <strong>{{ t('n3exam.option.example') }}</strong>
+              <span class="hint">{{ t('n3exam.option.exampleDesc') }}</span>
+            </span>
+          </label>
+          <label class="checkbox">
             <input type="checkbox" [checked]="showHint()" (change)="toggleHint($event)" />
             <span>
               <strong>{{ isGrammar() ? t('n3exam.option.hint') : t('lesson.option.showHanViet') }}</strong>

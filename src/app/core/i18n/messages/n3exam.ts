@@ -138,6 +138,12 @@ export const N3EXAM_MESSAGES = {
   'n3exam.answerPrompt.word': { vi: 'Nhập từ bằng chữ Hán', ja: '漢字で入力' },
   'n3exam.answerPrompt.pattern': { vi: 'Nhập mẫu ngữ pháp (không cần ～)', ja: '文型を入力（～は不要）' },
   'n3exam.option.hintTitle': { vi: 'Gợi ý', ja: 'ヒント' },
+  'n3exam.option.example': { vi: 'Hiện câu ví dụ tiếng Nhật kèm câu hỏi', ja: '問題と一緒に例文を表示' },
+  'n3exam.option.exampleDesc': {
+    vi: 'Đoán từ ngữ cảnh: từ hay mẫu đang hỏi được gạch chân trong câu; dạng hỏi ra chữ / từ / mẫu thì chỗ đó để trống. Lời dịch chỉ hiện sau khi trả lời.',
+    ja: '文脈から推測：問われている語・文型に下線。語・文型を答える問題ではその部分を空欄に。訳は解答後に表示。',
+  },
+  'n3exam.passage': { vi: 'Câu ví dụ', ja: '例文' },
   'n3exam.option.hint': { vi: 'Hiện gợi ý dưới câu hỏi', ja: '問題の下にヒントを表示' },
   'n3exam.option.hintDesc.word': {
     vi: 'Âm Hán Việt của cả từ hiện ngay dưới đề (駐車 → TRÚ XA). Chiết tự và từ dễ nhầm hiện sau khi trả lời. Tắt đi để tăng độ khó.',

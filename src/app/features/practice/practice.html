@@ -61,7 +61,7 @@
              dưới chỉ là câu chứa chỗ trống, để không phải dò lại cả đoạn mỗi câu. -->
         @if (q.exam?.passage; as passage) {
           <div class="exam-passage jp">
-            <span class="sentence-context-label">{{ t('practice.exam.passage') }}</span>
+            <span class="sentence-context-label">{{ t(q.exam?.passageLabelKey ?? 'practice.exam.passage') }}</span>
             <div><app-ruby [text]="passage" [underline]="true" [furigana]="showFurigana()" /></div>
           </div>
         }

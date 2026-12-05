@@ -7,8 +7,8 @@
  *
  *  - id mục không trùng, tra lại được theo id (id là khoá ★ và khoá lịch ôn);
  *  - mục nào cũng có chữ, nghĩa, câu ví dụ và lời dịch; cách đọc là kana;
- *  - câu ví dụ không chứa ký hiệu của cú pháp furigana ({ } [ ] |) — câu điền chỗ trống
- *    vẽ qua `RubyText`, ký hiệu lạc vào là vỡ câu;
+ *  - câu ví dụ, từ và nghĩa không chứa ký hiệu của cú pháp furigana ({ } [ ] | 〈 〉) — câu
+ *    điền chỗ trống và câu ví dụ trên đề vẽ qua `RubyText`, ký hiệu lạc vào là vỡ câu;
  *  - mỗi loại có ít nhất một nhóm, nhóm không vượt cỡ;
  *  - MỌI mục ở MỌI dạng bài hợp với nó đều gom đủ ba đáp án nhiễu khác chữ nhau, và không
  *    đáp án nhiễu nào "mâu thuẫn" với đáp án đúng (cùng cách đọc, cùng nghĩa, cùng mẫu);
@@ -47,7 +47,8 @@ const problems = [];
 const fail = (where, message) => problems.push(`${where}: ${message}`);
 
 const KANA_ONLY = /^[぀-ゟ゠-ヿー]+$/;
-const MARKUP = /[{}[\]|]/;
+// 〈〉 là dấu gạch chân của `RubyText`: câu ví dụ, từ và nghĩa đều có thể được vẽ qua nó.
+const MARKUP = /[{}[\]|〈〉]/;
 
 /** Giá trị đáp án của một mục theo dạng bài — cùng bảng với `n3-exam-questions.ts`. */
 const ANSWER = {
@@ -77,7 +78,9 @@ for (const part of N3_PARTS) {
     for (const field of ['word', 'meaning', 'exampleJp', 'exampleVi']) {
       if (!item[field]?.trim()) fail(where, `thiếu ${field}`);
     }
-    if (MARKUP.test(item.exampleJp) || MARKUP.test(item.word)) fail(where, `có ký hiệu cú pháp furigana — ${item.exampleJp}`);
+    if ([item.exampleJp, item.word, item.meaning].some((text) => MARKUP.test(text))) {
+      fail(where, `có ký hiệu cú pháp furigana — ${item.word} / ${item.meaning} / ${item.exampleJp}`);
+    }
     if (part !== 'grammar') {
       if (!item.reading) fail(where, 'thiếu cách đọc');
       else if (!KANA_ONLY.test(item.reading)) fail(where, `cách đọc không phải kana — ${item.reading}`);

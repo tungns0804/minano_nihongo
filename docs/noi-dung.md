@@ -1185,6 +1185,13 @@ V/N, gõ một vế của mẫu nhiều cách (～によって・により) cũn
 chỗ trống còn nhận đúng đoạn chữ trong câu (đã chia thể). Phiên Ôn tập hỏi thẻ `jk` / `jv` / `jg`
 theo cách trả lời đã chọn ở trang Ôn tập.
 
+**Câu ví dụ trên đề** (bật sẵn, tắt được ở mục "Gợi ý" của khung thiết lập, được nhớ; phiên
+Ôn tập luôn bật): câu ví dụ tiếng Nhật của mục đứng trên đề để đoán từ ngữ cảnh. Dạng hỏi cách đọc
+/ nghĩa gạch chân từ đang hỏi trong câu (động từ đã chia thì gạch phần đầu: 包んだ → 包); dạng hỏi
+ra chính chữ / từ / mẫu (chọn cách viết, nghĩa → từ, nghĩa → mẫu) thì khoét mọi chỗ có nó thành
+（　　）, và không hiện câu khi không tìm được chỗ để khoét (46 mẫu ngữ pháp, 5 từ). Lời dịch chỉ
+hiện sau khi trả lời.
+
 **Gợi ý nhớ** ([`n3-memory.ts`](../src/app/core/n3-exam/n3-memory.ts)) — dựng từ dữ liệu có sẵn,
 không viết tay: **âm Hán Việt** cả từ (規則 → QUY TẮC; chỉ ghép khi đủ âm từng chữ), **chiết tự**
 từng chữ theo bảng của khu Bộ thủ (規 QUY = 夫 PHU + 見 KIẾN, chữ bấm sang trang Kanji), và các mục

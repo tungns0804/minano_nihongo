@@ -310,7 +310,14 @@ function buildOne(
       return (
         n3exam.buildN3ExamQuestions(
           [item],
-          configOf({ lessonKind: 'exercise', exercise: n3exam.N3_EXAM_ID, exerciseMode, answerMode: options.answerMode }),
+          // Câu ví dụ trên đề như mặc định của chính tab.
+          configOf({
+            lessonKind: 'exercise',
+            exercise: n3exam.N3_EXAM_ID,
+            exerciseMode,
+            answerMode: options.answerMode,
+            showExample: true,
+          }),
         )[0] ?? null
       );
     }

@@ -88,6 +88,8 @@ interface Saved {
   showTips: boolean;
   /** Gợi ý dưới câu hỏi (âm Hán Việt / nghĩa của mẫu…) — nhớ để khỏi bật lại mỗi lần mở tab. */
   showHint: boolean;
+  /** Câu ví dụ tiếng Nhật kèm câu hỏi. Bật sẵn: đoán từ ngữ cảnh là cách học người dùng chọn. */
+  showExample: boolean;
 }
 
 function defaultChoice(part: N3Part): PartChoice {
@@ -119,6 +121,7 @@ function restore(): Saved {
     answerMode: raw?.answerMode === 'typing' ? 'typing' : 'choice',
     showTips: raw?.showTips === true,
     showHint: raw?.showHint === true,
+    showExample: raw?.showExample !== false,
   };
 }
 
@@ -178,6 +181,7 @@ export class N3Exam extends PracticeScreen {
   readonly hideMeaning = signal(this.saved.hideMeaning);
   readonly answerMode = signal<N3AnswerMode>(this.saved.answerMode);
   readonly showTips = signal(this.saved.showTips);
+  readonly showExample = signal(this.saved.showExample);
 
   private readonly review = inject(ReviewStore);
 
@@ -439,6 +443,11 @@ export class N3Exam extends PracticeScreen {
     this.save();
   }
 
+  toggleShowExample(event: Event): void {
+    this.showExample.set(checkedOf(event));
+    this.save();
+  }
+
   setAnswerMode(mode: N3AnswerMode): void {
     this.answerMode.set(mode);
     this.save();
@@ -464,6 +473,7 @@ export class N3Exam extends PracticeScreen {
       answerMode: this.answerMode(),
       showTips: this.showTips(),
       showHint: this.showHint(),
+      showExample: this.showExample(),
     } satisfies Saved);
   }
 
@@ -480,6 +490,7 @@ export class N3Exam extends PracticeScreen {
       ignoreDiacritics: this.ignoreDiacritics(),
       // Cờ "gợi ý dưới câu hỏi" của tab này — xem `extraHintOf` trong n3-exam-questions.ts.
       showHanViet: this.showHint(),
+      showExample: this.showExample(),
       exercise: N3_EXAM_ID,
       exerciseMode: this.mode(),
     });
