@@ -1,0 +1,355 @@
+/* Sơ đồ mẫu ngữ pháp — xem grammar-diagram.ts. Chỉ dùng biến màu chung nên tự theo
+   giao diện sáng / tối / giấy. */
+
+:host {
+  display: block;
+}
+
+.diagram {
+  margin: 0;
+  padding: var(--sp-4, 16px);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius);
+  background: var(--bg-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3, 12px);
+}
+
+.diagram-caption {
+  color: var(--text-muted);
+  font-size: var(--fs-sm);
+  line-height: 1.55;
+}
+
+.jp {
+  font-family: var(--font-jp);
+}
+
+.is-dim {
+  opacity: 0.42;
+}
+
+/* ── Mũi tên: ai → ai ───────────────────────────────────────────────── */
+
+.arrow-rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3, 12px);
+}
+
+.arrow-row {
+  display: grid;
+  grid-template-columns: minmax(84px, 140px) 1fr minmax(84px, 140px);
+  align-items: center;
+  gap: var(--sp-3, 12px);
+  padding: 6px;
+  border-radius: var(--radius-sm);
+}
+
+.arrow-row.is-active {
+  background: var(--accent-soft);
+}
+
+.who {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 10px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.who small {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.who.is-subject {
+  border-color: var(--accent);
+  border-width: 2.5px;
+  color: var(--accent);
+}
+
+.who.is-self {
+  border-style: dashed;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.arrow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+  text-align: center;
+}
+
+.arrow-jp {
+  font-size: 1.02rem;
+  font-weight: 600;
+}
+
+.arrow-vi {
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+/* Thân mũi tên là một vạch, đầu mũi tên là tam giác vẽ bằng viền. */
+.arrow-line {
+  position: relative;
+  width: 100%;
+  height: 3px;
+  background: var(--text-muted);
+  border-radius: 2px;
+}
+
+.arrow-line::after {
+  content: '';
+  position: absolute;
+  right: -2px;
+  top: 50%;
+  transform: translateY(-50%);
+  border-left: 11px solid var(--text-muted);
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+}
+
+.arrow-row.is-active .arrow-line,
+.arrow-row.is-active .arrow-line::after {
+  background: var(--accent);
+  border-left-color: var(--accent);
+}
+
+.arrow-row.is-active .arrow-line::after {
+  background: transparent;
+}
+
+/* ── Trục thời gian ─────────────────────────────────────────────────── */
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  gap: var(--sp-2, 8px);
+  position: relative;
+}
+
+/* Vạch ngang nối các mốc, chạy qua giữa các chấm. */
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  top: 34px;
+  height: 3px;
+  background: var(--border-strong);
+}
+
+.step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 0 4px 6px;
+  text-align: center;
+}
+
+.step-when {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--text-muted);
+  min-height: 1.4em;
+}
+
+.step-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  border: 3px solid var(--border-strong);
+  z-index: 1;
+}
+
+.step-jp {
+  font-weight: 600;
+}
+
+.step-vi {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+.step.is-now {
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+}
+
+.step.is-now .step-dot {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.step.is-now .step-when,
+.step.is-now .step-jp {
+  color: var(--accent);
+}
+
+.step-tag {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--accent-text);
+  background: var(--accent);
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+}
+
+/* ── Ba vùng gần / xa ───────────────────────────────────────────────── */
+
+.zones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-2, 8px);
+}
+
+.zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 8px;
+  border-radius: var(--radius-sm);
+  text-align: center;
+}
+
+/* Càng xa người nói màu càng nhạt — nhìn là thấy khoảng cách. */
+.zone-0 {
+  background: var(--accent-soft);
+  border: 2px solid var(--accent);
+}
+
+.zone-1 {
+  background: var(--brand-soft);
+  border: 2px solid var(--brand);
+}
+
+.zone-2 {
+  background: var(--bg-elevated);
+  border: 2px dashed var(--border-strong);
+}
+
+.zone-who {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.zone-jp {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.zone-vi {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+/* ── Kính ngữ: nâng / ngang / hạ ────────────────────────────────────── */
+
+.levels {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2, 8px);
+}
+
+.level {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3, 12px);
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  border: 1.5px solid var(--border);
+}
+
+.level-arrow {
+  font-size: 1.2rem;
+  width: 1.5em;
+  text-align: center;
+}
+
+.level-up .level-arrow {
+  color: var(--brand);
+}
+
+.level-down .level-arrow {
+  color: var(--danger);
+}
+
+.level-flat .level-arrow {
+  color: var(--text-muted);
+}
+
+.level-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.level-vi {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+/* Màn hẹp: mũi tên xếp dọc, trục thời gian thành cột, ba vùng vẫn ba cột nhưng nhỏ chữ. */
+@media (max-width: 560px) {
+  .arrow-row {
+    grid-template-columns: 1fr;
+  }
+
+  .arrow-line {
+    width: 3px;
+    height: 22px;
+  }
+
+  .arrow-line::after {
+    right: auto;
+    left: 50%;
+    top: auto;
+    bottom: -4px;
+    transform: translateX(-50%);
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-top: 11px solid var(--text-muted);
+    border-bottom: 0;
+  }
+
+  .arrow-row.is-active .arrow-line::after {
+    border-left-color: transparent;
+    border-top-color: var(--accent);
+  }
+
+  .timeline {
+    grid-auto-flow: row;
+  }
+
+  .timeline::before {
+    display: none;
+  }
+
+  .zone-jp {
+    font-size: 1.1rem;
+  }
+}

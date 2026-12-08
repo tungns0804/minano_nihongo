@@ -2,6 +2,8 @@ import { ChangeDetectionStrategy, Component, computed, input } from '@angular/co
 import { NgTemplateOutlet } from '@angular/common';
 
 import { exampleParts } from '../core/japanese/example-highlight';
+import { markRanges, structureCores } from '../core/japanese/grammar-marks';
+import type { MarkRange } from '../core/japanese/grammar-marks';
 import { RubySegment, kanaText, plainText, rubySegments, writtenSegments } from '../core/translation/markup';
 
 interface Piece extends RubySegment {
@@ -39,21 +41,28 @@ function underlined(segments: readonly RubySegment[]): Piece[] {
 }
 
 /**
- * Gom các mảnh thành khúc tô / không tô quanh từ `word` (viết theo cùng cú pháp với câu).
+ * Gom các mảnh thành khúc tô / không tô quanh từ `word` (viết theo cùng cú pháp với câu),
+ * hoặc quanh các khúc của mẫu ngữ pháp `pattern`.
  *
  * Tìm trên chữ hiển thị của cả câu (xem `core/japanese/example-highlight.ts`), rồi cắt
  * lại theo mảnh. Chữ có furigana thì không cắt đôi được — chạm vào phần được tô là tô
  * cả chữ. Các mảnh được tô gom chung một <mark> để nền tô liền một dải, không đứt
  * khúc ở chỗ giao giữa chữ Hán và kana.
  */
-function markRuns(pieces: Piece[], word: string | null): Run[] {
-  const parts = word ? exampleParts(pieces.map((p) => p.base).join(''), plainText(word), kanaText(word)) : null;
-  if (!parts) return [{ marked: false, pieces }];
+function markRuns(pieces: Piece[], word: string | null, pattern: readonly string[] | null): Run[] {
+  const text = pieces.map((p) => p.base).join('');
+  let ranges: MarkRange[] = [];
+  if (pattern) {
+    ranges = markRanges(text, structureCores(pattern));
+  } else if (word) {
+    const parts = exampleParts(text, plainText(word), kanaText(word));
+    if (parts) ranges = [{ start: parts[0].length, end: parts[0].length + parts[1].length }];
+  }
+  if (ranges.length === 0) return [{ marked: false, pieces }];
 
-  const start = parts[0].length;
-  const end = start + parts[1].length;
   const runs: Run[] = [];
   const push = (marked: boolean, piece: Piece) => {
+    if (!piece.base) return;
     const last = runs.at(-1);
     if (last && last.marked === marked) last.pieces.push(piece);
     else runs.push({ marked, pieces: [piece] });
@@ -62,17 +71,25 @@ function markRuns(pieces: Piece[], word: string | null): Run[] {
   let at = 0;
   for (const piece of pieces) {
     const from = at;
-    at += piece.base.length;
-    if (at <= start || from >= end) {
+    const to = at + piece.base.length;
+    at = to;
+    const hits = ranges.filter((r) => r.start < to && r.end > from);
+    if (hits.length === 0) {
       push(false, piece);
     } else if (piece.reading !== null) {
       push(true, piece);
     } else {
-      const cutStart = Math.max(start - from, 0);
-      const cutEnd = Math.min(end - from, piece.base.length);
-      if (cutStart > 0) push(false, { ...piece, base: piece.base.slice(0, cutStart) });
-      push(true, { ...piece, base: piece.base.slice(cutStart, cutEnd) });
-      if (cutEnd < piece.base.length) push(false, { ...piece, base: piece.base.slice(cutEnd) });
+      // Một mảnh chữ thường có thể chứa nhiều khúc tô ("{私|わたし}は {山田|やまだ}さんに…" —
+      // は và に cùng nằm trong các mảnh chữ thường xen giữa chữ Hán).
+      let cursor = 0;
+      for (const hit of hits) {
+        const cutStart = Math.max(hit.start - from, 0);
+        const cutEnd = Math.min(hit.end - from, piece.base.length);
+        push(false, { ...piece, base: piece.base.slice(cursor, cutStart) });
+        push(true, { ...piece, base: piece.base.slice(cutStart, cutEnd) });
+        cursor = cutEnd;
+      }
+      push(false, { ...piece, base: piece.base.slice(cursor) });
     }
   }
   return runs;
@@ -122,12 +139,17 @@ export class RubyText {
   readonly underline = input(false);
   /** Từ cần tô trong câu, viết theo cùng cú pháp (`{首|くび}`); null là không tô gì. */
   readonly highlight = input<string | null>(null);
+  /**
+   * Công thức của mẫu ngữ pháp mà câu này minh hoạ ("V て ください"); có thì tô phần chữ Nhật
+   * của công thức trong câu — xem `core/japanese/grammar-marks.ts`. Thắng `highlight`.
+   */
+  readonly pattern = input<readonly string[] | null>(null);
 
   readonly runs = computed<Run[]>(() => {
     const segments = this.written() ? writtenSegments(this.text()) : rubySegments(this.text());
     const pieces = this.underline()
       ? underlined(segments)
       : segments.map((segment) => ({ ...segment, underline: false }));
-    return markRuns(pieces, this.highlight());
+    return markRuns(pieces, this.highlight(), this.pattern());
   });
 }

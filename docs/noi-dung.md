@@ -250,6 +250,24 @@ Vào tab **Ngữ pháp** → chọn một bài. Trang bài gồm hai phần:
 - **Cách dùng**, mỗi cách dùng kèm các câu ví dụ minh hoạ đúng cách dùng đó. Bấm ★ ở câu nào
   để đánh dấu câu hay quên.
 
+**Đọc nhanh.** Để hiểu một bài trong vài phút thay vì đọc hết từ trên xuống:
+
+- **Tóm tắt 30 giây** ở đầu trang: mỗi mẫu một công thức, một câu tóm tắt, một câu ví dụ và
+  lỗi hay gặp nhất (nếu có). Bấm vào mẫu nào để cuộn tới phần giải thích đầy đủ của mẫu đó.
+- **Công thức tô màu:** chỗ trống N (danh từ) xanh dương, V (động từ) đỏ, A (tính từ) cam;
+  phần chữ Nhật của mẫu — thứ phải nhớ — đậm màu xanh lá.
+- **Mẫu tô trong câu ví dụ:** phần ứng với công thức được tô cùng màu xanh lá (tự tìm từ công
+  thức, ~87% câu tô được; phần còn lại chủ yếu là câu đáp trong hội thoại). Tắt được bằng công
+  tắc "Tô mẫu trong câu ví dụ".
+- **Sơ đồ** cho 32 mẫu hay nhầm chiều hoặc thời điểm: cho / nhận (あげる・くれる・もらう, kể
+  cả て-form và kính ngữ bài 41), こそあど, ている / てある / ておく / てしまう, tự / tha động
+  từ, と / たら / ば, bị động, sai khiến, ba loại kính ngữ. Dữ liệu ở
+  `core/lessons/grammar-diagrams.ts`, gắn theo tiêu đề mẫu.
+- **Kiểm tra nhanh** dưới mỗi mẫu: ba câu ví dụ khoét phần mẫu, chọn phần còn thiếu trong các
+  mẫu khác của cùng bài. Không vào lịch ôn.
+
+`npm run verify:grammar-visual` soát cả năm phần trên cho đủ 50 bài.
+
 **2. Luyện viết câu theo mẫu.** Gõ tay cả câu, hai chiều:
 
 | Chiều | Câu hỏi | Đáp án |

@@ -54,4 +54,37 @@ export const GRAMMAR_MESSAGES = {
   'grammar.recap.pattern': { vi: 'Mẫu ngữ pháp', ja: '文型' },
   'grammar.recap.usage': { vi: 'Cách dùng', ja: '使い方' },
   'grammar.recap.note': { vi: 'Ghi chú', ja: 'メモ' },
+
+  // ── Đọc nhanh: tóm tắt, màu công thức, sơ đồ, kiểm tra nhanh ───────────
+  'grammar.quick.title': { vi: 'Tóm tắt 30 giây', ja: '30秒まとめ' },
+  'grammar.quick.desc': {
+    vi: 'Đọc bảng này trước: mỗi mẫu một công thức và một câu ví dụ. Chỗ nào chưa hiểu thì bấm vào mẫu để xem giải thích đầy đủ.',
+    ja: 'まずこの表を読みましょう。文型ごとに接続と例文が一つずつあります。分からないところは文型を押すと詳しい解説へ移動します。',
+  },
+  'grammar.quick.open': { vi: 'Xem chi tiết ↓', ja: '詳しく ↓' },
+  'grammar.quick.warn': { vi: 'Dễ sai', ja: '注意' },
+  'grammar.legend.title': { vi: 'Cách đọc màu', ja: '色の見方' },
+  'grammar.legend.noun': { vi: 'N danh từ', ja: 'N 名詞' },
+  'grammar.legend.verb': { vi: 'V động từ', ja: 'V 動詞' },
+  'grammar.legend.adj': { vi: 'A tính từ', ja: 'A 形容詞' },
+  'grammar.legend.jp': {
+    vi: 'Chữ xanh đậm: phần của mẫu cần nhớ — cũng là phần tô xanh trong câu ví dụ',
+    ja: '緑の太字：覚えるべき文型の部分（例文でも同じ色で表示）',
+  },
+  'grammar.legend.toggle': { vi: 'Tô mẫu trong câu ví dụ', ja: '例文の文型を色付け' },
+  'grammar.diagram': { vi: 'Sơ đồ', ja: '図解' },
+  'grammar.diagram.subject': { vi: 'chủ ngữ', ja: '主語' },
+  'grammar.diagram.self': { vi: 'tự xảy ra', ja: '自然に' },
+  'grammar.diagram.now': { vi: 'câu đang học', ja: 'この文型' },
+  'grammar.check.title': { vi: 'Kiểm tra nhanh', ja: 'ミニテスト' },
+  'grammar.check.desc': {
+    vi: 'Chọn phần còn thiếu cho đúng mẫu vừa học.',
+    ja: '空欄に入る文型を選びましょう。',
+  },
+  'grammar.check.question': { vi: 'Câu {n}/{total}', ja: '{n}/{total}問' },
+  'grammar.check.right': { vi: 'Đúng rồi!', ja: '正解！' },
+  'grammar.check.wrong': { vi: 'Chưa đúng — đáp án là: {answer}', ja: '不正解 — 正解：{answer}' },
+  'grammar.check.next': { vi: 'Câu tiếp →', ja: '次へ →' },
+  'grammar.check.again': { vi: 'Làm lại', ja: 'もう一度' },
+  'grammar.check.score': { vi: 'Đúng {right}/{total} câu', ja: '{total}問中 {right}問正解' },
 } as const satisfies Record<string, Entry>;

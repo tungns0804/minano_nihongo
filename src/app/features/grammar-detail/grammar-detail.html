@@ -67,13 +67,71 @@
       }
 
       <!-- Một công tắc cho cả trang và phiên luyện: tắt furigana là tự đọc chữ Hán. -->
-      <label class="checkbox furigana-toggle">
-        <input type="checkbox" [checked]="showFurigana()" (change)="toggleFurigana($event)" />
-        <span>
-          <strong>{{ t('translate.option.furigana') }}</strong>
-          <span class="hint"><app-t key="translate.option.furiganaHint" block /></span>
-        </span>
-      </label>
+      <div class="page-toggles">
+        <label class="checkbox furigana-toggle">
+          <input type="checkbox" [checked]="showFurigana()" (change)="toggleFurigana($event)" />
+          <span>
+            <strong>{{ t('translate.option.furigana') }}</strong>
+            <span class="hint"><app-t key="translate.option.furiganaHint" block /></span>
+          </span>
+        </label>
+        <label class="checkbox furigana-toggle">
+          <input type="checkbox" [checked]="showPattern()" (change)="togglePattern($event)" />
+          <span>
+            <strong>{{ t('grammar.legend.toggle') }}</strong>
+            <span class="hint">{{ t('grammar.legend.jp') }}</span>
+          </span>
+        </label>
+      </div>
+
+      <!-- ── Tóm tắt 30 giây: đọc trước, chưa hiểu mẫu nào mới cuộn xuống mẫu đó ── -->
+      <section class="card quick-card" [attr.aria-label]="t('grammar.quick.title')">
+        <div class="card-body stack" style="gap: 14px">
+          <div class="stack" style="gap: 4px">
+            <h2 class="quick-title">⚡ {{ t('grammar.quick.title') }}</h2>
+            <p class="muted small">{{ t('grammar.quick.desc') }}</p>
+          </div>
+
+          <div class="legend" [attr.aria-label]="t('grammar.legend.title')">
+            <span class="legend-chip st-noun">{{ t('grammar.legend.noun') }}</span>
+            <span class="legend-chip st-verb">{{ t('grammar.legend.verb') }}</span>
+            <span class="legend-chip st-adj">{{ t('grammar.legend.adj') }}</span>
+            <span class="legend-text"><mark class="example-word jp">ください</mark> {{ t('grammar.legend.jp') }}</span>
+          </div>
+
+          <ol class="quick-list">
+            @for (point of points(); track point.id; let index = $index) {
+              <li class="quick-item">
+                <button type="button" class="quick-head" (click)="scrollToPoint(point.id)">
+                  <span class="point-index" aria-hidden="true">{{ index + 1 }}</span>
+                  <span class="jp quick-name">{{ point.title }}</span>
+                  <span class="quick-open">{{ t('grammar.quick.open') }}</span>
+                </button>
+                <div class="quick-body">
+                  @for (structure of point.structures.slice(0, 2); track $index) {
+                    <div class="quick-structure jp"><app-grammar-structure [text]="structure" /></div>
+                  }
+                  @if (point.summary) {
+                    <p class="quick-summary">{{ point.summary }}</p>
+                  }
+                  @if (firstExample(point); as example) {
+                    <p class="quick-example">
+                      <span class="jp"><app-ruby [text]="example.japanese" [furigana]="showFurigana()" [pattern]="patternOf(point)" /></span>
+                      <span class="muted"> — {{ example.vietnamese }}</span>
+                    </p>
+                  }
+                  @if (point.notes.length > 0) {
+                    <p class="quick-warn">
+                      <strong>⚠ {{ t('grammar.quick.warn') }}:</strong>
+                      <app-ideas [items]="point.notes[0]" single="plain" [furigana]="showFurigana()" />
+                    </p>
+                  }
+                </div>
+              </li>
+            }
+          </ol>
+        </div>
+      </section>
 
       <!-- ── Lý thuyết: từng mẫu ngữ pháp một ────────────────────────────── -->
       @for (point of points(); track point.id; let index = $index) {
@@ -98,7 +156,7 @@
                      sẽ làm Angular ném lỗi trùng khoá. -->
                 <ul class="structure-list">
                   @for (structure of point.structures; track $index) {
-                    <li class="structure jp">{{ structure }}</li>
+                    <li class="structure jp"><app-grammar-structure [text]="structure" /></li>
                   }
                 </ul>
               </div>
@@ -108,6 +166,13 @@
               <div class="field">
                 <span class="label">{{ t('grammar.explanation') }}</span>
                 <app-ideas class="explain" [items]="point.explanation" [furigana]="showFurigana()" />
+              </div>
+            }
+
+            @if (diagramOf(point); as diagram) {
+              <div class="field">
+                <span class="label">{{ t('grammar.diagram') }}</span>
+                <app-grammar-diagram [diagram]="diagram" [furigana]="showFurigana()" />
               </div>
             }
 
@@ -174,7 +239,7 @@
                           ></button>
                           <div class="example-body">
                             <p class="example-jp jp">
-                              <app-ruby [text]="example.japanese" [furigana]="showFurigana()" />
+                              <app-ruby [text]="example.japanese" [furigana]="showFurigana()" [pattern]="patternOf(point)" />
                             </p>
                             @if (example.reading) {
                               <p class="example-reading jp faint small">{{ example.reading }}</p>
@@ -191,6 +256,8 @@
                 }
               </div>
             </div>
+
+            <app-grammar-check [point]="point" [lessonPoints]="points()" [furigana]="showFurigana()" />
           </div>
         </section>
       }

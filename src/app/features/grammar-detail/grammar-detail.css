@@ -233,3 +233,134 @@
   height: 260px;
   border-radius: var(--radius-lg);
 }
+
+/* --- Đọc nhanh: công tắc trang, chú giải màu, bảng "Tóm tắt 30 giây" --- */
+
+.page-toggles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-3) var(--sp-6, 24px);
+}
+
+.quick-card {
+  border-color: var(--accent);
+}
+
+.quick-title {
+  font-size: var(--fs-xl);
+}
+
+/* Cùng màu với `GrammarStructure` (shared/grammar-structure.ts) — chú giải phải khớp đúng
+   màu người học sẽ thấy trong công thức. */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  font-size: var(--fs-sm);
+}
+
+.legend-chip {
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.legend-chip.st-noun {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.legend-chip.st-verb {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.legend-chip.st-adj {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.legend-text {
+  color: var(--text-muted);
+}
+
+.quick-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quick-item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  overflow: hidden;
+}
+
+.quick-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.quick-head:hover .quick-open {
+  color: var(--accent);
+}
+
+.quick-name {
+  flex: 1;
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.quick-open {
+  flex-shrink: 0;
+  font-size: var(--fs-xs);
+  color: var(--text-faint);
+}
+
+.quick-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0 14px 12px 54px;
+}
+
+.quick-structure {
+  font-size: 1.05rem;
+}
+
+.quick-summary,
+.quick-example,
+.quick-warn {
+  margin: 0;
+  line-height: 1.7;
+}
+
+.quick-example .jp {
+  font-size: 1.05rem;
+}
+
+.quick-warn {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  font-size: var(--fs-sm);
+  color: var(--warning);
+}
+
+@media (max-width: 560px) {
+  .quick-body {
+    padding-left: 14px;
+  }
+}

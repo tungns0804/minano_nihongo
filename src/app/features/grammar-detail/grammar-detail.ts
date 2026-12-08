@@ -18,6 +18,8 @@ import {
   flattenGrammarExamples,
   shortLessonName,
 } from '../../core/lessons/vocabulary.model';
+import { GrammarDiagram, grammarDiagram } from '../../core/lessons/grammar-diagrams';
+import type { GrammarExample } from '../../core/lessons/vocabulary.model';
 import { buildQuestions } from '../../core/practice/build-questions';
 import { PATH, idOfSlug } from '../../core/paths';
 import { PracticeScreen } from '../../core/screens/practice-screen';
@@ -27,7 +29,13 @@ import { StarButton } from '../../shared/star-button';
 import { PracticeSetup } from '../../shared/practice-setup';
 import { LessonPager } from '../../shared/lesson-pager';
 import { RubyText } from '../../shared/ruby-text';
+import { GrammarCheck } from '../../shared/grammar-check';
+import { GrammarDiagramView } from '../../shared/grammar-diagram';
+import { GrammarStructure } from '../../shared/grammar-structure';
+import { readJson, writeJson } from '../../core/services/local-storage';
 import { checkedOf } from '../../core/utils/dom-events';
+
+const PATTERN_KEY = 'jp-practice:grammar-show-pattern';
 
 /**
  * Trang một bài ngữ pháp: phần lý thuyết (công thức, giải thích, bảng biến đổi,
@@ -44,10 +52,26 @@ import { checkedOf } from '../../core/utils/dom-events';
  *
  * Khung thiết lập và khối ★ đến từ `PracticeScreen`. Không có ô tìm: cả trang là
  * lý thuyết để đọc từ trên xuống, không phải bảng để tra.
+ *
+ * Để hiểu nhanh: bảng "Tóm tắt 30 giây" ở đầu trang (mỗi mẫu một công thức + một câu),
+ * công thức tô màu theo vai trò (`GrammarStructure`), phần mẫu tô xanh trong câu ví dụ
+ * (`RubyText.pattern`), sơ đồ cho các mẫu hay nhầm chiều / thời điểm (`GrammarDiagramView`)
+ * và ba câu "Kiểm tra nhanh" dưới mỗi mẫu (`GrammarCheck`).
  */
 @Component({
   selector: 'app-grammar-detail',
-  imports: [IdeaList, LessonPager, PracticeSetup, RouterLink, RubyText, StarButton, T],
+  imports: [
+    GrammarCheck,
+    GrammarDiagramView,
+    GrammarStructure,
+    IdeaList,
+    LessonPager,
+    PracticeSetup,
+    RouterLink,
+    RubyText,
+    StarButton,
+    T,
+  ],
   templateUrl: './grammar-detail.html',
   styleUrl: './grammar-detail.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -78,6 +102,32 @@ export class GrammarDetail extends PracticeScreen {
 
   toggleFurigana(event: Event): void {
     this.showFurigana.set(checkedOf(event));
+  }
+
+  /**
+   * Tô phần mẫu ngữ pháp trong câu ví dụ. Bật sẵn và nhớ giữa các bài: người đã quen mẫu
+   * muốn tự tìm ra nó trong câu thì tắt đi một lần là xong.
+   */
+  readonly showPattern = signal(readJson<boolean>(PATTERN_KEY, true) !== false);
+
+  togglePattern(event: Event): void {
+    this.showPattern.set(checkedOf(event));
+    writeJson(PATTERN_KEY, this.showPattern());
+  }
+
+  /** Công thức để tô trong câu ví dụ của mẫu — null khi đã tắt tô. */
+  patternOf(point: GrammarPoint): readonly string[] | null {
+    return this.showPattern() ? point.structures : null;
+  }
+
+  /** Câu ví dụ đầu tiên của mẫu, cho bảng "Tóm tắt 30 giây". */
+  firstExample(point: GrammarPoint): GrammarExample | null {
+    return point.usages[0]?.examples[0] ?? null;
+  }
+
+  /** Sơ đồ của mẫu (`core/lessons/grammar-diagrams.ts`); phần lớn mẫu không có. */
+  diagramOf(point: GrammarPoint): GrammarDiagram | null {
+    return grammarDiagram(this.lessonId(), point.title);
   }
 
   /** Gõ cả câu là luyện thật; trắc nghiệm để ôn nhanh khi đã quen mẫu. */

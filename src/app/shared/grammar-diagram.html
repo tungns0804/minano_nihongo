@@ -1,0 +1,70 @@
+<figure class="diagram" [attr.aria-label]="t('grammar.diagram')">
+  @let d = diagram();
+  @if (d.kind === 'arrows') {
+    <div class="arrow-rows">
+      @for (row of d.rows; track $index) {
+        <div class="arrow-row" [class.is-dim]="dimmed($index, d.active)" [class.is-active]="d.active === $index">
+          <span class="who" [class.is-subject]="row.subject === 'from'">
+            {{ row.from }}
+            @if (row.subject === 'from') {
+              <small>{{ t('grammar.diagram.subject') }}</small>
+            }
+          </span>
+          <span class="arrow">
+            <span class="arrow-jp jp"><app-ruby [text]="row.jp" [furigana]="furigana()" /></span>
+            <span class="arrow-line" aria-hidden="true"></span>
+            <span class="arrow-vi">{{ row.vi }}</span>
+          </span>
+          @if (row.to !== null) {
+            <span class="who" [class.is-subject]="row.subject === 'to'">
+              {{ row.to }}
+              @if (row.subject === 'to') {
+                <small>{{ t('grammar.diagram.subject') }}</small>
+              }
+            </span>
+          } @else {
+            <span class="who is-self">↻ {{ t('grammar.diagram.self') }}</span>
+          }
+        </div>
+      }
+    </div>
+  } @else if (d.kind === 'timeline') {
+    <ol class="timeline">
+      @for (step of d.steps; track $index) {
+        <li class="step" [class.is-now]="step.now">
+          <span class="step-when">{{ step.when }}</span>
+          <span class="step-dot" aria-hidden="true"></span>
+          <span class="step-jp jp"><app-ruby [text]="step.jp" [furigana]="furigana()" /></span>
+          <span class="step-vi">{{ step.vi }}</span>
+          @if (step.now) {
+            <span class="step-tag">{{ t('grammar.diagram.now') }}</span>
+          }
+        </li>
+      }
+    </ol>
+  } @else if (d.kind === 'zones') {
+    <div class="zones">
+      @for (zone of d.zones; track $index) {
+        <div [class]="'zone zone-' + $index">
+          <span class="zone-who">{{ zone.who }}</span>
+          <span class="zone-jp jp"><app-ruby [text]="zone.jp" [furigana]="furigana()" /></span>
+          <span class="zone-vi">{{ zone.vi }}</span>
+        </div>
+      }
+    </div>
+  } @else {
+    <div class="levels">
+      @for (row of d.rows; track $index) {
+        <div [class]="'level level-' + row.dir" [class.is-dim]="dimmed($index, d.active)">
+          <span class="level-arrow" aria-hidden="true">{{ row.dir === 'up' ? '▲' : row.dir === 'down' ? '▼' : '▶' }}</span>
+          <span class="level-body">
+            <strong>{{ row.name }}</strong>
+            <span class="jp"><app-ruby [text]="row.jp" [furigana]="furigana()" /></span>
+            <span class="level-vi">{{ row.vi }}</span>
+          </span>
+        </div>
+      }
+    </div>
+  }
+  <figcaption class="diagram-caption">{{ d.caption }}</figcaption>
+</figure>

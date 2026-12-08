@@ -1,0 +1,98 @@
+:host {
+  display: block;
+}
+
+.check {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-subtle);
+}
+
+.check summary {
+  cursor: pointer;
+  padding: 10px 14px;
+  font-weight: 650;
+}
+
+.check summary .muted {
+  font-weight: 450;
+  font-size: var(--fs-sm);
+}
+
+.check-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 4px 14px 14px;
+}
+
+.check-count {
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.check-prompt {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 2.1;
+}
+
+.check-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.check-choice {
+  min-width: 72px;
+  padding: 8px 16px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.check-choice:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+.check-choice:disabled {
+  cursor: default;
+}
+
+.check-choice.is-right {
+  border-color: var(--success-border);
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.check-choice.is-wrong {
+  border-color: var(--danger-border);
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.check-feedback {
+  margin: 0;
+  font-weight: 700;
+  color: var(--danger);
+}
+
+.check-feedback.is-right {
+  color: var(--success);
+}
+
+.jp {
+  font-family: var(--font-jp);
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.small {
+  font-size: var(--fs-sm);
+}
