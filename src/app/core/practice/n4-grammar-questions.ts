@@ -443,7 +443,7 @@ const STEP_KEY: Readonly<Record<number, MessageKey>> = {
  * Lộ trình: đi lần lượt từng MỤC theo thứ tự tài liệu, mỗi mục đi đủ năm bậc rồi mới
  * sang mục sau.
  *
- * Theo mục chứ không theo bậc (bậc 1 của cả 49 mục, rồi bậc 2…): đi theo bậc thì tới
+ * Theo mục chứ không theo bậc (bậc 1 của cả 65 mục, rồi bậc 2…): đi theo bậc thì tới
  * lúc sắp xếp câu của ～ながら, người học đã qua hơn trăm câu của các mẫu khác và quên
  * mất nghĩa vừa ôn. Đi theo mục thì phiên cắt theo số câu ("20 câu") cũng thành một
  * chặng học trọn vẹn, và "học tiếp cụm sau" ở màn kết quả là sang chặng kế.

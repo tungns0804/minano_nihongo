@@ -4,7 +4,8 @@
  * Giữ đúng thứ tự, cách chia mục và lời giải thích của tài liệu. Những chỗ sửa so với
  * bản gốc chỉ là lỗi gõ hiển nhiên (chữ thừa, thiếu chữ, sai cách đọc) và vài bản dịch
  * nói ngược câu tiếng Nhật đi kèm — mỗi chỗ đều có ghi chú ngay tại dòng đó.
- * Mục 50 (trợ từ で) là mục thêm ngoài tài liệu, nguồn ghi ngay tại mục đó.
+ * Mục 50 (trợ từ で) và mục 51–65 (mẫu bổ sung theo bộ ảnh của Tổ JP) là mục thêm ngoài
+ * tài liệu, nguồn ghi ngay tại chỗ.
  *
  * Cú pháp câu ví dụ ({漢字|かな}, [a/b], [a/], 《chỗ trống》) và kiểu dữ liệu: xem
  * `n4-grammar.model.ts`.
@@ -3277,6 +3278,938 @@ const RAW_SECTIONS: readonly RawSection[] = [
       },
     ],
   },
+  // ══ 51–65 ══════════════════════════════════════════════════════════════
+  // Mục thêm ngày 2026-12-11 theo yêu cầu của người dùng: những mẫu có trong bộ ảnh
+  // "Tổng hợp ngữ pháp JLPT N4" (Tổ JP, 112 mẫu) mà tài liệu trên chưa có, hoặc chỉ
+  // nhắc trong câu ví dụ của mẫu khác. Ý nghĩa theo ảnh, viết rõ thêm cho khỏi trùng
+  // với mẫu gần nghĩa; câu ví dụ đầu tiên của mỗi mẫu là câu trong ảnh, các câu còn
+  // lại, lời giải thích và bài luyện tập do app tự viết.
+
+  // ══ 51 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'cho-phep-cam-doan',
+    title: '～てもいい、～てはいけない、～なくてもいい、～なければならない',
+    intro: [
+      'Bốn mẫu nói về sự cho phép và nghĩa vụ, hay đi thành cặp hỏi – đáp: 「～てもいいですか」 → 「はい、～てもいいです」/「いいえ、～てはいけません」; 「～なければなりませんか」 → 「はい、～なければなりません」/「いいえ、～なくてもいいです」.',
+    ],
+    points: [
+      {
+        id: 'te-mo-ii',
+        pattern: '～てもいい',
+        meaning: 'Làm … cũng được, được phép … (cho phép/ xin phép)',
+        group: 'cho-phep',
+        structures: [
+          '[Động từ thể て] ＋ もいい（です）: Làm … cũng được',
+          '[Động từ thể て] ＋ もいいですか: Tôi … có được không? (xin phép)',
+        ],
+        notes: [
+          'Tính từ và danh từ cũng dùng được: {高|たか}くてもいい (đắt cũng được), {日曜日|にちようび}でもいい (chủ nhật cũng được).',
+        ],
+        examples: [
+          ['{窓|まど}を{開|あ}け《てもいいですか》。', 'Mở cửa sổ có được không ạ?'],
+          ['ここで{写真|しゃしん}を{撮|と}っ《てもいいです》よ。', 'Ở đây chụp ảnh cũng được đấy.'],
+          ['{鉛筆|えんぴつ}で{書|か}い《てもいい》ですか。', 'Viết bằng bút chì có được không?'],
+        ],
+      },
+      {
+        id: 'te-wa-ikenai',
+        pattern: '～てはいけない',
+        meaning: 'Không được làm … (cấm đoán)',
+        group: 'cho-phep',
+        structures: [
+          '[Động từ thể て] ＋ はいけない／はいけません',
+          'Động từ thể て kết thúc bằng で (読んで, 飲んで…) → ではいけない',
+        ],
+        notes: [
+          'Nói với người trên thì tránh 「～てはいけません」 vì nghe như ra lệnh; 「～ないでください」 mềm hơn.',
+          'Văn nói thân mật: 「～ちゃだめ」/「～じゃだめ」.',
+        ],
+        examples: [
+          ['ここで{写真|しゃしん}を{撮|と}っ《てはいけません》。', 'Không được chụp ảnh ở đây.'],
+          ['{教室|きょうしつ}で{物|もの}を{食|た}べ《てはいけません》。', 'Không được ăn uống trong lớp học.'],
+          [
+            '{車|くるま}を{運転|うんてん}するとき、お{酒|さけ}を{飲|の}ん《ではいけません》。',
+            'Khi lái xe thì không được uống rượu.',
+          ],
+        ],
+      },
+      {
+        id: 'nakute-mo-ii',
+        pattern: '～なくてもいい',
+        meaning: 'Không cần làm … cũng được, không phải …',
+        group: 'cho-phep',
+        structures: ['[Động từ thể ない] bỏ い ＋ くてもいい（です）'],
+        notes: ['Là câu trả lời "không" cho câu hỏi 「～なければなりませんか」.'],
+        examples: [
+          ['{靴|くつ}を{脱|ぬ}が《なくてもいいです》。', 'Không cởi giày cũng được.'],
+          ['{明日|あした}は{来|こ}《なくてもいいです》よ。', 'Ngày mai bạn không cần đến đâu.'],
+          ['{全部|ぜんぶ}{食|た}べ《なくてもいい》ですよ。', 'Không cần ăn hết đâu.'],
+        ],
+      },
+      {
+        id: 'nakereba-naranai',
+        pattern: '～なければならない',
+        meaning: 'Phải làm … (bắt buộc, nghĩa vụ)',
+        group: 'cho-phep',
+        structures: ['[Động từ thể ない] bỏ い ＋ ければならない／ければなりません'],
+        notes: [
+          'Cùng nghĩa: 「～なければいけない」, 「～ないといけない」.',
+          'Văn nói thân mật: 「～なきゃ」/「～なくちゃ」.',
+        ],
+        examples: [
+          ['{毎日|まいにち}{薬|くすり}を{飲|の}ま《なければなりません》。', 'Mỗi ngày phải uống thuốc.'],
+          ['{明日|あした}までにレポートを{出|だ}さ《なければなりません》。', 'Phải nộp báo cáo trước ngày mai.'],
+          ['もう{帰|かえ}ら《なければならない》んです。', 'Tôi phải về rồi.'],
+        ],
+      },
+    ],
+    quiz: {
+      instruction: 'Chọn cách nói đúng.',
+      items: [
+        [
+          'A：この{薬|くすり}は{毎日|まいにち}{飲|の}まなければなりませんか。B：いいえ、{飲|の}ま（　　）。',
+          ['なくてもいいです', 'なければなりません', 'てはいけません'],
+          'なくてもいいです',
+          '',
+          'Trả lời "không, không phải …" cho câu hỏi 「～なければなりませんか」 → 「～なくてもいいです」.',
+        ],
+        [
+          '{図書館|としょかん}で{大|おお}きい{声|こえ}で{話|はな}し（　　）。',
+          ['てはいけません', 'てもいいです', 'なくてもいいです'],
+          'てはいけません',
+          '',
+          'Thư viện cần yên lặng → cấm đoán: 「～てはいけません」.',
+        ],
+        [
+          'A：ここに{座|すわ}っ（　　）。B：はい、どうぞ。',
+          ['てもいいですか', 'てはいけませんか', 'なければなりませんか'],
+          'てもいいですか',
+          '',
+          'B đáp "vâng, xin mời" → A đang xin phép: 「～てもいいですか」.',
+        ],
+      ],
+    },
+  },
+
+  // ══ 52 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'mae-ni-te-kara',
+    title: '～前に、～てから: trước khi, sau khi',
+    points: [
+      {
+        id: 'mae-ni',
+        pattern: '～前に',
+        meaning: 'Trước khi …',
+        group: 'thu-tu',
+        structures: [
+          '[Động từ thể từ điển] ＋ 前に、～',
+          '[Danh từ] ＋ の ＋ 前に、～',
+          '[Khoảng thời gian] ＋ 前に: … trước ({三年|さんねん}{前|まえ}に: ba năm trước)',
+        ],
+        notes: ['Động từ trước 「前に」 luôn ở thể từ điển, kể cả khi cả câu nói về quá khứ.'],
+        wrong: [['× {寝|ね}た{前|まえ}に{本|ほん}を{読|よ}みました。', 'Động từ trước 前に không chia thể た → {寝|ね}る{前|まえ}に{本|ほん}を{読|よ}みました。']],
+        examples: [
+          ['{食事|しょくじ}の《{前|まえ}に》{手|て}を{洗|あら}います。', 'Trước bữa ăn tôi rửa tay.'],
+          ['{寝|ね}る《{前|まえ}に》{歯|は}を{磨|みが}きます。', 'Trước khi ngủ tôi đánh răng.'],
+          [
+            '{日本|にほん}へ{来|く}る《{前|まえ}に》、{少|すこ}し{日本語|にほんご}を{勉強|べんきょう}しました。',
+            'Trước khi đến Nhật, tôi đã học một chút tiếng Nhật.',
+          ],
+        ],
+      },
+      {
+        id: 'te-kara',
+        pattern: '～てから',
+        meaning: 'Sau khi … (làm xong việc trước rồi mới làm việc sau)',
+        group: 'thu-tu',
+        structures: ['[Động từ thể て] ＋ から、～'],
+        notes: [
+          'Nhấn mạnh thứ tự: việc trước xong rồi mới đến việc sau.',
+          '「～てから」 còn có nghĩa "kể từ khi …": {日本|にほん}に{来|き}てから{三年|さんねん}になります.',
+        ],
+        examples: [
+          ['{仕事|しごと}が{終|お}わっ《てから》{飲|の}みに{行|い}きます。', 'Sau khi hết việc tôi đi nhậu.'],
+          ['{手|て}を{洗|あら}っ《てから》、ご{飯|はん}を{食|た}べましょう。', 'Rửa tay xong rồi hãy ăn cơm.'],
+          ['{日本|にほん}に{来|き}《てから》、{三年|さんねん}になります。', 'Từ khi đến Nhật đã được ba năm.'],
+        ],
+      },
+    ],
+  },
+
+  // ══ 53 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'so-sanh',
+    title: 'So sánh: ～より～のほうが、～の中で～が一番、～ほど～ない、～に比べて',
+    points: [
+      {
+        id: 'yori-hou-ga',
+        pattern: '～より～のほうが',
+        meaning: 'A … hơn B (so sánh hơn giữa hai thứ)',
+        group: 'so-sanh',
+        structures: [
+          'B ＋ より ＋ A ＋ のほうが ＋ [Tính từ]',
+          'Câu hỏi: A と B と どちらが ～ですか。',
+        ],
+        examples: [
+          ['{夏|なつ}《より》{冬|ふゆ}《のほうが》{好|す}きです。', 'Tôi thích mùa đông hơn mùa hè.'],
+          ['バス《より》{電車|でんしゃ}《のほうが》{速|はや}いです。', 'Tàu điện nhanh hơn xe buýt.'],
+          ['{肉|にく}《より》{魚|さかな}《のほうが》よく{食|た}べます。', 'Tôi ăn cá nhiều hơn thịt.'],
+        ],
+      },
+      {
+        id: 'naka-de-ichiban',
+        pattern: '～の中で～が一番',
+        meaning: 'Trong số …, … là nhất (so sánh nhất trong một nhóm)',
+        group: 'so-sanh',
+        structures: [
+          '[Nhóm] ＋ の中で ＋ A ＋ が一番 ＋ [Tính từ]',
+          'Câu hỏi: [Nhóm] の中で 何／どこ／だれ が一番 ～ですか。',
+        ],
+        examples: [
+          ['{果物|くだもの}《の{中|なか}で》りんご《が{一番|いちばん}》{好|す}きです。', 'Trong các loại trái cây, tôi thích táo nhất.'],
+          ['{家族|かぞく}《の{中|なか}で》{父|ちち}《が{一番|いちばん}》{早|はや}く{起|お}きます。', 'Trong gia đình, bố tôi dậy sớm nhất.'],
+          ['{日本|にほん}《の{中|なか}で》どこ《が{一番|いちばん}》きれいですか。', 'Ở Nhật, nơi nào đẹp nhất?'],
+        ],
+      },
+      {
+        id: 'hodo-nai',
+        pattern: '～ほど～ない',
+        meaning: 'Không … bằng … (A không đạt tới mức như B)',
+        group: 'so-sanh',
+        structures: [
+          'A ＋ は ＋ B ＋ ほど ＋ [Tính từ/ Động từ thể phủ định]',
+          'B ＋ ほど ＋ [Tính từ] ＋ N は ない: Không có N nào … bằng B',
+        ],
+        examples: [
+          ['{今日|きょう}《ほど》{暑|あつ}い{日|ひ}は《ない》。', 'Không có ngày nào nóng bằng hôm nay.'],
+          ['{今年|ことし}の{冬|ふゆ}は{去年|きょねん}《ほど》{寒|さむ}く《ない》です。', 'Mùa đông năm nay không lạnh bằng năm ngoái.'],
+          ['{私|わたし}は{兄|あに}《ほど》{上手|じょうず}に{泳|およ}げ《ません》。', 'Tôi không bơi giỏi bằng anh trai.'],
+        ],
+      },
+      {
+        id: 'ni-kurabete',
+        pattern: '～に比べて',
+        meaning: 'So với … (đặt hai thứ cạnh nhau để so sánh)',
+        structures: ['[Danh từ] ＋ に比べて／に比べると、～'],
+        notes: ['Trang trọng hơn 「～より」, hay dùng khi nói về sự thay đổi, số liệu.'],
+        examples: [
+          ['{去年|きょねん}《に{比|くら}べて》、{今年|ことし}は{暑|あつ}いです。', 'So với năm ngoái thì năm nay nóng hơn.'],
+          ['{東京|とうきょう}《に{比|くら}べて》、{大阪|おおさか}は{物価|ぶっか}が{安|やす}いです。', 'So với Tokyo thì vật giá ở Osaka rẻ hơn.'],
+          ['{昔|むかし}《に{比|くら}べて》、{子|こ}どもの{数|かず}が{減|へ}りました。', 'So với ngày xưa, số trẻ em đã giảm.'],
+        ],
+      },
+    ],
+    quiz: {
+      instruction: 'Chọn cách nói đúng.',
+      items: [
+        [
+          '{東京|とうきょう}と{大阪|おおさか}と、どちらが{大|おお}きいですか。{東京|とうきょう}（　　）{大|おお}きいです。',
+          ['のほうが', 'より', 'が一番'],
+          'のほうが',
+          '',
+          'Trả lời câu hỏi 「A と B と どちらが」 → 「～のほうが」.',
+        ],
+        [
+          'スポーツ（　　）サッカーが{一番|いちばん}{好|す}きです。',
+          ['の中で', 'より', 'ほど'],
+          'の中で',
+          '',
+          'So sánh nhất trong một nhóm → 「～の中で～が一番」.',
+        ],
+        [
+          'この{店|みせ}のラーメンは、あの{店|みせ}（　　）おいしくないです。',
+          ['ほど', 'より', 'の中で'],
+          'ほど',
+          '',
+          'Vế sau phủ định, nghĩa "không ngon bằng" → 「～ほど～ない」.',
+        ],
+      ],
+    },
+  },
+
+  // ══ 54 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'gioi-han-nhan-manh',
+    title: 'Giới hạn & nhấn mạnh: ～しか～ない、～ばかり、～さえ、～だけでなく',
+    points: [
+      {
+        id: 'shika-nai',
+        pattern: '～しか～ない',
+        meaning: 'Chỉ … (đi với phủ định, nhấn mạnh sự ít ỏi)',
+        group: 'gioi-han',
+        structures: ['[Danh từ (＋ trợ từ)] ＋ しか ＋ [Động từ thể phủ định]'],
+        notes: [
+          'Luôn đi với thể phủ định. 「だけ」 cũng là "chỉ" nhưng trung tính; 「しか～ない」 có cảm giác "ít quá, không đủ".',
+          'しか thay cho trợ từ が/を; trợ từ khác giữ lại: {東京|とうきょう}にしか, {友|とも}だちとしか.',
+        ],
+        examples: [
+          ['{財布|さいふ}の{中|なか}に1000{円|えん}《しか》あり《ません》。', 'Trong ví tôi chỉ có vỏn vẹn 1000 yên.'],
+          ['{水|みず}《しか》{飲|の}み《ません》。', 'Tôi chỉ uống nước thôi.'],
+          ['{日本語|にほんご}は{少|すこ}し《しか》{話|はな}せ《ません》。', 'Tiếng Nhật tôi chỉ nói được một chút.'],
+        ],
+      },
+      {
+        id: 'bakari',
+        pattern: '～ばかり',
+        meaning: 'Toàn là …, suốt ngày chỉ … (ý chê bai, phàn nàn)',
+        group: 'gioi-han',
+        structures: [
+          '[Danh từ] ＋ ばかり ＋ [Động từ]',
+          '[Động từ thể て] ＋ ばかりいる: suốt ngày chỉ làm …',
+        ],
+        examples: [
+          ['{弟|おとうと}はゲーム《ばかり》しています。', 'Em trai tôi suốt ngày chỉ toàn chơi game.'],
+          ['{肉|にく}《ばかり》{食|た}べないで、{野菜|やさい}も{食|た}べなさい。', 'Đừng toàn ăn thịt, ăn cả rau nữa đi.'],
+          ['{彼|かれ}は{毎日|まいにち}{寝|ね}て《ばかり》いる。', 'Ngày nào anh ta cũng chỉ ngủ.'],
+        ],
+      },
+      {
+        id: 'sae',
+        pattern: '～さえ～ない',
+        meaning: 'Ngay cả … cũng không (nêu một ví dụ cực đoan)',
+        group: 'gioi-han',
+        structures: [
+          '[Danh từ] ＋ さえ ＋ [phủ định]',
+          'さえ thay cho trợ từ が/を; trợ từ khác giữ lại: {子|こ}どもにさえ.',
+        ],
+        examples: [
+          ['{名前|なまえ}《さえ》{書|か}け《ません》。', 'Ngay cả tên tôi cũng không viết nổi.'],
+          ['{忙|いそが}しくて、{水|みず}を{飲|の}む{時間|じかん}《さえ》あり《ません》。', 'Bận đến mức ngay cả thời gian uống nước cũng không có.'],
+          ['この{漢字|かんじ}は{先生|せんせい}《さえ》{読|よ}め《ない》。', 'Chữ Hán này ngay cả thầy giáo cũng không đọc được.'],
+        ],
+      },
+      {
+        id: 'dake-de-naku',
+        pattern: '～だけでなく～も',
+        meaning: 'Không chỉ … mà còn …',
+        structures: ['A ＋ だけでなく、B ＋ も ～'],
+        examples: [
+          [
+            '{彼|かれ}は{英語|えいご}《だけでなく》、{日本語|にほんご}《も》{話|はな}せます。',
+            'Anh ấy không chỉ nói được tiếng Anh mà còn nói được tiếng Nhật.',
+          ],
+          ['この{店|みせ}は{味|あじ}《だけでなく》、サービス《も》いいです。', 'Quán này không chỉ ngon mà phục vụ cũng tốt.'],
+        ],
+      },
+      {
+        id: 'bakari-de-naku',
+        pattern: '～ばかりでなく',
+        meaning: 'Không chỉ … mà còn … (trang trọng hơn 「だけでなく」)',
+        structures: ['A ＋ ばかりでなく、B ＋ も ～'],
+        examples: [
+          ['{日本語|にほんご}《ばかりでなく》、{英語|えいご}《も》できます。', 'Không chỉ tiếng Nhật mà tiếng Anh cũng làm được.'],
+          ['{雨|あめ}《ばかりでなく》、{風|かぜ}《も》{強|つよ}くなってきた。', 'Không chỉ mưa mà gió cũng mạnh lên.'],
+        ],
+      },
+    ],
+    quiz: {
+      instruction: 'Chọn từ đúng.',
+      items: [
+        [
+          '{冷蔵庫|れいぞうこ}に{卵|たまご}が{一|ひと}つ（　　）ありません。',
+          ['しか', 'ばかり', 'さえ'],
+          'しか',
+          '',
+          'Câu phủ định, nghĩa "chỉ có một quả" → 「しか～ない」.',
+        ],
+        [
+          '{妹|いもうと}は{甘|あま}いもの（　　）{食|た}べています。',
+          ['ばかり', 'しか', 'さえ'],
+          'ばかり',
+          '',
+          'Câu khẳng định, ý chê "toàn ăn đồ ngọt" → 「ばかり」.',
+        ],
+        [
+          '{疲|つか}れて、{立|た}つこと（　　）できません。',
+          ['さえ', 'ばかり', 'しか'],
+          'さえ',
+          '',
+          '"Ngay cả đứng cũng không nổi" → 「さえ」. Chọn 「しか」 thì câu thành "chỉ đứng được" — ngược nghĩa.',
+        ],
+      ],
+    },
+  },
+
+  // ══ 55 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'nguyen-nhan-cam-xuc',
+    title: 'Nguyên nhân & cảm xúc: ～おかげで、～せいで、～てよかった、～て残念だ',
+    points: [
+      {
+        id: 'okage-de',
+        pattern: '～おかげで',
+        meaning: 'Nhờ có … (nguyên nhân dẫn tới kết quả tốt, kèm lòng biết ơn)',
+        group: 'nguyen-nhan',
+        structures: [
+          '[Danh từ] ＋ の ＋ おかげで、～',
+          '[Thể thường] ＋ おかげで、～ (Tính từ -na: ～な ＋ おかげで)',
+        ],
+        examples: [
+          ['{先生|せんせい}《のおかげで》、{合格|ごうかく}しました。', 'Nhờ có thầy giáo mà tôi đã thi đỗ.'],
+          ['{薬|くすり}を{飲|の}んだ《おかげで》、{熱|ねつ}が{下|さ}がりました。', 'Nhờ uống thuốc mà tôi đã hạ sốt.'],
+          ['{友|とも}だちが{手伝|てつだ}ってくれた《おかげで》、{早|はや}く{終|お}わりました。', 'Nhờ bạn giúp mà xong sớm.'],
+        ],
+      },
+      {
+        id: 'sei-de',
+        pattern: '～せいで',
+        meaning: 'Tại vì …, do … (nguyên nhân dẫn tới kết quả xấu, mang ý trách móc)',
+        group: 'nguyen-nhan',
+        structures: [
+          '[Danh từ] ＋ の ＋ せいで、～',
+          '[Thể thường] ＋ せいで、～ (Tính từ -na: ～な ＋ せいで)',
+        ],
+        examples: [
+          ['{雨|あめ}《のせいで》、{試合|しあい}が{中止|ちゅうし}になった。', 'Tại mưa mà trận đấu bị hủy.'],
+          ['{寝坊|ねぼう}した《せいで》、{電車|でんしゃ}に{乗|の}り{遅|おく}れました。', 'Tại ngủ quên mà tôi bị lỡ tàu.'],
+          ['{彼|かれ}《のせいで》、{先生|せんせい}に{叱|しか}られた。', 'Tại anh ta mà tôi bị thầy mắng.'],
+        ],
+      },
+      {
+        id: 'te-yokatta',
+        pattern: '～てよかった',
+        meaning: 'Thật may vì đã …, may mà … (vui mừng, nhẹ nhõm về việc đã xảy ra)',
+        group: 'cam-xuc',
+        structures: [
+          '[Động từ thể て] ＋ よかった',
+          '[Động từ thể ない] bỏ い ＋ くてよかった: may mà đã không …',
+        ],
+        examples: [
+          ['{傘|かさ}を{持|も}ってき《てよかった》。', 'Thật may vì đã mang ô theo.'],
+          ['{電車|でんしゃ}に{間|ま}に{合|あ}っ《てよかった》。', 'May mà kịp tàu.'],
+          ['{日本|にほん}に{来|き}《てよかった》です。', 'Tôi thấy thật may vì đã đến Nhật.'],
+        ],
+      },
+      {
+        id: 'te-zannen',
+        pattern: '～て残念だ',
+        meaning: 'Tiếc thật vì … (tiếc nuối về việc đã xảy ra hoặc không làm được)',
+        group: 'cam-xuc',
+        structures: [
+          '[Động từ/ Tính từ thể て] ＋ 残念だ／残念です',
+          '[Động từ thể ない] bỏ い ＋ くて残念です: tiếc vì không …',
+        ],
+        examples: [
+          ['{行|い}けなく《て{残念|ざんねん}です》。', 'Tiếc thật vì không đi được.'],
+          ['{試合|しあい}に{負|ま}け《て{残念|ざんねん}でした》。', 'Thua trận thật đáng tiếc.'],
+          ['{会|あ}えなく《て{残念|ざんねん}だ》。', 'Tiếc vì không gặp được.'],
+        ],
+      },
+    ],
+    quiz: {
+      instruction: 'Chọn 「おかげで」 hay 「せいで」.',
+      items: [
+        [
+          '{友|とも}だちが{教|おし}えてくれた（　　）、{宿題|しゅくだい}が{全部|ぜんぶ}できました。',
+          ['おかげで', 'せいで'],
+          'おかげで',
+          '',
+          'Kết quả tốt (làm xong bài tập) → 「おかげで」.',
+        ],
+        [
+          '{夜|よる}コーヒーを{飲|の}んだ（　　）、{眠|ねむ}れませんでした。',
+          ['せいで', 'おかげで'],
+          'せいで',
+          '',
+          'Kết quả xấu (mất ngủ) → 「せいで」.',
+        ],
+      ],
+    },
+  },
+
+  // ══ 56 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'phan-doan-cam-nhan',
+    title: 'Phán đoán & cảm nhận: ～でしょう、～そうにない、～わけではない、～っぽい、～がる',
+    points: [
+      {
+        id: 'deshou',
+        pattern: '～でしょう／～だろう',
+        meaning: 'Chắc là …, chắc hẳn … (dự đoán có căn cứ của người nói)',
+        structures: [
+          '[Thể thường] ＋ でしょう／だろう (Danh từ, Tính từ -na: bỏ だ)',
+          'Lên giọng cuối câu 「～でしょう？」: … phải không? (xác nhận)',
+        ],
+        notes: [
+          'Hay đi với 「たぶん」, 「きっと」.',
+          '「だろう」 là thể thường của 「でしょう」, dùng trong văn viết hoặc khi nói với người thân.',
+        ],
+        examples: [
+          ['{明日|あした}は{雨|あめ}が{降|ふ}る《でしょう》。', 'Ngày mai chắc hẳn trời sẽ mưa.'],
+          ['{彼|かれ}はたぶん{来|こ}ない《だろう》。', 'Chắc là anh ấy sẽ không đến.'],
+          ['この{問題|もんだい}、{難|むずか}しい《でしょう》？', 'Bài này khó phải không?'],
+        ],
+      },
+      {
+        id: 'sou-ni-nai',
+        pattern: '～そうにない',
+        meaning: 'Trông có vẻ không …, chắc sẽ không … (phán đoán qua những gì nhìn thấy)',
+        structures: ['[Động từ thể ます] bỏ ます ＋ そうにない／そうにありません／そうもない'],
+        notes: ['Là dạng phủ định của 「～そうです（様態）」 với động từ.'],
+        examples: [
+          ['{雨|あめ}は{降|ふ}り《そうにない》です。', 'Trông có vẻ trời sẽ không mưa đâu.'],
+          ['この{仕事|しごと}は{今日|きょう}{中|じゅう}に{終|お}わり《そうにありません》。', 'Công việc này chắc không xong trong hôm nay được.'],
+          ['{彼|かれ}は{来|き}《そうにない》ね。', 'Trông anh ấy chắc không đến đâu nhỉ.'],
+        ],
+      },
+      {
+        id: 'wake-dewa-nai',
+        pattern: '～わけではない',
+        meaning: 'Không hẳn là …, không phải là … (phủ định một phần)',
+        structures: ['[Thể thường] ＋ わけではない／わけではありません (Tính từ -na: ～な; Danh từ: ～という)'],
+        examples: [
+          ['{嫌|きら}いな《わけではありません》。', 'Không hẳn là tôi ghét đâu.'],
+          ['{毎日|まいにち}{料理|りょうり}をする《わけではない》。', 'Không phải ngày nào tôi cũng nấu ăn.'],
+          ['お{金|かね}がない《わけではない》が、{今|いま}は{買|か}いたくない。', 'Không phải là không có tiền, nhưng giờ tôi không muốn mua.'],
+        ],
+      },
+      {
+        id: 'ppoi',
+        pattern: '～っぽい',
+        meaning: 'Mang tính chất …, hay … (cảm nhận chủ quan, văn nói)',
+        structures: [
+          '[Danh từ] ＋ っぽい: giống như, mang tính chất ({子供|こども}っぽい: trẻ con)',
+          '[Động từ thể ます] bỏ ます ＋ っぽい: hay … ({忘|わす}れっぽい: hay quên)',
+          '[Tính từ] bỏ い ＋ っぽい: hơi … ({白|しろ}っぽい: trắng trắng)',
+        ],
+        examples: [
+          ['{子供|こども}《っぽい》{言|い}い{方|かた}だね。', 'Cách nói nghe trẻ con quá nhỉ.'],
+          ['{最近|さいきん}、{忘|わす}れ《っぽく》なりました。', 'Dạo này tôi trở nên hay quên.'],
+          ['{今日|きょう}はちょっと{熱|ねつ}《っぽい》。', 'Hôm nay tôi hơi sốt sốt.'],
+        ],
+      },
+      {
+        id: 'garu',
+        pattern: '～がる',
+        meaning: 'Tỏ ra …, có biểu hiện … (cảm xúc, mong muốn của người khác nhìn từ bên ngoài)',
+        structures: [
+          '[Tính từ chỉ cảm xúc] bỏ い/な ＋ がる（がっている）',
+          '[Động từ thể ます] bỏ ます ＋ たがる: (người khác) muốn …',
+        ],
+        notes: ['Không dùng cho chính mình: nói {私|わたし}は{怖|こわ}いです, không nói {私|わたし}は{怖|こわ}がっています.'],
+        examples: [
+          ['{子供|こども}が{怖|こわ}《がって》います。', 'Đứa trẻ đang tỏ vẻ sợ hãi.'],
+          ['{妹|いもうと}は{新|あたら}しいかばんを{欲|ほ}し《がって》います。', 'Em gái tôi đang muốn có chiếc cặp mới.'],
+          ['{弟|おとうと}は{日本|にほん}へ{行|い}き《たがって》います。', 'Em trai tôi muốn đi Nhật.'],
+        ],
+      },
+    ],
+  },
+
+  // ══ 57 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'truyen-dat',
+    title: 'Truyền đạt & nghe nói: ～とのことです、～って、～ように言う、～と聞く',
+    points: [
+      {
+        id: 'to-no-koto',
+        pattern: '～とのことです',
+        meaning: 'Theo thông tin thì …, (người ta) báo là … (chuyển lời lại, lịch sự)',
+        structures: ['[Thể thường] ＋ とのことです'],
+        notes: ['Hay dùng trong công việc khi chuyển lời: 「～から{電話|でんわ}があって、～とのことです」.'],
+        examples: [
+          ['{会議|かいぎ}は{延期|えんき}《とのことです》。', 'Nghe nói cuộc họp bị hoãn lại ạ.'],
+          ['{部長|ぶちょう}は{少|すこ}し{遅|おく}れる《とのことです》。', 'Trưởng phòng báo là sẽ đến muộn một chút ạ.'],
+        ],
+      },
+      {
+        id: 'tte',
+        pattern: '～って',
+        meaning: 'Nghe nói là …, (ai đó) bảo là … (văn nói thân mật)',
+        structures: [
+          '[Thể thường] ＋ って: nghe nói, (ai đó) bảo là',
+          '[Danh từ] ＋ って: … là, … ấy mà (nêu chủ đề, văn nói)',
+        ],
+        examples: [
+          ['{彼|かれ}、{来週|らいしゅう}{結婚|けっこん}する《って》。', 'Nghe nói tuần sau cậu ấy kết hôn đấy.'],
+          ['{田中|たなか}さん、{今日|きょう}は{休|やす}む《って》。', 'Anh Tanaka bảo hôm nay nghỉ đấy.'],
+          ['あの{店|みせ}、おいしい《って》。', 'Nghe nói quán đó ngon lắm.'],
+        ],
+      },
+      {
+        id: 'you-ni-iu',
+        pattern: '～ように言う',
+        meaning: 'Bảo, dặn (ai đó) làm … (truyền đạt gián tiếp lời yêu cầu)',
+        structures: ['[Động từ thể từ điển/ thể ない] ＋ ように言う／ように言われる (được dặn)'],
+        notes: ['Thay 「言う」 bằng động từ khác cũng được: ように{頼|たの}む (nhờ), ように{注意|ちゅうい}する (nhắc nhở).'],
+        examples: [
+          ['{先生|せんせい}は{早|はや}く{寝|ね}る《ように{言|い}いました》。', 'Thầy giáo dặn hãy đi ngủ sớm.'],
+          ['{母|はは}に{野菜|やさい}を{食|た}べる《ように{言|い}われました》。', 'Tôi bị mẹ dặn phải ăn rau.'],
+          ['{医者|いしゃ}にお{酒|さけ}を{飲|の}まない《ように{言|い}われました》。', 'Tôi bị bác sĩ dặn không được uống rượu.'],
+        ],
+      },
+      {
+        id: 'to-kiku',
+        pattern: '～と聞く',
+        meaning: 'Nghe nói rằng … (biết được tin qua người khác hoặc tin tức)',
+        structures: ['[Thể thường] ＋ と聞きました／と聞いています'],
+        examples: [
+          ['ニュースで{事故|じこ}があった《と{聞|き}きました》。', 'Tôi nghe tin có tai nạn trên bản tin.'],
+          ['{来月|らいげつ}、{新|あたら}しい{先生|せんせい}が{来|く}る《と{聞|き}いています》。', 'Tôi nghe nói tháng sau có thầy giáo mới đến.'],
+        ],
+      },
+    ],
+  },
+
+  // ══ 58 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'doi-tuong-tu-cach',
+    title: 'Đối tượng & tư cách: ～について、～に対して、～として',
+    points: [
+      {
+        id: 'ni-tsuite',
+        pattern: '～について',
+        meaning: 'Về … (chủ đề của việc nói, nghĩ, tìm hiểu)',
+        group: 'doi-tuong',
+        structures: [
+          '[Danh từ] ＋ について ＋ [Động từ] (話す、調べる、考える…)',
+          '[Danh từ] ＋ についての ＋ [Danh từ]',
+        ],
+        examples: [
+          ['{日本|にほん}の{文化|ぶんか}《について》{調|しら}べます。', 'Tôi tìm hiểu về văn hóa Nhật Bản.'],
+          ['{将来|しょうらい}《について》{両親|りょうしん}と{話|はな}しました。', 'Tôi đã nói chuyện với bố mẹ về tương lai.'],
+          ['{環境|かんきょう}《についての》レポートを{書|か}きます。', 'Tôi viết báo cáo về môi trường.'],
+        ],
+      },
+      {
+        id: 'ni-taishite',
+        pattern: '～に対して',
+        meaning: 'Đối với … (hướng tới đối tượng); trái với … (đối chiếu hai thứ)',
+        group: 'doi-tuong',
+        structures: [
+          '[Danh từ] ＋ に対して: đối với, hướng tới',
+          '[Danh từ] ＋ に対して: trái với (đối chiếu)',
+        ],
+        examples: [
+          ['{兄|あに}《に{対|たい}して》、{弟|おとうと}は{静|しず}かだ。', 'Trái với anh trai, em trai lại trầm tính.'],
+          ['お{客様|きゃくさま}《に{対|たい}して》{丁寧|ていねい}に{話|はな}してください。', 'Hãy nói chuyện lịch sự với khách hàng.'],
+          ['{先生|せんせい}の{質問|しつもん}《に{対|たい}して》、{何|なに}も{答|こた}えられなかった。', 'Trước câu hỏi của thầy, tôi không trả lời được gì.'],
+        ],
+      },
+      {
+        id: 'to-shite',
+        pattern: '～として',
+        meaning: 'Với tư cách là …, như là … (vai trò, tư cách)',
+        group: 'doi-tuong',
+        structures: ['[Danh từ] ＋ として'],
+        examples: [
+          ['{留学生|りゅうがくせい}《として》{日本|にほん}へ{来|き}ました。', 'Tôi đến Nhật với tư cách là du học sinh.'],
+          ['{趣味|しゅみ}《として》{絵|え}を{描|か}いています。', 'Tôi vẽ tranh như một sở thích.'],
+          ['{通訳|つうやく}《として》{会議|かいぎ}に{出|で}ました。', 'Tôi dự cuộc họp với vai trò phiên dịch.'],
+        ],
+      },
+    ],
+    quiz: {
+      instruction: 'Chọn cách nói đúng.',
+      items: [
+        [
+          '{日本|にほん}の{歴史|れきし}（　　）{本|ほん}を{読|よ}みました。',
+          ['についての', 'に対して', 'として'],
+          'についての',
+          '',
+          '"Sách về lịch sử" — chủ đề của cuốn sách, đứng trước danh từ → 「についての」.',
+        ],
+        [
+          '{子|こ}ども（　　）{優|やさ}しく{話|はな}してください。',
+          ['に対して', 'について', 'として'],
+          'に対して',
+          '',
+          'Hành động hướng tới một đối tượng (nói với trẻ em) → 「に対して」.',
+        ],
+        [
+          '{彼|かれ}はリーダー（　　）よく{頑張|がんば}っています。',
+          ['として', 'について', 'に対して'],
+          'として',
+          '',
+          'Vai trò "với tư cách trưởng nhóm" → 「として」.',
+        ],
+      ],
+    },
+  },
+
+  // ══ 59 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'trang-thai-y-dinh',
+    title: '～まま、～ようとする、～てほしい',
+    points: [
+      {
+        id: 'mama',
+        pattern: '～まま',
+        meaning: 'Giữ nguyên trạng thái …, cứ để nguyên … (mà làm việc khác)',
+        structures: [
+          '[Động từ thể た] ＋ まま',
+          '[Danh từ] ＋ の ＋ まま',
+          '[Tính từ -i/ Tính từ -na ＋ な] ＋ まま',
+        ],
+        examples: [
+          ['{靴|くつ}を{履|は}いた《まま》{入|はい}らないで。', 'Đừng đi nguyên giày vào nhé.'],
+          ['{電気|でんき}をつけた《まま》{寝|ね}てしまいました。', 'Tôi để nguyên đèn mà ngủ mất.'],
+          ['この{町|まち}は{昔|むかし}《のまま》です。', 'Thị trấn này vẫn y như ngày xưa.'],
+        ],
+      },
+      {
+        id: 'you-to-suru',
+        pattern: '～ようとする',
+        meaning: 'Định làm …, sắp sửa …; cố làm … (ngay trước lúc hành động xảy ra)',
+        structures: ['[Động từ thể ý chí (意向形)] ＋ とする／としている／としたとき'],
+        examples: [
+          ['{電車|でんしゃ}が{発車|はっしゃ}し《ようとしています》。', 'Tàu sắp sửa khởi hành rồi.'],
+          ['{出|で}かけ《ようとした》とき、{電話|でんわ}が{鳴|な}りました。', 'Đúng lúc tôi định ra ngoài thì điện thoại reo.'],
+          ['{子|こ}どもが{一人|ひとり}で{起|お}き《ようとしています》。', 'Đứa bé đang cố tự mình ngồi dậy.'],
+        ],
+      },
+      {
+        id: 'te-hoshii',
+        pattern: '～てほしい',
+        meaning: 'Muốn (người khác) làm … cho mình',
+        structures: [
+          '[Người] ＋ に ＋ [Động từ thể て] ＋ ほしい（です）',
+          '[Động từ thể ない] ＋ でほしい: muốn người khác đừng …',
+        ],
+        notes: ['Nói thẳng với người trên thì nghe như đòi hỏi; lịch sự hơn là 「～ていただけませんか」.'],
+        examples: [
+          ['もっと{日本語|にほんご}を{教|おし}え《てほしい》です。', 'Tôi muốn bạn dạy thêm tiếng Nhật cho tôi.'],
+          ['{母|はは}にはいつまでも{元気|げんき}でい《てほしい》。', 'Tôi mong mẹ mãi khỏe mạnh.'],
+          ['このことは{誰|だれ}にも{言|い}わない《でほしい》。', 'Chuyện này tôi không muốn bạn nói với ai cả.'],
+        ],
+      },
+    ],
+  },
+
+  // ══ 60 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'pho-tu-lien-tu',
+    title: 'Phó từ & liên từ: ぜんぜん～ない、それに、～は～が、～は',
+    points: [
+      {
+        id: 'zenzen-nai',
+        pattern: 'ぜんぜん～ない',
+        meaning: 'Hoàn toàn không … (đi với phủ định)',
+        structures: ['ぜんぜん ＋ [phủ định]'],
+        notes: ['Văn nói ngày nay đôi khi dùng với khẳng định (ぜんぜん{大丈夫|だいじょうぶ}), nhưng ở N4 hãy dùng với phủ định.'],
+        examples: [
+          ['{肉|にく}は《ぜんぜん》{食|た}べ《ません》。', 'Thịt thì tôi hoàn toàn không ăn.'],
+          ['{昨日|きのう}は《ぜんぜん》{寝|ね}られ《なかった》。', 'Hôm qua tôi hoàn toàn không ngủ được.'],
+          ['この{歌|うた}は《ぜんぜん》{知|し}り《ません》。', 'Bài hát này tôi hoàn toàn không biết.'],
+        ],
+      },
+      {
+        id: 'soreni',
+        pattern: 'それに',
+        meaning: 'Hơn nữa, vả lại (thêm một ý cùng chiều)',
+        structures: ['Câu 1。それに、Câu 2。', '～し、それに～'],
+        examples: [
+          ['この{部屋|へや}は{広|ひろ}いし、《それに》{安|やす}い。', 'Phòng này rộng, hơn nữa lại rẻ.'],
+          ['{今日|きょう}は{雨|あめ}です。《それに》{風|かぜ}も{強|つよ}いです。', 'Hôm nay trời mưa. Hơn nữa gió cũng mạnh.'],
+        ],
+      },
+      {
+        id: 'wa-ga-wa',
+        pattern: '～は～が、～は～',
+        meaning: 'A thì …, nhưng B thì … (dùng は ở hai vế để so sánh đối chiếu)',
+        structures: ['A は ～が、B は ～'],
+        examples: [
+          [
+            '{英語|えいご}《は》{話|はな}せます《が》、{日本語|にほんご}《は》{話|はな}せません。',
+            'Tiếng Anh thì tôi nói được, nhưng tiếng Nhật thì không.',
+          ],
+          [
+            '{肉|にく}《は》{好|す}きです《が》、{魚|さかな}《は》あまり{好|す}きじゃありません。',
+            'Thịt thì tôi thích, nhưng cá thì không thích lắm.',
+          ],
+        ],
+      },
+    ],
+  },
+
+  // ══ 61 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'ku-naru',
+    title: '～くなる／～になる: trở nên',
+    points: [
+      {
+        id: 'ku-naru',
+        pattern: '～くなる／～になる',
+        meaning: 'Trở nên … (thay đổi trạng thái của tính từ, danh từ)',
+        group: 'bien-chuyen',
+        structures: ['Tính từ -i: bỏ い ＋ くなる', 'Tính từ -na/ Danh từ ＋ になる'],
+        notes: [
+          'Đối lập với 「～く／～に＋する」 (làm cho … trở nên …): {部屋|へや}が{暖|あたた}かくなる (tự trở nên ấm) ↔ {部屋|へや}を{暖|あたた}かくする (làm cho phòng ấm).',
+        ],
+        examples: [
+          ['{天気|てんき}が{暖|あたた}か《くなりました》。', 'Thời tiết đã trở nên ấm áp.'],
+          ['{日本語|にほんご}が{上手|じょうず}《になりました》ね。', 'Tiếng Nhật của bạn đã giỏi lên rồi nhỉ.'],
+          ['{来年|らいねん}、{大学生|だいがくせい}《になります》。', 'Năm sau tôi sẽ trở thành sinh viên đại học.'],
+        ],
+      },
+    ],
+  },
+
+  // ══ 62 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'kinh-nghiem-liet-ke',
+    title: '～たことがある、～たり～たりする',
+    points: [
+      {
+        id: 'ta-koto-ga-aru',
+        pattern: '～たことがある',
+        meaning: 'Đã từng … (kinh nghiệm)',
+        structures: [
+          '[Động từ thể た] ＋ ことがある／ことがあります',
+          'Chưa từng: [Động từ thể た] ＋ ことがない／ことがありません',
+        ],
+        notes: ['Không dùng cho việc vừa mới xảy ra hay việc thường ngày: hôm qua xem phim thì nói {昨日|きのう}{映画|えいが}を{見|み}ました.'],
+        examples: [
+          ['{京都|きょうと}へ{行|い}った《ことがあります》。', 'Tôi đã từng đi Kyoto.'],
+          ['{富士山|ふじさん}に{登|のぼ}った《ことがありますか》。', 'Bạn đã từng leo núi Phú Sĩ chưa?'],
+          ['{馬|うま}に{乗|の}った《ことがありません》。', 'Tôi chưa từng cưỡi ngựa.'],
+        ],
+      },
+      {
+        id: 'tari-tari',
+        pattern: '～たり～たりする',
+        meaning: 'Lúc thì …, lúc thì …; làm những việc như … (liệt kê vài hành động tiêu biểu)',
+        structures: ['[Động từ thể た] ＋ り、[Động từ thể た] ＋ り ＋ する'],
+        examples: [
+          ['{休日|きゅうじつ}は{本|ほん}を{読|よ}ん《だり》、{寝|ね}《たり》します。', 'Ngày nghỉ lúc thì đọc sách, lúc thì ngủ.'],
+          ['{週末|しゅうまつ}は{買|か}い{物|もの}をし《たり》、{映画|えいが}を{見|み}《たり》しました。', 'Cuối tuần tôi đi mua sắm, xem phim…'],
+          ['{雨|あめ}が{降|ふ}っ《たり》{止|や}ん《だり》しています。', 'Trời lúc mưa lúc tạnh.'],
+        ],
+      },
+    ],
+  },
+
+  // ══ 63 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'te-kuru-te-iku',
+    title: '～てくる、～ていく',
+    points: [
+      {
+        id: 'te-kuru',
+        pattern: '～てくる',
+        meaning: 'Đi làm … rồi quay lại; bắt đầu …, dần … (thay đổi tiến đến hiện tại)',
+        group: 'huong',
+        structures: ['[Động từ thể て] ＋ くる'],
+        usages: [
+          {
+            title: 'Đi làm việc gì rồi quay lại',
+            examples: [
+              ['ちょっと{買|か}っ《てきます》。', 'Tôi ra ngoài mua đồ một chút rồi về ngay.'],
+              ['{飲|の}み{物|もの}を{持|も}っ《てきて》ください。', 'Hãy mang đồ uống đến đây.'],
+            ],
+          },
+          {
+            title: 'Sự thay đổi diễn ra từ trước đến hiện tại, hoặc bắt đầu xuất hiện',
+            examples: [
+              ['だんだん{寒|さむ}くなっ《てきました》ね。', 'Trời dần dần lạnh lên rồi nhỉ.'],
+              ['{雨|あめ}が{降|ふ}っ《てきました》。', 'Trời bắt đầu mưa rồi.'],
+            ],
+          },
+        ],
+      },
+      {
+        id: 'te-iku',
+        pattern: '～ていく',
+        meaning: 'Làm … rồi đi; sẽ tiếp tục … từ nay về sau (thay đổi hướng tới tương lai)',
+        group: 'huong',
+        structures: ['[Động từ thể て] ＋ いく'],
+        usages: [
+          {
+            title: 'Làm việc gì rồi mới đi / mang theo mà đi',
+            examples: [
+              ['{傘|かさ}を{持|も}っ《ていきます》。', 'Tôi mang ô đi.'],
+              ['{朝|あさ}ご{飯|はん}を{食|た}べ《ていきます》。', 'Tôi ăn sáng rồi mới đi.'],
+            ],
+          },
+          {
+            title: 'Sự thay đổi, hành động tiếp diễn từ nay về sau',
+            examples: [
+              ['これからもがんばっ《ていきます》。', 'Từ nay về sau tôi sẽ tiếp tục cố gắng.'],
+              ['これから{寒|さむ}くなっ《ていきます》。', 'Từ giờ trời sẽ ngày càng lạnh.'],
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  // ══ 64 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'goro-kurai',
+    title: '～ごろ、～くらい／～ぐらい',
+    points: [
+      {
+        id: 'goro',
+        pattern: '～ごろ',
+        meaning: 'Khoảng, tầm … (quanh một mốc thời điểm)',
+        group: 'uoc-luong',
+        structures: ['[Mốc thời gian] ＋ ごろ（に）'],
+        notes: [
+          'ごろ đi với MỐC thời gian (7{時|じ}ごろ, 3{月|がつ}ごろ). Với khoảng thời gian, số lượng thì dùng くらい: 2{時間|じかん}くらい.',
+        ],
+        examples: [
+          ['{七時|しちじ}《ごろ》{起|お}きます。', 'Tôi dậy vào khoảng 7 giờ.'],
+          ['{来月|らいげつ}の{十日|とおか}《ごろ》、{国|くに}へ{帰|かえ}ります。', 'Khoảng ngày 10 tháng sau tôi về nước.'],
+        ],
+      },
+      {
+        id: 'kurai',
+        pattern: '～くらい／～ぐらい',
+        meaning: 'Khoảng … (số lượng, khoảng thời gian); đến mức … (mức độ)',
+        group: 'uoc-luong',
+        structures: [
+          '[Số lượng/ Khoảng thời gian] ＋ くらい／ぐらい: khoảng',
+          '[Thể thường] ＋ くらい: đến mức …',
+        ],
+        examples: [
+          ['{死|し}ぬ《くらい》{疲|つか}れました。', 'Tôi mệt đến mức muốn chết luôn rồi.'],
+          ['{駅|えき}まで{歩|ある}いて{十分|じゅっぷん}《ぐらい》です。', 'Đi bộ đến ga mất khoảng 10 phút.'],
+          ['{毎日|まいにち}{二時間|にじかん}《くらい》{勉強|べんきょう}します。', 'Mỗi ngày tôi học khoảng hai tiếng.'],
+        ],
+      },
+    ],
+  },
+
+  // ══ 65 ═════════════════════════════════════════════════════════════════
+  {
+    id: 'te-iru-trang-thai',
+    title: '～ている: thói quen, nghề nghiệp, trạng thái',
+    points: [
+      {
+        id: 'te-iru',
+        pattern: '～ている（thói quen・nghề nghiệp・kết quả）',
+        meaning: 'Diễn tả thói quen, nghề nghiệp, hoặc trạng thái còn lại sau khi hành động xảy ra',
+        structures: ['[Động từ thể て] ＋ いる／います'],
+        notes: [
+          'Ngoài nghĩa "đang làm" (hành động đang diễn ra), 「～ている」 còn diễn tả ba điều dưới đây.',
+          'Với động từ tức thời (結婚する, 開く, 住む…) 「～ている」 là trạng thái kết quả, không phải "đang làm".',
+        ],
+        usages: [
+          {
+            title: 'Thói quen lặp đi lặp lại',
+            examples: [
+              ['{毎朝|まいあさ}ジョギングをし《ています》。', 'Sáng nào tôi cũng chạy bộ.'],
+              ['{週末|しゅうまつ}はいつも{図書館|としょかん}で{勉強|べんきょう}し《ています》。', 'Cuối tuần tôi luôn học ở thư viện.'],
+            ],
+          },
+          {
+            title: 'Nghề nghiệp, công việc',
+            examples: [
+              ['{銀行|ぎんこう}で{働|はたら}い《ています》。', 'Tôi đang làm việc ở ngân hàng.'],
+              ['{兄|あに}は{大学|だいがく}で{日本語|にほんご}を{教|おし}え《ています》。', 'Anh trai tôi dạy tiếng Nhật ở trường đại học.'],
+            ],
+          },
+          {
+            title: 'Trạng thái còn lại sau khi hành động xảy ra',
+            examples: [
+              ['{窓|まど}が{開|あ}い《ています》。', 'Cửa sổ đang mở.'],
+              ['{田中|たなか}さんは{結婚|けっこん}し《ています》。', 'Anh Tanaka đã kết hôn rồi (đang có gia đình).'],
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 /**
@@ -3284,12 +4217,14 @@ const RAW_SECTIONS: readonly RawSection[] = [
  * nhiễu cho mẫu kia — bày cả hai ra thì chọn cái nào cũng đúng.
  *
  * Tài liệu có cả "thể khả năng" lẫn "～ことができる" (cùng là "có thể"), cả "～過ぎます"
- * trong mục động từ ghép lẫn mục "～すぎる" riêng, và hai cách xin phép.
+ * trong mục động từ ghép lẫn mục "～すぎる" riêng, và hai cách xin phép. Mục 54 có cả
+ * "～だけでなく" lẫn "～ばかりでなく" — cùng là "không chỉ … mà còn".
  */
 export const N4_SYNONYMS: readonly (readonly string[])[] = [
   ['kha-nang', 'koto-ga-dekiru'],
   ['sugimasu', 'sugiru'],
   ['sasete-kudasai', 'sasete-itadakimasu'],
+  ['dake-de-naku', 'bakari-de-naku'],
 ];
 
 /**
@@ -3301,17 +4236,23 @@ export const N4_SYNONYMS: readonly (readonly string[])[] = [
  * Phần luyện ý nghĩa thì vẫn lấy: ở đó hỏi định nghĩa của mẫu, và phân biệt các định
  * nghĩa gần nhau mới là chỗ khó.
  */
-export const N4_INTERCHANGEABLE_GROUPS: readonly string[] = ['dieu-kien', 'du-dinh', 'suy-doan', 'bat-dau', 'no', 'chuan-bi', 'tro-tu-de'];
+export const N4_INTERCHANGEABLE_GROUPS: readonly string[] = ['dieu-kien', 'du-dinh', 'suy-doan', 'bat-dau', 'no', 'chuan-bi', 'tro-tu-de', 'uoc-luong'];
 
 /**
  * Các mẫu khác nhóm mà có thể cùng một HÌNH THỨC trong câu, nên bài "Điền vào chỗ
  * trống" không lấy mẫu này làm đáp án nhiễu cho mẫu kia: 「来られる」 vừa là thể khả
  * năng, vừa là bị động, vừa là tôn kính ngữ; 「作っていただく」 vừa là khiêm nhường ngữ
  * vừa là 〜てもらう nói lịch sự.
+ *
+ * Cũng khai ở đây các mẫu khác hình thức nhưng ĐỨNG ĐƯỢC cùng một chỗ trong câu mà câu
+ * vẫn đúng: 「明日は雨が降る（　）」 điền でしょう, かもしれません hay はずです đều là
+ * câu đúng; 「会議は延期（　）」 điền とのことです hay って cũng vậy.
  */
 export const N4_SAME_FORM: readonly (readonly string[])[] = [
   ['kha-nang', 'ukemi', 'sonkeigo'],
   ['kenjougo', 'te-moraimasu', 'te-itadakemasen-ka', 'sasete-itadakimasu'],
+  ['deshou', 'kamoshiremasen', 'hazu-desu'],
+  ['to-no-koto', 'tte', 'sou-denbun', 'to-kiku'],
 ];
 
 export const N4_SECTIONS: readonly N4Section[] = buildSections(RAW_SECTIONS);

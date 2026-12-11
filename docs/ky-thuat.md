@@ -78,7 +78,7 @@ src/app/
       transitive-pairs.ts        58 cặp tự động từ / tha động từ (N5→N3)
       exercise-verbs.ts          293 động từ cho bài chuyển thể (N5→N2)
       n4-grammar.model.ts        Kiểu dữ liệu bài ngữ pháp N4 (mục → mẫu → câu ví dụ)
-      n4-grammar.ts              50 mục: tài liệu "TỔNG HỢP NGỮ PHÁP N4" + trợ từ で, chỗ trống 《…》
+      n4-grammar.ts              65 mục: tài liệu "TỔNG HỢP NGỮ PHÁP N4" + trợ từ で + mẫu bổ sung, chỗ trống 《…》
       grammar-book.build.ts      Dựng dữ liệu một sách ngữ pháp từ dạng viết tay / sinh tự động
       grammar-books.ts           Kiểu "sách ngữ pháp" + nạp động từng sách (mỗi sách một gói tải)
       grammar-book-n4.ts         Sách Tổng hợp N4 (dữ liệu ở n4-grammar.ts)

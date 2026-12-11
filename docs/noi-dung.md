@@ -875,12 +875,18 @@ Tab vnjpclub từng dùng chung màn hình này đã gỡ ngày 02/12/2026.
 
 Chép từ tài liệu **“TỔNG HỢP NGỮ PHÁP N4”**, giữ đúng thứ tự và cách chia mục của tài liệu
 (49 mục), thêm mục 50 **Trợ từ「で」** chép từ bài
-[vnjpclub](https://www.vnjpclub.com/ngu-phap-n4/joshi-de-n4.html): **50 mục**, **89 mẫu** có ý
-nghĩa để luyện, **351 câu ví dụ** đem ra luyện (thêm vài câu chỉ để đối chiếu). Màn hình riêng ở `/luyen-tap/ngu-phap-n4` gồm ba phần:
+[vnjpclub](https://www.vnjpclub.com/ngu-phap-n4/joshi-de-n4.html), và mục 51–65 (thêm 11/12/2026)
+cho những mẫu có trong bộ ảnh "Tổng hợp ngữ pháp JLPT N4" (Tổ JP, 112 mẫu) mà tài liệu chưa có:
+cho phép/cấm đoán, 前に/てから, so sánh, しか/ばかり/さえ/だけでなく, おかげで/せいで,
+でしょう/そうにない/わけではない/っぽい/がる, とのことです/って/ように言う/と聞く,
+について/に対して/として, まま/ようとする/てほしい, くなる, たことがある/たり, てくる/ていく,
+ごろ/くらい, ている (thói quen, nghề nghiệp, trạng thái) — câu ví dụ đầu mỗi mẫu là câu trong ảnh,
+còn lại app tự viết. Tổng **65 mục**, **134 mẫu** có ý nghĩa để luyện, **484 câu ví dụ** đem ra
+luyện (thêm vài câu chỉ để đối chiếu). Màn hình riêng ở `/luyen-tap/ngu-phap-n4` gồm ba phần:
 
 - **Cách học hiệu quả** — bốn bước ngắn ở đầu trang: đọc một mục, học mục đó theo lộ trình,
   đánh ★ câu còn lưỡng lự, hôm sau vào tab Ôn tập trước khi học mục mới.
-- **Ngữ pháp & câu ví dụ** — danh sách 50 mục, đóng sẵn nên cũng là mục lục. Mở một mục ra là
+- **Ngữ pháp & câu ví dụ** — danh sách 65 mục, đóng sẵn nên cũng là mục lục. Mở một mục ra là
   đủ phần tài liệu viết: ý nghĩa, công thức, giải thích, bảng (kể cả bảng 70 cặp tự/tha động từ,
   bảng kính ngữ), lưu ý, câu dùng sai (✗), từng câu ví dụ kèm lời giải thích, và bài luyện tập
   của tài liệu (đáp án gập lại). Câu tiếng Nhật có **furigana** — tài liệu ghi cách đọc trong
@@ -905,7 +911,7 @@ tiếng Nhật). Từ chọn một trong bốn ý nghĩa nhảy thẳng sang t�
 bắt dựng câu nhưng chưa bắt nhớ từ vựng và gõ bộ gõ tiếng Nhật.
 
 **Lộ trình** (dạng mặc định, cũng là nút **Học mục này: dễ → khó** ở cuối mỗi mục) đi **theo
-mục**: mục này đủ năm bậc rồi mới sang mục sau, không phải bậc 1 của cả 50 mục rồi mới tới
+mục**: mục này đủ năm bậc rồi mới sang mục sau, không phải bậc 1 của cả 65 mục rồi mới tới
 bậc 2 — đi theo bậc thì tới lúc sắp xếp câu của ～ながら, người học đã qua hơn trăm câu của
 mẫu khác. Trong một bậc thì trộn thứ tự, giữa các bậc thì không bao giờ. Chọn số câu là học theo
 chặng: hết chặng, màn kết quả mời học tiếp chặng sau (cùng cơ chế "học theo cụm" của bài từ
@@ -948,7 +954,7 @@ tập** ở khu Ngữ pháp — khoá `nm:<id mẫu>` cho ý nghĩa, `ne:<id câ
 **không** vào lịch: chúng là nấc để leo lên bậc dịch; ghi chung vào thẻ `ne` thì xếp đúng mảnh
 một lần là đẩy thẻ dịch câu lên nấc, dù người học chưa tự viết nổi câu đó. Mỗi mục trong danh
 sách hiện **Đã luyện x/y** — số mẫu và câu của mục đã có lịch ôn — để biết mình đang ở đâu trong
-50 mục.
+65 mục.
 
 `npm run verify:n4` soát dữ liệu: cú pháp furigana, cách đọc phải là kana, id câu / id mẫu / id
 câu luyện tập không trùng, ý nghĩa và tên mẫu không trùng (trùng là có câu trắc nghiệm hai đáp
