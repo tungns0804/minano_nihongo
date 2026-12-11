@@ -1,0 +1,72 @@
+# 60 phó từ N5–N4 — danh sách 60 từ và nghĩa theo bảng "60 phó từ N5 N4" (nguồn: Hà Tuyền - Mika),
+# nạp 2026-12-11 theo yêu cầu của người dùng. Giữ đúng thứ tự 1–60 của bảng; nghĩa được viết rõ
+# hơn ở vài chỗ để các từ gần nghĩa (とても/非常に, やっと/とうとう, 後で/その後…) không trùng đáp án.
+# Câu ví dụ và bản dịch do app tự viết.
+# Định dạng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT|CÂU VÍ DỤ|BẢN DỊCH
+#
+# ── 1–10 ──
+TUYỆT ĐỐI,絶対に (ぜったいに),nhất định/ tuyệt đối|明日は絶対に遅れないでください。|Ngày mai tuyệt đối đừng đến muộn.
+,しばらく,một lúc/ một thời gian|しばらくここで待っていてください。|Hãy đợi ở đây một lúc.
+,もうすぐ,sắp sửa/ sắp|もうすぐ電車が来ます。|Tàu sắp đến rồi.
+,たくさん,nhiều|公園に人がたくさんいます。|Ở công viên có nhiều người.
+,かなり,khá là/ đáng kể|今日はかなり暑いですね。|Hôm nay khá là nóng nhỉ.
+,いつか,một lúc nào đó/ một ngày nào đó|いつか日本に住みたいです。|Một ngày nào đó tôi muốn sống ở Nhật.
+,よく,thường/ hay; giỏi/ kỹ|兄はよく図書館へ行きます。|Anh trai tôi hay đến thư viện.
+,やっと,cuối cùng cũng (sau thời gian dài chờ đợi)|一時間待って、やっとバスが来ました。|Đợi một tiếng, cuối cùng xe buýt cũng đến.
+,なかなか,mãi mà không (đi với phủ định)|この問題はなかなか分かりません。|Bài này mãi mà tôi không hiểu.
+TIỀN,その前 (そのまえ),trước đó|会議は三時からです。その前に資料を読んでください。|Cuộc họp từ ba giờ. Trước đó hãy đọc tài liệu.
+# ── 11–20 ──
+,さっき,vừa nãy/ lúc nãy|さっき母から電話がありました。|Vừa nãy mẹ gọi điện cho tôi.
+ĐẠI THỂ,大体 (だいたい),đại khái/ hầu hết|宿題は大体終わりました。|Bài tập tôi đã làm gần hết rồi.
+,ゆっくり,từ từ/ thong thả|もう少しゆっくり話してください。|Xin hãy nói chậm hơn một chút.
+,たいてい,thường thường/ nói chung|朝はたいてい七時に起きます。|Buổi sáng tôi thường dậy lúc bảy giờ.
+CẤP,急に (きゅうに),đột nhiên|急に空が暗くなりました。|Bầu trời đột nhiên tối sầm lại.
+KIM,今 (いま),bây giờ|今、何時ですか。|Bây giờ là mấy giờ?
+,ほとんど,hầu như/ gần như|お金はほとんどありません。|Tôi hầu như không còn tiền.
+,すぐ,ngay lập tức/ ngay|駅は、ここからすぐです。|Nhà ga ở ngay gần đây.
+NHẤT PHIÊN,一番 (いちばん),nhất/ số một|クラスで田中さんが一番背が高いです。|Trong lớp, Tanaka cao nhất.
+BIỆT BIỆT,別々に (べつべつに),riêng biệt/ tách riêng|洗濯物は色で別々に洗います。|Quần áo tôi giặt riêng theo màu.
+# ── 21–30 ──
+,ずいぶん,khá lâu/ rất (hơn mình nghĩ)|ずいぶん待ちましたよ。|Tôi đã đợi khá lâu rồi đấy.
+,とても,rất|このケーキはとてもおいしいです。|Cái bánh này rất ngon.
+DIỆT ĐA,滅多に (めったに),hiếm khi (đi với phủ định)|兄は滅多にテレビを見ません。|Anh tôi hiếm khi xem tivi.
+TOÀN NHIÊN,全然 (ぜんぜん),hoàn toàn không (đi với phủ định)|昨日は全然寝られませんでした。|Hôm qua tôi hoàn toàn không ngủ được.
+PHI THƯỜNG,非常に (ひじょうに),rất/ cực kỳ (trang trọng)|この問題は非常に難しいです。|Vấn đề này cực kỳ khó.
+HẬU,後で (あとで),lát nữa/ để sau|後でもう一度電話します。|Lát nữa tôi sẽ gọi lại.
+,まだ,vẫn chưa/ vẫn còn|まだ晩ご飯を食べていません。|Tôi vẫn chưa ăn tối.
+NHẤT ĐỘ,一度 (いちど),một lần|一度富士山に登りたいです。|Tôi muốn leo núi Phú Sĩ một lần.
+TỐI CẬN,最近 (さいきん),gần đây/ dạo này|最近、仕事が忙しいです。|Dạo này công việc bận.
+,ずっと,suốt/ liên tục/ mãi|昨日はずっと雨でした。|Hôm qua mưa suốt.
+# ── 31–40 ──
+ĐỘC,独りでに (ひとりでに),tự nhiên/ tự nó (không do ai tác động)|ドアが独りでに閉まりました。|Cửa tự đóng lại.
+ĐA PHÂN,多分 (たぶん),có lẽ|田中さんは多分来ないでしょう。|Có lẽ anh Tanaka sẽ không đến.
+,これから,từ bây giờ/ từ giờ trở đi|これから毎日日本語を勉強します。|Từ giờ tôi sẽ học tiếng Nhật mỗi ngày.
+,いつも,luôn luôn/ lúc nào cũng|父はいつも六時に帰ります。|Bố tôi lúc nào cũng về lúc sáu giờ.
+THIỂU,少し (すこし),một chút/ một ít|塩を少し入れてください。|Hãy cho một chút muối.
+KẾT CẤU,結構 (けっこう),khá là/ tương đối (hơn mong đợi)|この店は安いけど、結構おいしいです。|Quán này rẻ mà ăn cũng khá ngon.
+,やはり,quả nhiên/ đúng như dự đoán (văn nói: やっぱり)|天気予報の通り、やはり雨が降りました。|Đúng như dự báo, quả nhiên trời mưa.
+HẬU,その後 (そのあと),sau đó (sau việc ấy)|映画を見ました。その後、レストランへ行きました。|Tôi đã xem phim. Sau đó đi nhà hàng.
+,とうとう,cuối cùng thì (thường là kết quả xấu)|彼はとうとう来ませんでした。|Cuối cùng thì anh ấy đã không đến.
+TẢO,早く (はやく),nhanh/ sớm|早く起きてください。|Dậy sớm đi.
+# ── 41–50 ──
+BẢN ĐƯƠNG,本当に (ほんとうに),thật sự|本当にありがとうございました。|Thật sự cảm ơn anh rất nhiều.
+ĐOẠN ĐOẠN,段々 (だんだん),dần dần|日本語が段々分かるようになりました。|Tôi dần dần hiểu được tiếng Nhật.
+TRÌ,遅く (おそく),muộn/ chậm|昨日は夜遅く家に帰りました。|Hôm qua tôi về nhà muộn.
+KIM,今まで (いままで),cho đến bây giờ|今まで一度も海外へ行ったことがありません。|Cho đến bây giờ tôi chưa từng ra nước ngoài lần nào.
+THỨ,次に (つぎに),tiếp theo|次に、この紙に名前を書いてください。|Tiếp theo, hãy viết tên vào tờ giấy này.
+,もう,đã/ rồi|もう宿題をしました。|Tôi đã làm bài tập rồi.
+TIÊN,先に (さきに),trước (ai đó, việc gì đó)|すみません、お先に失礼します。|Xin lỗi, tôi xin phép về trước.
+KIM ĐỘ,今度 (こんど),lần này/ lần tới|今度の日曜日、一緒に映画を見ませんか。|Chủ nhật tới cùng đi xem phim nhé?
+ĐINH ĐỘ,丁度 (ちょうど),vừa đúng/ chính xác|会議は丁度十時に始まりました。|Cuộc họp bắt đầu đúng mười giờ.
+,きっと,chắc chắn/ chắc là|明日はきっと晴れるでしょう。|Ngày mai chắc chắn trời sẽ nắng.
+# ── 51–60 ──
+CỬU,久しぶりに (ひさしぶりに),lâu rồi mới (làm gì)|久しぶりに国の友達に会いました。|Lâu lắm rồi tôi mới gặp lại bạn ở quê.
+NHẤT TỰ,一緒に (いっしょに),cùng nhau|週末、一緒に買い物に行きましょう。|Cuối tuần cùng đi mua sắm nhé.
+Ý NGOẠI,意外に (いがいに),ngoài dự đoán/ không ngờ|テストは意外に簡単でした。|Bài kiểm tra dễ không ngờ.
+,たまに,thỉnh thoảng/ đôi khi (ít khi)|たまに自分で料理を作ります。|Thỉnh thoảng tôi tự nấu ăn.
+HÀ ĐỘ,何度も (なんども),nhiều lần|この映画は何度も見ました。|Bộ phim này tôi đã xem nhiều lần.
+,しっかり,chắc chắn/ ổn định; kỹ càng|ひもをしっかり結んでください。|Hãy buộc dây cho chắc.
+ĐẶC,特に (とくに),đặc biệt/ đặc biệt là|果物が好きです。特にりんごが好きです。|Tôi thích hoa quả. Đặc biệt là táo.
+THỜI THỜI,時々 (ときどき),thỉnh thoảng|時々友達と公園でサッカーをします。|Thỉnh thoảng tôi đá bóng với bạn ở công viên.
+THẬP PHÂN,十分 (じゅうぶん),đầy đủ/ đủ|昨日は十分寝ました。|Hôm qua tôi đã ngủ đủ.
+,まず,trước tiên|まず、名前を書いてください。|Trước tiên, hãy viết tên.

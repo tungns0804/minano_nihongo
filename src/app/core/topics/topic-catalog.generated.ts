@@ -231,7 +231,7 @@ export const TOPIC_CATALOG: readonly TopicCatalogEntry[] = [
     description: 'Phó từ thường gặp từ N5 đến N3, xếp theo nhóm nghĩa: mức độ, đi với phủ định, tần suất, thời gian, phán đoán, cách thức, từ láy tả cảm xúc.',
     icon: '🔤',
     wordCount: 148,
-    sourceCount: 26,
+    sourceCount: 27,
   },
   {
     id: 'tu-chi-huong',
