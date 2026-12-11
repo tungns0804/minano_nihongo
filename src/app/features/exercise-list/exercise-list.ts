@@ -25,6 +25,7 @@ import {
   lessonKindsOfTab,
   levelOf,
 } from '../../core/lessons/vocabulary.model';
+import { tabOfLesson } from '../../core/paths';
 import { LessonBrowser } from '../../core/screens/lesson-browser';
 import { LessonStore } from '../../core/lessons/lesson-store';
 import { lessonMatches, normalizeSearch } from '../../core/lessons/lesson-search';
@@ -106,9 +107,12 @@ export class ExerciseList extends LessonBrowser {
    * theo điều kiện của `filter`, và mảng rút hẹp đó thì `.includes(lesson.kind)`
    * không gọi được nữa vì `lesson.kind` rộng hơn.
    */
-  private readonly lessonKinds: LessonKind[] = lessonKindsOfTab('exercise').filter(
-    (kind) => kind !== 'exercise',
-  );
+  private readonly lessonKinds: LessonKind[] = [
+    // Không phải loại của tab này, nhưng vài bài từ vựng là bộ luyện và được xếp ở đây
+    // (`tabOfLesson`); nhóm chỉ hiện khi có bài như thế.
+    'vocabulary',
+    ...lessonKindsOfTab('exercise').filter((kind) => kind !== 'exercise'),
+  ];
 
   /** Cấp chọn chung cho cả ứng dụng, chưa kiểm tra còn bài hay không — đọc qua `level`. */
   private readonly levelPreference = inject(LevelPreference);
@@ -155,7 +159,7 @@ export class ExerciseList extends LessonBrowser {
 
   /** Mọi bài học thuộc tab này, chưa lọc — dùng để phân biệt "chưa tải" với "không khớp". */
   readonly allLessons = computed<LessonSummary[]>(() =>
-    this.lessonStore.summaries().filter((lesson) => this.lessonKinds.includes(lesson.kind)),
+    this.lessonStore.summaries().filter((lesson) => tabOfLesson(lesson.kind, lesson.id) === 'exercise'),
   );
 
   /**

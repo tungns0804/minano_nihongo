@@ -184,6 +184,24 @@ export function listPathOf(kind: LessonKind): string {
   return LESSON_TAB_ROUTE[LESSON_KIND_TAB[kind]];
 }
 
+/**
+ * Bài từ vựng là bài LUYỆN TẬP chứ không phải bài của giáo trình: nằm ở tab Bài tập bổ
+ * trợ thay vì tab Từ vựng (người dùng yêu cầu 11/12/2026 — "60 phó từ N5–N4" là một bộ
+ * luyện, xếp lẫn với 50 bài Minano thì lạc chỗ). Vẫn mở bằng màn hình bài từ vựng, chỉ
+ * khác danh sách chứa nó, đường dẫn và nút quay lại.
+ */
+const EXERCISE_VOCAB_LESSONS: ReadonlySet<string> = new Set(['pho-tu-so-cap']);
+
+/** Tab liệt kê MỘT bài cụ thể: theo loại bài, trừ các bài ở `EXERCISE_VOCAB_LESSONS`. */
+export function tabOfLesson(kind: LessonKind, id: string): LessonTab {
+  return kind === 'vocabulary' && EXERCISE_VOCAB_LESSONS.has(id) ? 'exercise' : LESSON_KIND_TAB[kind];
+}
+
+/** Như `listPathOf`, cho một bài cụ thể. */
+export function listPathOfLesson(kind: LessonKind, id: string): string {
+  return LESSON_TAB_ROUTE[tabOfLesson(kind, id)];
+}
+
 /** Trang của một bài tập (bài cài trong mã nguồn, hoặc bài động từ / hội thoại). */
 export function exercisePath(id: string): string {
   return EXERCISE_PAGE[id] ?? itemPath(PATH.exercises, id);
@@ -191,7 +209,7 @@ export function exercisePath(id: string): string {
 
 /** Trang của một bài bất kỳ, theo loại bài: luôn nằm ngay dưới danh sách liệt kê nó. */
 export function lessonPath(kind: LessonKind, id: string): string {
-  const base = listPathOf(kind);
+  const base = listPathOfLesson(kind, id);
   return base === PATH.exercises ? exercisePath(id) : itemPath(base, id);
 }
 

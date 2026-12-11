@@ -786,17 +786,22 @@ loại khỏi phiên.
 
 ## Bài tập bổ trợ
 
-Tab **Bài tập bổ trợ** gom mọi cách luyện không phải là nhớ nghĩa từ vựng, chia ba nhóm:
+Tab **Bài tập bổ trợ** gom mọi cách luyện không phải là bài từ vựng của giáo trình:
 
 | Nhóm | Nội dung | Mở ở |
 | --- | --- | --- |
+| **Từ vựng** | Bộ từ luyện riêng, không thuộc bài nào của giáo trình: **60 phó từ N5–N4** (`data-source/pho-tu-so-cap`). Mở bằng màn hình bài từ vựng, luyện đủ 4 chiều | `/luyen-tap/bai-tap/pho-tu-so-cap` |
 | **Bài tập** | Ba bài chuyên đề cài sẵn trong mã nguồn: tự/tha động từ, chuyển thể, số đếm | `/luyen-tap/bai-tap/<id>` |
 | **Chia động từ** | Bài động từ theo giáo trình, từ `data-source/` | `/luyen-tap/bai-tap/dong-tu-bai-N` |
 | **Dịch hội thoại** | Bài hội thoại theo giáo trình và bài dịch chuyên đề, từ `data-source/` | `/luyen-tap/bai-tap/hoi-thoai-bai-N` |
 
-Đầu trang có **ô tìm kiếm** lọc cả ba nhóm cùng lúc; nhóm không còn thẻ nào khớp thì mất luôn
+Đầu trang có **ô tìm kiếm** lọc mọi nhóm cùng lúc; nhóm không còn thẻ nào khớp thì mất luôn
 cả tiêu đề nhóm chứ không để lại một tiêu đề trống. Số liệu ở góc phải đếm theo đúng phần đang
 hiện.
+
+Bài từ vựng nào xếp vào tab này thay vì tab Từ vựng là khai ở `EXERCISE_VOCAB_LESSONS` trong
+[`core/paths.ts`](../src/app/core/paths.ts): danh sách hai tab, đường dẫn bài, nút quay lại và
+nút trước/sau đều tra hàm `tabOfLesson` ở đó.
 
 Ba bài chuyên đề nằm ngoài giáo trình. Hai bài động từ gom động từ của nhiều bài lẫn nhiều cấp
 theo một chủ đề ngữ pháp, thay vì bám theo thứ tự bài trong sách; cả hai **chỉ có gõ đáp án** —

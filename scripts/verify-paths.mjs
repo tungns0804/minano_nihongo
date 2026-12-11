@@ -34,7 +34,7 @@ const {
   legacyPathTarget,
   lessonIdOfPath,
   lessonPath,
-  listPathOf,
+  listPathOfLesson,
 } = await import(toFileUrl(join(CORE, 'paths.ts')));
 const { NAV_GROUPS, locate } = await import(toFileUrl(join(CORE, 'navigation.ts')));
 const { LESSON_KIND_LABEL_KEY } = await import(toFileUrl(join(CORE, 'lessons', 'vocabulary.model.ts')));
@@ -96,8 +96,8 @@ for (const [kind, id] of items) {
   const spot = locate(path);
   if (!spot) {
     fail(`${label}: "${path}" khong thuoc nhom menu nao`);
-  } else if (!ownPage(path) && spot.page.path !== listPathOf(kind)) {
-    fail(`${label}: "${path}" sang tab "${spot.page.path}", nhung bai liet ke o "${listPathOf(kind)}"`);
+  } else if (!ownPage(path) && spot.page.path !== listPathOfLesson(kind, id)) {
+    fail(`${label}: "${path}" sang tab "${spot.page.path}", nhung bai liet ke o "${listPathOfLesson(kind, id)}"`);
   }
 
   // Đường dẫn cũ của chính bài này.

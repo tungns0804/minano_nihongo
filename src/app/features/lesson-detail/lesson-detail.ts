@@ -38,7 +38,7 @@ import {
   shortLessonName,
   showsLessonKanji,
 } from '../../core/lessons/vocabulary.model';
-import { LESSON_KIND_TAB, PATH, idOfSlug, lessonPath, listPathOf, pathOf } from '../../core/paths';
+import { PATH, idOfSlug, lessonPath, listPathOfLesson, pathOf, tabOfLesson } from '../../core/paths';
 import { batchCount, batchRange } from '../../core/practice/batch';
 import { buildQuestions, PracticePool } from '../../core/practice/build-questions';
 import { FORMS_BY_MODE } from '../../core/practice/verb-questions';
@@ -148,13 +148,14 @@ export class LessonDetail extends PracticeScreen {
    * mà người dùng không hiểu nổi tại sao.
    */
   readonly backRoute = computed(() => {
-    const kind = this.lesson()?.kind;
-    return kind ? listPathOf(kind) : this.base;
+    const lesson = this.lesson();
+    return lesson ? listPathOfLesson(lesson.kind, lesson.id) : this.base;
   });
 
   /** Chữ trên nút quay lại, gọi đúng tên cái danh sách sắp quay về. */
   readonly backLabelKey = computed<MessageKey>(() => {
-    const tab = LESSON_KIND_TAB[this.lesson()?.kind ?? 'vocabulary'];
+    const lesson = this.lesson();
+    const tab = lesson ? tabOfLesson(lesson.kind, lesson.id) : 'home';
     if (tab === 'exercise') return 'exercise.back';
     if (tab === 'topic') return 'topic.back';
     return 'common.back';

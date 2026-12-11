@@ -2,7 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, inject, input } from '@an
 
 import { LessonStore } from '../core/lessons/lesson-store';
 import type { LessonKind } from '../core/lessons/vocabulary.model';
-import { lessonPath } from '../core/paths';
+import { lessonPath, tabOfLesson } from '../core/paths';
 import { TOPIC_CATALOG } from '../core/topics/topic-catalog.generated';
 import { topicLessonName } from '../core/topics/topic.model';
 import { PagerItem, SiblingPager } from './sibling-pager';
@@ -61,9 +61,12 @@ export class LessonPager {
         path: lessonPath('topic', topic.id),
       }));
     }
+    // Cùng loại VÀ cùng tab: bài luyện phó từ nằm ở Bài tập bổ trợ không lật sang bài
+    // Minano ở tab Từ vựng, và ngược lại.
+    const tab = tabOfLesson(kind, this.lessonId());
     return this.lessons
       .summaries()
-      .filter((lesson) => lesson.kind === kind)
+      .filter((lesson) => lesson.kind === kind && tabOfLesson(lesson.kind, lesson.id) === tab)
       .map((lesson) => ({ key: lesson.id, name: lesson.name, path: lessonPath(kind, lesson.id) }));
   });
 }

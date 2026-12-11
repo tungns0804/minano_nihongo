@@ -10,6 +10,7 @@ import {
   LessonSummary,
   lessonKindsOfTab,
 } from '../../core/lessons/vocabulary.model';
+import { tabOfLesson } from '../../core/paths';
 import { LeveledLessonBrowser } from '../../core/screens/lesson-browser';
 import { ReviewStore } from '../../core/review/review-store';
 import { SearchBox } from '../../shared/search-box';
@@ -60,7 +61,10 @@ export class LessonList extends LeveledLessonBrowser {
    * là "không khớp từ khoá" — hai tình huống cần hai khung rỗng khác nhau.
    */
   readonly allLessons = computed<LessonSummary[]>(() =>
-    this.lessonStore.summaries().filter((lesson) => this.homeKinds.includes(lesson.kind)),
+    this.lessonStore
+      .summaries()
+      // Theo tab của TỪNG bài: bài từ vựng là bộ luyện (60 phó từ) nằm ở Bài tập bổ trợ.
+      .filter((lesson) => this.homeKinds.includes(lesson.kind) && tabOfLesson(lesson.kind, lesson.id) === 'home'),
   );
 
   /** Số liệu ở đầu trang đếm theo đúng phần đang hiển thị. */
