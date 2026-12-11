@@ -66,6 +66,9 @@ import { KanjiStudy, StudyTarget } from '../../shared/kanji-study';
  * Các thiết lập còn lại (10 câu, ngẫu nhiên cả bài, gõ đáp án, trộn câu, hiện âm Hán
  * Việt) là mặc định chung của mọi loại bài — xem `resetView`.
  */
+/** Bảng từ đang che phần nào để tự kiểm tra, xem `LessonDetail.cover`. */
+export type WordCover = 'none' | 'meaning' | 'japanese';
+
 const VOCABULARY_DEFAULTS = {
   direction: 'jp-kana',
   /** Bài không có cách đọc thì không có chiều jp-kana — lùi về chiều này. */
@@ -234,9 +237,55 @@ export class LessonDetail extends PracticeScreen {
    * không làm hàng cao thêm mà bảng bớt được một cột — cột nghĩa rộng ra, hết cảnh mấy
    * cột chữ ngắn đứng cách nhau cả gang tay. Không có ảnh thì hàng chỉ một dòng chữ,
    * gộp vào lại làm cả bảng cao gấp rưỡi, nên vẫn giữ cột riêng như cũ.
+   *
+   * Có câu ví dụ cũng gộp: ô ví dụ đã hai dòng (câu Nhật + bản dịch), nên cách đọc đứng
+   * trên từ như furigana không làm hàng cao thêm. Đổi lại bảng bớt một cột, từ đang học
+   * to ra được, và mắt đọc cách đọc với chữ Hán trong một lần nhìn thay vì nhảy sang cột
+   * bên cạnh rồi quay lại.
    */
-  readonly readingColumn = computed(() => this.hasReadings() && !this.imageColumn());
-  readonly readingInline = computed(() => this.hasReadings() && this.imageColumn());
+  private readonly readingWithWord = computed(() => this.imageColumn() || this.hasExamples());
+  readonly readingColumn = computed(() => this.hasReadings() && !this.readingWithWord());
+  readonly readingInline = computed(() => this.hasReadings() && this.readingWithWord());
+
+  /**
+   * Chế độ tự kiểm tra ngay trên bảng: che nghĩa (nhìn từ, nhớ nghĩa) hoặc che tiếng
+   * Nhật (nhìn nghĩa + âm Hán Việt, nhớ ra từ). Bấm vào hàng để lật.
+   *
+   * Vì sao có: đọc lướt bảng từ cảm giác "nhớ rồi" nhưng chỉ là nhận ra — tự nhớ lại
+   * trước khi nhìn đáp án mới là thứ làm từ ở lại lâu. Trước đây muốn thế phải mở hẳn
+   * một phiên luyện tập; giờ làm được ngay trong lúc đọc bài, và ★ ngay cạnh để đánh
+   * dấu từ vừa quên.
+   */
+  readonly cover = signal<WordCover>('none');
+  readonly coverModes: readonly { value: WordCover; labelKey: MessageKey }[] = [
+    { value: 'none', labelKey: 'lesson.cover.none' },
+    { value: 'meaning', labelKey: 'lesson.cover.meaning' },
+    { value: 'japanese', labelKey: 'lesson.cover.japanese' },
+  ];
+  /** Id các từ đã lật trong lượt che hiện tại. */
+  private readonly revealed = signal<ReadonlySet<string>>(new Set());
+  readonly revealedCount = computed(() =>
+    this.filteredWords().filter((word) => this.revealed().has(word.id)).length,
+  );
+
+  setCover(mode: WordCover): void {
+    this.cover.set(mode);
+    this.revealed.set(new Set());
+  }
+
+  /** Che lại mọi hàng đã lật, giữ nguyên chế độ — làm lại một lượt từ đầu. */
+  recover(): void {
+    this.revealed.set(new Set());
+  }
+
+  isCovered(id: string): boolean {
+    return this.cover() !== 'none' && !this.revealed().has(id);
+  }
+
+  reveal(id: string): void {
+    if (!this.isCovered(id)) return;
+    this.revealed.update((ids) => new Set(ids).add(id));
+  }
 
   /** Các từ có ảnh, theo đúng thứ tự (và bộ lọc) của bảng — dãy ← → của khung phóng to. */
   readonly photoWords = computed(() =>
@@ -553,6 +602,7 @@ export class LessonDetail extends PracticeScreen {
     this.photoIndex.set(null);
     this.search.set('');
     this.onlyFavorites.set(false);
+    this.setCover('none');
     this.scope.set('all');
     // Mặc định chung của mọi loại bài (người học chụp gửi ngày 2026-11-28): 10 câu,
     // bốc ngẫu nhiên cả bài, gõ đáp án, trộn thứ tự câu hỏi.

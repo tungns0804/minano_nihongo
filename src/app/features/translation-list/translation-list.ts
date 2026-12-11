@@ -4,6 +4,7 @@ import { RouterLink } from '@angular/router';
 import { T } from '../../core/i18n/t';
 import { LessonSummary } from '../../core/lessons/vocabulary.model';
 import { LeveledLessonBrowser } from '../../core/screens/lesson-browser';
+import { LessonCardHead } from '../../shared/lesson-card-head';
 import { SearchBox } from '../../shared/search-box';
 import { LessonProgress } from '../../shared/lesson-progress';
 
@@ -16,7 +17,7 @@ import { LessonProgress } from '../../shared/lesson-progress';
  */
 @Component({
   selector: 'app-translation-list',
-  imports: [LessonProgress, RouterLink, SearchBox, T],
+  imports: [LessonCardHead, LessonProgress, RouterLink, SearchBox, T],
   templateUrl: './translation-list.html',
   styleUrl: './translation-list.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

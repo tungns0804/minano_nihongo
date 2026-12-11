@@ -107,8 +107,17 @@
 }
 
 .prompt.jp {
-  font-size: clamp(2.1rem, 7.5vw, 3.2rem);
+  /* Chữ Hán cần to hơn chữ Latin cùng cỡ mới thấy rõ từng nét: 遠/違, 待/持 chỉ khác
+     nhau một bộ nhỏ. Trước đây trần là 3.2rem (≈51px) — đủ đọc, nhưng nét trong của chữ
+     nhiều nét (曇, 試験) dính vào nhau. 4.25rem ≈ 68px vẫn vừa 8 chữ trên một dòng. */
+  font-size: clamp(2.4rem, 8vw, 4.25rem);
   letter-spacing: 0.02em;
+}
+
+/* Cụm dài (お帰りなさい, どうぞよろしくお願いします) ở cỡ trên sẽ gãy thành ba dòng — lùi
+   về cỡ cũ. Ngưỡng do practice.ts đặt (isLongPrompt). */
+.prompt.jp.is-long {
+  font-size: clamp(2rem, 6.5vw, 3rem);
 }
 
 /* Câu hội thoại dài gấp nhiều lần một từ đơn — giữ cỡ chữ to như từ vựng thì một
@@ -414,13 +423,15 @@
 }
 
 .feedback.is-correct {
+  --feedback-bg: color-mix(in srgb, var(--success-soft) 55%, var(--bg-elevated));
   border-color: var(--success-border);
-  background: color-mix(in srgb, var(--success-soft) 55%, var(--bg-elevated));
+  background: var(--feedback-bg);
 }
 
 .feedback.is-wrong {
+  --feedback-bg: color-mix(in srgb, var(--danger-soft) 55%, var(--bg-elevated));
   border-color: var(--danger-border);
-  background: color-mix(in srgb, var(--danger-soft) 55%, var(--bg-elevated));
+  background: var(--feedback-bg);
 }
 
 .feedback-title {
@@ -480,14 +491,15 @@
 }
 
 .right-answer {
-  font-size: 1.1rem;
+  font-size: 1.25rem;
   color: var(--text);
   white-space: pre-line;
 }
 
+/* Đáp án là thứ phải nhìn kỹ nhất sau khi sai — to hơn hẳn chữ chung quanh. */
 .right-answer.jp {
-  font-size: 1.3rem;
-  line-height: 2;
+  font-size: 1.7rem;
+  line-height: 1.8;
 }
 
 /* Các cách dịch khác cũng được chấm đúng. */
@@ -721,6 +733,32 @@
   gap: 14px;
   flex-wrap: wrap;
   margin-top: 18px;
+}
+
+/* Nút "Câu tiếp theo" dính đáy màn hình khi khung phản hồi dài hơn màn hình (câu ví dụ,
+   mẹo nhớ, ngữ pháp trong câu…). Trước đây nó nằm dưới cùng khung, nên ai không biết
+   phím Space phải cuộn xuống tìm nút sau MỖI câu. Khung ngắn thì nó đứng yên ở chỗ cũ —
+   sticky chỉ có tác dụng khi phần đáy khung nằm ngoài màn hình.
+
+   Dàn ra sát hai mép thẻ (lề âm bằng đúng lề .card-body) và mang nền của khung phản hồi,
+   để chữ cuộn bên dưới không lộ qua. */
+.feedback .feedback-actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  margin: 18px calc(-1 * var(--sp-5)) calc(-1 * var(--sp-5));
+  padding: 14px var(--sp-5) calc(14px + env(safe-area-inset-bottom));
+  border-top: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  background: var(--feedback-bg, var(--bg-elevated));
+}
+
+/* Điện thoại không có phím Space: dòng nhắc chỉ làm thanh dính cao gấp đôi, che mất phần
+   giải thích đang đọc. */
+@media (max-width: 600px), (pointer: coarse) {
+  .feedback-actions .small {
+    display: none;
+  }
 }
 
 @media (max-width: 600px) {

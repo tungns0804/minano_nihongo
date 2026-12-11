@@ -259,14 +259,20 @@ a.part-chip:focus-visible {
   white-space: nowrap;
 }
 
+/* Từ là thứ to nhất hàng, nghĩa đủ đậm để đọc — trước đây nghĩa xám nhạt ngang với cách
+   đọc, nên mắt không biết nhìn đâu trước. Cách đọc mới là phần phụ, giữ nhạt. */
 .col-jp {
-  font-size: 1.08rem;
+  font-size: 1.3rem;
+  font-weight: 500;
   white-space: nowrap;
 }
 
-.col-reading,
-.col-meaning-cell {
+.col-reading {
   color: var(--text-muted);
+}
+
+.col-meaning-cell {
+  font-weight: 500;
 }
 
 .col-han {

@@ -66,7 +66,7 @@
           </div>
         }
 
-        <p class="prompt" [class.jp]="q.promptIsJapanese" [class.is-sentence]="q.isSentence">
+        <p class="prompt" [class.jp]="q.promptIsJapanese" [class.is-sentence]="q.isSentence" [class.is-long]="isLongPrompt()">
           @if (q.sentence?.speaker; as speaker) {
             <span class="speaker"><app-ruby [text]="speaker" [furigana]="showFurigana()" />：</span>
           }

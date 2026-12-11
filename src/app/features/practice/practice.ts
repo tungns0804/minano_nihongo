@@ -149,6 +149,12 @@ export class Practice {
     (this.question()?.choices ?? []).some((choice) => this.choiceLabel(choice).length > WIDE_CHOICE_LENGTH),
   );
 
+  /**
+   * Từ hỏi dài hơn 7 ký tự thì in nhỏ lại một cỡ (xem `.prompt.jp.is-long`): cỡ chữ to
+   * dành cho từ đơn — một cụm chào hỏi dài mà in cỡ đó thì gãy thành ba dòng.
+   */
+  readonly isLongPrompt = computed(() => [...(this.question()?.prompt ?? '')].length > 7);
+
   /** Chữ hiển thị của một lựa chọn — có thể là mã cần dịch, hoặc câu đề thi có furigana. */
   choiceLabel(choice: string): string {
     if (this.question()?.exam?.markupChoices) return examText(choice);

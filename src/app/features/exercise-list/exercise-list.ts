@@ -29,6 +29,7 @@ import { LessonBrowser } from '../../core/screens/lesson-browser';
 import { LessonStore } from '../../core/lessons/lesson-store';
 import { lessonMatches, normalizeSearch } from '../../core/lessons/lesson-search';
 import { LevelPreference } from '../../core/services/level-preference';
+import { LessonCardHead } from '../../shared/lesson-card-head';
 import { SearchBox } from '../../shared/search-box';
 import { LessonProgress } from '../../shared/lesson-progress';
 
@@ -81,7 +82,7 @@ interface LessonGroup {
  */
 @Component({
   selector: 'app-exercise-list',
-  imports: [LessonProgress, RouterLink, SearchBox, T],
+  imports: [LessonCardHead, LessonProgress, RouterLink, SearchBox, T],
   templateUrl: './exercise-list.html',
   styleUrl: './exercise-list.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

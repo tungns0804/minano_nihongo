@@ -546,9 +546,41 @@
             @if (filteredWords().length === 0) {
               <p class="muted">{{ t('lesson.noWordMatch') }}</p>
             } @else {
+              <!-- Tự kiểm tra ngay trên bảng: che một phía, nhớ lại, bấm để lật. Xem
+                   LessonDetail.cover. -->
+              <div class="cover-bar">
+                <span class="cover-bar-label">{{ t('lesson.cover.label') }}</span>
+                <div class="options chip-options" role="group" [attr.aria-label]="t('lesson.cover.label')">
+                  @for (mode of coverModes; track mode.value) {
+                    <button
+                      type="button"
+                      class="option"
+                      [class.is-active]="cover() === mode.value"
+                      [attr.aria-pressed]="cover() === mode.value"
+                      (click)="setCover(mode.value)"
+                    >
+                      {{ t(mode.labelKey) }}
+                    </button>
+                  }
+                </div>
+                @if (cover() !== 'none') {
+                  <span class="cover-bar-status" role="status">
+                    {{ t('lesson.cover.progress', { shown: revealedCount(), total: filteredWords().length }) }}
+                  </span>
+                  @if (revealedCount() > 0) {
+                    <button type="button" class="btn btn-sm btn-ghost" (click)="recover()">
+                      {{ t('lesson.cover.again') }}
+                    </button>
+                  }
+                }
+              </div>
+              @if (cover() !== 'none') {
+                <p class="cover-hint small muted">{{ t('lesson.cover.hint') }}</p>
+              }
               <div class="scroll-x">
                 <table
                   class="word-table"
+                  [attr.data-cover]="cover()"
                   [class.has-example]="hasExamples()"
                   [class.has-reading]="readingColumn()"
                   [class.has-han]="hasHanViet()"
@@ -575,7 +607,7 @@
                   </thead>
                   <tbody>
                     @for (word of filteredWords(); track word.id) {
-                      <tr [class.is-favorite]="isFavorite(word.id)">
+                      <tr [class.is-favorite]="isFavorite(word.id)" [class.is-covered]="isCovered(word.id)">
                         <td class="col-star">
                           <button app-star
                             [on]="isFavorite(word.id)"
@@ -586,9 +618,21 @@
                         @if (hasHanViet()) {
                           <td class="col-han">{{ word.hanViet }}</td>
                         }
-                        <td class="col-jp jp">
-                          <span class="jp-cell">
-                            <span>{{ word.japanese }}</span>
+                        <td
+                          class="col-jp jp"
+                          [attr.role]="isCovered(word.id) && cover() === 'japanese' ? 'button' : null"
+                          [attr.tabindex]="isCovered(word.id) && cover() === 'japanese' ? 0 : null"
+                          [attr.aria-label]="isCovered(word.id) && cover() === 'japanese' ? t('lesson.cover.reveal') : null"
+                          (click)="reveal(word.id)"
+                          (keydown.enter)="reveal(word.id)"
+                          (keydown.space)="$event.preventDefault(); reveal(word.id)"
+                        >
+                          <!-- Cách đọc đứng TRÊN từ như furigana — xem readingInline ở lesson-detail.ts. -->
+                          @if (readingInline() && word.reading) {
+                            <span class="jp-reading cover-jp">{{ word.reading }}</span>
+                          }
+                          <span class="jp-cell cover-jp">
+                            <span class="jp-word">{{ word.japanese }}</span>
                             <!-- Nút loa nằm TRONG ô tiếng Nhật chứ không thành một cột
                                  riêng: thêm cột thì mọi quy tắc nth-child chỉnh bề rộng
                                  bảng ở lesson-detail.css đều lệch đi một nấc, và ở khổ
@@ -616,32 +660,39 @@
                               </button>
                             }
                           </span>
-                          <!-- Bảng có ảnh: cách đọc nằm ngay dưới từ, như furigana, thay cho cột
-                               riêng — xem readingInline ở lesson-detail.ts. -->
-                          @if (readingInline() && word.reading) {
-                            <span class="jp-reading">{{ word.reading }}</span>
-                          }
                         </td>
                         @if (readingColumn()) {
-                          <td class="col-reading jp">{{ word.reading }}</td>
+                          <td class="col-reading jp"><span class="cover-jp">{{ word.reading }}</span></td>
                         }
-                        <td>{{ word.vietnamese }}</td>
+                        <td
+                          class="col-meaning"
+                          [attr.role]="isCovered(word.id) && cover() === 'meaning' ? 'button' : null"
+                          [attr.tabindex]="isCovered(word.id) && cover() === 'meaning' ? 0 : null"
+                          [attr.aria-label]="isCovered(word.id) && cover() === 'meaning' ? t('lesson.cover.reveal') : null"
+                          (click)="reveal(word.id)"
+                          (keydown.enter)="reveal(word.id)"
+                          (keydown.space)="$event.preventDefault(); reveal(word.id)"
+                        >
+                          <span class="cover-meaning">{{ word.vietnamese }}</span>
+                        </td>
                         @if (hasExamples()) {
-                          <td class="col-example jp">
+                          <td class="col-example jp" (click)="reveal(word.id)">
                             <!-- Từ đang học được tô ngay trong câu, kể cả khi đã chia
                                  (渇く → 渇いた) — xem core/japanese/example-highlight.ts.
                                  Không tìm ra thì hiện nguyên câu, không đoán bừa. -->
-                            @if (exampleHighlights().get(word.id); as parts) {
-                              {{ parts[0] }}<mark class="example-word">{{ parts[1] }}</mark>{{ parts[2] }}
-                            } @else {
-                              {{ word.example }}
-                            }
+                            <span class="cover-jp">
+                              @if (exampleHighlights().get(word.id); as parts) {
+                                {{ parts[0] }}<mark class="example-word">{{ parts[1] }}</mark>{{ parts[2] }}
+                              } @else {
+                                {{ word.example }}
+                              }
+                            </span>
                             <!-- Bản dịch xuống dòng riêng ngay dưới câu Nhật, chữ thường chứ
                                  không phải chữ Nhật: hai câu cùng nghĩa đứng sát nhau thì mắt
                                  so được từng phần, mà không chiếm thêm một cột trong bảng
                                  vốn đã sát mép (xem --max-width ở tokens.css). -->
                             @if (word.exampleVietnamese) {
-                              <span class="example-vi">{{ word.exampleVietnamese }}</span>
+                              <span class="example-vi cover-meaning">{{ word.exampleVietnamese }}</span>
                             }
                           </td>
                         }

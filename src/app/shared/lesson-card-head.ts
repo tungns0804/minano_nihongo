@@ -1,0 +1,51 @@
+import { ChangeDetectionStrategy, Component, computed, input } from '@angular/core';
+
+import { lessonTitle } from '../core/lessons/lesson-title';
+import type { LessonSummary } from '../core/lessons/vocabulary.model';
+
+/**
+ * Đầu thẻ bài ở các trang danh sách (Từ vựng, Ngữ pháp, Luyện dịch, Bài tập): ô số bài
+ * lớn bên trái, tên giáo trình nhỏ và "Bài 12" bên phải, rồi mô tả.
+ *
+ * Trước đây bốn trang chép cùng một khối `<h3>{{ lesson.name }}</h3>` + mô tả, nên mỗi
+ * thẻ mở đầu bằng "皆の日本語 — Bài …" y hệt nhau — dò tìm Bài 23 là đọc từng thẻ. Ô số
+ * đặt ở cùng một chỗ trên mọi thẻ, nên mắt lướt dọc theo cột số là tìm thấy. Cách tách
+ * tên nằm ở `core/lessons/lesson-title.ts`.
+ *
+ * `display: contents`: phần tử con nằm thẳng trong flex của `.lesson-card`, nên khoảng
+ * cách giữa đầu thẻ, mô tả và thanh tiến độ vẫn là `gap` của thẻ như trước.
+ *
+ * Nội dung chiếu vào (`<ng-content>`) đứng cuối hàng đầu — chỗ cho nhãn "Tự nạp".
+ */
+@Component({
+  selector: 'app-lesson-card-head',
+  host: { style: 'display: contents' },
+  template: `
+    <div class="lesson-card-top">
+      @if (title().number; as number) {
+        <span class="lesson-num" aria-hidden="true">{{ number }}</span>
+      }
+      <div class="lesson-heading">
+        @if (title().series; as series) {
+          <span class="lesson-series jp">{{ series }}</span>
+        }
+        <!-- Trình đọc màn hình vẫn đọc tên đầy đủ: ô số và dòng giáo trình chỉ là cách vẽ. -->
+        <h3 class="lesson-name" [attr.aria-label]="title().number ? lesson().name : null">
+          {{ title().title }}
+        </h3>
+      </div>
+      <ng-content />
+    </div>
+    @if (title().description; as description) {
+      <p class="lesson-desc muted small clamp-2" [class.jp]="jpDescription()">{{ description }}</p>
+    }
+  `,
+  changeDetection: ChangeDetectionStrategy.OnPush,
+})
+export class LessonCardHead {
+  readonly lesson = input.required<Pick<LessonSummary, 'name' | 'description' | 'lessonNumber'>>();
+  /** Mô tả có chữ Nhật (tên mẫu ngữ pháp) — đổi font để kana không bị ghép sai dấu. */
+  readonly jpDescription = input(false);
+
+  protected readonly title = computed(() => lessonTitle(this.lesson()));
+}

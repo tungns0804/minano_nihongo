@@ -133,7 +133,7 @@
 
   /* Font Latin đứng TRƯỚC font Nhật là có chủ ý, không phải nhầm thứ tự.
 
-     Trình duyệt chọn font theo TỪNG ký tự, nên chữ kana/kanji vẫn rơi xuống Yu Gothic
+     Trình duyệt chọn font theo TỪNG ký tự, nên chữ kana/kanji vẫn rơi xuống font Nhật
      như thường — nhưng chữ Latin thì được lấy từ font giao diện.
 
      Vì sao cần: font Nhật không có các ký tự tiếng Việt hai dấu (ồ ấ ể ộ ữ ợ…, khối
@@ -144,9 +144,20 @@
      ("つけます — bật"). Đặt font Latin lên trước là sửa một chỗ, hết ở mọi chỗ.
 
      Không dùng system-ui ở đây: trên máy đặt ngôn ngữ Nhật nó trỏ về Yu Gothic UI,
-     tức là quay lại đúng lỗi vừa tránh. */
-  --font-jp: 'Montserrat', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, 'Yu Gothic',
-    'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'MS Gothic', Meiryo, var(--font-ui);
+     tức là quay lại đúng lỗi vừa tránh.
+
+     Thứ tự font Nhật (đổi ngày 2026-12-11): Hiragino (máy Mac, có sẵn, đẹp nhất) → Noto
+     Sans JP (tải từ Google Fonts, index.html) → Yu Gothic. Trước đây Yu Gothic đứng đầu:
+     trên Windows nó vẽ nét rất mảnh và mờ ở cỡ chữ thường, chữ nhiều nét như 曇 驚 thành
+     một vệt xám. Noto đứng trước nó nên Windows/Android/Linux đều ra cùng một nét chữ rõ.
+
+     Còn một lý do thứ hai, quan trọng với người học: trang khai lang="vi", nên máy không có
+     font Nhật nào trong danh sách sẽ để hệ điều hành tự chọn — và nó có thể chọn font
+     Trung Quốc, vẽ 直 骨 角 theo nét Trung chứ không phải nét Nhật. Nêu tên một font Nhật
+     tải được là chặn chuyện đó. */
+  --font-jp: 'Montserrat', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial,
+    'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo,
+    'MS Gothic', var(--font-ui);
   --font-mono: 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace;
 
   /* Bề rộng tối đa của mọi khung nội dung. 1080px là đủ cho chữ, nhưng KHÔNG đủ

@@ -88,6 +88,126 @@
   flex: 1;
 }
 
+/* --- Đầu thẻ có số bài (shared/lesson-card-head.ts) ------------------------
+   Ô số đứng cùng một chỗ trên mọi thẻ: lướt mắt dọc cột số là tìm ra bài, không phải
+   đọc lại "皆の日本語 — Bài …" trên từng thẻ. Số dùng chữ số đều bề rộng để 9 và 19
+   thẳng hàng giữa các thẻ. */
+.lesson-card-top:has(.lesson-num) {
+  align-items: center;
+}
+
+.lesson-num {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  transition:
+    background var(--dur) var(--ease),
+    color var(--dur) var(--ease);
+}
+
+@media (hover: hover) {
+  .lesson-card:hover .lesson-num {
+    background: var(--accent);
+    color: var(--accent-text);
+  }
+}
+
+.lesson-heading {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+/* Tên giáo trình: nhỏ, nhạt — đã có tiêu đề nhóm nói thay, đây chỉ để chắc chắn. */
+.lesson-series {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--text-faint);
+  letter-spacing: 0.02em;
+}
+
+/* Thẻ không có mô tả (bài từ vựng Minano: chỉ số bài + số từ) gọn thành MỘT hàng: ô số,
+   tên, số từ, mũi tên. Để dạng thẻ đứng thì giữa thẻ là một khoảng trống, và điện thoại
+   xếp 50 thẻ cao một cột — cuộn mỏi tay mới tới bài 30. Dòng tiến độ (nếu có) xuống hàng
+   riêng bên dưới, chiếm trọn bề ngang. Khung chờ .skeleton-card không đổi: nó vẫn đúng với
+   các tab có mô tả, và ở đây chỉ hiện trong khoảnh khắc. */
+.lesson-card:not(:has(.lesson-desc)) {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--sp-3);
+}
+
+.lesson-card:not(:has(.lesson-desc)) .lesson-card-top {
+  flex: 1;
+  min-width: 0;
+}
+
+.lesson-card:not(:has(.lesson-desc)) .lesson-card-bottom {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.lesson-card:not(:has(.lesson-desc)) app-lesson-progress {
+  order: 1;
+  flex-basis: 100%;
+}
+
+/* Bài chưa học thì dòng tiến độ rỗng — bỏ hẳn, không thì nó vẫn xuống hàng và để lại
+   một khoảng gap trống ở đáy thẻ. (:empty bỏ qua comment Angular chèn vào.) */
+.lesson-card:not(:has(.lesson-desc)) app-lesson-progress:empty {
+  display: none;
+}
+
+/* --- Nhóm thẻ theo cấp (LeveledLessonBrowser.sections) --------------------- */
+.lesson-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+.lesson-section + .lesson-section {
+  margin-top: var(--sp-4);
+}
+
+.lesson-section-head {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  font-size: var(--fs-lg);
+}
+
+/* Vạch kéo dài tới mép phải: mắt thấy ngay chỗ một cấp kết thúc và cấp sau bắt đầu. */
+.lesson-section-head::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.lesson-section-count {
+  order: 1;
+  padding: 1px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-inset);
+  color: var(--text-muted);
+  font-family: var(--font-ui);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+}
+
 .lesson-card-bottom {
   display: flex;
   align-items: center;

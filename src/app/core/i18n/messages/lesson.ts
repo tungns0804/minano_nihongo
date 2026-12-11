@@ -223,6 +223,18 @@ export const LESSON_MESSAGES = {
   'lesson.showingVerbs': { vi: 'Hiện {shown}/{total} động từ.', ja: '{total}語中{shown}語を表示。' },
   'lesson.showingWords': { vi: 'Hiện {shown}/{total} từ.', ja: '{total}語中{shown}語を表示。' },
   'lesson.col.star': { vi: 'Đánh dấu chưa nhớ', ja: '未習得の印' },
+  // Tự kiểm tra trên bảng từ (LessonDetail.cover): che một phía rồi bấm để lật.
+  'lesson.cover.label': { vi: 'Tự kiểm tra', ja: 'セルフチェック' },
+  'lesson.cover.none': { vi: 'Hiện hết', ja: 'すべて表示' },
+  'lesson.cover.meaning': { vi: 'Che nghĩa', ja: '意味を隠す' },
+  'lesson.cover.japanese': { vi: 'Che tiếng Nhật', ja: '日本語を隠す' },
+  'lesson.cover.progress': { vi: 'Đã lật {shown}/{total}', ja: '{total}語中{shown}語めくった' },
+  'lesson.cover.again': { vi: 'Che lại từ đầu', ja: 'もう一度隠す' },
+  'lesson.cover.hint': {
+    vi: 'Nhớ lại trong đầu trước, rồi bấm vào hàng để xem đáp án. Quên thì bấm ☆ để đưa từ đó vào nhóm "chưa nhớ".',
+    ja: 'まず思い出してから、行を押して答えを確認。忘れていたら ☆ を押して「未習得」に入れましょう。',
+  },
+  'lesson.cover.reveal': { vi: 'Lật để xem đáp án', ja: 'めくって答えを見る' },
   'lesson.col.hanViet': { vi: 'Âm Hán Việt', ja: '漢越音' },
   'lesson.col.japanese': { vi: 'Tiếng Nhật', ja: '日本語' },
   'lesson.col.reading': { vi: 'Cách đọc', ja: '読み方' },

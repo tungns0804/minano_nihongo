@@ -76,13 +76,17 @@
   color: var(--text-faint);
 }
 
-.setup .options {
+/* .chip-options: cùng hàng chip này cho nhóm nút nằm NGOÀI khung thiết lập (công tắc
+   "Tự kiểm tra" trên bảng từ). */
+.setup .options,
+.chip-options {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
 }
 
-.setup .option {
+.setup .option,
+.chip-options .option {
   width: auto;
   padding: 6px 14px;
   border-radius: var(--radius-pill);
@@ -92,7 +96,8 @@
 
 /* Nút nhỏ xếp sát nhau thì nền nhạt + viền màu là đủ nổi; vòng sáng 3px của nút to
    cũ ở đây dính chùm sang nút bên cạnh. */
-.setup .option.is-active {
+.setup .option.is-active,
+.chip-options .option.is-active {
   box-shadow: none;
 }
 

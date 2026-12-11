@@ -145,18 +145,13 @@
           <div class="lesson-grid">
             @for (lesson of group.lessons; track lesson.id) {
               <a class="card lesson-card" [routerLink]="lessonPath(lesson.kind, lesson.id)">
-                <div class="lesson-card-top">
-                  <h3 class="lesson-name">{{ lesson.name }}</h3>
+                <app-lesson-card-head [lesson]="lesson">
                   @if (lesson.origin === 'custom') {
                     <span class="badge badge-accent" [title]="t('common.customTitle')">
                       {{ t('common.custom') }}
                     </span>
                   }
-                </div>
-
-                @if (lesson.description) {
-                  <p class="lesson-desc muted small clamp-2">{{ lesson.description }}</p>
-                }
+                </app-lesson-card-head>
 
                 <app-lesson-progress [source]="lesson.id" [path]="lessonPath(lesson.kind, lesson.id)" [total]="lesson.itemCount" />
 

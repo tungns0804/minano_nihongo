@@ -1,7 +1,7 @@
 import { Signal, computed, inject, signal } from '@angular/core';
 
 import { LanguageStore } from '../i18n/language-store';
-import type { LevelFilter } from '../lessons/level-filter';
+import type { LevelFilter, LevelOption } from '../lessons/level-filter';
 import { countByLevel, levelFilterOptions } from '../lessons/level-filter';
 import { LessonSummary, levelOf } from '../lessons/vocabulary.model';
 import { FavoriteStore } from '../services/favorite-store';
@@ -10,6 +10,14 @@ import { LevelPreference } from '../services/level-preference';
 import { valueOf } from '../utils/dom-events';
 import { lessonMatches, normalizeSearch } from '../lessons/lesson-search';
 import { PATH, lessonPath } from '../paths';
+
+/** Một nhóm thẻ trên trang danh sách, xem `LeveledLessonBrowser.sections`. */
+export interface LessonSection {
+  key: LevelFilter;
+  /** Nút lọc của cấp này — tiêu đề nhóm dùng lại đúng nhãn của nút. Null: không vẽ tiêu đề. */
+  option: LevelOption | null;
+  lessons: LessonSummary[];
+}
 
 /**
  * Phần chung của bốn trang danh sách: trang chủ, tab Ngữ pháp, tab Bài tập bổ
@@ -105,6 +113,38 @@ export abstract class LeveledLessonBrowser extends LessonBrowser {
         : this.allLessons().filter((lesson) => (levelOf(lesson) ?? 'none') === level);
 
     return needle ? byLevel.filter((lesson) => lessonMatches(lesson, needle)) : byLevel;
+  });
+
+  /**
+   * Các bài đang hiện, chia nhóm theo cấp — mỗi nhóm một tiêu đề "N5 · bài 1–25".
+   *
+   * Chỉ chia khi đang xem "Tất cả" và có từ hai cấp trở lên: một lưới 69 thẻ liền nhau
+   * không cho biết N4 bắt đầu ở đâu, phải đọc từng thẻ. Đã lọc một cấp thì tiêu đề chỉ
+   * nói lại cái nút vừa bấm, nên khi đó `option` là null và template không vẽ tiêu đề.
+   */
+  readonly sections = computed<LessonSection[]>(() => {
+    const lessons = this.lessons();
+    if (this.level() !== 'all') return [{ key: this.level(), option: null, lessons }];
+
+    const byLevel = new Map<LevelFilter, LessonSummary[]>();
+    for (const lesson of lessons) {
+      const key: LevelFilter = levelOf(lesson) ?? 'none';
+      byLevel.set(key, [...(byLevel.get(key) ?? []), lesson]);
+    }
+    if (byLevel.size < 2) return [{ key: 'all', option: null, lessons }];
+
+    // Theo thứ tự nút lọc (N5 → N4 → N3), không theo thứ tự gặp trong danh sách.
+    const options = this.levelOptions();
+    const sections: LessonSection[] = [];
+    for (const option of options) {
+      const group = byLevel.get(option.value);
+      if (group) sections.push({ key: option.value, option, lessons: group });
+    }
+    const loose = byLevel.get('none');
+    if (loose && !options.some((option) => option.value === 'none')) {
+      sections.push({ key: 'none', option: null, lessons: loose });
+    }
+    return sections;
   });
 
   /** Đang lọc mà không ra bài nào — hiện khung rỗng thay vì một lưới trống trơn. */

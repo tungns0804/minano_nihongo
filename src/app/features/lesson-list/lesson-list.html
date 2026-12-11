@@ -96,39 +96,44 @@
           </button>
         </div>
       } @else {
-        <div class="lesson-grid">
-          @for (lesson of lessons(); track lesson.id) {
-            <a class="card lesson-card" [routerLink]="lessonPath(lesson.kind, lesson.id)">
-              <div class="lesson-card-top">
-                <h3 class="lesson-name">{{ lesson.name }}</h3>
-                @if (lesson.origin === 'custom') {
-                  <span class="badge badge-accent" [title]="t('common.customTitle')">
-                    {{ t('common.custom') }}
-                  </span>
-                }
-              </div>
+        @for (section of sections(); track section.key) {
+          <section class="lesson-section">
+            @if (section.option; as option) {
+              <h2 class="lesson-section-head">
+                <app-t [key]="option.labelKey" [params]="option.params" />
+                <span class="lesson-section-count">{{ option.count }}</span>
+              </h2>
+            }
+            <div class="lesson-grid">
+              @for (lesson of section.lessons; track lesson.id) {
+                <a class="card lesson-card" [routerLink]="lessonPath(lesson.kind, lesson.id)">
+                  <app-lesson-card-head [lesson]="lesson">
+                    @if (lesson.origin === 'custom') {
+                      <span class="badge badge-accent" [title]="t('common.customTitle')">
+                        {{ t('common.custom') }}
+                      </span>
+                    }
+                  </app-lesson-card-head>
 
-              @if (lesson.description) {
-                <p class="lesson-desc muted small clamp-2">{{ lesson.description }}</p>
+                  <app-lesson-progress [source]="lesson.id" [path]="lessonPath(lesson.kind, lesson.id)" [total]="lesson.itemCount" />
+
+                  <div class="lesson-card-bottom">
+                    <span class="badge">
+                      <app-t [key]="unitKeyOf(lesson.kind)" [params]="{ count: lesson.itemCount }" />
+                    </span>
+                    @if (favoriteCount(lesson.id) > 0) {
+                      <span class="badge badge-warning">
+                        {{ t('home.favoriteCount', { count: favoriteCount(lesson.id) }) }}
+                      </span>
+                    }
+                    <span class="spacer"></span>
+                    <span class="lesson-go" aria-hidden="true">→</span>
+                  </div>
+                </a>
               }
-
-              <app-lesson-progress [source]="lesson.id" [path]="lessonPath(lesson.kind, lesson.id)" [total]="lesson.itemCount" />
-
-              <div class="lesson-card-bottom">
-                <span class="badge">
-                  <app-t [key]="unitKeyOf(lesson.kind)" [params]="{ count: lesson.itemCount }" />
-                </span>
-                @if (favoriteCount(lesson.id) > 0) {
-                  <span class="badge badge-warning">
-                    {{ t('home.favoriteCount', { count: favoriteCount(lesson.id) }) }}
-                  </span>
-                }
-                <span class="spacer"></span>
-                <span class="lesson-go" aria-hidden="true">→</span>
-              </div>
-            </a>
-          }
-        </div>
+            </div>
+          </section>
+        }
 
         <p class="muted small"><app-t key="home.movedToExercise" block /></p>
       }

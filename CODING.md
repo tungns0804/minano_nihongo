@@ -252,6 +252,12 @@ tiêu đề tab có tên bài. Đổi một đường dẫn đã phát hành th�
         (click)="toggleFavorite(word.id)"></button>
 ```
 
+Đầu thẻ bài ở trang danh sách (ô số bài + "Bài 12" + mô tả) cũng là component —
+`<app-lesson-card-head [lesson]="lesson">`, nội dung chiếu vào là chỗ cho nhãn phụ. Nó
+tách tên đầy đủ bằng `core/lessons/lesson-title.ts` và tự bỏ mô tả chỉ nói lại tên.
+Trang kế thừa `LeveledLessonBrowser` lặp qua `sections()` chứ không qua `lessons()`, để
+được tiêu đề nhóm theo cấp khi đang xem "Tất cả".
+
 `<app-search-box>` nhận **chữ đã dịch**, không nhận khoá — vài màn hình dựng
 placeholder theo loại bài đang mở. `button[app-star]` là selector thuộc tính chứ
 không phải thẻ riêng, để không thêm một lớp bọc phá bố cục của bảng và của lưới.

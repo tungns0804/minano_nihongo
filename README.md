@@ -51,6 +51,13 @@ cho mọi bài.
   của bài đã vào lịch ôn) và *z đến hạn ôn*. Lưới Kanji chấm xanh chữ đã luyện, chấm cam chữ có
   mục đến hạn. Cuối trang chi tiết có **trước / sau** ([`shared/sibling-pager.ts`](src/app/shared/sibling-pager.ts)):
   bài cùng loại, chủ đề, chữ cùng cấp JLPT, bộ thủ theo số thứ tự — học tiếp mà không quay về danh sách.
+- **Thẻ bài dễ dò** ([`shared/lesson-card-head.ts`](src/app/shared/lesson-card-head.ts)): ô số bài
+  lớn ở cùng một chỗ trên mọi thẻ, tên rút gọn còn "Bài 12" (tên giáo trình nhỏ phía trên),
+  mô tả chỉ hiện khi nó nói thêm điều gì. Đang xem "Tất cả" thì lưới chia nhóm N5 / N4 / N3
+  có tiêu đề. Thẻ không có mô tả gọn thành một hàng.
+- **Tự kiểm tra ngay trên bảng từ** (trang bài từ vựng): *Che nghĩa* hoặc *Che tiếng Nhật*,
+  nhớ lại trong đầu rồi bấm vào hàng để lật; đếm *Đã lật x/y*, quên thì bấm ☆. Bài có câu ví
+  dụ thì cách đọc đứng trên từ như furigana thay cho một cột riêng.
 - **Câu sai quay lại ngay trong phiên** ([`core/practice/retry-queue.ts`](src/app/core/practice/retry-queue.ts)):
   câu bị lộ đáp án (hết lượt hoặc bấm xem đáp án) được chèn lại sau 4 câu nữa, gắn nhãn *Làm lại
   câu sai*; phiên chỉ xong khi mọi câu đã đúng ít nhất một lần (mỗi câu quay lại tối đa 3 lần).

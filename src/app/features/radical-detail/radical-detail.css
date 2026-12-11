@@ -65,7 +65,7 @@ Phần dùng chung với các màn hình khác (.back-link, .options-2, .start-b
 }
 
 .col-meaning-cell {
-  color: var(--text-muted);
+  font-weight: 500;
 }
 
 /* Trên màn hình chạm, ngôi sao phải đủ to để không bấm trượt sang dòng bên cạnh. */
