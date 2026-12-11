@@ -261,6 +261,14 @@ export class Today {
 
   protected readonly planDone = computed(() => this.plan().every((item) => item.done));
 
+  /** Việc chưa xong đầu tiên — việc lớn ở đầu trang. Null khi đã xong cả kế hoạch. */
+  protected readonly focus = computed(() => this.plan().find((item) => !item.done) ?? null);
+
+  /** Chu vi vòng mục tiêu (r = 52 trong viewBox 120) — độ dài nét vẽ của cả vòng. */
+  protected readonly ringLength = 2 * Math.PI * 52;
+  /** Phần vòng CHƯA tô: vượt mục tiêu thì vẫn chỉ tô kín một vòng. */
+  protected readonly ringOffset = computed(() => this.ringLength * (1 - this.goalPercent() / 100));
+
   /** Dòng nhắc dưới con số chuỗi, theo trạng thái hôm nay. */
   protected readonly streakHint = computed(() => {
     const remaining = this.activity.remaining();

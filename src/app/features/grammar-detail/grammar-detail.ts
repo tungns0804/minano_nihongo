@@ -19,6 +19,7 @@ import {
   shortLessonName,
 } from '../../core/lessons/vocabulary.model';
 import { GrammarDiagram, grammarDiagram } from '../../core/lessons/grammar-diagrams';
+import { lessonTitle } from '../../core/lessons/lesson-title';
 import type { GrammarExample } from '../../core/lessons/vocabulary.model';
 import { buildQuestions } from '../../core/practice/build-questions';
 import { PATH, idOfSlug } from '../../core/paths';
@@ -36,6 +37,10 @@ import { readJson, writeJson } from '../../core/services/local-storage';
 import { checkedOf } from '../../core/utils/dom-events';
 
 const PATTERN_KEY = 'jp-practice:grammar-show-pattern';
+
+/** Khoá hai mục không phải mẫu ngữ pháp trên thanh mục lục, xem `GrammarDetail.sectionKeys`. */
+const QUICK_SECTION = 'quick';
+const PRACTICE_SECTION = 'practice';
 
 /**
  * Trang một bài ngữ pháp: phần lý thuyết (công thức, giải thích, bảng biến đổi,
@@ -74,6 +79,7 @@ const PATTERN_KEY = 'jp-practice:grammar-show-pattern';
   ],
   templateUrl: './grammar-detail.html',
   styleUrl: './grammar-detail.css',
+  host: { '(window:scroll)': 'onScroll()' },
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class GrammarDetail extends PracticeScreen {
@@ -260,9 +266,68 @@ export class GrammarDetail extends PracticeScreen {
    * router hiểu thành đường dẫn chứ không phải neo trong trang.
    */
   scrollToPoint(pointId: string): void {
-    document
-      .getElementById(`point-${pointId}`)
-      ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    this.scrollToSection(pointId);
+  }
+
+  // --- Thanh mục lục dính (rail) ---
+
+  /** Tên bài tách ra cho đầu trang: ô số bài + tên giáo trình + "Bài 12". */
+  readonly title = computed(() => {
+    const lesson = this.lesson();
+    return lesson ? lessonTitle(lesson) : null;
+  });
+
+  /**
+   * Các mục của thanh mục lục, theo đúng thứ tự trên trang: tóm tắt, từng mẫu, luyện tập.
+   * Khoá của mẫu là id mẫu; `sectionElementId` đổi khoá thành id phần tử.
+   */
+  readonly sectionKeys = computed(() => [QUICK_SECTION, ...this.points().map((point) => point.id), PRACTICE_SECTION]);
+
+  /** Mục đang đọc — mục cuối cùng có mép trên đã cuộn qua dưới header. */
+  readonly activeSection = signal<string>(QUICK_SECTION);
+
+  sectionElementId(key: string): string {
+    return key === QUICK_SECTION || key === PRACTICE_SECTION ? `grammar-${key}` : `point-${key}`;
+  }
+
+  scrollToSection(key: string): void {
+    document.getElementById(this.sectionElementId(key))?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  private scrollFrame = 0;
+
+  /**
+   * Theo dõi mục đang đọc khi cuộn, gộp mỗi khung hình một lần: trang có tối đa chục mục,
+   * đọc vị trí từng cái mỗi khung hình là quá rẻ để phải dùng IntersectionObserver — mà
+   * IntersectionObserver lại khó trả lời đúng câu "mục nào đang ở trên cùng" khi một mục
+   * dài hơn cả màn hình.
+   */
+  onScroll(): void {
+    if (this.scrollFrame) return;
+    this.scrollFrame = requestAnimationFrame(() => {
+      this.scrollFrame = 0;
+      const header = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--header-h')) || 64;
+      const line = header + 120;
+      let active = this.sectionKeys()[0];
+      for (const key of this.sectionKeys()) {
+        const element = document.getElementById(this.sectionElementId(key));
+        if (element && element.getBoundingClientRect().top <= line) active = key;
+      }
+      // Cuộn chạm đáy trang thì mục cuối là mục đang đọc, dù nó ngắn không chạm được vạch.
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+        active = PRACTICE_SECTION;
+      }
+      if (active === this.activeSection()) return;
+      this.activeSection.set(active);
+      // Dải mục lục ngang (màn hình hẹp) cuộn theo để mục đang đọc luôn trong tầm nhìn.
+      // Đợi một khung hình cho Angular gắn lớp is-active vào đúng nút mới.
+      requestAnimationFrame(() => {
+        const link = document.querySelector<HTMLElement>('.grammar-rail .rail-link.is-active');
+        const list = link?.closest<HTMLElement>('.rail-list');
+        if (!link || !list || list.scrollWidth <= list.clientWidth) return;
+        list.scrollTo({ left: link.offsetLeft - list.clientWidth / 2 + link.clientWidth / 2 });
+      });
+    });
   }
 
   // --- Favorite ---

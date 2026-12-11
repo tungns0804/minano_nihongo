@@ -9,6 +9,8 @@ export const TODAY_MESSAGES = {
     ja: '連続記録をキープし、期限の項目を復習してから続きを学びましょう。',
   },
   'today.continue.title': { vi: 'Học tiếp', ja: '続きから' },
+  // Nút ở khối đầu trang khi đã xong cả kế hoạch hôm nay.
+  'today.hero.more': { vi: 'Học thêm một bài', ja: 'もう1課学ぶ' },
   'today.skills.title': { vi: 'Học theo kỹ năng', ja: 'スキル別に学ぶ' },
   'today.skill.vocab.desc': {
     vi: '50 bài minano, các bài 耳から N3 và {topics} chủ đề hay ra thi',

@@ -24,18 +24,37 @@
     </div>
   } @else if (lesson(); as data) {
     <div class="stack stack-xl">
-      <!-- ── Tiêu đề ─────────────────────────────────────────────────────── -->
-      <header class="stack stack-sm">
+      <!-- ── Tiêu đề: ô số bài như thẻ ở trang danh sách, công tắc hiển thị bên phải ── -->
+      <header class="grammar-head">
         <a class="back-link" [routerLink]="PATH.grammar">{{ t('grammar.back') }}</a>
-        <div class="row">
-          <h1>{{ data.name }}</h1>
-          @if (data.origin === 'custom') {
-            <span class="badge badge-accent">{{ t('common.custom') }}</span>
+        <div class="grammar-head-row">
+          @if (title()?.number; as number) {
+            <span class="grammar-num" aria-hidden="true">{{ number }}</span>
           }
+          <div class="grammar-head-text">
+            @if (title()?.series; as series) {
+              <span class="grammar-series jp">{{ series }} · {{ t('kind.grammar') }}</span>
+            }
+            <h1 [attr.aria-label]="data.name">{{ title()?.number ? title()?.title : data.name }}</h1>
+            @if (data.origin === 'custom') {
+              <span class="badge badge-accent">{{ t('common.custom') }}</span>
+            }
+          </div>
+          <!-- Hai công tắc dùng cho cả trang và phiên luyện: tắt furigana là tự đọc chữ Hán.
+               Trước đây là hai khung lớn viền xanh — to ngang thẻ nội dung mà chỉ là công tắc. -->
+          <div class="display-toggles">
+            <label class="switch-chip" [title]="t('translate.option.furiganaHint')">
+              <input type="checkbox" [checked]="showFurigana()" (change)="toggleFurigana($event)" />
+              <span class="switch-track" aria-hidden="true"></span>
+              <span>{{ t('translate.option.furigana') }}</span>
+            </label>
+            <label class="switch-chip" [title]="t('grammar.legend.jp')">
+              <input type="checkbox" [checked]="showPattern()" (change)="togglePattern($event)" />
+              <span class="switch-track" aria-hidden="true"></span>
+              <span>{{ t('grammar.legend.toggle') }}</span>
+            </label>
+          </div>
         </div>
-        @if (data.description) {
-          <p class="muted jp">{{ data.description }}</p>
-        }
         <div class="row">
           <span class="badge">
             <app-t key="kind.grammar.unit" [params]="{ count: data.itemCount }" />
@@ -43,437 +62,458 @@
           <span class="badge">
             <app-t key="grammar.exampleCount" [params]="{ count: exampleCount() }" />
           </span>
-          <span class="badge badge-warning">
-            {{ t('home.favoriteCount', { count: favoriteCount() }) }}
-          </span>
+          @if (favoriteCount() > 0) {
+            <span class="badge badge-warning">
+              {{ t('home.favoriteCount', { count: favoriteCount() }) }}
+            </span>
+          }
         </div>
       </header>
 
-      <!-- ── Mục lục: nhảy nhanh tới từng mẫu ────────────────────────────── -->
-      @if (points().length > 1) {
-        <nav class="field" [attr.aria-label]="t('grammar.contents')">
-          <span class="label">{{ t('grammar.contents') }}</span>
-          <!-- Nút cuộn chứ không phải <a href="#..."> : bản offline định tuyến bằng
-               dấu # (withHashLocation), nên một href bắt đầu bằng # sẽ bị router
-               hiểu thành đường dẫn và ném người dùng ra khỏi trang. -->
-          <div class="toc">
-            @for (point of points(); track point.id) {
-              <button type="button" class="toc-link jp" (click)="scrollToPoint(point.id)">
-                {{ point.title }}
+      <div class="grammar-layout">
+        <!-- ── Thanh mục lục dính: tóm tắt, từng mẫu, luyện tập ──────────────────
+             Trang dài cả chục màn hình; trước đây mục lục chỉ có ở đầu trang, cuộn qua
+             là mất. Thanh này đi theo suốt, mục đang đọc sáng lên (onScroll), và "Luyện
+             tập" luôn cách một cú bấm — trước đó nó nằm dưới cùng, sau mọi lý thuyết.
+             Nút cuộn chứ không phải <a href="#..."> : bản offline định tuyến bằng dấu #
+             (withHashLocation), một href bắt đầu bằng # sẽ bị router hiểu thành đường dẫn. -->
+        <nav class="grammar-rail" [attr.aria-label]="t('grammar.contents')">
+          <span class="rail-label">{{ t('grammar.contents') }}</span>
+          <ol class="rail-list">
+            <li>
+              <button
+                type="button"
+                class="rail-link rail-quick"
+                [class.is-active]="activeSection() === 'quick'"
+                [attr.aria-current]="activeSection() === 'quick' ? 'true' : null"
+                (click)="scrollToSection('quick')"
+              >
+                <span class="rail-index" aria-hidden="true">⚡</span>
+                <span class="rail-text">{{ t('grammar.quick.title') }}</span>
               </button>
-            }
-          </div>
-        </nav>
-      }
-
-      <!-- Một công tắc cho cả trang và phiên luyện: tắt furigana là tự đọc chữ Hán. -->
-      <div class="page-toggles">
-        <label class="checkbox furigana-toggle">
-          <input type="checkbox" [checked]="showFurigana()" (change)="toggleFurigana($event)" />
-          <span>
-            <strong>{{ t('translate.option.furigana') }}</strong>
-            <span class="hint"><app-t key="translate.option.furiganaHint" block /></span>
-          </span>
-        </label>
-        <label class="checkbox furigana-toggle">
-          <input type="checkbox" [checked]="showPattern()" (change)="togglePattern($event)" />
-          <span>
-            <strong>{{ t('grammar.legend.toggle') }}</strong>
-            <span class="hint">{{ t('grammar.legend.jp') }}</span>
-          </span>
-        </label>
-      </div>
-
-      <!-- ── Tóm tắt 30 giây: đọc trước, chưa hiểu mẫu nào mới cuộn xuống mẫu đó ── -->
-      <section class="card quick-card" [attr.aria-label]="t('grammar.quick.title')">
-        <div class="card-body stack" style="gap: 14px">
-          <div class="stack" style="gap: 4px">
-            <h2 class="quick-title">⚡ {{ t('grammar.quick.title') }}</h2>
-            <p class="muted small">{{ t('grammar.quick.desc') }}</p>
-          </div>
-
-          <div class="legend" [attr.aria-label]="t('grammar.legend.title')">
-            <span class="legend-chip st-noun">{{ t('grammar.legend.noun') }}</span>
-            <span class="legend-chip st-verb">{{ t('grammar.legend.verb') }}</span>
-            <span class="legend-chip st-adj">{{ t('grammar.legend.adj') }}</span>
-            <span class="legend-text"><mark class="example-word jp">ください</mark> {{ t('grammar.legend.jp') }}</span>
-          </div>
-
-          <ol class="quick-list">
+            </li>
             @for (point of points(); track point.id; let index = $index) {
-              <li class="quick-item">
-                <button type="button" class="quick-head" (click)="scrollToPoint(point.id)">
-                  <span class="point-index" aria-hidden="true">{{ index + 1 }}</span>
-                  <span class="jp quick-name">{{ point.title }}</span>
-                  <span class="quick-open">{{ t('grammar.quick.open') }}</span>
+              <li>
+                <button
+                  type="button"
+                  class="rail-link"
+                  [class.is-active]="activeSection() === point.id"
+                  [attr.aria-current]="activeSection() === point.id ? 'true' : null"
+                  (click)="scrollToSection(point.id)"
+                >
+                  <span class="rail-index" aria-hidden="true">{{ index + 1 }}</span>
+                  <span class="rail-text jp">{{ point.title }}</span>
                 </button>
-                <div class="quick-body">
-                  @for (structure of point.structures.slice(0, 2); track $index) {
-                    <div class="quick-structure jp"><app-grammar-structure [text]="structure" /></div>
-                  }
-                  @if (point.summary) {
-                    <p class="quick-summary">{{ point.summary }}</p>
-                  }
-                  @if (firstExample(point); as example) {
-                    <p class="quick-example">
-                      <span class="jp"><app-ruby [text]="example.japanese" [furigana]="showFurigana()" [pattern]="patternOf(point)" /></span>
-                      <span class="muted"> — {{ example.vietnamese }}</span>
-                    </p>
-                  }
-                  @if (point.notes.length > 0) {
-                    <p class="quick-warn">
-                      <strong>⚠ {{ t('grammar.quick.warn') }}:</strong>
-                      <app-ideas [items]="point.notes[0]" single="plain" [furigana]="showFurigana()" />
-                    </p>
-                  }
-                </div>
               </li>
             }
+            <li>
+              <button
+                type="button"
+                class="rail-link rail-practice"
+                [class.is-active]="activeSection() === 'practice'"
+                [attr.aria-current]="activeSection() === 'practice' ? 'true' : null"
+                (click)="scrollToSection('practice')"
+              >
+                <span class="rail-index" aria-hidden="true">✍</span>
+                <span class="rail-text">{{ t('grammar.practice') }}</span>
+              </button>
+            </li>
           </ol>
-        </div>
-      </section>
+        </nav>
 
-      <!-- ── Lý thuyết: từng mẫu ngữ pháp một ────────────────────────────── -->
-      @for (point of points(); track point.id; let index = $index) {
-        <section class="card point-card" [id]="'point-' + point.id">
-          <div class="card-body stack" style="gap: 18px">
-            <div class="point-head">
-              <span class="point-index" aria-hidden="true">{{ index + 1 }}</span>
+        <div class="grammar-main stack stack-xl">
+          <!-- ── Tóm tắt 30 giây: đọc trước, chưa hiểu mẫu nào mới cuộn xuống mẫu đó ── -->
+          <section class="card quick-card" id="grammar-quick" [attr.aria-label]="t('grammar.quick.title')">
+            <div class="card-body stack" style="gap: 14px">
               <div class="stack" style="gap: 4px">
-                <h2 class="jp point-title">{{ point.title }}</h2>
-                @if (point.summary) {
-                  <app-ideas class="muted" [items]="point.summary" single="plain" [furigana]="showFurigana()" />
-                }
+                <h2 class="quick-title">⚡ {{ t('grammar.quick.title') }}</h2>
+                <p class="muted small">{{ t('grammar.quick.desc') }}</p>
               </div>
-            </div>
 
-            @if (point.structures.length > 0) {
-              <div class="field">
-                <span class="label">{{ t('grammar.structure') }}</span>
-                <!-- Các danh sách chuỗi dưới đây track theo $index chứ không theo giá
-                     trị: chúng là danh sách theo vị trí, không có id, và hai phần tử
-                     trùng nội dung (ví dụ hai ô tiêu đề cùng để trống ở bảng so sánh)
-                     sẽ làm Angular ném lỗi trùng khoá. -->
-                <ul class="structure-list">
-                  @for (structure of point.structures; track $index) {
-                    <li class="structure jp"><app-grammar-structure [text]="structure" /></li>
-                  }
-                </ul>
+              <div class="legend" [attr.aria-label]="t('grammar.legend.title')">
+                <span class="legend-chip st-noun">{{ t('grammar.legend.noun') }}</span>
+                <span class="legend-chip st-verb">{{ t('grammar.legend.verb') }}</span>
+                <span class="legend-chip st-adj">{{ t('grammar.legend.adj') }}</span>
+                <span class="legend-text"><mark class="example-word jp">ください</mark> {{ t('grammar.legend.jp') }}</span>
               </div>
-            }
 
-            @if (point.explanation.length > 0) {
-              <div class="field">
-                <span class="label">{{ t('grammar.explanation') }}</span>
-                <app-ideas class="explain" [items]="point.explanation" [furigana]="showFurigana()" />
-              </div>
-            }
-
-            @if (diagramOf(point); as diagram) {
-              <div class="field">
-                <span class="label">{{ t('grammar.diagram') }}</span>
-                <app-grammar-diagram [diagram]="diagram" [furigana]="showFurigana()" />
-              </div>
-            }
-
-            @if (point.tables.length > 0) {
-              <div class="table-grid">
-                @for (table of point.tables; track $index) {
-                  <div class="stack" style="gap: 6px">
-                    @if (table.caption) {
-                      <span class="label">{{ table.caption }}</span>
-                    }
-                    <div class="scroll-x">
-                      <table class="grammar-table">
-                        @if (table.headers.length > 0) {
-                          <thead>
-                            <tr>
-                              @for (header of table.headers; track $index) {
-                                <th scope="col">{{ header }}</th>
-                              }
-                            </tr>
-                          </thead>
-                        }
-                        <tbody>
-                          @for (row of table.rows; track $index) {
-                            <tr>
-                              @for (cell of row; track $index) {
-                                <td class="jp"><app-ruby [text]="cell" [furigana]="showFurigana()" /></td>
-                              }
-                            </tr>
-                          }
-                        </tbody>
-                      </table>
+              <ol class="quick-list">
+                @for (point of points(); track point.id; let index = $index) {
+                  <li class="quick-item">
+                    <button type="button" class="quick-head" (click)="scrollToPoint(point.id)">
+                      <span class="point-index" aria-hidden="true">{{ index + 1 }}</span>
+                      <span class="jp quick-name">{{ point.title }}</span>
+                      <span class="quick-open">{{ t('grammar.quick.open') }}</span>
+                    </button>
+                    <div class="quick-body">
+                      @for (structure of point.structures.slice(0, 2); track $index) {
+                        <div class="quick-structure jp"><app-grammar-structure [text]="structure" /></div>
+                      }
+                      @if (point.summary) {
+                        <p class="quick-summary">{{ point.summary }}</p>
+                      }
+                      @if (firstExample(point); as example) {
+                        <p class="quick-example">
+                          <span class="jp"><app-ruby [text]="example.japanese" [furigana]="showFurigana()" [pattern]="patternOf(point)" /></span>
+                          <span class="muted"> — {{ example.vietnamese }}</span>
+                        </p>
+                      }
+                      @if (point.notes.length > 0) {
+                        <p class="quick-warn">
+                          <strong>⚠ {{ t('grammar.quick.warn') }}:</strong>
+                          <app-ideas [items]="point.notes[0]" single="plain" [furigana]="showFurigana()" />
+                        </p>
+                      }
                     </div>
-                  </div>
+                  </li>
                 }
-              </div>
-            }
+              </ol>
+            </div>
+          </section>
 
-            @if (point.notes.length > 0) {
-              <div class="notice notice-warning">
-                <div class="stack" style="gap: 6px; width: 100%">
-                  <strong>{{ t('grammar.notes') }}</strong>
-                  <app-ideas class="notice-ideas" [items]="point.notes" [furigana]="showFurigana()" />
-                </div>
-              </div>
-            }
-
-            <div class="field">
-              <span class="label">{{ t('grammar.usages') }}</span>
-              <div class="stack" style="gap: 14px">
-                @for (usage of point.usages; track usage.id) {
-                  <div class="usage">
-                    <h3 class="usage-title">{{ usage.title }}</h3>
-                    @if (usage.detail) {
-                      <app-ideas class="muted small" [items]="usage.detail" single="plain" [furigana]="showFurigana()" />
+          <!-- ── Lý thuyết: từng mẫu ngữ pháp một ────────────────────────────── -->
+          @for (point of points(); track point.id; let index = $index) {
+            <section class="card point-card" [id]="'point-' + point.id">
+              <div class="card-body stack" style="gap: 18px">
+                <div class="point-head">
+                  <span class="point-index" aria-hidden="true">{{ index + 1 }}</span>
+                  <div class="stack" style="gap: 4px">
+                    <h2 class="jp point-title">{{ point.title }}</h2>
+                    @if (point.summary) {
+                      <app-ideas class="muted" [items]="point.summary" single="plain" [furigana]="showFurigana()" />
                     }
-                    <ul class="example-list">
-                      @for (example of usage.examples; track example.id) {
-                        <li class="example">
-                          <button app-star
-                            [on]="isFavorite(example.id)"
-                            [label]="t('grammar.star')"
-                            [title]="t('grammar.star')"
-                            (click)="toggleFavorite(example.id)"
-                          ></button>
-                          <div class="example-body">
-                            <p class="example-jp jp">
-                              <app-ruby [text]="example.japanese" [furigana]="showFurigana()" [pattern]="patternOf(point)" />
-                            </p>
-                            @if (example.reading) {
-                              <p class="example-reading jp faint small">{{ example.reading }}</p>
-                            }
-                            <p class="example-vi muted">{{ example.vietnamese }}</p>
-                            @if (example.note) {
-                              <p class="example-note faint small">{{ example.note }}</p>
-                            }
-                          </div>
-                        </li>
+                  </div>
+                </div>
+
+                @if (point.structures.length > 0) {
+                  <div class="field">
+                    <span class="label">{{ t('grammar.structure') }}</span>
+                    <!-- Các danh sách chuỗi dưới đây track theo $index chứ không theo giá
+                         trị: chúng là danh sách theo vị trí, không có id, và hai phần tử
+                         trùng nội dung (ví dụ hai ô tiêu đề cùng để trống ở bảng so sánh)
+                         sẽ làm Angular ném lỗi trùng khoá. -->
+                    <ul class="structure-list">
+                      @for (structure of point.structures; track $index) {
+                        <li class="structure jp"><app-grammar-structure [text]="structure" /></li>
                       }
                     </ul>
                   </div>
                 }
+
+                @if (point.explanation.length > 0) {
+                  <div class="field">
+                    <span class="label">{{ t('grammar.explanation') }}</span>
+                    <app-ideas class="explain" [items]="point.explanation" [furigana]="showFurigana()" />
+                  </div>
+                }
+
+                @if (diagramOf(point); as diagram) {
+                  <div class="field">
+                    <span class="label">{{ t('grammar.diagram') }}</span>
+                    <app-grammar-diagram [diagram]="diagram" [furigana]="showFurigana()" />
+                  </div>
+                }
+
+                @if (point.tables.length > 0) {
+                  <div class="table-grid">
+                    @for (table of point.tables; track $index) {
+                      <div class="stack" style="gap: 6px">
+                        @if (table.caption) {
+                          <span class="label">{{ table.caption }}</span>
+                        }
+                        <div class="scroll-x">
+                          <table class="grammar-table">
+                            @if (table.headers.length > 0) {
+                              <thead>
+                                <tr>
+                                  @for (header of table.headers; track $index) {
+                                    <th scope="col">{{ header }}</th>
+                                  }
+                                </tr>
+                              </thead>
+                            }
+                            <tbody>
+                              @for (row of table.rows; track $index) {
+                                <tr>
+                                  @for (cell of row; track $index) {
+                                    <td class="jp"><app-ruby [text]="cell" [furigana]="showFurigana()" /></td>
+                                  }
+                                </tr>
+                              }
+                            </tbody>
+                          </table>
+                        </div>
+                      </div>
+                    }
+                  </div>
+                }
+
+                @if (point.notes.length > 0) {
+                  <div class="notice notice-warning">
+                    <div class="stack" style="gap: 6px; width: 100%">
+                      <strong>{{ t('grammar.notes') }}</strong>
+                      <app-ideas class="notice-ideas" [items]="point.notes" [furigana]="showFurigana()" />
+                    </div>
+                  </div>
+                }
+
+                <div class="field">
+                  <span class="label">{{ t('grammar.usages') }}</span>
+                  <div class="stack" style="gap: 14px">
+                    @for (usage of point.usages; track usage.id) {
+                      <div class="usage">
+                        <h3 class="usage-title">{{ usage.title }}</h3>
+                        @if (usage.detail) {
+                          <app-ideas class="muted small" [items]="usage.detail" single="plain" [furigana]="showFurigana()" />
+                        }
+                        <ul class="example-list">
+                          @for (example of usage.examples; track example.id) {
+                            <li class="example">
+                              <button app-star
+                                [on]="isFavorite(example.id)"
+                                [label]="t('grammar.star')"
+                                [title]="t('grammar.star')"
+                                (click)="toggleFavorite(example.id)"
+                              ></button>
+                              <div class="example-body">
+                                <p class="example-jp jp">
+                                  <app-ruby [text]="example.japanese" [furigana]="showFurigana()" [pattern]="patternOf(point)" />
+                                </p>
+                                @if (example.reading) {
+                                  <p class="example-reading jp faint small">{{ example.reading }}</p>
+                                }
+                                <p class="example-vi muted">{{ example.vietnamese }}</p>
+                                @if (example.note) {
+                                  <p class="example-note faint small">{{ example.note }}</p>
+                                }
+                              </div>
+                            </li>
+                          }
+                        </ul>
+                      </div>
+                    }
+                  </div>
+                </div>
+
+                <app-grammar-check [point]="point" [lessonPoints]="points()" [furigana]="showFurigana()" />
               </div>
-            </div>
+            </section>
+          }
 
-            <app-grammar-check [point]="point" [lessonPoints]="points()" [furigana]="showFurigana()" />
-          </div>
-        </section>
-      }
+          <!-- ── Thiết lập luyện tập ─────────────────────────────────────────── -->
+          <app-practice-setup id="grammar-practice" class="practice-anchor" [historyId]="favoriteSessionId()" moreHintKey="lesson.setup.moreHintCount">
+              <h2>{{ t('grammar.practice') }}</h2>
 
-      <!-- ── Thiết lập luyện tập ─────────────────────────────────────────── -->
-      <app-practice-setup [historyId]="favoriteSessionId()" moreHintKey="lesson.setup.moreHintCount">
-          <h2>{{ t('grammar.practice') }}</h2>
-
-          <div class="field">
-            <span class="label">{{ t('lesson.scope') }}</span>
-            <div class="options">
-              <button
-                type="button"
-                class="option"
-                [class.is-active]="scope() === 'all'"
-                (click)="setScope('all')"
-              >
-                {{ t('lesson.scope.all', { count: exampleCount() }) }}
-              </button>
-              <button
-                type="button"
-                class="option"
-                [class.is-active]="scope() === 'favorite'"
-                [disabled]="favoriteCount() === 0"
-                (click)="setScope('favorite')"
-              >
-                {{ t('lesson.scope.favorite', { count: favoriteCount() }) }}
-              </button>
-            </div>
-            @if (favoriteCount() === 0) {
-              <span class="hint"><app-t key="grammar.scope.hint" block /></span>
-            } @else {
-              <div>
-                <button type="button" class="btn btn-sm btn-ghost" (click)="clearFavorites()">
-                  {{ t('lesson.clearFavorites') }}
-                </button>
-              </div>
-            }
-          </div>
-
-          @if (points().length > 1) {
-            <div class="field">
-              <span class="label">{{ t('grammar.points') }}</span>
-              <div class="options">
-                @for (point of points(); track point.id) {
+              <div class="field">
+                <span class="label">{{ t('lesson.scope') }}</span>
+                <div class="options">
                   <button
                     type="button"
-                    class="option option-stacked"
-                    [class.is-active]="isPointSelected(point.id)"
-                    (click)="togglePoint(point.id)"
-                    [attr.aria-pressed]="isPointSelected(point.id)"
+                    class="option"
+                    [class.is-active]="scope() === 'all'"
+                    (click)="setScope('all')"
                   >
-                    <strong class="jp">{{ point.title }}</strong>
-                    <span class="option-example">
-                      <app-t key="grammar.exampleCount" [params]="{ count: exampleCountOf(point) }" />
-                    </span>
+                    {{ t('lesson.scope.all', { count: exampleCount() }) }}
                   </button>
+                  <button
+                    type="button"
+                    class="option"
+                    [class.is-active]="scope() === 'favorite'"
+                    [disabled]="favoriteCount() === 0"
+                    (click)="setScope('favorite')"
+                  >
+                    {{ t('lesson.scope.favorite', { count: favoriteCount() }) }}
+                  </button>
+                </div>
+                @if (favoriteCount() === 0) {
+                  <span class="hint"><app-t key="grammar.scope.hint" block /></span>
+                } @else {
+                  <div>
+                    <button type="button" class="btn btn-sm btn-ghost" (click)="clearFavorites()">
+                      {{ t('lesson.clearFavorites') }}
+                    </button>
+                  </div>
                 }
               </div>
-              <span class="hint"><app-t key="grammar.points.hint" block /></span>
-            </div>
-          }
 
-          <div class="field">
-            <span class="label">{{ t('lesson.direction') }}</span>
-            <div class="options">
-              @for (item of directions; track item.id) {
+              @if (points().length > 1) {
+                <div class="field">
+                  <span class="label">{{ t('grammar.points') }}</span>
+                  <div class="options">
+                    @for (point of points(); track point.id) {
+                      <button
+                        type="button"
+                        class="option option-stacked"
+                        [class.is-active]="isPointSelected(point.id)"
+                        (click)="togglePoint(point.id)"
+                        [attr.aria-pressed]="isPointSelected(point.id)"
+                      >
+                        <strong class="jp">{{ point.title }}</strong>
+                        <span class="option-example">
+                          <app-t key="grammar.exampleCount" [params]="{ count: exampleCountOf(point) }" />
+                        </span>
+                      </button>
+                    }
+                  </div>
+                  <span class="hint"><app-t key="grammar.points.hint" block /></span>
+                </div>
+              }
+
+              <div class="field">
+                <span class="label">{{ t('lesson.direction') }}</span>
+                <div class="options">
+                  @for (item of directions; track item.id) {
+                    <button
+                      type="button"
+                      class="option"
+                      [class.is-active]="direction() === item.id"
+                      [title]="t(item.labelKey)"
+                      (click)="setDirection(item.id)"
+                    >
+                      <app-t [key]="item.shortKey" />
+                    </button>
+                  }
+                </div>
+              </div>
+
+              <div class="field">
+                <span class="label">{{ t('lesson.answerMode') }}</span>
+                <div class="options">
+                  <button
+                    type="button"
+                    class="option"
+                    [class.is-active]="answerMode() === 'typing'"
+                    (click)="setAnswerMode('typing')"
+                  >
+                    {{ t('lesson.answerMode.typing') }}
+                  </button>
+                  <button
+                    type="button"
+                    class="option"
+                    [class.is-active]="answerMode() === 'choice'"
+                    (click)="setAnswerMode('choice')"
+                  >
+                    {{ t('lesson.answerMode.choice') }}
+                  </button>
+                </div>
+                <span class="hint"><app-t key="grammar.answerMode.hint" block /></span>
+              </div>
+
+            <ng-container ngProjectAs="[setupAdvanced]">
+              <div class="field">
+                <span class="label">{{ t('lesson.questionCount') }}</span>
+                <div class="options">
+                  <button
+                    type="button"
+                    class="option"
+                    [class.is-active]="questionLimit() === null"
+                    (click)="setQuestionLimit(null)"
+                  >
+                    {{ t('common.all') }}
+                  </button>
+                  @for (limit of limitChoices(); track limit) {
+                    <button
+                      type="button"
+                      class="option"
+                      [class.is-active]="questionLimit() === limit"
+                      (click)="setQuestionLimit(limit)"
+                    >
+                      {{ t('lesson.questionCount.n', { count: limit }) }}
+                    </button>
+                  }
+                </div>
+              </div>
+
+              <div class="field">
+                <span class="label">{{ t('lesson.options') }}</span>
+                <div class="options">
+                  <label class="checkbox">
+                    <input type="checkbox" [checked]="showHint()" (change)="toggleShowHint($event)" />
+                    <span>
+                      <strong><app-t key="grammar.option.showHint" block /></strong>
+                      <span class="hint"><app-t key="grammar.option.showHintHint" block /></span>
+                    </span>
+                  </label>
+
+                  <label class="checkbox">
+                    <input type="checkbox" [checked]="showFurigana()" (change)="toggleFurigana($event)" />
+                    <span>
+                      <strong>{{ t('translate.option.furigana') }}</strong>
+                      <span class="hint"><app-t key="translate.option.furiganaHint" block /></span>
+                    </span>
+                  </label>
+
+                  <label class="checkbox">
+                    <input type="checkbox" [checked]="shuffleQuestions()" (change)="toggleShuffle($event)" />
+                    <span>
+                      <strong><app-t key="lesson.option.shuffle" block /></strong>
+                      <span class="hint"><app-t key="lesson.option.shuffleHint" block /></span>
+                    </span>
+                  </label>
+
+                  <!-- Bỏ dấu tiếng Việt chỉ có nghĩa khi ĐÁP ÁN là tiếng Việt; ở chiều
+                       Việt → Nhật thì đáp án là kana nên tuỳ chọn này vô nghĩa. -->
+                  <label
+                    class="checkbox"
+                    [class.is-disabled]="currentDirection().id !== 'jp-vi' || answerMode() !== 'typing'"
+                    [title]="
+                      answerMode() !== 'typing'
+                        ? t('lesson.option.typingOnly')
+                        : currentDirection().id === 'jp-vi'
+                          ? ''
+                          : t('grammar.option.diacriticsDisabled')
+                    "
+                  >
+                    <input
+                      type="checkbox"
+                      [checked]="ignoreDiacritics() && currentDirection().id === 'jp-vi' && answerMode() === 'typing'"
+                      [disabled]="currentDirection().id !== 'jp-vi' || answerMode() !== 'typing'"
+                      (change)="toggleIgnoreDiacritics($event)"
+                    />
+                    <span>
+                      <strong><app-t key="lesson.option.ignoreDiacritics" block /></strong>
+                      <span class="hint"><app-t key="lesson.option.ignoreDiacriticsHint" block /></span>
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+            </ng-container>
+
+            <ng-container ngProjectAs="[setupActions]">
+              <div class="start-bar">
+                <div class="small muted">
+                  <app-t
+                    key="lesson.plan"
+                    block
+                    [params]="{
+                      count: plannedQuestionCount(),
+                      mode: modeShort(),
+                      answer: t(answerMode() === 'choice' ? 'lesson.plan.choice' : 'lesson.plan.typing'),
+                      max: maxWrongAttempts
+                    }"
+                  />
+                </div>
                 <button
                   type="button"
-                  class="option"
-                  [class.is-active]="direction() === item.id"
-                  [title]="t(item.labelKey)"
-                  (click)="setDirection(item.id)"
+                  class="btn btn-primary btn-lg"
+                  [disabled]="!canStart()"
+                  (click)="start()"
                 >
-                  <app-t [key]="item.shortKey" />
+                  {{ t('lesson.start') }}
                 </button>
+              </div>
+
+              @if (!canStart()) {
+                <p class="hint">{{ t('lesson.emptyScope') }}</p>
               }
-            </div>
-          </div>
+            </ng-container>
+          </app-practice-setup>
 
-          <div class="field">
-            <span class="label">{{ t('lesson.answerMode') }}</span>
-            <div class="options">
-              <button
-                type="button"
-                class="option"
-                [class.is-active]="answerMode() === 'typing'"
-                (click)="setAnswerMode('typing')"
-              >
-                {{ t('lesson.answerMode.typing') }}
-              </button>
-              <button
-                type="button"
-                class="option"
-                [class.is-active]="answerMode() === 'choice'"
-                (click)="setAnswerMode('choice')"
-              >
-                {{ t('lesson.answerMode.choice') }}
-              </button>
-            </div>
-            <span class="hint"><app-t key="grammar.answerMode.hint" block /></span>
-          </div>
-
-        <ng-container ngProjectAs="[setupAdvanced]">
-          <div class="field">
-            <span class="label">{{ t('lesson.questionCount') }}</span>
-            <div class="options">
-              <button
-                type="button"
-                class="option"
-                [class.is-active]="questionLimit() === null"
-                (click)="setQuestionLimit(null)"
-              >
-                {{ t('common.all') }}
-              </button>
-              @for (limit of limitChoices(); track limit) {
-                <button
-                  type="button"
-                  class="option"
-                  [class.is-active]="questionLimit() === limit"
-                  (click)="setQuestionLimit(limit)"
-                >
-                  {{ t('lesson.questionCount.n', { count: limit }) }}
-                </button>
-              }
-            </div>
-          </div>
-
-          <div class="field">
-            <span class="label">{{ t('lesson.options') }}</span>
-            <div class="options">
-              <label class="checkbox">
-                <input type="checkbox" [checked]="showHint()" (change)="toggleShowHint($event)" />
-                <span>
-                  <strong><app-t key="grammar.option.showHint" block /></strong>
-                  <span class="hint"><app-t key="grammar.option.showHintHint" block /></span>
-                </span>
-              </label>
-
-              <label class="checkbox">
-                <input type="checkbox" [checked]="showFurigana()" (change)="toggleFurigana($event)" />
-                <span>
-                  <strong>{{ t('translate.option.furigana') }}</strong>
-                  <span class="hint"><app-t key="translate.option.furiganaHint" block /></span>
-                </span>
-              </label>
-
-              <label class="checkbox">
-                <input type="checkbox" [checked]="shuffleQuestions()" (change)="toggleShuffle($event)" />
-                <span>
-                  <strong><app-t key="lesson.option.shuffle" block /></strong>
-                  <span class="hint"><app-t key="lesson.option.shuffleHint" block /></span>
-                </span>
-              </label>
-
-              <!-- Bỏ dấu tiếng Việt chỉ có nghĩa khi ĐÁP ÁN là tiếng Việt; ở chiều
-                   Việt → Nhật thì đáp án là kana nên tuỳ chọn này vô nghĩa. -->
-              <label
-                class="checkbox"
-                [class.is-disabled]="currentDirection().id !== 'jp-vi' || answerMode() !== 'typing'"
-                [title]="
-                  answerMode() !== 'typing'
-                    ? t('lesson.option.typingOnly')
-                    : currentDirection().id === 'jp-vi'
-                      ? ''
-                      : t('grammar.option.diacriticsDisabled')
-                "
-              >
-                <input
-                  type="checkbox"
-                  [checked]="ignoreDiacritics() && currentDirection().id === 'jp-vi' && answerMode() === 'typing'"
-                  [disabled]="currentDirection().id !== 'jp-vi' || answerMode() !== 'typing'"
-                  (change)="toggleIgnoreDiacritics($event)"
-                />
-                <span>
-                  <strong><app-t key="lesson.option.ignoreDiacritics" block /></strong>
-                  <span class="hint"><app-t key="lesson.option.ignoreDiacriticsHint" block /></span>
-                </span>
-              </label>
-            </div>
-          </div>
-
-        </ng-container>
-
-        <ng-container ngProjectAs="[setupActions]">
-          <div class="start-bar">
-            <div class="small muted">
-              <app-t
-                key="lesson.plan"
-                block
-                [params]="{
-                  count: plannedQuestionCount(),
-                  mode: modeShort(),
-                  answer: t(answerMode() === 'choice' ? 'lesson.plan.choice' : 'lesson.plan.typing'),
-                  max: maxWrongAttempts
-                }"
-              />
-            </div>
-            <button
-              type="button"
-              class="btn btn-primary btn-lg"
-              [disabled]="!canStart()"
-              (click)="start()"
-            >
-              {{ t('lesson.start') }}
-            </button>
-          </div>
-
-          @if (!canStart()) {
-            <p class="hint">{{ t('lesson.emptyScope') }}</p>
-          }
-        </ng-container>
-      </app-practice-setup>
-
-      <!-- Sang bài kề cùng loại mà không phải quay về danh sách. -->
-      <app-lesson-pager [lessonId]="data.id" [kind]="data.kind" />
+          <!-- Sang bài kề cùng loại mà không phải quay về danh sách. -->
+          <app-lesson-pager [lessonId]="data.id" [kind]="data.kind" />
+        </div>
+      </div>
     </div>
   }
 </div>

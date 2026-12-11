@@ -632,3 +632,79 @@ a.icon-btn.streak-chip[data-state='done'] {
     display: none;
   }
 }
+
+/* --- Công tắc dạng viên thuốc (.switch-chip) ------------------------------
+   Một ô tích trông như công tắc gạt, gói trong viên thuốc có nhãn. Dùng cho công tắc
+   hiển thị đứng riêng (furigana, tô mẫu ở trang ngữ pháp) — gọn hơn ô tích kèm đoạn
+   giải thích; phần giải thích đưa vào title. Markup:
+   <label class="switch-chip"><input type="checkbox"><span class="switch-track"></span><span>Nhãn</span></label> */
+
+.switch-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 6px 12px 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--bg-elevated);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  transition: border-color var(--dur) var(--ease);
+}
+
+.switch-chip:hover {
+  border-color: var(--border-strong);
+}
+
+/* Ô tích thật vẫn nằm đó (bàn phím, trình đọc màn hình), chỉ phủ trong suốt lên cả viên. */
+.switch-chip input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.switch-track {
+  position: relative;
+  width: 32px;
+  height: 18px;
+  flex-shrink: 0;
+  border-radius: var(--radius-pill);
+  background: var(--bg-inset);
+  transition: background-color var(--dur) var(--ease);
+}
+
+.switch-track::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 25%);
+  transition: transform var(--dur) var(--ease);
+}
+
+.switch-chip:has(input:checked) {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.switch-chip:has(input:checked) .switch-track {
+  background: var(--accent);
+}
+
+.switch-chip:has(input:checked) .switch-track::after {
+  transform: translateX(14px);
+}
+
+.switch-chip:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+

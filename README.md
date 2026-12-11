@@ -51,6 +51,9 @@ cho mọi bài.
   của bài đã vào lịch ôn) và *z đến hạn ôn*. Lưới Kanji chấm xanh chữ đã luyện, chấm cam chữ có
   mục đến hạn. Cuối trang chi tiết có **trước / sau** ([`shared/sibling-pager.ts`](src/app/shared/sibling-pager.ts)):
   bài cùng loại, chủ đề, chữ cùng cấp JLPT, bộ thủ theo số thứ tự — học tiếp mà không quay về danh sách.
+- **Trang bài ngữ pháp có mục lục dính** ([`grammar-detail`](src/app/features/grammar-detail/)): bên
+  trái (màn hẹp: dải ngang dưới header) là Tóm tắt 30 giây, từng mẫu và *Luyện viết câu theo mẫu*;
+  mẫu đang đọc sáng lên khi cuộn. Furigana và tô mẫu là hai công tắc nhỏ ở đầu trang.
 - **Thẻ bài dễ dò** ([`shared/lesson-card-head.ts`](src/app/shared/lesson-card-head.ts)): ô số bài
   lớn ở cùng một chỗ trên mọi thẻ, tên rút gọn còn "Bài 12" (tên giáo trình nhỏ phía trên),
   mô tả chỉ hiện khi nó nói thêm điều gì. Đang xem "Tất cả" thì lưới chia nhóm N5 / N4 / N3

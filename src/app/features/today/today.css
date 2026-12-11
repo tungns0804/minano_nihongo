@@ -1,22 +1,236 @@
-/* Trang Hôm nay. Thẻ kỹ năng dùng lại .lesson-card của danh sách bài (src/styles/lists.css). */
+/* Trang Hôm nay.
 
-/* --- Chuỗi ngày + kế hoạch: hai cột trên máy tính, xếp dọc trên điện thoại ----- */
-.hero-grid {
+   Bố cục (làm lại ngày 2026-12-11): một khối lớn "việc nên làm ngay" trên cùng, rồi hai
+   cột — bên trái việc phải làm (kế hoạch, lộ trình), bên phải những thứ chỉ để xem (chuỗi
+   7 ngày, mục tiêu, bài mở gần đây). Trước đó trang mở bằng hai thẻ ngang hàng và ba thẻ
+   lộ trình bằng nhau: mọi khối cùng một sức nặng nên mắt không biết bắt đầu từ đâu. */
+
+/* --- Khối đầu trang ------------------------------------------------------------
+   Nền màu nhấn, chữ màu "trên nút nhấn" (--accent-text): cặp này đã đo tương phản cho cả
+   bốn tông (sáng, tối, đèn đêm), nên khối này không phải tự viết bảng màu riêng. */
+.today-hero {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  gap: var(--sp-4);
-  align-items: stretch;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--sp-6) var(--sp-8);
+  padding: var(--sp-7) var(--sp-8);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--brand) 55%, transparent), transparent 60%),
+    var(--accent);
+  color: var(--accent-text);
+  box-shadow: var(--shadow);
 }
 
-@media (max-width: 860px) {
-  .hero-grid {
+.hero-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-ui);
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 1.1rem + 1.4vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.hero-detail {
+  font-size: var(--fs-md);
+  opacity: 0.9;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-3) var(--sp-4);
+  margin-top: var(--sp-3);
+}
+
+/* Nút đảo màu: nền là màu chữ của khối, chữ là màu nhấn — nổi nhất trong khối. */
+.hero-cta {
+  gap: var(--sp-2);
+  border: 0;
+  background: var(--accent-text);
+  color: var(--accent);
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgb(0 0 0 / 18%);
+}
+
+.hero-cta:hover {
+  background: var(--accent-text);
+  color: var(--accent-hover);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.hero-minutes {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-6);
+}
+
+/* Vòng mục tiêu hôm nay: tô theo số câu đã trả lời / mục tiêu. */
+.goal-ring {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  flex-shrink: 0;
+}
+
+.goal-ring svg {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.goal-ring circle {
+  fill: none;
+  stroke-width: 10;
+}
+
+.ring-track {
+  stroke: color-mix(in srgb, var(--accent-text) 22%, transparent);
+}
+
+.ring-fill {
+  stroke: var(--accent-text);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.6s var(--ease);
+}
+
+.ring-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.1;
+}
+
+.ring-num {
+  font-family: var(--font-display);
+  font-size: var(--fs-md);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.ring-num strong {
+  font-size: 2.1rem;
+}
+
+.ring-cap {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.hero-streak {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-width: 190px;
+}
+
+.hero-streak-figure {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-streak-figure app-icon {
+  font-size: 1.6rem;
+}
+
+.hero-streak-figure strong {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-streak[data-state='none'] .hero-streak-figure {
+  opacity: 0.7;
+}
+
+.hero-streak-unit {
+  font-weight: 700;
+}
+
+.hero-streak-hint {
+  font-size: var(--fs-xs);
+  opacity: 0.85;
+}
+
+@media (max-width: 900px) {
+  .today-hero {
     grid-template-columns: minmax(0, 1fr);
+    padding: var(--sp-6);
   }
 }
 
-.hero-grid .card-body {
-  height: 100%;
-  gap: var(--sp-3);
+@media (max-width: 520px) {
+  .today-hero {
+    padding: var(--sp-5);
+  }
+
+  .hero-cta {
+    width: 100%;
+  }
+
+  .goal-ring {
+    width: 108px;
+    height: 108px;
+  }
+
+  .ring-num strong {
+    font-size: 1.7rem;
+  }
+
+  .hero-stats {
+    gap: var(--sp-4);
+  }
+}
+
+/* --- Hai cột ------------------------------------------------------------------- */
+.today-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+  gap: var(--sp-5);
+  align-items: start;
+}
+
+.today-main,
+.today-aside {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+  min-width: 0;
+}
+
+@media (max-width: 960px) {
+  .today-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 .today-card-title {
@@ -30,9 +244,280 @@
   color: var(--accent);
 }
 
-/* --- Chuỗi ngày ---------------------------------------------------------------
-   Màu lửa (--star) khi chuỗi đang sống; xám khi chưa có chuỗi. Hôm nay đã giữ
-   chuỗi thì cả thẻ ấm lên một chút — phần thưởng nhìn thấy được. */
+.section-title {
+  font-size: var(--fs-lg);
+}
+
+/* --- Kế hoạch hôm nay: danh sách đánh dấu --------------------------------------- */
+.plan-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plan-item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-3);
+  padding: var(--sp-3) 0;
+}
+
+.plan-item + .plan-item {
+  border-top: 1px solid var(--border);
+}
+
+.plan-check {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-strong);
+  color: var(--text-muted);
+  font-weight: 800;
+}
+
+/* Việc đang ở khối đầu trang: cùng màu nhấn, để thấy đó là MỘT việc ở hai chỗ. */
+.plan-item.is-focus .plan-check {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.plan-item.is-done .plan-check {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.plan-main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.plan-title {
+  font-weight: 600;
+}
+
+.plan-item.is-done .plan-title {
+  color: var(--text-muted);
+  text-decoration: line-through;
+  text-decoration-color: color-mix(in srgb, var(--text-muted) 50%, transparent);
+}
+
+.plan-detail {
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+}
+
+.plan-item .btn {
+  flex-shrink: 0;
+}
+
+.plan-bar,
+.today-bar {
+  display: block;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  /* --bg-inset như các thanh tiến độ khác: --bg-subtle chỉ chênh ~1.05:1 với thẻ nên
+     phần đường ray chưa đi tới gần như vô hình, không đọc ra còn bao nhiêu. */
+  background: var(--bg-inset);
+  overflow: hidden;
+}
+
+.plan-bar {
+  max-width: 260px;
+  margin-top: 3px;
+}
+
+.plan-bar span,
+.today-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+  transition: width var(--dur) var(--ease);
+}
+
+/* --- Lộ trình: đường thời gian ba chặng ---------------------------------------
+   Mỗi chặng là một nút tròn trên một vạch ngang; vạch đi qua tâm các nút. Nút tô từ dưới
+   lên theo phần trăm (--fill), chặng xong thì đặc hẳn. Điện thoại: vạch dọc bên trái. */
+.path-head p {
+  margin: 2px 0 0;
+}
+
+.path-steps {
+  --node: 56px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--sp-4);
+  margin: var(--sp-2) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.path-step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-3);
+}
+
+/* Đoạn vạch nối sang chặng sau: từ tâm nút này tới tâm nút kế. */
+.path-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: calc(var(--node) / 2 - 2px);
+  left: var(--node);
+  right: calc(-1 * var(--sp-4));
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-inset);
+}
+
+.path-step.is-done:not(:last-child)::after {
+  background: var(--accent);
+}
+
+.path-node {
+  --fill: 0%;
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: var(--node);
+  height: var(--node);
+  border: 3px solid var(--border-strong);
+  border-radius: 50%;
+  background:
+    linear-gradient(to top, var(--accent-soft) var(--fill), var(--bg-elevated) var(--fill));
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: var(--fs-lg);
+  font-weight: 800;
+}
+
+.path-step.is-current .path-node {
+  border-color: var(--accent);
+  color: var(--accent);
+  box-shadow: 0 0 0 5px var(--accent-ring);
+}
+
+.path-step.is-done .path-node {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.path-step-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-2);
+  min-width: 0;
+}
+
+.path-step.is-later .path-step-body {
+  opacity: 0.7;
+}
+
+.path-state {
+  width: fit-content;
+  padding: 1px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+}
+
+.path-step.is-current .path-state {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.path-step.is-done .path-state {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.path-count {
+  font-variant-numeric: tabular-nums;
+}
+
+.path-count strong {
+  font-size: var(--fs-2xl);
+}
+
+.path-pace {
+  margin: 0;
+}
+
+.path-extras {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.path-extras .badge:hover {
+  text-decoration: none;
+  border-color: var(--accent);
+}
+
+.path-next {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px var(--sp-3);
+  padding: var(--sp-3) var(--sp-4);
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+  color: var(--text);
+}
+
+.path-next strong {
+  flex: 1;
+}
+
+.path-next:hover {
+  text-decoration: none;
+  background: color-mix(in srgb, var(--accent) 18%, var(--bg-elevated));
+}
+
+@media (max-width: 640px) {
+  .path-steps {
+    --node: 46px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--sp-5);
+  }
+
+  .path-step {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .path-step:not(:last-child)::after {
+    top: var(--node);
+    bottom: calc(-1 * var(--sp-5));
+    left: calc(var(--node) / 2 - 2px);
+    right: auto;
+    width: 4px;
+    height: auto;
+  }
+
+  .path-node {
+    flex-shrink: 0;
+    font-size: var(--fs-md);
+  }
+}
+
+/* --- Chuỗi bảy ngày (cột phải) ------------------------------------------------- */
 .streak-card {
   --flame: var(--star);
 }
@@ -41,44 +526,15 @@
   --flame: var(--text-faint);
 }
 
-.streak-card[data-state='done'] {
-  border-color: color-mix(in srgb, var(--flame) 55%, var(--border));
-  background: linear-gradient(160deg, color-mix(in srgb, var(--flame) 12%, var(--bg-elevated)), var(--bg-elevated) 60%);
-}
-
 .streak-card .today-card-title app-icon {
   color: var(--flame);
-}
-
-.streak-figure {
-  display: flex;
-  align-items: baseline;
-  gap: var(--sp-2);
-}
-
-.streak-figure strong {
-  font-family: var(--font-display);
-  font-size: clamp(2.6rem, 2rem + 2vw, 3.4rem);
-  line-height: 1;
-  color: var(--flame);
-  font-variant-numeric: tabular-nums;
-}
-
-.streak-figure span {
-  color: var(--text-muted);
-  font-weight: 600;
-}
-
-.streak-hint {
-  margin: 0;
-  font-weight: 600;
 }
 
 .streak-week {
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 6px;
-  margin: var(--sp-1) 0 0;
+  gap: 4px;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
@@ -120,141 +576,21 @@
   color: var(--text);
 }
 
-.streak-today {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.streak-today-row {
-  display: flex;
-  justify-content: space-between;
-  gap: var(--sp-2);
-  color: var(--text-muted);
-  font-size: var(--fs-sm);
-}
-
-.streak-today-row strong {
-  color: var(--text);
-  font-variant-numeric: tabular-nums;
-}
-
-.streak-bar {
-  height: 8px;
-}
-
-.streak-bar span {
-  background: var(--flame);
-}
-
 .streak-best {
-  margin: auto 0 0;
-}
-
-/* --- Kế hoạch hôm nay ---------------------------------------------------------- */
-.plan-all-done {
   margin: 0;
-}
-
-.plan-list {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-2);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.plan-item {
-  display: flex;
-  align-items: center;
-  gap: var(--sp-3);
-  padding: 10px 12px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  transition:
-    background-color var(--dur) var(--ease),
-    border-color var(--dur) var(--ease);
-}
-
-.plan-item.is-done {
-  border-color: color-mix(in srgb, var(--accent) 35%, var(--border));
-  background: var(--accent-soft);
-}
-
-.plan-check {
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  background: var(--bg-subtle);
-  color: var(--text-muted);
-  font-weight: 800;
-}
-
-.plan-item.is-done .plan-check {
-  background: var(--accent);
-  color: var(--accent-text);
-}
-
-.plan-main {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  gap: 3px;
-  min-width: 0;
-}
-
-.plan-title {
-  font-weight: 600;
-}
-
-.plan-item.is-done .plan-title {
-  color: var(--text-muted);
-}
-
-.plan-detail {
-  color: var(--text-muted);
-  font-size: var(--fs-xs);
-}
-
-.plan-bar,
-.today-bar {
-  display: block;
-  height: 6px;
-  border-radius: var(--radius-pill);
-  /* --bg-inset như các thanh tiến độ khác: --bg-subtle chỉ chênh ~1.05:1 với thẻ nên
-     phần đường ray chưa đi tới gần như vô hình, không đọc ra còn bao nhiêu. */
-  background: var(--bg-inset);
-  overflow: hidden;
-}
-
-.plan-bar span,
-.today-bar span {
-  display: block;
-  height: 100%;
-  border-radius: inherit;
-  background: var(--accent);
-  transition: width var(--dur) var(--ease);
-}
-
-.plan-item .btn {
-  flex-shrink: 0;
 }
 
 .goal-row {
   display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: var(--sp-2) var(--sp-3);
-  margin-top: auto;
-  padding-top: var(--sp-2);
+  flex-direction: column;
+  gap: var(--sp-2);
+  padding-top: var(--sp-3);
+  border-top: 1px solid var(--border);
 }
 
 .goal-options {
-  display: inline-flex;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 2px;
   padding: 3px;
   border: 1px solid var(--border);
@@ -263,13 +599,12 @@
 }
 
 .goal-option {
-  min-width: 2.6rem;
-  padding: 4px 10px;
+  padding: 5px 10px;
   border: 0;
   border-radius: var(--radius-pill);
   background: transparent;
   color: var(--text-muted);
-  font-size: var(--fs-xs);
+  font-size: var(--fs-sm);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
@@ -298,37 +633,31 @@
 
 .how-it-works p {
   margin: var(--sp-2) 0 0;
-  max-width: 62ch;
 }
 
-/* --- Học tiếp ------------------------------------------------------------------ */
+/* --- Học tiếp (cột phải) ------------------------------------------------------- */
 .recent-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: var(--sp-2);
+  display: flex;
+  flex-direction: column;
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.recent-list li + li {
+  border-top: 1px solid var(--border);
 }
 
 .recent-item {
   display: flex;
   align-items: center;
   gap: var(--sp-2);
-  height: 100%;
-  padding: 12px 14px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  background: var(--bg-elevated);
+  padding: 10px 2px;
   color: var(--text);
-  transition:
-    border-color var(--dur) var(--ease),
-    background-color var(--dur) var(--ease);
 }
 
 .recent-item:hover {
-  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
-  background: var(--bg-subtle);
+  color: var(--accent);
   text-decoration: none;
 }
 
@@ -337,142 +666,56 @@
   min-width: 0;
   font-family: var(--font-jp);
   font-weight: 600;
+  font-size: var(--fs-sm);
   overflow-wrap: anywhere;
 }
 
-.section-title {
-  font-size: var(--fs-lg);
-}
-
+/* --- Bốn kỹ năng: ô ngang có biểu tượng ---------------------------------------- */
 .skill-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--sp-3);
 }
 
-.skill-card .lesson-card-top {
-  justify-content: flex-start;
-  align-items: center;
+.skill-tile {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  padding: var(--sp-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--bg-elevated);
+  color: var(--text);
+  transition:
+    border-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease),
+    transform var(--dur) var(--ease);
+}
+
+@media (hover: hover) {
+  .skill-tile:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+    text-decoration: none;
+  }
 }
 
 .skill-icon {
-  color: var(--accent);
-  font-size: 1.2rem;
-}
-
-/* --- Kế hoạch: số phút còn lại cạnh tiêu đề ------------------------------------ */
-.plan-minutes {
-  margin-left: auto;
-  padding: 2px 10px;
-  border-radius: var(--radius-pill);
-  background: var(--accent-soft);
-  color: var(--accent);
-  font-size: var(--fs-xs);
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-}
-
-/* --- Lộ trình N5 → N4 → N3 ----------------------------------------------------
-   Ba chặng cạnh nhau; chặng đang học viền màu nhấn và có "Bài kế tiếp", chặng sau
-   nhạt đi — mắt đi thẳng tới chỗ cần làm. */
-.path-head p {
-  margin: 2px 0 0;
-}
-
-.path-stages {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: var(--sp-3);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.path-stage {
-  display: flex;
-  flex-direction: column;
-  gap: var(--sp-2);
-  padding: 16px 18px;
-}
-
-.path-stage:not(.is-current):not(.is-done) {
-  opacity: 0.72;
-}
-
-.path-stage.is-current {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 1px var(--accent);
-}
-
-.path-stage-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--sp-2);
-}
-
-.path-level {
-  font-family: var(--font-display);
-  font-size: var(--fs-xl);
-  font-weight: 800;
-}
-
-.path-state {
-  padding: 1px 8px;
-  border-radius: var(--radius-pill);
-  background: var(--bg-subtle);
-  color: var(--text-muted);
-  font-size: var(--fs-xs);
-  font-weight: 700;
-}
-
-.path-stage.is-current .path-state {
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius);
   background: var(--accent-soft);
   color: var(--accent);
+  font-size: 1.3rem;
 }
 
-.path-stage.is-done .path-state {
-  background: var(--success-soft);
-  color: var(--success);
-}
-
-.path-count {
-  font-variant-numeric: tabular-nums;
-}
-
-.path-count strong {
-  font-size: var(--fs-2xl);
-}
-
-.path-pace {
-  margin: 0;
-}
-
-.path-next {
+.skill-text {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  padding: 8px 12px;
-  border-radius: var(--radius-sm);
-  background: var(--accent-soft);
-  color: var(--text);
-}
-
-.path-next:hover {
-  text-decoration: none;
-  background: color-mix(in srgb, var(--accent) 18%, var(--bg-elevated));
-}
-
-.path-extras {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  margin-top: auto;
-  padding-top: var(--sp-1);
-}
-
-.path-extras .badge:hover {
-  text-decoration: none;
-  border-color: var(--accent);
+  min-width: 0;
 }
