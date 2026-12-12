@@ -30,6 +30,16 @@
       </div>
     }
 
+    <!-- Bài nên mở tiếp đứng trên cùng: 50 bài lý thuyết dài, không ai nhớ mình dừng ở bài nào. -->
+    @if (continuePick(); as pick) {
+      <app-continue-card
+        [pick]="pick"
+        [path]="lessonPath('grammar', pick.lesson.id)"
+        [preview]="previewOf(pick.lesson)"
+        unitKey="kind.grammar.unit"
+      />
+    }
+
     <!-- Điều kiện xét trên allLessons chứ không phải lessons: tìm không ra bài nào
          thì đó là "không khớp từ khoá", không phải "chưa có bài ngữ pháp nào". -->
     @if (allLessons().length > 0) {
@@ -73,10 +83,17 @@
         </div>
       </div>
 
+      <!-- Chỉ hiện khi đã luyện ít nhất một bài: trước đó mọi bài đều "chưa học". -->
+      @if (hasProgress()) {
+        <app-status-filter [options]="statusOptions()" [value]="statusFilter()" (changed)="statusFilter.set($event)" />
+      }
+
       @if (noMatch()) {
         <div class="empty-state">
           <span class="empty-state-icon" aria-hidden="true">🔍</span>
-          <p class="empty-state-title">{{ t('home.noMatch.title', { term: search() }) }}</p>
+          <p class="empty-state-title">
+            {{ search() ? t('home.noMatch.title', { term: search() }) : t('home.noMatch.filtered') }}
+          </p>
           <p class="empty-state-text"><app-t key="home.noMatch.text" block /></p>
           <button type="button" class="btn btn-sm" (click)="resetFilters()">
             {{ t('home.noMatch.reset') }}
@@ -93,7 +110,11 @@
             }
             <div class="lesson-grid">
               @for (lesson of section.lessons; track lesson.id) {
-                <a class="card lesson-card" [routerLink]="lessonPath('grammar', lesson.id)">
+                <a
+                  class="card lesson-card"
+                  [attr.data-status]="statusOf(lesson)"
+                  [routerLink]="lessonPath('grammar', lesson.id)"
+                >
                   <app-lesson-card-head [lesson]="lesson" [jpDescription]="true">
                     @if (lesson.origin === 'custom') {
                       <span class="badge badge-accent" [title]="t('common.customTitle')">

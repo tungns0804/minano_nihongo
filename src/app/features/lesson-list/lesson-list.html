@@ -10,33 +10,14 @@
     @if (continuePick() || reviewDue() > 0) {
       <div class="home-hero" [class.has-review]="reviewDue() > 0 && continuePick()">
         @if (continuePick(); as pick) {
-          <a class="card continue-card" [routerLink]="lessonPath(pick.lesson.kind, pick.lesson.id)">
-            <span class="continue-num" aria-hidden="true">{{ pick.lesson.lessonNumber ?? '•' }}</span>
-            <span class="continue-body">
-              <span class="continue-eyebrow">{{ t(continueKey[pick.reason]) }}</span>
-              <strong class="continue-title">{{ pick.lesson.name }}</strong>
-              @if (pick.lesson.preview?.length) {
-                <span class="continue-preview jp">{{ pick.lesson.preview!.join(' · ') }} …</span>
-              }
-              <span class="continue-meta">
-                @if (statusOf(pick.lesson) === 'new') {
-                  <span class="badge">
-                    <app-t [key]="unitKeyOf(pick.lesson.kind)" [params]="{ count: pick.lesson.itemCount }" />
-                  </span>
-                } @else {
-                  <span class="continue-bar" aria-hidden="true">
-                    <span [style.width.%]="percentOf(pick.lesson)"></span>
-                  </span>
-                  <span class="small muted tabular">
-                    {{ t('progress.learned', { count: learnedOf(pick.lesson), total: pick.lesson.itemCount }) }}
-                  </span>
-                }
-              </span>
-            </span>
-            <span class="btn btn-primary continue-cta">
-              {{ t(pick.reason === 'resume' ? 'home.continue.go' : 'home.continue.begin') }} →
-            </span>
-          </a>
+          <app-continue-card
+            [pick]="pick"
+            [path]="lessonPath(pick.lesson.kind, pick.lesson.id)"
+            [preview]="previewOf(pick.lesson)"
+            [learned]="learnedOf(pick.lesson)"
+            [percent]="percentOf(pick.lesson)"
+            [unitKey]="unitKeyOf(pick.lesson.kind)"
+          />
         }
 
         @if (reviewDue() > 0) {
@@ -123,24 +104,7 @@
       <!-- Lọc theo tiến độ: chỉ hiện khi đã học ít nhất một bài, vì trước đó mọi bài đều
            "chưa học" và bộ lọc không lọc được gì. -->
       @if (hasProgress()) {
-        <div class="status-row" role="group" [attr.aria-label]="t('home.status')">
-          <span class="label">{{ t('home.status') }}</span>
-          @for (option of statusOptions(); track option.value) {
-            <button
-              type="button"
-              class="status-chip"
-              [attr.data-status]="option.value"
-              [class.is-active]="statusFilter() === option.value"
-              [attr.aria-pressed]="statusFilter() === option.value"
-              [disabled]="option.count === 0 && statusFilter() !== option.value"
-              (click)="setStatusFilter(option.value)"
-            >
-              <span class="status-dot" aria-hidden="true"></span>
-              {{ t(option.labelKey) }}
-              <span class="filter-count">{{ option.count }}</span>
-            </button>
-          }
-        </div>
+        <app-status-filter [options]="statusOptions()" [value]="statusFilter()" (changed)="statusFilter.set($event)" />
       }
 
       @if (noMatch()) {

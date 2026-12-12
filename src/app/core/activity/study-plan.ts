@@ -58,7 +58,11 @@ export const DAYS_PER_LESSON: Record<StudyLevel, Record<PathLesson['kind'], numb
 /** Bài từ vựng được tính là "xong" khi đã luyện ít nhất một lượt VÀ đã gặp ngần này phần từ. */
 export const LEARNED_RATIO = 0.8;
 
-export function lessonState(lesson: PathLesson, learned: number, practice: LessonPractice | null): LessonState {
+export function lessonState(
+  lesson: { kind: string; itemCount: number },
+  learned: number,
+  practice: LessonPractice | null,
+): LessonState {
   if (!practice && learned === 0) return 'todo';
   if (!practice) return 'started';
   // Bài ngữ pháp đếm theo mẫu còn lịch ôn đếm theo câu ví dụ — hai đơn vị khác nhau,

@@ -69,12 +69,14 @@ export const HOME_MESSAGES = {
   // Bộ lọc tiến độ của trang Từ vựng.
   'home.status': { vi: 'Tiến độ', ja: '進み具合' },
   'home.status.all': { vi: 'Tất cả', ja: 'すべて' },
-  'home.status.learning': { vi: 'Đang học', ja: '学習中' },
-  'home.status.new': { vi: 'Chưa học', ja: '未学習' },
-  'home.status.done': { vi: 'Đã học hết', ja: '学習済み' },
+  'home.status.started': { vi: 'Đang học', ja: '学習中' },
+  'home.status.todo': { vi: 'Chưa học', ja: '未学習' },
+  // Cùng nghĩa "xong" với lộ trình ở trang Hôm nay (`lessonState`).
+  'home.status.done': { vi: 'Đã xong', ja: '完了' },
   'home.noMatch.filtered': { vi: 'Không có bài nào khớp bộ lọc đang chọn', ja: '選んだ条件に合うレッスンがありません' },
   // Dòng tiến độ trên thẻ bài (shared/lesson-progress.ts).
-  'progress.current': { vi: 'Đang học', ja: '学習中' },
+  // Bài mở gần nhất — không gọi là "Đang học" vì bộ lọc tiến độ dùng chữ đó cho bài đã luyện dở.
+  'progress.current': { vi: 'Vừa mở', ja: '最近開いた' },
   'progress.learned': { vi: 'Đã học {count}/{total}', ja: '学習済み {count}/{total}' },
   'progress.practiced': { vi: 'Đã luyện {count} câu', ja: '{count}問 練習済み' },
   'progress.due': { vi: '{count} đến hạn ôn', ja: '復習期限 {count}' },

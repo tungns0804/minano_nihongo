@@ -173,9 +173,9 @@
   color: var(--text-muted);
 }
 
-/* Trạng thái học trên ô số (trang Từ vựng gắn data-status): đã học hết thì đặc màu,
+/* Trạng thái học trên ô số (tab Từ vựng và Ngữ pháp gắn data-status, xem lessonState): xong thì đặc màu,
    đang học thì viền đậm, chưa học giữ nguyên. Lướt lưới là thấy mình đã đi tới đâu. */
-.lesson-card[data-status='learning'] .lesson-num {
+.lesson-card[data-status='started'] .lesson-num {
   box-shadow: inset 0 0 0 2px var(--accent);
 }
 

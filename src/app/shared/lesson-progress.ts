@@ -14,7 +14,7 @@ import { STALE_AFTER_DAYS, lastPracticedText } from './practice-setup';
  * Trước đây thẻ chỉ ghi "38 từ" — nhìn lưới 59 bài không biết bài nào đã học, bài nào
  * có mục tới hạn ôn, mình đang học dở bài nào. Dòng này trả lời đủ ba câu đó:
  *
- *  - "Đang học": bài mở gần nhất (`RecentStore`), để quay lại đúng chỗ;
+ *  - "Vừa mở": bài mở gần nhất (`RecentStore`), để quay lại đúng chỗ;
  *  - thanh + "Đã học x/y": số mục của bài đã vào lịch ôn (`ReviewStore.progressBySource`),
  *    chỉ khi đơn vị đếm khớp tổng của thẻ (`total`); không khớp thì ghi "Đã luyện x";
  *  - "z đến hạn": mục của bài này đang chờ ôn;

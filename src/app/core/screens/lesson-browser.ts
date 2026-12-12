@@ -1,6 +1,11 @@
 import { Signal, computed, inject, signal } from '@angular/core';
 
+import { PracticeHistoryStore } from '../activity/practice-history-store';
+import { LessonState, lessonState } from '../activity/study-plan';
 import { LanguageStore } from '../i18n/language-store';
+import type { MessageKey } from '../i18n/messages';
+import { ReviewStore } from '../review/review-store';
+import { RecentStore } from '../services/recent-store';
 import type { LevelFilter, LevelOption } from '../lessons/level-filter';
 import { countByLevel, levelFilterOptions } from '../lessons/level-filter';
 import { LessonSummary, levelOf } from '../lessons/vocabulary.model';
@@ -176,5 +181,109 @@ export abstract class LeveledLessonBrowser extends LessonBrowser {
 
   reload(): void {
     void this.lessonStore.loadIndex(true);
+  }
+}
+
+/** Lọc theo tiến độ: một trạng thái của `lessonState`, hoặc tất cả. */
+export type StatusFilter = LessonState | 'all';
+
+export interface StatusOption {
+  value: StatusFilter;
+  count: number;
+  labelKey: MessageKey;
+}
+
+/**
+ * Bài gợi ý ở thẻ "Học tiếp" đầu trang, kèm lý do gợi ý — lý do đổi cả nhãn lẫn nút.
+ *  - resume: bài mở gần nhất, hoặc bài đầu tiên đang học dở;
+ *  - next: đã học vài bài, đây là bài chưa học kế tiếp;
+ *  - start: chưa học bài nào, gợi ý bài đầu tiên.
+ */
+export interface ContinuePick {
+  lesson: LessonSummary;
+  reason: 'resume' | 'next' | 'start';
+}
+
+const STATUS_FILTERS: readonly StatusFilter[] = ['all', 'started', 'todo', 'done'];
+
+/**
+ * Trang danh sách có thêm tiến độ học: tab Từ vựng và tab Ngữ pháp.
+ *
+ * "Bài xong" tính bằng đúng `lessonState()` của lộ trình ở trang Hôm nay — hai nơi cùng
+ * nói về một bài mà một bên báo xong, bên kia báo đang học thì người học không biết tin ai.
+ * Trên đó dựng ba thứ: màu ô số theo trạng thái (`statusOf`), thẻ "Học tiếp"
+ * (`continuePick`) và bộ lọc tiến độ (`statusFilter`).
+ */
+export abstract class ProgressLessonBrowser extends LeveledLessonBrowser {
+  private readonly progress = inject(ReviewStore).progressBySource;
+  private readonly history = inject(PracticeHistoryStore);
+  private readonly recent = inject(RecentStore);
+
+  /** Số mục của bài đã vào lịch ôn, không vượt tổng (một từ có thể nằm ở hai bài). */
+  learnedOf(lesson: LessonSummary): number {
+    return Math.min(this.progress().get(lesson.id)?.tracked ?? 0, lesson.itemCount);
+  }
+
+  percentOf(lesson: LessonSummary): number {
+    return lesson.itemCount ? Math.round((this.learnedOf(lesson) / lesson.itemCount) * 100) : 0;
+  }
+
+  statusOf(lesson: LessonSummary): LessonState {
+    return lessonState(lesson, this.learnedOf(lesson), this.history.of(lesson.id));
+  }
+
+  /**
+   * Bài nên mở tiếp — vào app là bấm một lần, không phải nhớ mình đang ở bài nào rồi dò
+   * trong lưới 50 thẻ. Cùng thứ tự ưu tiên với "Bài kế tiếp" ở trang Hôm nay: bài vừa mở
+   * nếu chưa xong, rồi bài đang học dở, rồi bài chưa học đầu tiên.
+   */
+  readonly continuePick = computed<ContinuePick | null>(() => {
+    const lessons = this.allLessons();
+    const recent = this.recent
+      .entries()
+      .map((entry) => lessons.find((lesson) => this.lessonPath(lesson.kind, lesson.id) === entry.path))
+      .find((lesson) => lesson && this.statusOf(lesson) !== 'done');
+    if (recent) return { lesson: recent, reason: 'resume' };
+
+    const started = lessons.find((lesson) => this.statusOf(lesson) === 'started');
+    if (started) return { lesson: started, reason: 'resume' };
+    const todo = lessons.find((lesson) => this.statusOf(lesson) === 'todo');
+    if (!todo) return null;
+    return { lesson: todo, reason: this.hasProgress() ? 'next' : 'start' };
+  });
+
+  /**
+   * Lọc theo tiến độ. Không nhớ sang lần mở sau, cùng lý do với ô tìm: mở app thấy lưới
+   * thiếu bài vì một bộ lọc chọn từ hôm trước thì trông như mất bài.
+   */
+  readonly statusFilter = signal<StatusFilter>('all');
+
+  /** Đếm theo cấp đang chọn, chưa trừ từ khoá — con số đứng yên khi gõ tìm. */
+  readonly statusOptions = computed<StatusOption[]>(() => {
+    const level = this.level();
+    const counts: Record<StatusFilter, number> = { all: 0, todo: 0, started: 0, done: 0 };
+    for (const lesson of this.allLessons()) {
+      if (level !== 'all' && (levelOf(lesson) ?? 'none') !== level) continue;
+      counts.all++;
+      counts[this.statusOf(lesson)]++;
+    }
+    return STATUS_FILTERS.map((value) => ({
+      value,
+      count: counts[value],
+      labelKey: `home.status.${value}` as MessageKey,
+    }));
+  });
+
+  /** Chưa luyện bài nào thì mọi bài đều "chưa học" — bộ lọc khi đó không lọc được gì. */
+  readonly hasProgress = computed(() => this.allLessons().some((lesson) => this.statusOf(lesson) !== 'todo'));
+
+  protected override matchesExtraFilter(lesson: LessonSummary): boolean {
+    const filter = this.statusFilter();
+    return filter === 'all' || this.statusOf(lesson) === filter;
+  }
+
+  override resetFilters(): void {
+    super.resetFilters();
+    this.statusFilter.set('all');
   }
 }
