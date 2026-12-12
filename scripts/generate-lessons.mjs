@@ -537,6 +537,9 @@ function buildLesson(folderName, grammarIndex) {
   };
 }
 
+/** Số từ mẫu trên thẻ bài từ vựng, xem `preview` trong index.json. */
+const PREVIEW_WORDS = 3;
+
 function main() {
   if (!existsSync(SOURCE_DIR)) {
     fail(`Không tìm thấy thư mục nguồn: ${SOURCE_DIR}`);
@@ -614,6 +617,12 @@ function main() {
       // Bỏ hẳn khoá khi không xác định được, để index.json không đầy "lessonNumber": null.
       ...(lesson.lessonNumber === null ? {} : { lessonNumber: lesson.lessonNumber }),
       ...(lesson.level ? { level: lesson.level } : {}),
+      // Vài từ đầu của bài từ vựng, để thẻ ở trang danh sách nói được bài có gì và ô tìm
+      // khớp được theo từ: "Bài 29" không cho biết gì, "ドアが開きます · …" thì có. Chỉ
+      // lấy ba từ để index.json không phình theo cả kho từ.
+      ...(lesson.kind === 'vocabulary' && lesson.words.length > 0
+        ? { preview: lesson.words.slice(0, PREVIEW_WORDS).map((word) => word.japanese) }
+        : {}),
       file: fileName,
     })),
   };

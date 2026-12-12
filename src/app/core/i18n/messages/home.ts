@@ -60,6 +60,19 @@ export const HOME_MESSAGES = {
     vi: 'Ôn đúng hạn để nhớ lâu — mỗi ngày vài phút.',
     ja: '期限どおりに復習すると長く覚えられます。毎日数分でOK。',
   },
+  // Thẻ "Học tiếp" đầu trang Từ vựng — nhãn nhỏ nói vì sao gợi ý bài này.
+  'home.continue.resume': { vi: 'Đang học dở', ja: '学習の続き' },
+  'home.continue.next': { vi: 'Bài tiếp theo', ja: '次のレッスン' },
+  'home.continue.start': { vi: 'Bắt đầu từ đây', ja: 'ここから始めよう' },
+  'home.continue.go': { vi: 'Học tiếp', ja: '続ける' },
+  'home.continue.begin': { vi: 'Bắt đầu', ja: '始める' },
+  // Bộ lọc tiến độ của trang Từ vựng.
+  'home.status': { vi: 'Tiến độ', ja: '進み具合' },
+  'home.status.all': { vi: 'Tất cả', ja: 'すべて' },
+  'home.status.learning': { vi: 'Đang học', ja: '学習中' },
+  'home.status.new': { vi: 'Chưa học', ja: '未学習' },
+  'home.status.done': { vi: 'Đã học hết', ja: '学習済み' },
+  'home.noMatch.filtered': { vi: 'Không có bài nào khớp bộ lọc đang chọn', ja: '選んだ条件に合うレッスンがありません' },
   // Dòng tiến độ trên thẻ bài (shared/lesson-progress.ts).
   'progress.current': { vi: 'Đang học', ja: '学習中' },
   'progress.learned': { vi: 'Đã học {count}/{total}', ja: '学習済み {count}/{total}' },

@@ -24,8 +24,8 @@
       <header class="stack stack-sm">
         <a class="back-link" [routerLink]="PATH.translate">{{ t('translate.back') }}</a>
         <h1>{{ data.name }}</h1>
-        @if (data.description) {
-          <p class="muted">{{ data.description }}</p>
+        @if (descriptionOf(data); as description) {
+          <p class="muted">{{ description }}</p>
         }
         <div class="row">
           <span class="badge">

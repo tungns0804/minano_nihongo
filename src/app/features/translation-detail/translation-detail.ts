@@ -4,6 +4,7 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 
 import { T } from '../../core/i18n/t';
 import { LessonStore } from '../../core/lessons/lesson-store';
+import { meaningfulDescription } from '../../core/lessons/lesson-title';
 import { Lesson, shortLessonName } from '../../core/lessons/vocabulary.model';
 import { PATH, idOfSlug, lessonPath } from '../../core/paths';
 import { buildQuestions } from '../../core/practice/build-questions';
@@ -50,6 +51,9 @@ interface GrammarUse {
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class TranslationDetail extends PracticeScreen {
+  /** Phụ đề dưới tiêu đề — rỗng khi mô tả chỉ nói lại tên bài. */
+  protected readonly descriptionOf = meaningfulDescription;
+
   private readonly route = inject(ActivatedRoute);
   private readonly lessonStore = inject(LessonStore);
 

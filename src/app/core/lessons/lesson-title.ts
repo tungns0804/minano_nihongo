@@ -33,6 +33,14 @@ export function lessonTitle(lesson: Pick<LessonSummary, 'name' | 'description' |
   return { number: lesson.lessonNumber, series, title: match[2].replace(/\s+/g, ' '), description };
 }
 
+/**
+ * Mô tả đáng hiện dưới tiêu đề trang chi tiết; rỗng khi nó chỉ nói lại tên — "皆の日本語 —
+ * Bài 29 · Từ vựng" mà phụ đề "Từ vựng bài 29" thì người đọc phải đọc hai lần một ý.
+ */
+export function meaningfulDescription(lesson: Pick<LessonSummary, 'name' | 'description'>): string {
+  return redundant(lesson.description, lesson.name) ? '' : lesson.description;
+}
+
 /** Mô tả chỉ gồm những chữ đã có trong tên — nói lại tên theo thứ tự khác. */
 function redundant(description: string, name: string): boolean {
   if (!description) return true;

@@ -94,6 +94,7 @@ export class LessonStore {
       itemCount: entry.itemCount,
       lessonNumber: entry.lessonNumber,
       level: entry.level,
+      preview: entry.preview,
       origin: 'builtin' as const,
     })),
     // Chủ đề đứng giữa: sau bài giáo trình vì nó là cách gom thêm chứ không phải
@@ -273,7 +274,7 @@ function sanitizeIndex(raw: unknown): LessonIndexEntry[] {
 
   return lessons.flatMap((entry): LessonIndexEntry[] => {
     if (!entry || typeof entry !== 'object') return [];
-    const { id, name, file, itemCount, description, kind, lessonNumber, level } =
+    const { id, name, file, itemCount, description, kind, lessonNumber, level, preview } =
       entry as Record<string, unknown>;
     if (typeof id !== 'string' || !id) return [];
     if (typeof file !== 'string' || !file) return [];
@@ -288,6 +289,7 @@ function sanitizeIndex(raw: unknown): LessonIndexEntry[] {
         // Bài cũ sinh trước khi có trường này thì đơn giản là không có cấp độ.
         ...(typeof lessonNumber === 'number' ? { lessonNumber } : {}),
         ...(isJlptLevel(level) ? { level } : {}),
+        ...(Array.isArray(preview) ? { preview: preview.filter((word) => typeof word === 'string') } : {}),
       },
     ];
   });

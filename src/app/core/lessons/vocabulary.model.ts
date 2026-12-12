@@ -447,6 +447,8 @@ export interface LessonSummary {
   lessonNumber?: number;
   /** Cấp độ khai thẳng, xem `Lesson.level`. */
   level?: JlptLevel;
+  /** Vài từ đầu của bài từ vựng, xem `LessonIndexEntry.preview`. */
+  preview?: readonly string[];
 }
 
 /** Cấu trúc file `public/lessons/index.json` do script sinh ra. */
@@ -465,6 +467,8 @@ export interface LessonIndexEntry {
   lessonNumber?: number;
   /** Lấy từ `meta.level`, xem `Lesson.level`. */
   level?: JlptLevel;
+  /** Ba từ đầu của bài từ vựng — thẻ bài hiện ra, ô tìm khớp theo. Do script sinh. */
+  preview?: string[];
   file: string;
 }
 

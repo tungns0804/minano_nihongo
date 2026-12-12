@@ -26,13 +26,18 @@ import type { LessonSummary } from '../core/lessons/vocabulary.model';
         <span class="lesson-num" aria-hidden="true">{{ number }}</span>
       }
       <div class="lesson-heading">
-        @if (title().series; as series) {
+        <!-- Có từ mẫu thì từ mẫu thay cho dòng tên giáo trình: tiêu đề nhóm cấp độ đã nói
+             giáo trình nào, còn "皆の日本語" lặp lại trên 50 thẻ không giúp phân biệt bài nào. -->
+        @if (!preview() && title().series; as series) {
           <span class="lesson-series jp">{{ series }}</span>
         }
         <!-- Trình đọc màn hình vẫn đọc tên đầy đủ: ô số và dòng giáo trình chỉ là cách vẽ. -->
         <h3 class="lesson-name" [attr.aria-label]="title().number ? lesson().name : null">
           {{ title().title }}
         </h3>
+        @if (preview(); as words) {
+          <span class="lesson-preview jp" [title]="words">{{ words }}</span>
+        }
       </div>
       <ng-content />
     </div>
@@ -43,9 +48,15 @@ import type { LessonSummary } from '../core/lessons/vocabulary.model';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class LessonCardHead {
-  readonly lesson = input.required<Pick<LessonSummary, 'name' | 'description' | 'lessonNumber'>>();
+  readonly lesson = input.required<Pick<LessonSummary, 'name' | 'description' | 'lessonNumber' | 'preview'>>();
   /** Mô tả có chữ Nhật (tên mẫu ngữ pháp) — đổi font để kana không bị ghép sai dấu. */
   readonly jpDescription = input(false);
 
   protected readonly title = computed(() => lessonTitle(this.lesson()));
+
+  /** "私 · 私達 · あの人 …" — vài từ đầu bài, để thẻ nói được bài có gì. */
+  protected readonly preview = computed(() => {
+    const words = this.lesson().preview;
+    return words?.length ? `${words.join(' · ')} …` : '';
+  });
 }

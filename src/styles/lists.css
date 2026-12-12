@@ -138,6 +138,52 @@
   letter-spacing: 0.02em;
 }
 
+/* Trong một nhóm có tiêu đề (cấp độ ở Từ vựng/Ngữ pháp, loại bài ở Bài tập bổ trợ),
+   tiêu đề đã nói giáo trình nào — "皆の日本語" lặp trên từng thẻ chỉ thêm nhiễu. */
+.lesson-section .lesson-series,
+.category .lesson-series {
+  display: none;
+}
+
+/* Thẻ có mô tả: mũi tên neo ở góc dưới phải. Để trong dòng nhãn thì thẻ nhiều nhãn đẩy
+   nó rớt xuống một hàng riêng, lệch hẳn so với thẻ bên cạnh. */
+.lesson-card:has(.lesson-desc) .lesson-card-bottom {
+  padding-right: 24px;
+}
+
+.lesson-card:has(.lesson-desc) .lesson-go {
+  position: absolute;
+  right: 18px;
+  bottom: 22px;
+}
+
+/* Thẻ một hàng (bài từ vựng): bỏ mũi tên để dành chỗ cho từ mẫu — cả thẻ là link, rê
+   chuột đã nhấc thẻ lên, mũi tên không nói thêm gì. */
+.lesson-card:not(:has(.lesson-desc)) .lesson-go {
+  display: none;
+}
+
+/* Từ mẫu của bài từ vựng (index.json `preview`), một dòng, cắt bằng dấu "…" — đủ để
+   nhận ra bài, không đủ để thẻ cao lên. */
+.lesson-preview {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: var(--fs-xs);
+  color: var(--text-muted);
+}
+
+/* Trạng thái học trên ô số (trang Từ vựng gắn data-status): đã học hết thì đặc màu,
+   đang học thì viền đậm, chưa học giữ nguyên. Lướt lưới là thấy mình đã đi tới đâu. */
+.lesson-card[data-status='learning'] .lesson-num {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.lesson-card[data-status='done'] .lesson-num {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
 /* Thẻ không có mô tả (bài từ vựng Minano: chỉ số bài + số từ) gọn thành MỘT hàng: ô số,
    tên, số từ, mũi tên. Để dạng thẻ đứng thì giữa thẻ là một khoảng trống, và điện thoại
    xếp 50 thẻ cao một cột — cuộn mỏi tay mới tới bài 30. Dòng tiến độ (nếu có) xuống hàng

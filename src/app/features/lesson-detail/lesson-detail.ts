@@ -48,6 +48,7 @@ import { VocabAudioPlayer } from '../../core/audio/vocab-audio-player';
 import { ImagePreference } from '../../core/images/image-preference';
 import { vocabImageOf } from '../../core/images/vocab-images';
 import { normalizeSearch } from '../../core/lessons/lesson-search';
+import { meaningfulDescription } from '../../core/lessons/lesson-title';
 import { checkedOf } from '../../core/utils/dom-events';
 import { SearchBox } from '../../shared/search-box';
 import { StarButton } from '../../shared/star-button';
@@ -99,6 +100,9 @@ type LessonTab = 'words' | 'kanji';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class LessonDetail extends PracticeScreen {
+  /** Phụ đề dưới tiêu đề — rỗng khi mô tả chỉ nói lại tên bài. */
+  protected readonly descriptionOf = meaningfulDescription;
+
   private readonly route = inject(ActivatedRoute);
   private readonly lessonStore = inject(LessonStore);
   /** Public: template gọi thẳng để biết nút loa của từng từ đang ở trạng thái nào. */

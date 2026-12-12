@@ -5,17 +5,51 @@
       <p><app-t key="home.subtitle" block /></p>
     </section>
 
-    <!-- Lời nhắc ôn đứng trên danh sách bài: ôn đúng hạn những gì đã học quan trọng
-         hơn học thêm bài mới, và không có dòng này thì phải nhớ ra mà mở tab Ôn tập. -->
-    @if (reviewDue() > 0) {
-      <a class="card review-banner" [routerLink]="PATH.review">
-        <span class="review-banner-count">{{ reviewDue() }}</span>
-        <span class="review-banner-text">
-          <strong>{{ t('home.review.title', { count: reviewDue() }) }}</strong>
-          <span class="muted small">{{ t('home.review.text') }}</span>
-        </span>
-        <span class="review-banner-go" aria-hidden="true">→</span>
-      </a>
+    <!-- Hai việc nên làm ngay đứng trên cùng, cạnh nhau: học tiếp bài đang dở và ôn những
+         mục đến hạn. Vào app là bấm một lần, không phải dò lại trong lưới 50 thẻ. -->
+    @if (continuePick() || reviewDue() > 0) {
+      <div class="home-hero" [class.has-review]="reviewDue() > 0 && continuePick()">
+        @if (continuePick(); as pick) {
+          <a class="card continue-card" [routerLink]="lessonPath(pick.lesson.kind, pick.lesson.id)">
+            <span class="continue-num" aria-hidden="true">{{ pick.lesson.lessonNumber ?? '•' }}</span>
+            <span class="continue-body">
+              <span class="continue-eyebrow">{{ t(continueKey[pick.reason]) }}</span>
+              <strong class="continue-title">{{ pick.lesson.name }}</strong>
+              @if (pick.lesson.preview?.length) {
+                <span class="continue-preview jp">{{ pick.lesson.preview!.join(' · ') }} …</span>
+              }
+              <span class="continue-meta">
+                @if (statusOf(pick.lesson) === 'new') {
+                  <span class="badge">
+                    <app-t [key]="unitKeyOf(pick.lesson.kind)" [params]="{ count: pick.lesson.itemCount }" />
+                  </span>
+                } @else {
+                  <span class="continue-bar" aria-hidden="true">
+                    <span [style.width.%]="percentOf(pick.lesson)"></span>
+                  </span>
+                  <span class="small muted tabular">
+                    {{ t('progress.learned', { count: learnedOf(pick.lesson), total: pick.lesson.itemCount }) }}
+                  </span>
+                }
+              </span>
+            </span>
+            <span class="btn btn-primary continue-cta">
+              {{ t(pick.reason === 'resume' ? 'home.continue.go' : 'home.continue.begin') }} →
+            </span>
+          </a>
+        }
+
+        @if (reviewDue() > 0) {
+          <a class="card review-banner" [routerLink]="PATH.review">
+            <span class="review-banner-count">{{ reviewDue() }}</span>
+            <span class="review-banner-text">
+              <strong>{{ t('home.review.title', { count: reviewDue() }) }}</strong>
+              <span class="muted small">{{ t('home.review.text') }}</span>
+            </span>
+            <span class="review-banner-go" aria-hidden="true">→</span>
+          </a>
+        }
+      </div>
     }
 
     @if (status() === 'loading' && allLessons().length === 0) {
@@ -86,10 +120,35 @@
         </div>
       </div>
 
+      <!-- Lọc theo tiến độ: chỉ hiện khi đã học ít nhất một bài, vì trước đó mọi bài đều
+           "chưa học" và bộ lọc không lọc được gì. -->
+      @if (hasProgress()) {
+        <div class="status-row" role="group" [attr.aria-label]="t('home.status')">
+          <span class="label">{{ t('home.status') }}</span>
+          @for (option of statusOptions(); track option.value) {
+            <button
+              type="button"
+              class="status-chip"
+              [attr.data-status]="option.value"
+              [class.is-active]="statusFilter() === option.value"
+              [attr.aria-pressed]="statusFilter() === option.value"
+              [disabled]="option.count === 0 && statusFilter() !== option.value"
+              (click)="setStatusFilter(option.value)"
+            >
+              <span class="status-dot" aria-hidden="true"></span>
+              {{ t(option.labelKey) }}
+              <span class="filter-count">{{ option.count }}</span>
+            </button>
+          }
+        </div>
+      }
+
       @if (noMatch()) {
         <div class="empty-state">
           <span class="empty-state-icon" aria-hidden="true">🔍</span>
-          <p class="empty-state-title">{{ t('home.noMatch.title', { term: search() }) }}</p>
+          <p class="empty-state-title">
+            {{ search() ? t('home.noMatch.title', { term: search() }) : t('home.noMatch.filtered') }}
+          </p>
           <p class="empty-state-text"><app-t key="home.noMatch.text" block /></p>
           <button type="button" class="btn btn-sm" (click)="resetFilters()">
             {{ t('home.noMatch.reset') }}
@@ -106,7 +165,11 @@
             }
             <div class="lesson-grid">
               @for (lesson of section.lessons; track lesson.id) {
-                <a class="card lesson-card" [routerLink]="lessonPath(lesson.kind, lesson.id)">
+                <a
+                  class="card lesson-card"
+                  [attr.data-status]="statusOf(lesson)"
+                  [routerLink]="lessonPath(lesson.kind, lesson.id)"
+                >
                   <app-lesson-card-head [lesson]="lesson">
                     @if (lesson.origin === 'custom') {
                       <span class="badge badge-accent" [title]="t('common.customTitle')">

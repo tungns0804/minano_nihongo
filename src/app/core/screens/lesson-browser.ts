@@ -112,8 +112,17 @@ export abstract class LeveledLessonBrowser extends LessonBrowser {
         ? this.allLessons()
         : this.allLessons().filter((lesson) => (levelOf(lesson) ?? 'none') === level);
 
-    return needle ? byLevel.filter((lesson) => lessonMatches(lesson, needle)) : byLevel;
+    const byNeedle = needle ? byLevel.filter((lesson) => lessonMatches(lesson, needle)) : byLevel;
+    return byNeedle.filter((lesson) => this.matchesExtraFilter(lesson));
   });
+
+  /**
+   * Bộ lọc riêng của trang con, chạy sau cấp độ và từ khoá. Mặc định không lọc gì.
+   * Signal đọc trong đây được `lessons` ghi nhận như phụ thuộc, nên đổi bộ lọc là lưới đổi theo.
+   */
+  protected matchesExtraFilter(_lesson: LessonSummary): boolean {
+    return true;
+  }
 
   /**
    * Các bài đang hiện, chia nhóm theo cấp — mỗi nhóm một tiêu đề "N5 · bài 1–25".

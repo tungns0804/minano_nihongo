@@ -28,6 +28,8 @@ export function normalizeSearch(value: string): string {
 export function lessonMatches(lesson: LessonSummary, needle: string): boolean {
   if (!needle) return true;
 
-  const haystack = normalizeSearch(`${lesson.name} ${lesson.description} ${lesson.id}`);
+  // Cả từ mẫu trên thẻ: nhớ "bài có ドア" mà quên số bài vẫn tìm ra.
+  const preview = lesson.preview?.join(' ') ?? '';
+  const haystack = normalizeSearch(`${lesson.name} ${lesson.description} ${lesson.id} ${preview}`);
   return needle.split(' ').every((word) => haystack.includes(word));
 }

@@ -31,8 +31,8 @@
             <span class="badge badge-accent">{{ t('common.custom') }}</span>
           }
         </div>
-        @if (data.description) {
-          <p class="muted">{{ data.description }}</p>
+        @if (descriptionOf(data); as description) {
+          <p class="muted">{{ description }}</p>
         }
         <div class="row">
           <span class="badge">
