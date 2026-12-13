@@ -41,7 +41,7 @@ import type { LessonSummary } from '../core/lessons/vocabulary.model';
       </div>
       <ng-content />
     </div>
-    @if (title().description; as description) {
+    @if (showDescription() && title().description; as description) {
       <p class="lesson-desc muted small clamp-2" [class.jp]="jpDescription()">{{ description }}</p>
     }
   `,
@@ -51,6 +51,11 @@ export class LessonCardHead {
   readonly lesson = input.required<Pick<LessonSummary, 'name' | 'description' | 'lessonNumber' | 'preview'>>();
   /** Mô tả có chữ Nhật (tên mẫu ngữ pháp) — đổi font để kana không bị ghép sai dấu. */
   readonly jpDescription = input(false);
+  /**
+   * Tắt mô tả khi thẻ đã có dòng khác nói bài có gì. Thẻ từ vựng có từ mẫu, nên mô tả
+   * "耳から覚える N3 · từ 851–880" chỉ làm thẻ N3 cao hơn và lệch hàng với thẻ Minano.
+   */
+  readonly showDescription = input(true);
 
   protected readonly title = computed(() => lessonTitle(this.lesson()));
 

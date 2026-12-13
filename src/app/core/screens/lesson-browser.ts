@@ -224,6 +224,16 @@ export abstract class ProgressLessonBrowser extends LeveledLessonBrowser {
     return Math.min(this.progress().get(lesson.id)?.tracked ?? 0, lesson.itemCount);
   }
 
+  /** Số mục của bài đang đến hạn ôn. */
+  dueOf(lesson: LessonSummary): number {
+    return this.progress().get(lesson.id)?.due ?? 0;
+  }
+
+  /** Bài mở gần nhất — thẻ của nó được viền nhấn để tìm lại chỗ đang học. */
+  isCurrent(lesson: LessonSummary): boolean {
+    return this.recent.entries()[0]?.path === this.lessonPath(lesson.kind, lesson.id);
+  }
+
   percentOf(lesson: LessonSummary): number {
     return lesson.itemCount ? Math.round((this.learnedOf(lesson) / lesson.itemCount) * 100) : 0;
   }
@@ -234,20 +244,33 @@ export abstract class ProgressLessonBrowser extends LeveledLessonBrowser {
 
   /**
    * Bài nên mở tiếp — vào app là bấm một lần, không phải nhớ mình đang ở bài nào rồi dò
-   * trong lưới 50 thẻ. Cùng thứ tự ưu tiên với "Bài kế tiếp" ở trang Hôm nay: bài vừa mở
-   * nếu chưa xong, rồi bài đang học dở, rồi bài chưa học đầu tiên.
+   * trong lưới 50 thẻ. Bài vừa mở nếu chưa xong (xong rồi thì bài liền sau nó), rồi bài
+   * đang học dở, rồi bài chưa học ngay sau bài xa nhất đã xong.
    */
   readonly continuePick = computed<ContinuePick | null>(() => {
     const lessons = this.allLessons();
-    const recent = this.recent
-      .entries()
-      .map((entry) => lessons.find((lesson) => this.lessonPath(lesson.kind, lesson.id) === entry.path))
-      .find((lesson) => lesson && this.statusOf(lesson) !== 'done');
-    if (recent) return { lesson: recent, reason: 'resume' };
+    for (const entry of this.recent.entries()) {
+      const index = lessons.findIndex((lesson) => this.lessonPath(lesson.kind, lesson.id) === entry.path);
+      if (index < 0) continue;
+      if (this.statusOf(lessons[index]) !== 'done') return { lesson: lessons[index], reason: 'resume' };
+      // Bài vừa học đã xong thì bài liền sau nó mới là việc tiếp theo — không kéo người
+      // học nhảy cóc tới Bài 3 quay về Bài 1 chỉ vì Bài 1 chưa ai đụng tới.
+      const after = lessons.slice(index + 1).find((lesson) => this.statusOf(lesson) !== 'done');
+      if (after) return { lesson: after, reason: 'next' };
+      break;
+    }
 
     const started = lessons.find((lesson) => this.statusOf(lesson) === 'started');
     if (started) return { lesson: started, reason: 'resume' };
-    const todo = lessons.find((lesson) => this.statusOf(lesson) === 'todo');
+
+    // "Bài vừa mở" chỉ nhớ ba trang, mở thêm vài trang khác là mất dấu. Khi đó đi tiếp từ
+    // bài xa nhất đã xong: học tới Bài 3 thì gợi ý Bài 4, không quay về Bài 1.
+    let furthest = -1;
+    lessons.forEach((lesson, index) => {
+      if (this.statusOf(lesson) === 'done') furthest = index;
+    });
+    const ahead = lessons.slice(furthest + 1).find((lesson) => this.statusOf(lesson) === 'todo');
+    const todo = ahead ?? lessons.find((lesson) => this.statusOf(lesson) === 'todo');
     if (!todo) return null;
     return { lesson: todo, reason: this.hasProgress() ? 'next' : 'start' };
   });

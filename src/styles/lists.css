@@ -84,8 +84,19 @@
   font-family: var(--font-jp);
 }
 
+/* Không `flex: 1`: mô tả giãn theo chiều cao hàng lưới thì vượt quá hai dòng mà
+   line-clamp cắt, và nửa dòng thứ ba lòi ra dưới chân. Chỗ trống dồn xuống dưới bằng
+   `margin-top: auto` của .lesson-card-bottom. */
 .lesson-desc {
-  flex: 1;
+  flex: 0 1 auto;
+}
+
+/* Mô tả là danh sách mẫu ngữ pháp bằng chữ Nhật ("Nがほしいです, Vたいです…"): cỡ chữ
+   nhỉnh hơn mô tả thường mới đọc được kana. Khai ở đây chứ không ở grammar-list.css,
+   vì mô tả nằm trong <app-lesson-card-head> mà style của trang cha không chạm tới. */
+.lesson-desc.jp {
+  font-size: 0.92rem;
+  line-height: 1.55;
 }
 
 /* --- Đầu thẻ có số bài (shared/lesson-card-head.ts) ------------------------
@@ -294,6 +305,22 @@
 .toolbar-counts {
   gap: 6px;
   flex-shrink: 0;
+}
+
+/* Số liệu cạnh ô tìm là chữ phụ, không phải nhãn: bỏ khung hộp, chỉ giữ chữ nhạt
+   ngăn bằng dấu chấm giữa — bớt hai cái hộp viền nằm sát ô tìm vốn cũng có viền. */
+.toolbar-counts .badge {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-faint);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.toolbar-counts .badge + .badge::before {
+  content: '·';
+  margin-right: 6px;
 }
 
 .level-options {

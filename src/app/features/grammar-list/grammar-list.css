@@ -1,13 +1,3 @@
-/* Thanh công cụ, thẻ bài học và khung chờ ở đây cố tình giống hệt trang chủ, và
-   nay dùng chung đúng một định nghĩa ở `src/styles.css`. File này chỉ còn phần
-   riêng của tab Ngữ pháp. */
-
-/* --- Thẻ bài học --- */
-
-/* Mô tả bài ngữ pháp là danh sách mẫu ngữ pháp bằng tiếng Nhật ("Nがほしいです,
-   Vたいです…") nên cần cỡ chữ nhỉnh hơn mô tả thường mới đọc được kana. */
-.lesson-desc {
-  flex: 1;
-  font-size: 0.92rem;
-  line-height: 1.55;
-}
+/* Thanh công cụ, thẻ bài học và khung chờ dùng chung với tab Từ vựng ở `src/styles/`.
+   Cỡ chữ của mô tả mẫu ngữ pháp nằm ở `.lesson-desc.jp` trong `styles/lists.css`: mô tả
+   ở trong <app-lesson-card-head>, style khai ở đây không chạm tới được. */

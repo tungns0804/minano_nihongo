@@ -56,6 +56,9 @@ export const HOME_MESSAGES = {
   // Lời nhắc ở trang chủ và nút quay về ở màn hình kết quả — hai chỗ duy nhất ngoài
   // trang Ôn tập nhắc tới lịch ôn.
   'home.review.title': { vi: 'Hôm nay có {count} mục cần ôn', ja: '今日の復習：{count}件' },
+  // Khung ôn tập ở đầu tab Từ vựng: con số đã to đứng ngay bên, nên chữ không lặp lại số.
+  'home.review.short': { vi: 'mục cần ôn hôm nay', ja: '件の復習が今日の予定' },
+  'home.review.go': { vi: 'Ôn ngay', ja: '復習する' },
   'home.review.text': {
     vi: 'Ôn đúng hạn để nhớ lâu — mỗi ngày vài phút.',
     ja: '期限どおりに復習すると長く覚えられます。毎日数分でOK。',
@@ -80,6 +83,8 @@ export const HOME_MESSAGES = {
   'progress.learned': { vi: 'Đã học {count}/{total}', ja: '学習済み {count}/{total}' },
   'progress.practiced': { vi: 'Đã luyện {count} câu', ja: '{count}問 練習済み' },
   'progress.due': { vi: '{count} đến hạn ôn', ja: '復習期限 {count}' },
+  // Chấm nhỏ trên thẻ từ vựng một hàng — chỗ hẹp, nên ngắn hơn `progress.due`.
+  'progress.dueShort': { vi: '{count} cần ôn', ja: '復習{count}' },
   'progress.sessions': { vi: '{count} lượt', ja: '{count}回' },
   'progress.sessionsTitle': {
     vi: 'Đã luyện {count} lượt · gần nhất: {when}',

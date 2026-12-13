@@ -15,7 +15,6 @@ import { ProgressLessonBrowser } from '../../core/screens/lesson-browser';
 import { ReviewStore } from '../../core/review/review-store';
 import { SearchBox } from '../../shared/search-box';
 import { LessonCardHead } from '../../shared/lesson-card-head';
-import { LessonProgress } from '../../shared/lesson-progress';
 import { ContinueCard } from '../../shared/continue-card';
 import { StatusFilter } from '../../shared/status-filter';
 
@@ -35,7 +34,7 @@ import { StatusFilter } from '../../shared/status-filter';
  */
 @Component({
   selector: 'app-lesson-list',
-  imports: [ContinueCard, LessonCardHead, LessonProgress, RouterLink, SearchBox, StatusFilter, T],
+  imports: [ContinueCard, LessonCardHead, RouterLink, SearchBox, StatusFilter, T],
   templateUrl: './lesson-list.html',
   styleUrl: './lesson-list.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

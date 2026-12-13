@@ -15,51 +15,45 @@
   .home-hero.has-review {
     grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
   }
-
-  .home-hero.has-review .review-banner {
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: center;
-  }
-
-  .home-hero.has-review .review-banner-go {
-    display: none;
-  }
 }
-
 
 /* --- Lời nhắc ôn tập --- */
 
+/* Số lớn là phần chính: "223" đọc được từ xa, chữ bên cạnh chỉ giải thích nó là gì.
+   Nền nhạt màu cảnh báo — việc đến hạn, khác tông với thẻ "Học tiếp" xanh bên cạnh. */
 .review-banner {
   display: flex;
   align-items: center;
   gap: var(--sp-4);
   padding: var(--sp-4) var(--sp-5);
-  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
-  background: var(--accent-soft);
+  border-color: var(--warning-border);
+  background: linear-gradient(135deg, var(--warning-soft), var(--bg-elevated));
   color: var(--text);
   text-decoration: none;
-  transition: border-color var(--dur) var(--ease);
+  transition:
+    border-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
 }
 
 @media (hover: hover) {
   .review-banner:hover {
-    border-color: var(--accent);
+    border-color: var(--warning);
+    box-shadow: var(--shadow);
+    text-decoration: none;
+  }
+
+  .review-banner:hover .review-banner-go {
+    transform: translateX(3px);
   }
 }
 
 .review-banner-count {
-  display: grid;
-  place-items: center;
   flex-shrink: 0;
-  min-width: 48px;
-  height: 48px;
-  padding: 0 10px;
-  border-radius: var(--radius);
-  background: var(--accent);
-  color: var(--accent-text);
-  font-size: var(--fs-xl);
+  color: var(--warning);
+  font-family: var(--font-display);
+  font-size: 2.2rem;
   font-weight: 700;
+  line-height: 1;
   font-variant-numeric: tabular-nums;
 }
 
@@ -73,8 +67,91 @@
 
 .review-banner-go {
   flex-shrink: 0;
-  color: var(--accent);
-  font-size: var(--fs-lg);
+  color: var(--warning);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+  transition: transform var(--dur) var(--ease);
+}
+
+/* Đứng cạnh thẻ "Học tiếp": xếp dọc — số, chữ, rồi "Ôn ngay →" ở đáy. */
+@media (min-width: 900px) {
+  .home-hero.has-review .review-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--sp-2);
+  }
+}
+
+/* --- Thẻ từ vựng một hàng --- */
+
+/* Thẻ gọn hơn thẻ có mô tả: chỉ ô số, "Bài 12", từ mẫu và số từ. */
+.vocab-card {
+  padding: 14px 16px;
+  min-height: 80px;
+}
+
+.vocab-card-side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+/* Số từ là chữ nhạt, không đóng khung: 25 cái hộp viền giống nhau làm lưới nặng nề mà
+   không nói thêm điều gì. */
+.vocab-count {
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--text-faint);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.vocab-tag {
+  padding: 1px 7px;
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-2xs);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.vocab-tag-due {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.vocab-tag-star {
+  background: var(--warning-soft);
+  color: var(--star);
+}
+
+/* Vạch tiến độ ở mép dưới thẻ: thẻ không cao thêm, mà lướt lưới vẫn thấy bài nào đi
+   được bao nhiêu. `overflow: hidden` của thẻ cắt nó theo góc bo. */
+.vocab-meter {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 4px;
+  background: var(--bg-inset);
+}
+
+.vocab-meter span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  border-radius: 0 var(--radius-pill) var(--radius-pill) 0;
+}
+
+/* Bài vừa mở: viền nhấn và vạch trái luôn hiện (bình thường chỉ hiện khi rê chuột). */
+.vocab-card.is-current {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-ring);
+}
+
+.vocab-card.is-current::before {
+  transform: scaleY(1);
 }
 
 /* --- Chưa có bài học nào --- */
