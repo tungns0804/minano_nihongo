@@ -185,16 +185,31 @@ export function listPathOf(kind: LessonKind): string {
 }
 
 /**
- * Bài từ vựng là bài LUYỆN TẬP chứ không phải bài của giáo trình: nằm ở tab Bài tập bổ
- * trợ thay vì tab Từ vựng (người dùng yêu cầu 11/12/2026 — "83 phó từ N5–N4" (trước là 60) là một bộ
- * luyện, xếp lẫn với 50 bài Minano thì lạc chỗ). Vẫn mở bằng màn hình bài từ vựng, chỉ
- * khác danh sách chứa nó, đường dẫn và nút quay lại.
+ * Bài nằm ở tab khác với tab của loại bài. Chỉ đổi danh sách chứa bài, đường dẫn và nút
+ * quay lại; bài vẫn mở bằng màn hình của loại bài đó.
+ *
+ * - "83 phó từ N5–N4" là bộ LUYỆN TẬP chứ không phải bài của giáo trình: xếp lẫn với 50
+ *   bài Minano ở tab Từ vựng thì lạc chỗ (người dùng yêu cầu 11/12/2026).
+ * - "Hội thoại — Du lịch Đà Lạt" là bài dịch, người học tìm nó ở tab Luyện dịch chứ không
+ *   ở Bài tập bổ trợ (người dùng yêu cầu 16/12/2026). Vẫn mở bằng màn hình bài hội thoại:
+ *   route /luyen-tap/dich/:slug chọn màn hình theo `isTranslateTabLesson`.
  */
-const EXERCISE_VOCAB_LESSONS: ReadonlySet<string> = new Set(['pho-tu-so-cap']);
+const LESSON_TAB_OVERRIDE: Readonly<Record<string, LessonTab>> = {
+  'pho-tu-so-cap': 'exercise',
+  'hoi-thoai-du-lich-da-lat': 'translate',
+};
 
-/** Tab liệt kê MỘT bài cụ thể: theo loại bài, trừ các bài ở `EXERCISE_VOCAB_LESSONS`. */
+/** Tab liệt kê MỘT bài cụ thể: theo loại bài, trừ các bài ở `LESSON_TAB_OVERRIDE`. */
 export function tabOfLesson(kind: LessonKind, id: string): LessonTab {
-  return kind === 'vocabulary' && EXERCISE_VOCAB_LESSONS.has(id) ? 'exercise' : LESSON_KIND_TAB[kind];
+  return LESSON_TAB_OVERRIDE[id] ?? LESSON_KIND_TAB[kind];
+}
+
+/**
+ * Bài nằm ở tab Luyện dịch mà không phải loại bài luyện dịch, nên không mở bằng màn hình
+ * luyện dịch. Chỉ cần id: route chưa biết loại bài lúc so khớp.
+ */
+export function isTranslateTabLesson(id: string): boolean {
+  return LESSON_TAB_OVERRIDE[id] === 'translate';
 }
 
 /** Như `listPathOf`, cho một bài cụ thể. */

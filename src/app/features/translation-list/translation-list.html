@@ -34,7 +34,7 @@
     @if (continuePick(); as pick) {
       <app-continue-card
         [pick]="pick"
-        [path]="lessonPath('translation', pick.lesson.id)"
+        [path]="lessonPath(pick.lesson.kind, pick.lesson.id)"
         [preview]="previewOf(pick.lesson)"
         unitKey="kind.translation.unit"
       />
@@ -108,11 +108,11 @@
                 <a
                   class="card lesson-card"
                   [attr.data-status]="statusOf(lesson)"
-                  [routerLink]="lessonPath('translation', lesson.id)"
+                  [routerLink]="lessonPath(lesson.kind, lesson.id)"
                 >
                   <app-lesson-card-head [lesson]="lesson" />
 
-                  <app-lesson-progress [source]="lesson.id" [path]="lessonPath('translation', lesson.id)" />
+                  <app-lesson-progress [source]="lesson.id" [path]="lessonPath(lesson.kind, lesson.id)" />
 
                   <div class="lesson-card-bottom">
                     <span class="badge">

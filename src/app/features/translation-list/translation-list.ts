@@ -4,6 +4,7 @@ import { RouterLink } from '@angular/router';
 import { T } from '../../core/i18n/t';
 import { LessonSummary } from '../../core/lessons/vocabulary.model';
 import { meaningfulDescription } from '../../core/lessons/lesson-title';
+import { tabOfLesson } from '../../core/paths';
 import { ProgressLessonBrowser } from '../../core/screens/lesson-browser';
 import { ContinueCard } from '../../shared/continue-card';
 import { StatusFilter } from '../../shared/status-filter';
@@ -30,8 +31,9 @@ export class TranslationList extends ProgressLessonBrowser {
   /** Dòng tình huống của thẻ "Học tiếp" — chính là mô tả của bài. */
   protected readonly previewOf = meaningfulDescription;
 
+  /** Theo tab của TỪNG bài: có bài hội thoại cũng xếp ở đây (`LESSON_TAB_OVERRIDE`). */
   readonly allLessons = computed<LessonSummary[]>(() =>
-    this.lessonStore.summaries().filter((lesson) => lesson.kind === 'translation'),
+    this.lessonStore.summaries().filter((lesson) => tabOfLesson(lesson.kind, lesson.id) === 'translate'),
   );
 
   /** Đếm câu theo đúng phần đang hiển thị, để số liệu khớp với thứ nhìn thấy. */

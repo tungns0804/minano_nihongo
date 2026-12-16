@@ -2,7 +2,12 @@ import { Routes } from '@angular/router';
 
 import { loadGrammarBook } from './core/exercises/grammar-books';
 import { IMPORT_LESSON_ENABLED } from './core/feature-flags';
-import { canonicalSlug, isBuiltinExercise, legacyRedirect } from './core/guards/path.guards';
+import {
+  canonicalSlug,
+  isBuiltinExercise,
+  isTranslateTabConversation,
+  legacyRedirect,
+} from './core/guards/path.guards';
 import { practiceGuard, resultGuard } from './core/guards/session.guards';
 import { PATH } from './core/paths';
 
@@ -145,6 +150,17 @@ export const routes: Routes = [
     title: 'route.translate',
     loadComponent: () =>
       import('./features/translation-list/translation-list').then((m) => m.TranslationList),
+  },
+  // Bài hội thoại xếp vào tab này (xem `LESSON_TAB_OVERRIDE`) mở bằng màn hình bài học;
+  // phải khai trước route của bài luyện dịch, router lấy route khớp đầu tiên.
+  {
+    path: `${r(PATH.translate)}/:slug`,
+    title: 'route.lesson',
+    data: { base: PATH.translate },
+    canMatch: [isTranslateTabConversation],
+    canActivate: [canonicalSlug(PATH.translate)],
+    loadComponent: () =>
+      import('./features/lesson-detail/lesson-detail').then((m) => m.LessonDetail),
   },
   {
     path: `${r(PATH.translate)}/:slug`,

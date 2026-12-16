@@ -2,7 +2,7 @@ import { inject } from '@angular/core';
 import { CanActivateFn, CanMatchFn, RedirectFunction, Router } from '@angular/router';
 
 import { exerciseInfo } from '../exercises/exercise.model';
-import { PATH, exercisePath, idOfSlug, itemPath, legacyPathTarget } from '../paths';
+import { PATH, exercisePath, idOfSlug, isTranslateTabLesson, itemPath, legacyPathTarget } from '../paths';
 
 /**
  * Đưa một đoạn URL "đúng bài nhưng sai cách viết" về đúng dạng chuẩn, thay vì mở bài
@@ -29,6 +29,13 @@ export function canonicalSlug(base: string): CanActivateFn {
  */
 export const isBuiltinExercise: CanMatchFn = (_route, segments) =>
   exerciseInfo(segments.at(-1)?.path ?? '') !== null;
+
+/**
+ * /luyen-tap/dich/<id> cũng gom hai thứ: bài luyện dịch mở bằng `TranslationDetail`, và
+ * bài hội thoại được xếp vào tab Luyện dịch (`isTranslateTabLesson`) mở bằng `LessonDetail`.
+ */
+export const isTranslateTabConversation: CanMatchFn = (_route, segments) =>
+  isTranslateTabLesson(idOfSlug(PATH.translate, segments.at(-1)?.path ?? ''));
 
 /**
  * Đường dẫn không khớp route nào: đường dẫn kiểu cũ thì chuyển sang chỗ mới (giữ
