@@ -1,0 +1,38 @@
+# Hội thoại — Du lịch Đà Lạt
+#
+# Nguồn: đoạn hội thoại tiếng Việt tự soạn. 15 lượt đầu có bản dịch tiếng Nhật tự
+# viết, đã sửa chính tả và ngữ pháp (おおし → おいしい, ほが → ほうが, 何にか → 何か,
+# ～たり…～たり đủ cặp, 着く はず → はずです…) và chỉnh cho sát nghĩa câu Việt
+# (mát → 涼しい, nên đi bằng cách nào → どうやって行けばいい). 9 lượt cuối chưa có
+# tiếng Nhật nên được viết mới, chỉ dùng ngữ pháp N4.
+# "Đà Lạt" viết ダラット để gõ được bằng bộ gõ tiếng Nhật.
+#
+# Định dạng mỗi dòng, ngăn cách bằng dấu | :
+#   NGƯỜI NÓI|TIẾNG NHẬT|TIẾNG VIỆT
+# Dòng bắt đầu bằng ## là tiêu đề nhóm, bằng # là ghi chú.
+
+## Hội thoại — ダラットへ旅行に行こう
+A|来月は仕事が少し暇になるので、どこかへ旅行しようと思っています。一緒に行きませんか。|Tháng sau công việc sẽ bớt bận một chút nên tôi đang định đi du lịch đâu đó. Bạn đi cùng không?
+B|いいですね。私もちょうど旅行に行きたかったんです。どこへ行くつもりですか。|Hay đấy. Tôi cũng vừa đúng lúc đang muốn đi du lịch. Bạn định đi đâu?
+A|ダラットへ行ってみたいです。友達から、あそこは景色がきれいだし、料理もおいしいと聞きました。|Tôi muốn thử đến Đà Lạt. Tôi nghe bạn bè nói phong cảnh ở đó đẹp và đồ ăn cũng ngon.
+B|ダラットはとてもきれいなところです。去年行ったことがあります。空気がいいし、夜はとても涼しいです。|Đà Lạt là một nơi rất đẹp. Tôi đã từng đến đó năm ngoái. Không khí trong lành và khi trời tối thì rất mát.
+A|そうですか。じゃ、ぜひ行ってみたいです。旅行に行く前に、ホテルを予約しておいたほうがいいですね。|Vậy à? Thế thì nhất định tôi muốn đến thử. Trước khi đi du lịch, chúng ta nên đặt khách sạn trước nhỉ?
+B|ええ。週末はホテルが混むかもしれないので、早く予約したほうがいいと思います。|Đúng vậy. Cuối tuần có thể khách sạn sẽ đông nên tôi nghĩ đặt sớm thì tốt hơn.
+A|ところで、ダラットへはどうやって行けばいいですか。|Nhân tiện, nên đi đến Đà Lạt bằng cách nào?
+B|バスか車で行けますが、バスのほうが安いと思います。|Có thể đi bằng xe buýt hoặc ô tô. Nhưng tôi nghĩ xe buýt rẻ hơn.
+A|じゃ、バスで行くことにしましょう。何時に出発すればいいですか。|Vậy chúng ta quyết định đi bằng xe buýt nhé. Mấy giờ xuất phát thì được?
+B|金曜日の夜に出発すれば、土曜日の朝に着くはずです。|Nếu xuất phát vào tối thứ Sáu thì chắc sáng thứ Bảy sẽ đến nơi.
+A|それは便利ですね。着いたら、まずホテルに荷物を預けて、観光に行きましょう。|Như vậy tiện quá. Khi đến nơi, trước tiên chúng ta gửi hành lý ở khách sạn rồi đi tham quan nhé.
+B|いいですよ。ところで、旅行中は何をしたいですか。|Được đấy. Nhân tiện, trong chuyến đi bạn muốn làm gì?
+A|有名な場所を観光したり、おいしい料理を食べたり、きれいな写真を撮ったりしたいです。|Tôi muốn tham quan những địa điểm nổi tiếng, ăn những món ngon và chụp ảnh đẹp.
+B|私は市場に行って、お土産を買いたいです。家族にも何か買ってあげるつもりです。|Tôi muốn đi chợ và mua quà lưu niệm. Tôi định mua thứ gì đó cho cả gia đình nữa.
+A|いいですね。ダラットの名物料理を食べたことがないので、いろいろ食べてみたいです。|Hay đấy. Tôi chưa từng ăn những món đặc sản của Đà Lạt nên muốn thử nhiều món.
+B|じゃ、地元の人に人気のある店を聞いてみましょう。ガイドブックに載っていない店もあるかもしれません。|Vậy chúng ta thử hỏi người địa phương về những quán ăn được yêu thích nhé. Có thể còn có những quán không được ghi trong sách hướng dẫn du lịch.
+A|いいですね。道が分からなかったら、スマホで調べればいいですよね。|Được đấy. Nếu không biết đường thì tra cứu bằng điện thoại là được nhỉ?
+B|そうですね。でも、スマホの電池が切れたら困るので、充電器を持っていったほうがいいですよ。|Đúng vậy. Nhưng nếu điện thoại hết pin thì sẽ phiền nên bạn nên mang theo sạc.
+A|分かりました。旅行の準備を忘れないようにします。|Tôi hiểu rồi. Tôi sẽ cố gắng không quên chuẩn bị đồ đi du lịch.
+B|それから、ダラットは夜になると寒くなることがあるので、暖かい服を持っていったほうがいいですよ。|Ngoài ra, Đà Lạt có khi trở lạnh vào buổi tối nên bạn nên mang theo quần áo ấm.
+A|教えてくれてありがとうございます。寒いのが苦手なので、上着を持っていくことにします。|Cảm ơn bạn đã chỉ cho tôi. Tôi không giỏi chịu lạnh nên sẽ quyết định mang theo áo khoác.
+B|出発の日までまだ時間があるので、少しずつ準備しましょう。|Vẫn còn thời gian đến ngày đi nên chúng ta hãy chuẩn bị từng chút một nhé.
+A|そうですね。今回の旅行で、忙しい毎日を忘れて、ゆっくり休めるといいですね。|Đúng vậy. Tôi mong chuyến đi lần này sẽ giúp chúng ta quên đi những ngày bận rộn và được nghỉ ngơi thoải mái.
+B|私もそう思います。楽しい思い出がたくさんできるといいですね。|Tôi cũng mong như vậy. Hy vọng chúng ta sẽ có thật nhiều kỷ niệm vui.
