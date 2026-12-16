@@ -186,7 +186,7 @@ export function listPathOf(kind: LessonKind): string {
 
 /**
  * Bài từ vựng là bài LUYỆN TẬP chứ không phải bài của giáo trình: nằm ở tab Bài tập bổ
- * trợ thay vì tab Từ vựng (người dùng yêu cầu 11/12/2026 — "60 phó từ N5–N4" là một bộ
+ * trợ thay vì tab Từ vựng (người dùng yêu cầu 11/12/2026 — "83 phó từ N5–N4" (trước là 60) là một bộ
  * luyện, xếp lẫn với 50 bài Minano thì lạc chỗ). Vẫn mở bằng màn hình bài từ vựng, chỉ
  * khác danh sách chứa nó, đường dẫn và nút quay lại.
  */

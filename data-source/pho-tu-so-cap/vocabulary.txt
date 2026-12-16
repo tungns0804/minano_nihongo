@@ -1,7 +1,12 @@
-# 60 phó từ N5–N4 — danh sách 60 từ và nghĩa theo bảng "60 phó từ N5 N4" (nguồn: Hà Tuyền - Mika),
+# Phó từ N5–N4 — bắt đầu từ 60 từ và nghĩa theo bảng "60 phó từ N5 N4" (nguồn: Hà Tuyền - Mika),
 # nạp 2026-12-11 theo yêu cầu của người dùng. Giữ đúng thứ tự 1–60 của bảng; nghĩa được viết rõ
 # hơn ở vài chỗ để các từ gần nghĩa (とても/非常に, やっと/とうとう, 後で/その後…) không trùng đáp án.
 # Câu ví dụ và bản dịch do app tự viết.
+#
+# 2026-12-16: thêm 23 từ của bảng "PHÓ TỪ" viết tay (60 từ, người dùng gửi) mà bảng trên
+# chưa có, theo thứ tự của bảng đó, ở nhóm cuối. やっぱり không thêm riêng: đã ghi trong
+# nghĩa của やはり. Nghĩa của ちょっと/少し, 必ず/きっと/絶対に, ぜひ, 全く/全然, いっぱい/たくさん
+# được ghi kèm ngữ cảnh để không trùng đáp án.
 # Định dạng: ÂM HÁN VIỆT,TIẾNG NHẬT (CÁCH ĐỌC),NGHĨA TIẾNG VIỆT|CÂU VÍ DỤ|BẢN DỊCH
 #
 # ── 1–10 ──
@@ -70,3 +75,27 @@ HÀ ĐỘ,何度も (なんども),nhiều lần|この映画は何度も見ま�
 THỜI THỜI,時々 (ときどき),thỉnh thoảng|時々友達と公園でサッカーをします。|Thỉnh thoảng tôi đá bóng với bạn ở công viên.
 THẬP PHÂN,十分 (じゅうぶん),đầy đủ/ đủ|昨日は十分寝ました。|Hôm qua tôi đã ngủ đủ.
 ,まず,trước tiên|まず、名前を書いてください。|Trước tiên, hãy viết tên.
+# ── Bổ sung từ bảng "PHÓ TỪ" viết tay ──
+,そろそろ,sắp đến lúc/ chuẩn bị (làm gì)|もう十時ですね。そろそろ帰ります。|Đã mười giờ rồi nhỉ. Tôi chuẩn bị về đây.
+,また,lại/ lần nữa|また明日来ます。|Ngày mai tôi lại đến.
+,どうぞ,xin mời|どうぞ、お入りください。|Xin mời vào.
+,もっと,hơn nữa|もっと大きい声で話してください。|Hãy nói to hơn nữa.
+,まっすぐ,thẳng/ đi thẳng|この道をまっすぐ行ってください。|Hãy đi thẳng con đường này.
+,ぜひ,nhất định (khi rủ rê, mong muốn)|ぜひ一度遊びに来てください。|Nhất định hãy đến chơi một lần nhé.
+TOÀN BỘ,全部 (ぜんぶ),tất cả/ toàn bộ|料理を全部食べました。|Tôi đã ăn hết toàn bộ đồ ăn.
+CẬN,近く (ちかく),gần/ chỗ gần|家の近くにスーパーがあります。|Gần nhà có siêu thị.
+,ちょっと,một chút (văn nói)|ちょっと待ってください。|Chờ tôi một chút.
+,あまり,không… lắm (đi với phủ định)|この映画はあまり面白くないです。|Bộ phim này không hay lắm.
+SƠ,初めて (はじめて),lần đầu tiên|初めて日本へ来ました。|Lần đầu tiên tôi đến Nhật.
+,もし,nếu (giả sử)|もし雨が降ったら、行きません。|Nếu trời mưa thì tôi không đi.
+THA,他に (ほかに),ngoài ra/ ngoài cái đó|他に質問はありませんか。|Ngoài ra còn câu hỏi nào không?
+THỰC,実は (じつは),thực ra là|実は、来月結婚します。|Thực ra là tháng sau tôi sẽ kết hôn.
+,もちろん,đương nhiên|もちろん、私も行きます。|Đương nhiên tôi cũng đi.
+,なるほど,thì ra là vậy|なるほど、よく分かりました。|Thì ra là vậy, tôi hiểu rồi.
+TOÀN,全く (まったく),hoàn toàn/ thật là (cả khẳng định lẫn phủ định)|全くその通りです。|Hoàn toàn đúng như vậy.
+TẤT,必ず (かならず),nhất thiết/ chắc chắn (luôn như vậy, không ngoại lệ)|寝る前に必ず歯を磨きます。|Trước khi ngủ tôi nhất thiết phải đánh răng.
+,いっぱい,đầy/ no (văn nói)|もうお腹がいっぱいです。|Tôi no bụng rồi.
+,つまり,tức là/ nói cách khác|彼は母の弟、つまり私のおじです。|Anh ấy là em trai của mẹ tôi, tức là cậu tôi.
+,そのまま,để nguyên/ cứ như thế|靴はそのままでいいですよ。|Cứ để nguyên giày cũng được.
+,はっきり,rõ ràng|もう少しはっきり言ってください。|Hãy nói rõ ràng hơn một chút.
+TRỰC TIẾP,直接 (ちょくせつ),trực tiếp|先生に直接聞いてください。|Hãy hỏi trực tiếp thầy giáo.

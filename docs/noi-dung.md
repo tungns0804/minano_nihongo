@@ -790,7 +790,7 @@ Tab **Bài tập bổ trợ** gom mọi cách luyện không phải là bài t�
 
 | Nhóm | Nội dung | Mở ở |
 | --- | --- | --- |
-| **Từ vựng** | Bộ từ luyện riêng, không thuộc bài nào của giáo trình: **60 phó từ N5–N4** (`data-source/pho-tu-so-cap`). Mở bằng màn hình bài từ vựng, luyện đủ 4 chiều | `/luyen-tap/bai-tap/pho-tu-so-cap` |
+| **Từ vựng** | Bộ từ luyện riêng, không thuộc bài nào của giáo trình: **83 phó từ N5–N4** (`data-source/pho-tu-so-cap`). Mở bằng màn hình bài từ vựng, luyện đủ 4 chiều | `/luyen-tap/bai-tap/pho-tu-so-cap` |
 | **Bài tập** | Ba bài chuyên đề cài sẵn trong mã nguồn: tự/tha động từ, chuyển thể, số đếm | `/luyen-tap/bai-tap/<id>` |
 | **Chia động từ** | Bài động từ theo giáo trình, từ `data-source/` | `/luyen-tap/bai-tap/dong-tu-bai-N` |
 | **Dịch hội thoại** | Bài hội thoại theo giáo trình và bài dịch chuyên đề, từ `data-source/` | `/luyen-tap/bai-tap/hoi-thoai-bai-N` |
