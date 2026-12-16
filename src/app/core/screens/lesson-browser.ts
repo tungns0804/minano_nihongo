@@ -207,7 +207,7 @@ export interface ContinuePick {
 const STATUS_FILTERS: readonly StatusFilter[] = ['all', 'started', 'todo', 'done'];
 
 /**
- * Trang danh sách có thêm tiến độ học: tab Từ vựng và tab Ngữ pháp.
+ * Trang danh sách có thêm tiến độ học: tab Từ vựng, Ngữ pháp và Luyện dịch.
  *
  * "Bài xong" tính bằng đúng `lessonState()` của lộ trình ở trang Hôm nay — hai nơi cùng
  * nói về một bài mà một bên báo xong, bên kia báo đang học thì người học không biết tin ai.

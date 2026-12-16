@@ -30,6 +30,16 @@
       </div>
     }
 
+    <!-- Bài nên mở tiếp đứng trên cùng, như tab Từ vựng và Ngữ pháp. -->
+    @if (continuePick(); as pick) {
+      <app-continue-card
+        [pick]="pick"
+        [path]="lessonPath('translation', pick.lesson.id)"
+        [preview]="previewOf(pick.lesson)"
+        unitKey="kind.translation.unit"
+      />
+    }
+
     @if (allLessons().length > 0) {
       <div class="toolbar">
         <app-search-box
@@ -68,10 +78,17 @@
         </div>
       </div>
 
+      <!-- Chỉ hiện khi đã luyện ít nhất một bài: trước đó mọi bài đều "chưa học". -->
+      @if (hasProgress()) {
+        <app-status-filter [options]="statusOptions()" [value]="statusFilter()" (changed)="statusFilter.set($event)" />
+      }
+
       @if (noMatch()) {
         <div class="empty-state">
           <span class="empty-state-icon" aria-hidden="true">🔍</span>
-          <p class="empty-state-title">{{ t('home.noMatch.title', { term: search() }) }}</p>
+          <p class="empty-state-title">
+            {{ search() ? t('home.noMatch.title', { term: search() }) : t('home.noMatch.filtered') }}
+          </p>
           <p class="empty-state-text"><app-t key="home.noMatch.text" block /></p>
           <button type="button" class="btn btn-sm" (click)="resetFilters()">
             {{ t('home.noMatch.reset') }}
@@ -88,7 +105,11 @@
             }
             <div class="lesson-grid">
               @for (lesson of section.lessons; track lesson.id) {
-                <a class="card lesson-card" [routerLink]="lessonPath('translation', lesson.id)">
+                <a
+                  class="card lesson-card"
+                  [attr.data-status]="statusOf(lesson)"
+                  [routerLink]="lessonPath('translation', lesson.id)"
+                >
                   <app-lesson-card-head [lesson]="lesson" />
 
                   <app-lesson-progress [source]="lesson.id" [path]="lessonPath('translation', lesson.id)" />

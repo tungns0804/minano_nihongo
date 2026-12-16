@@ -58,6 +58,9 @@ export const DAYS_PER_LESSON: Record<StudyLevel, Record<PathLesson['kind'], numb
 /** Bài từ vựng được tính là "xong" khi đã luyện ít nhất một lượt VÀ đã gặp ngần này phần từ. */
 export const LEARNED_RATIO = 0.8;
 
+/** Loại bài xong sau một lượt luyện trọn, xem `lessonState`. */
+const ONE_SESSION_KINDS: ReadonlySet<string> = new Set(['grammar', 'translation', 'conversation']);
+
 export function lessonState(
   lesson: { kind: string; itemCount: number },
   learned: number,
@@ -65,9 +68,10 @@ export function lessonState(
 ): LessonState {
   if (!practice && learned === 0) return 'todo';
   if (!practice) return 'started';
-  // Bài ngữ pháp đếm theo mẫu còn lịch ôn đếm theo câu ví dụ — hai đơn vị khác nhau,
-  // nên chỉ cần một lượt luyện trọn là xong.
-  if (lesson.kind === 'grammar') return 'done';
+  // Một lượt luyện trọn là xong với các bài mà lịch ôn không đếm cùng đơn vị: bài ngữ
+  // pháp đếm theo mẫu còn lịch ôn theo câu ví dụ; câu luyện dịch không vào lịch ôn
+  // (`reviewPrefix` trả null), nên chờ "80% số câu" là chờ mãi.
+  if (ONE_SESSION_KINDS.has(lesson.kind)) return 'done';
   return learned >= Math.ceil(lesson.itemCount * LEARNED_RATIO) ? 'done' : 'started';
 }
 
@@ -105,15 +109,27 @@ export function currentStageIndex(stages: readonly StudyStage[]): number {
 
 /**
  * Bài kế tiếp: bài đang mở dở (bài mở gần nhất, nếu nó thuộc lộ trình và chưa xong),
- * không thì bài chưa xong đầu tiên của chặng hiện tại. Học nhảy cóc cũng được — lộ
- * trình không bắt quay lại, nó chỉ gợi ý.
+ * không thì bài đang học dở đầu tiên của chặng hiện tại, không thì bài chưa học ngay sau
+ * bài xa nhất đã xong. Học nhảy cóc cũng được — lộ trình không bắt quay lại, nó chỉ gợi
+ * ý: học tới Bài 3 thì gợi ý Bài 4, không kéo về Bài 1. Cùng thứ tự với thẻ "Học tiếp"
+ * ở tab Từ vựng (`ProgressLessonBrowser.continuePick`).
  */
 export function nextLesson(stages: readonly StudyStage[], recentPath: string | null): StagedLesson | null {
   const all = stages.flatMap((stage) => stage.lessons);
   const recent = recentPath ? all.find((lesson) => lesson.path === recentPath) : undefined;
   if (recent && recent.state !== 'done') return recent;
-  const stage = stages[currentStageIndex(stages)];
-  return stage?.lessons.find((lesson) => lesson.state !== 'done') ?? null;
+  const lessons = stages[currentStageIndex(stages)]?.lessons ?? [];
+  const started = lessons.find((lesson) => lesson.state === 'started');
+  if (started) return started;
+  let furthest = -1;
+  lessons.forEach((lesson, index) => {
+    if (lesson.state === 'done') furthest = index;
+  });
+  return (
+    lessons.slice(furthest + 1).find((lesson) => lesson.state === 'todo') ??
+    lessons.find((lesson) => lesson.state !== 'done') ??
+    null
+  );
 }
 
 // --- Kế hoạch hôm nay ------------------------------------------------------

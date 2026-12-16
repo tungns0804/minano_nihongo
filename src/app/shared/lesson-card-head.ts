@@ -16,6 +16,7 @@ import type { LessonSummary } from '../core/lessons/vocabulary.model';
  * cách giữa đầu thẻ, mô tả và thanh tiến độ vẫn là `gap` của thẻ như trước.
  *
  * Nội dung chiếu vào (`<ng-content>`) đứng cuối hàng đầu — chỗ cho nhãn "Tự nạp".
+ * Phần mang thuộc tính `titleAside` thì đứng ngay bên phải tên bài.
  */
 @Component({
   selector: 'app-lesson-card-head',
@@ -32,9 +33,14 @@ import type { LessonSummary } from '../core/lessons/vocabulary.model';
           <span class="lesson-series jp">{{ series }}</span>
         }
         <!-- Trình đọc màn hình vẫn đọc tên đầy đủ: ô số và dòng giáo trình chỉ là cách vẽ. -->
-        <h3 class="lesson-name" [attr.aria-label]="title().number ? lesson().name : null">
-          {{ title().title }}
-        </h3>
+        <!-- Chỗ [titleAside] đứng cùng hàng với "Bài 12" — hàng này ngắn, còn trống bên phải,
+             nên số từ và nhãn "cần ôn" đặt ở đây thì dòng từ mẫu bên dưới được trọn bề ngang. -->
+        <div class="lesson-title-row">
+          <h3 class="lesson-name" [attr.aria-label]="title().number ? lesson().name : null">
+            {{ title().title }}
+          </h3>
+          <ng-content select="[titleAside]" />
+        </div>
         @if (preview(); as words) {
           <span class="lesson-preview jp" [title]="words">{{ words }}</span>
         }

@@ -1,8 +1,3 @@
-/* Thanh công cụ, thẻ bài học và khung chờ dùng chung định nghĩa ở `src/styles.css`.
-   File này chỉ còn phần riêng của tab Luyện dịch. */
-
-/* Mô tả là danh sách tên các bài nhỏ, hai dòng là đủ thấy tình huống của bài. */
-.lesson-desc {
-  flex: 1;
-  line-height: 1.55;
-}
+/* Thanh công cụ, thẻ bài học và khung chờ dùng chung với tab Từ vựng và Ngữ pháp ở
+   `src/styles/`. Mô tả thẻ nằm trong <app-lesson-card-head>, style khai ở đây không chạm
+   tới được — luật `.lesson-desc` từng đặt ở file này chưa bao giờ có hiệu lực. */

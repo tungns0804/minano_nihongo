@@ -141,23 +141,22 @@
                   [routerLink]="lessonPath(lesson.kind, lesson.id)"
                 >
                   <app-lesson-card-head [lesson]="lesson" [showDescription]="false">
+                    <span class="vocab-card-aside" titleAside>
+                      @if (dueOf(lesson) > 0) {
+                        <span class="vocab-tag vocab-tag-due">{{ t('progress.dueShort', { count: dueOf(lesson) }) }}</span>
+                      } @else if (favoriteCount(lesson.id) > 0) {
+                        <span class="vocab-tag vocab-tag-star">★ {{ favoriteCount(lesson.id) }}</span>
+                      }
+                      <span class="vocab-count">
+                        <app-t [key]="unitKeyOf(lesson.kind)" [params]="{ count: lesson.itemCount }" />
+                      </span>
+                    </span>
                     @if (lesson.origin === 'custom') {
                       <span class="badge badge-accent" [title]="t('common.customTitle')">
                         {{ t('common.custom') }}
                       </span>
                     }
                   </app-lesson-card-head>
-
-                  <span class="vocab-card-side">
-                    <span class="vocab-count">
-                      <app-t [key]="unitKeyOf(lesson.kind)" [params]="{ count: lesson.itemCount }" />
-                    </span>
-                    @if (dueOf(lesson) > 0) {
-                      <span class="vocab-tag vocab-tag-due">{{ t('progress.dueShort', { count: dueOf(lesson) }) }}</span>
-                    } @else if (favoriteCount(lesson.id) > 0) {
-                      <span class="vocab-tag vocab-tag-star">★ {{ favoriteCount(lesson.id) }}</span>
-                    }
-                  </span>
 
                   @if (learnedOf(lesson) > 0) {
                     <span class="vocab-meter" aria-hidden="true">

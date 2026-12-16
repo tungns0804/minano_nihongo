@@ -65,6 +65,18 @@ expect('bài kế tiếp: bài dở đầu tiên', nextLesson(stages, null)?.id,
 expect('bài mở gần nhất chưa xong được ưu tiên', nextLesson(stages, '/grammar/2')?.id, 'grammar-2');
 expect('bài mở gần nhất đã xong thì bỏ qua', nextLesson(stages, '/vocabulary/1')?.id, 'vocabulary-2');
 
+// Học nhảy cóc. Thứ tự chặng N5: vocab-1, grammar-1, vocab-2, grammar-2.
+// Chỉ grammar-1 đã xong (vocab-1 trước nó chưa học): đi tiếp vocab-2, không quay về vocab-1.
+const jumped = buildStages(lessons, () => 0, (id) => (id === 'grammar-1' ? practice(TODAY) : null));
+expect('nhảy cóc: đi tiếp sau bài xa nhất đã xong', nextLesson(jumped, null)?.id, 'vocabulary-2');
+// Sau bài xa nhất không còn bài chưa học: quay lại bài chưa xong đầu tiên.
+const tail = buildStages(lessons, () => 0, (id) => (id === 'grammar-2' ? practice(TODAY) : null));
+expect('nhảy cóc tới bài cuối: quay về bài chưa xong đầu', nextLesson(tail, null)?.id, 'vocabulary-1');
+
+// Câu luyện dịch không vào lịch ôn: một lượt trọn là xong, không chờ 80% số câu.
+const translation = buildStages([lesson('translation', 3, 'N5')], () => 0, () => practice(TODAY));
+expect('bài luyện dịch xong sau một lượt', translation[0].lessons[0]?.state, 'done');
+
 // Kế hoạch hôm nay.
 let tasks = buildDailyPlan({ today: TODAY, due: 300, next: nextLesson(stages, null), stages });
 expect('ôn: chặn trần mỗi ngày', [tasks[0].count, tasks[0].rest], [REVIEW_DAILY_CAP, 300 - REVIEW_DAILY_CAP]);
