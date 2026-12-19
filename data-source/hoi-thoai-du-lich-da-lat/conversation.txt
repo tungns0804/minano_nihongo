@@ -9,30 +9,128 @@
 #
 # Định dạng mỗi dòng, ngăn cách bằng dấu | :
 #   NGƯỜI NÓI|TIẾNG NHẬT|TIẾNG VIỆT
+#   >BÀI|MẪU|GIẢI THÍCH                 (mẫu ngữ pháp của câu ngay trên, mỗi mẫu một dòng)
 # Dòng bắt đầu bằng ## là tiêu đề nhóm, bằng # là ghi chú.
+#
+# Ngữ pháp: BÀI là bài 皆の日本語 dạy mẫu đó, tên mẫu chép đúng như bài ngữ pháp trong
+# app để tìm lại được; để trống BÀI khi mẫu không có trong 50 bài (ところで, ことにする…).
 
 ## Hội thoại — ダラットへ旅行に行こう
 A|来月は仕事が少し暇になるので、どこかへ旅行しようと思っています。一緒に行きませんか。|Tháng sau công việc sẽ bớt bận một chút nên tôi đang định đi du lịch đâu đó. Bạn đi cùng không?
+>19|A く なります ／ A に なります ／ N に なります|暇に なる: "trở nên rảnh" — tính từ đuôi な thêm に rồi なります.
+>39|～ので、～|暇に なるので: nêu lý do nhẹ nhàng, khách quan, hợp khi rủ người khác.
+>13|どこか ／ なにか|どこかへ: "đi đâu đó" — chưa định rõ là đâu.
+>31|V thể ý hướng ＋ と おもいます|旅行しようと 思って います: "đang định đi du lịch" — dùng 思って います vì ý định đã có từ trước, chưa chốt.
+>6|V ませんか|一緒に 行きませんか: rủ người nghe cùng đi, lịch sự hơn 行きましょう.
 B|いいですね。私もちょうど旅行に行きたかったんです。どこへ行くつもりですか。|Hay đấy. Tôi cũng vừa đúng lúc đang muốn đi du lịch. Bạn định đi đâu?
+>13|V thể ます ＋ たいです|行きたかった: thể quá khứ của ～たい (たい → たかった) — "đúng lúc đang muốn đi".
+>26|～んです|行きたかったんです: giải thích hoàn cảnh của mình, nghe tự nhiên và có cảm xúc hơn câu cụt.
+>31|つもりです|行く つもりですか: hỏi dự định — động từ thể từ điển ＋ つもり.
 A|ダラットへ行ってみたいです。友達から、あそこは景色がきれいだし、料理もおいしいと聞きました。|Tôi muốn thử đến Đà Lạt. Tôi nghe bạn bè nói phong cảnh ở đó đẹp và đồ ăn cũng ngon.
+>40|～て みます|行って みたい: "muốn thử đi" — ～て みます ghép với ～たい thành ～て みたいです.
+>28|～し、～し|きれいだし、おいしい: liệt kê các lý do; tính từ đuôi な và danh từ thêm だ trước し.
+>21|～と いいます|～と 聞きました: thuật lại điều nghe được — phần trước と để ở thể thông thường, giống ～と いいます.
+>7|N（người）に もらいます ／ かります ／ ならいます|友達から 聞きました: から (hoặc に) chỉ người mình nhận được thông tin, như với もらいます.
 B|ダラットはとてもきれいなところです。去年行ったことがあります。空気がいいし、夜はとても涼しいです。|Đà Lạt là một nơi rất đẹp. Tôi đã từng đến đó năm ngoái. Không khí trong lành và khi trời tối thì rất mát.
+>8|Tính từ bổ nghĩa cho danh từ|きれいな ところ: tính từ đuôi な giữ な khi đứng trước danh từ.
+>19|V た ことが あります|行った ことが あります: kể kinh nghiệm "đã từng đi".
+>28|～し、～し|空気が いいし: nêu ý thứ nhất, ý sau nối tiếp — "vừa… vừa…".
+>27|Trợ từ は — nhấn mạnh và so sánh|夜は: は làm nổi bật "buổi tối" (ngầm so với ban ngày).
 A|そうですか。じゃ、ぜひ行ってみたいです。旅行に行く前に、ホテルを予約しておいたほうがいいですね。|Vậy à? Thế thì nhất định tôi muốn đến thử. Trước khi đi du lịch, chúng ta nên đặt khách sạn trước nhỉ?
+>18|なかなか ／ ぜひ|ぜひ: "nhất định" — đi với ～たい hoặc ～て ください để nói mong muốn tha thiết.
+>18|V る まえに ／ N の まえに ／ Khoảng thời gian ＋ まえに|行く 前に: động từ trước まえに luôn ở thể từ điển.
+>30|N を Vて ＋ おきます|予約して おく: làm sẵn trước để chuẩn bị cho việc sau.
+>32|～ほうが いいです|予約して おいた ほうが いい: khuyên nên làm — động từ chia thể た trước ほうが いい.
 B|ええ。週末はホテルが混むかもしれないので、早く予約したほうがいいと思います。|Đúng vậy. Cuối tuần có thể khách sạn sẽ đông nên tôi nghĩ đặt sớm thì tốt hơn.
+>32|かもしれません|混む かもしれない: "có thể sẽ đông" — trước ので dùng thể thông thường かもしれない.
+>39|～ので、～|混むかもしれないので: nêu lý do cho lời khuyên phía sau.
+>36|Aい → Aく ／ Aな → Aに — bổ nghĩa cho động từ|早く 予約する: 早い → 早く để bổ nghĩa cho động từ.
+>21|～と おもいます|～と 思います: nêu ý kiến của mình một cách mềm mỏng.
 A|ところで、ダラットへはどうやって行けばいいですか。|Nhân tiện, nên đi đến Đà Lạt bằng cách nào?
+>|ところで|"Nhân tiện" — chuyển sang chuyện khác trong cuộc nói chuyện.
+>16|どうやって|hỏi cách thức, đường đi: "bằng cách nào".
+>35|V thể điều kiện ＋ いいですか|行けば いいですか: xin lời khuyên "nên… thì được?".
 B|バスか車で行けますが、バスのほうが安いと思います。|Có thể đi bằng xe buýt hoặc ô tô. Nhưng tôi nghĩ xe buýt rẻ hơn.
+>|N1 か N2|バスか 車: か nối hai danh từ, nghĩa "hoặc".
+>5|N（phương tiện）で いきます|バスか 車で: で chỉ phương tiện đi lại.
+>27|Động từ thể khả năng — N が V khả năng|行けます: thể khả năng của 行きます — "có thể đi được".
+>12|N1 と N2 と どちらが Aですか|バスの ほうが 安い: cách trả lời câu so sánh hai thứ — "N の ほうが A".
+>21|～と おもいます|安いと 思います: nêu nhận định của mình.
 A|じゃ、バスで行くことにしましょう。何時に出発すればいいですか。|Vậy chúng ta quyết định đi bằng xe buýt nhé. Mấy giờ xuất phát thì được?
+>|V る ことに します|行く ことに しましょう: tự mình quyết định làm gì.
+>6|V ましょう|～ましょう: đề nghị cùng làm.
+>4|N（thời gian）に V|何時に: に chỉ thời điểm.
+>35|V thể điều kiện ＋ いいですか|出発すれば いいですか: hỏi "nên xuất phát lúc mấy giờ".
 B|金曜日の夜に出発すれば、土曜日の朝に着くはずです。|Nếu xuất phát vào tối thứ Sáu thì chắc sáng thứ Bảy sẽ đến nơi.
+>35|Thể điều kiện 条件形（ば形）|出発すれば: "nếu xuất phát…" — vế sau là kết quả kéo theo.
+>46|～はずです|着く はずです: "chắc là sẽ đến" — suy đoán có căn cứ (theo lịch chạy xe).
+>4|N（thời gian）に V|金曜日の 夜に, 土曜日の 朝に: に chỉ thời điểm.
 A|それは便利ですね。着いたら、まずホテルに荷物を預けて、観光に行きましょう。|Như vậy tiện quá. Khi đến nơi, trước tiên chúng ta gửi hành lý ở khách sạn rồi đi tham quan nhé.
+>25|～たら、～|着いたら: "khi đến nơi rồi thì" — việc chắc chắn xảy ra, xong rồi mới làm vế sau.
+>15|N（nơi chốn）に V ／ N1 に N2 を V|ホテルに 荷物を 預ける: に chỉ nơi gửi đồ lại.
+>16|V て、V て、～ — nối các hành động theo thứ tự|預けて、行きましょう: làm lần lượt từng việc.
+>13|N（địa điểm）へ ～に いきます／きます／かえります|観光に 行く: đi để tham quan — danh từ chỉ hoạt động ＋ に ＋ 行く.
 B|いいですよ。ところで、旅行中は何をしたいですか。|Được đấy. Nhân tiện, trong chuyến đi bạn muốn làm gì?
+>|ところで|"Nhân tiện" — chuyển sang chuyện khác.
+>|N ＋ 中（ちゅう）|旅行中: "trong lúc đi du lịch" — 中 sau danh từ chỉ việc đang diễn ra.
+>13|V thể ます ＋ たいです|何を したいですか: hỏi người nghe muốn làm gì.
 A|有名な場所を観光したり、おいしい料理を食べたり、きれいな写真を撮ったりしたいです。|Tôi muốn tham quan những địa điểm nổi tiếng, ăn những món ngon và chụp ảnh đẹp.
+>19|V たり V たり します|～たり、～たり、～たり したい: kể vài việc tiêu biểu — động từ cuối cũng phải có ～たり.
+>13|V thể ます ＋ たいです|～たり したいです: たい gắn vào します ở cuối chuỗi.
+>8|Tính từ bổ nghĩa cho danh từ|有名な 場所, おいしい 料理, きれいな 写真: tính từ đứng trước danh từ.
 B|私は市場に行って、お土産を買いたいです。家族にも何か買ってあげるつもりです。|Tôi muốn đi chợ và mua quà lưu niệm. Tôi định mua thứ gì đó cho cả gia đình nữa.
+>16|V て、V て、～ — nối các hành động theo thứ tự|行って、買いたい: đi chợ rồi mua quà.
+>24|V て あげます|買って あげる: mua cho người khác (vì họ).
+>30|Trợ từ ＋ も — にも、でも、からも|家族にも: "cho cả gia đình nữa" — も đứng sau に.
+>13|どこか ／ なにか|何か: "thứ gì đó".
+>31|つもりです|買って あげる つもりです: nói dự định của mình.
 A|いいですね。ダラットの名物料理を食べたことがないので、いろいろ食べてみたいです。|Hay đấy. Tôi chưa từng ăn những món đặc sản của Đà Lạt nên muốn thử nhiều món.
+>19|V た ことが あります|食べた ことが ない: "chưa từng ăn" — phủ định của ～た ことが あります.
+>39|～ので、～|ないので: nêu lý do muốn ăn thử.
+>40|～て みます|食べて みたい: "muốn ăn thử".
 B|じゃ、地元の人に人気のある店を聞いてみましょう。ガイドブックに載っていない店もあるかもしれません。|Vậy chúng ta thử hỏi người địa phương về những quán ăn được yêu thích nhé. Có thể còn có những quán không được ghi trong sách hướng dẫn du lịch.
+>22|Mệnh đề bổ nghĩa cho danh từ|人気の ある 店, 載って いない 店: cả mệnh đề đứng trước danh từ; が trong mệnh đề đổi được thành の (人気が ある → 人気の ある).
+>40|～て みます|聞いて みましょう: "thử hỏi xem".
+>29|N が V tự động từ ＋ て います|載って いない: trạng thái "không có tên trong sách" — 載る là tự động từ.
+>32|かもしれません|ある かもしれません: "có thể có".
 A|いいですね。道が分からなかったら、スマホで調べればいいですよね。|Được đấy. Nếu không biết đường thì tra cứu bằng điện thoại là được nhỉ?
+>25|～たら、～|分からなかったら: "nếu không biết" — thể ない đổi thành なかったら.
+>7|N（công cụ, phương tiện）で V|スマホで: で chỉ công cụ.
+>35|V thể điều kiện ＋ いいですか|調べれば いい: "chỉ cần tra là được".
+>|～よね|xác nhận điều mình nghĩ, mong người nghe đồng ý.
 B|そうですね。でも、スマホの電池が切れたら困るので、充電器を持っていったほうがいいですよ。|Đúng vậy. Nhưng nếu điện thoại hết pin thì sẽ phiền nên bạn nên mang theo sạc.
+>25|～たら、～|切れたら 困る: "nếu hết pin thì phiền".
+>39|～ので、～|困るので: nêu lý do cho lời khuyên.
+>|V て いきます|持って いく: mang theo mình khi đi.
+>32|～ほうが いいです|持って いった ほうが いい: khuyên nên làm.
+>5|～よ|～ですよ: báo cho người nghe điều họ có thể chưa nghĩ tới.
 A|分かりました。旅行の準備を忘れないようにします。|Tôi hiểu rồi. Tôi sẽ cố gắng không quên chuẩn bị đồ đi du lịch.
+>36|～ように します|忘れない ように します: cố gắng, chú ý để không quên.
+>17|Cách chia thể ない|忘れます → 忘れない: nhóm II bỏ ます thêm ない.
+>1|N1 の N2|旅行の 準備: "việc chuẩn bị cho chuyến đi".
 B|それから、ダラットは夜になると寒くなることがあるので、暖かい服を持っていったほうがいいですよ。|Ngoài ra, Đà Lạt có khi trở lạnh vào buổi tối nên bạn nên mang theo quần áo ấm.
+>23|V る と、～|夜に なると: "hễ đến tối thì" — kết quả tự nhiên, lần nào cũng vậy.
+>19|A く なります ／ A に なります ／ N に なります|夜に なる, 寒く なる: chuyển sang trạng thái mới.
+>|V る ことが あります|寒く なる ことが ある: "có khi trở lạnh" — thỉnh thoảng xảy ra.
+>39|～ので、～|ある ので: nêu lý do cho lời khuyên.
+>32|～ほうが いいです|持って いった ほうが いい: khuyên nên mang theo.
 A|教えてくれてありがとうございます。寒いのが苦手なので、上着を持っていくことにします。|Cảm ơn bạn đã chỉ cho tôi. Tôi không giỏi chịu lạnh nên sẽ quyết định mang theo áo khoác.
+>24|V て くれます|教えて くれて: người kia làm cho mình — ～て くれて ありがとう: cảm ơn vì đã….
+>38|V る ＋ の が ＋ A です|寒いのが 苦手: の biến cụm phía trước thành danh từ.
+>39|～ので、～|苦手なので: tính từ đuôi な giữ な trước ので.
+>|V る ことに します|持って いく ことに します: tự mình quyết định.
 B|出発の日までまだ時間があるので、少しずつ準備しましょう。|Vẫn còn thời gian đến ngày đi nên chúng ta hãy chuẩn bị từng chút một nhé.
+>4|N1 から N2 まで|出発の 日まで: "cho đến ngày đi".
+>30|まだ ＋ thể khẳng định — vẫn còn|まだ 時間が ある: "vẫn còn thời gian".
+>|Lượng từ ＋ ずつ|少しずつ: "từng chút một".
+>6|V ましょう|準備しましょう: rủ cùng làm.
 A|そうですね。今回の旅行で、忙しい毎日を忘れて、ゆっくり休めるといいですね。|Đúng vậy. Tôi mong chuyến đi lần này sẽ giúp chúng ta quên đi những ngày bận rộn và được nghỉ ngơi thoải mái.
+>21|N（tình huống）で|今回の 旅行で: で chỉ dịp, hoàn cảnh xảy ra việc.
+>16|V て、V て、～ — nối các hành động theo thứ tự|忘れて、休める: quên đi rồi được nghỉ ngơi.
+>27|Động từ thể khả năng — N が V khả năng|休める: thể khả năng của 休みます — "nghỉ ngơi được".
+>|～と いいですね|休めると いいですね: mong điều tốt sẽ xảy ra.
 B|私もそう思います。楽しい思い出がたくさんできるといいですね。|Tôi cũng mong như vậy. Hy vọng chúng ta sẽ có thật nhiều kỷ niệm vui.
+>29|それ／その／そう — chỉ điều vừa được nói|そう 思います: そう chỉ điều người kia vừa nói.
+>27|N が できます|思い出が できる: "có được kỷ niệm" — できる ở đây là "hình thành, có được".
+>9|よく ／ だいたい ／ たくさん ／ すこし ／ あまり ／ ぜんぜん|たくさん: phó từ chỉ số lượng, đứng trước động từ.
+>|～と いいですね|できると いいですね: mong điều tốt sẽ xảy ra.

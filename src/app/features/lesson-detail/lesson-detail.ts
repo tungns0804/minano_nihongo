@@ -494,6 +494,20 @@ export class LessonDetail extends PracticeScreen {
     );
   });
 
+  /** Bài hội thoại có câu nào ghi ngữ pháp không — có thì mới hiện hai công tắc ngữ pháp. */
+  readonly hasLineGrammar = computed(() => this.lines().some((line) => (line.grammar?.length ?? 0) > 0));
+  /** Hiện các mẫu ngữ pháp dưới từng câu trong danh sách. Mặc định tắt: đọc câu trước, tự nghĩ. */
+  readonly showLineGrammar = signal(false);
+
+  toggleShowLineGrammar(event: Event): void {
+    this.showLineGrammar.set((event.target as HTMLInputElement).checked);
+  }
+
+  /** Trang bài ngữ pháp 皆の日本語 dạy mẫu này. */
+  grammarLessonPath(lesson: number): string {
+    return lessonPath('grammar', `ngu-phap-minano-${lesson}`);
+  }
+
   readonly filteredLines = computed<ConversationLine[]>(() => {
     const base = this.onlyFavorites()
       ? this.favoritesOf(this.lines())
@@ -502,7 +516,7 @@ export class LessonDetail extends PracticeScreen {
     if (!keyword) return base;
     return base.filter((line) =>
       normalizeSearch(
-        `${line.speaker} ${line.section} ${line.japanese} ${line.vietnamese}`,
+        `${line.speaker} ${line.section} ${line.japanese} ${line.vietnamese} ${(line.grammar ?? []).map((item) => item.point).join(' ')}`,
       ).includes(keyword),
     );
   });
@@ -795,8 +809,10 @@ export class LessonDetail extends PracticeScreen {
       showHanViet: this.showHint() && this.hanVietHintAvailable(),
       showImages: this.showImages(),
       // Bài ngữ pháp mở từ đây luôn hiện gợi ý; khung thiết lập riêng của khu ngữ
-      // pháp mới cho tắt.
-      showGrammarHint: true,
+      // pháp mới cho tắt. Bài hội thoại có ghi ngữ pháp thì theo công tắc "Gợi ý mẫu
+      // ngữ pháp" — cùng tín hiệu `showHint` với gợi ý Hán Việt, vì bài hội thoại không
+      // có gợi ý Hán Việt.
+      showGrammarHint: lesson.kind === 'conversation' ? this.showHint() && this.hasLineGrammar() : true,
       verbMode: this.verbMode(),
       verbForms: this.selectedForms(),
       ...overrides,

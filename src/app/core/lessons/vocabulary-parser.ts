@@ -29,6 +29,7 @@ export type ParseIssueCode =
   | 'duplicate-word'
   | 'duplicate-verb'
   | 'bad-columns-conversation'
+  | 'bad-grammar-line'
   | 'duplicate-sentence';
 
 export interface ParseIssue {
@@ -395,6 +396,10 @@ export interface ConversationParseResult {
  *
  * Hai phần  -> tiếng Nhật | tiếng Việt          (câu không có người nói)
  * Ba phần   -> người nói | tiếng Nhật | tiếng Việt
+ *
+ * Dòng bắt đầu bằng > là MỘT mẫu ngữ pháp của câu ngay phía trên (tuỳ chọn, mỗi mẫu một
+ * dòng):  >BÀI|MẪU|GIẢI THÍCH  — BÀI là số bài 皆の日本語 dạy mẫu đó, để trống nếu mẫu
+ * không thuộc giáo trình. Nhờ dòng riêng nên câu không có ngữ pháp vẫn viết như cũ.
  */
 export function parseConversation(raw: string): ConversationParseResult {
   const text = stripBom(String(raw ?? ''));
@@ -405,6 +410,9 @@ export function parseConversation(raw: string): ConversationParseResult {
   const seenContent = new Set<string>();
   const usedIds = new Set<string>();
   let section = '';
+  // Câu mà dòng ngữ pháp kế tiếp gắn vào; null khi câu vừa rồi bị bỏ (lỗi, trùng) hoặc
+  // chưa có câu nào — gắn vào câu trước đó nữa là gắn nhầm câu.
+  let lastLine: ConversationLine | null = null;
 
   lines.forEach((rawLine, index) => {
     const lineNumber = index + 1;
@@ -419,7 +427,31 @@ export function parseConversation(raw: string): ConversationParseResult {
     }
     if (line.startsWith('#')) return;
 
+    if (line.startsWith('>')) {
+      const [lessonText = '', point = '', note = '', ...rest] = line
+        .slice(1)
+        .split('|')
+        .map((part) => normalizeField(part));
+      const lesson = /^\d{1,2}$/.test(lessonText) ? Number(lessonText) : null;
+      const badLesson = lessonText !== '' && (lesson === null || lesson < 1 || lesson > 50);
+      if (!lastLine || !point || !note || rest.length > 0 || badLesson) {
+        issues.push({
+          line: lineNumber,
+          text: line,
+          level: 'error',
+          code: 'bad-grammar-line',
+          params: {},
+          message:
+            'Dòng ngữ pháp phải là ">BÀI|MẪU|GIẢI THÍCH" (BÀI là số 1–50 hoặc để trống) và đứng ngay dưới một câu',
+        });
+        return;
+      }
+      (lastLine.grammar ??= []).push({ lesson, point, note });
+      return;
+    }
+
     const parts = line.split('|').map((part) => normalizeField(part));
+    lastLine = null;
     if (parts.length < 2 || parts.length > 3) {
       issues.push({
         line: lineNumber,
@@ -476,7 +508,8 @@ export function parseConversation(raw: string): ConversationParseResult {
     }
     usedIds.add(id);
 
-    result.push({ id, section, speaker, japanese, vietnamese });
+    lastLine = { id, section, speaker, japanese, vietnamese };
+    result.push(lastLine);
   });
 
   return { lines: result, issues };

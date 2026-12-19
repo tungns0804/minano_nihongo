@@ -301,6 +301,19 @@ export interface ConversationLine {
   speaker: string;
   japanese: string;
   vietnamese: string;
+  /**
+   * Mẫu ngữ pháp cần biết để dịch câu này (dòng `>` trong conversation.txt). Không có
+   * trường này nghĩa là bài chưa ghi ngữ pháp cho câu.
+   */
+  grammar?: ConversationGrammar[];
+}
+
+/** Một mẫu ngữ pháp của câu hội thoại, kèm giải thích cho riêng câu ấy. */
+export interface ConversationGrammar {
+  /** Bài 皆の日本語 dạy mẫu này; null khi mẫu không thuộc giáo trình. */
+  lesson: number | null;
+  point: string;
+  note: string;
 }
 
 /**

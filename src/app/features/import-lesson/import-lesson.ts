@@ -37,6 +37,7 @@ const ISSUE_KEY: Record<ParseIssueCode, MessageKey> = {
   'duplicate-word': 'parse.duplicateWord',
   'duplicate-verb': 'parse.duplicateVerb',
   'bad-columns-conversation': 'parse.badColumnsConversation',
+  'bad-grammar-line': 'parse.badGrammarLine',
   'duplicate-sentence': 'parse.duplicateSentence',
 };
 

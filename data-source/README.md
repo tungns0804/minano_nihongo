@@ -220,6 +220,24 @@ VI,します,làm,3
 - **Không khai báo các thể còn lại.** App tự chia ra る / て / た / ない theo luật.
 - Cột nhóm là cột **cuối cùng**, nên nghĩa vẫn chứa được dấu phẩy.
 
+### Dịch hội thoại — cột ngăn bằng `|`
+
+```
+## Hội thoại — ダラットへ旅行に行こう
+A|来月は仕事が少し暇になるので、…一緒に行きませんか。|Tháng sau công việc sẽ bớt bận… Bạn đi cùng không?
+>39|～ので、～|暇に なるので: nêu lý do nhẹ nhàng, khách quan.
+>|ところで|"Nhân tiện" — chuyển sang chuyện khác.
+```
+
+- `TIẾNG NHẬT|TIẾNG VIỆT` cho câu không thuộc lời ai, `NGƯỜI NÓI|TIẾNG NHẬT|TIẾNG VIỆT`
+  cho lời thoại. Ngăn bằng `|` vì cả hai thứ tiếng đều đầy dấu phẩy.
+- **Ngữ pháp của câu (tuỳ chọn):** mỗi mẫu một dòng `>BÀI|MẪU|GIẢI THÍCH`, đặt ngay dưới
+  câu. `BÀI` là số bài 皆の日本語 dạy mẫu đó (1–50), để trống khi mẫu không có trong giáo
+  trình. Bài có ngữ pháp thì danh sách câu có thêm công tắc **Hiện ngữ pháp**, khung thiết
+  lập có **Gợi ý mẫu ngữ pháp phải dùng**, và sau mỗi câu trả lời hiện khung **Ngữ pháp
+  trong câu**. Dòng `>` đứng trước mọi câu, ngay dưới một câu bị loại (trùng, lỗi), hay
+  sai số cột là lỗi — gắn vào câu khác là gắn nhầm.
+
 ### Ngữ pháp — JSON
 
 Ngữ pháp là loại bài duy nhất dùng JSON, vì một mẫu ngữ pháp không phải một dòng phẳng

@@ -4,6 +4,7 @@ import { firstValueFrom } from 'rxjs';
 
 import type { MessageKey } from '../i18n/messages';
 import {
+  ConversationGrammar,
   ConversationLine,
   GrammarExample,
   GrammarPoint,
@@ -360,13 +361,14 @@ function sanitizeLines(raw: unknown): ConversationLine[] {
 
   return raw.flatMap((item): ConversationLine[] => {
     if (!item || typeof item !== 'object') return [];
-    const { id, section, speaker, japanese, vietnamese } = item as Record<string, unknown>;
+    const { id, section, speaker, japanese, vietnamese, grammar } = item as Record<string, unknown>;
     if (typeof id !== 'string' || typeof japanese !== 'string' || typeof vietnamese !== 'string') {
       return [];
     }
     if (!id || !japanese || !vietnamese || seen.has(id)) return [];
     seen.add(id);
     // Tiêu đề nhóm và người nói đều tuỳ chọn — thiếu thì coi như rỗng.
+    const notes = sanitizeConversationGrammar(grammar);
     return [
       {
         id,
@@ -374,8 +376,20 @@ function sanitizeLines(raw: unknown): ConversationLine[] {
         speaker: typeof speaker === 'string' ? speaker : '',
         japanese,
         vietnamese,
+        ...(notes.length > 0 ? { grammar: notes } : {}),
       },
     ];
+  });
+}
+
+/** Ngữ pháp của một câu hội thoại: bỏ mục hỏng thay vì bỏ cả câu. */
+function sanitizeConversationGrammar(raw: unknown): ConversationGrammar[] {
+  if (!Array.isArray(raw)) return [];
+  return raw.flatMap((item): ConversationGrammar[] => {
+    if (!item || typeof item !== 'object') return [];
+    const { lesson, point, note } = item as Record<string, unknown>;
+    if (typeof point !== 'string' || !point || typeof note !== 'string' || !note) return [];
+    return [{ lesson: typeof lesson === 'number' && lesson > 0 ? lesson : null, point, note }];
   });
 }
 

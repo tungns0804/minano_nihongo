@@ -456,7 +456,7 @@ export function recapExample(
 
 /** Một mẫu ngữ pháp có mặt trong câu luyện dịch, kèm lời giải thích cho riêng câu đó. */
 export interface SentenceGrammar {
-  /** Bài dạy mẫu này. */
+  /** Bài dạy mẫu này; 0 khi mẫu không thuộc giáo trình (câu hội thoại) — không vẽ nhãn bài. */
   lesson: number;
   title: string;
   /** Công thức đầu tiên của mẫu; rỗng nếu không có. */
@@ -814,6 +814,9 @@ export function describeConfigKeys(config: PracticeConfig): MessageKey[] {
   } else if (config.lessonKind === 'translation') {
     keys.push(directionInfo(config.direction).shortKey);
     if (config.showFurigana) keys.push('translate.option.furigana');
+    if (config.showGrammarHint) keys.push('translate.option.grammarHint');
+  } else if (config.lessonKind === 'conversation') {
+    keys.push(directionInfo(config.direction).shortKey);
     if (config.showGrammarHint) keys.push('translate.option.grammarHint');
   } else {
     keys.push(directionInfo(config.direction).shortKey);

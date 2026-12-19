@@ -237,8 +237,12 @@ if (verbsFromNode.issues.filter((i) => i.level === 'error').length !== 3) {
 
 // ── Parser hội thoại ──────────────────────────────────────────────────────
 const CONV_SAMPLES = [
+  '>1|lỗi: dòng ngữ pháp trước mọi câu|không có câu để gắn',
   '## Hội thoại',
   '管理人|ミラーさん、荷物は 片づきましたか。|Anh Miller, đồ đạc đã dọn xong chưa?',
+  '>30|V て あります|片づきました: trạng thái đã xong, có dấu phẩy, vẫn giữ nguyên',
+  '>|～さん|không thuộc bài nào',
+  '>99|số bài sai|lỗi',
   'あしたから 旅行なんです。|Từ ngày mai tôi sẽ đi du lịch.',
   '# ghi chú bị bỏ qua',
   '',
@@ -247,6 +251,8 @@ const CONV_SAMPLES = [
   'thiếu vế thứ hai',
   '|câu tiếng Nhật rỗng',
   '管理人|ミラーさん、荷物は 片づきましたか。|Trùng dòng đầu',
+  // Câu trùng bị bỏ thì ngữ pháp ngay dưới nó cũng không được gắn nhầm vào câu trước.
+  '>26|～んです|lỗi: câu phía trên đã bị bỏ',
 ];
 
 const convRaw = CONV_SAMPLES.join('\n');
@@ -272,6 +278,21 @@ if (withSpeaker?.speaker !== '管理人') {
 if (withSpeaker?.section !== 'Hội thoại') {
   problems.push(`Tiêu đề ## phải gán vào các dòng sau nó, nhận được ${JSON.stringify(withSpeaker?.section)}`);
 }
+// Dòng > gắn mẫu ngữ pháp vào đúng câu ngay trên nó, bài để trống thì là null.
+const expectedGrammar = [
+  { lesson: 30, point: 'V て あります', note: '片づきました: trạng thái đã xong, có dấu phẩy, vẫn giữ nguyên' },
+  { lesson: null, point: '～さん', note: 'không thuộc bài nào' },
+];
+if (JSON.stringify(withSpeaker?.grammar) !== JSON.stringify(expectedGrammar)) {
+  problems.push(`Ngữ pháp của câu phải là ${JSON.stringify(expectedGrammar)}, nhận được ${JSON.stringify(withSpeaker?.grammar)}`);
+}
+if (byJp.get('あしたから 旅行なんです。')?.grammar !== undefined) {
+  problems.push('Câu không có dòng > thì không được có trường grammar');
+}
+const grammarErrors = convNode.issues.filter((i) => i.code === 'bad-grammar-line').map((i) => i.line);
+if (JSON.stringify(grammarErrors) !== JSON.stringify([1, 6, 14])) {
+  problems.push(`Dòng ngữ pháp lỗi phải là dòng 1, 6, 14, nhận được ${JSON.stringify(grammarErrors)}`);
+}
 // Ca quan trọng nhất: dấu phẩy trong CẢ hai câu không được cắt nhầm.
 const commaLine = byJp.get('はい、だいたい 片づきました。');
 if (commaLine?.vietnamese !== 'Vâng, phần lớn là xong rồi, cảm ơn bác.') {
@@ -281,10 +302,10 @@ if (commaLine?.vietnamese !== 'Vâng, phần lớn là xong rồi, cảm ơn bá
 if (byJp.get('あしたから 旅行なんです。')?.speaker !== '') {
   problems.push('Dòng 2 vế phải cho speaker = ""');
 }
-if (convNode.issues.filter((i) => i.level === 'error').length !== 2) {
+if (convNode.issues.filter((i) => i.level === 'error' && i.code !== 'bad-grammar-line').length !== 2) {
   problems.push(
     `Cần đúng 2 dòng lỗi (thiếu vế, câu tiếng Nhật rỗng), nhận được ` +
-      `${convNode.issues.filter((i) => i.level === 'error').length}`,
+      `${convNode.issues.filter((i) => i.level === 'error' && i.code !== 'bad-grammar-line').length}`,
   );
 }
 if (convNode.issues.filter((i) => i.level === 'warning').length !== 1) {

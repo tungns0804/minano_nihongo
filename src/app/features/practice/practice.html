@@ -416,9 +416,11 @@
                   @for (item of grammar; track $index) {
                     <li class="grammar-note" [class.is-current]="item.current">
                       <div class="grammar-note-head">
-                        <span class="badge" [class.badge-accent]="item.current">
-                          {{ t('translate.lessonBadge', { lesson: item.lesson }) }}
-                        </span>
+                        @if (item.lesson) {
+                          <span class="badge" [class.badge-accent]="item.current">
+                            {{ t('translate.lessonBadge', { lesson: item.lesson }) }}
+                          </span>
+                        }
                         <strong class="jp">{{ item.title }}</strong>
                       </div>
                       @if (item.structure) {

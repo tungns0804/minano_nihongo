@@ -138,6 +138,10 @@ export const SHELL_MESSAGES = {
     vi: 'Mỗi dòng phải là "TIẾNG NHẬT|TIẾNG VIỆT" hoặc "NGƯỜI NÓI|TIẾNG NHẬT|TIẾNG VIỆT"',
     ja: '各行は「日本語|ベトナム語」または「話者|日本語|ベトナム語」の形式にしてください',
   },
+  'parse.badGrammarLine': {
+    vi: 'Dòng ngữ pháp phải là ">BÀI|MẪU|GIẢI THÍCH" (BÀI là số 1–50 hoặc để trống) và đứng ngay dưới một câu',
+    ja: '文法の行は「>課|文型|説明」の形式（課は1〜50または空欄）で、文のすぐ下に置いてください',
+  },
   'parse.duplicateSentence': {
     vi: 'Trùng với một câu đã có ở phía trên, dòng này bị bỏ qua',
     ja: '上に同じ文があるため、この行は無視されます',

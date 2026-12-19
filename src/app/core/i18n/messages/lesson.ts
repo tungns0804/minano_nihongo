@@ -198,6 +198,7 @@ export const LESSON_MESSAGES = {
   'lesson.photo.counter': { vi: '{current} / {total}', ja: '{current} / {total}' },
   'lesson.col.image': { vi: 'Hình ảnh', ja: '写真' },
   'lesson.showImages': { vi: 'Hiện ảnh', ja: '写真を表示' },
+  'lesson.showGrammar': { vi: 'Hiện ngữ pháp', ja: '文法を表示' },
   'lesson.option.showImages': { vi: 'Hiện ảnh minh họa', ja: 'イラスト写真を表示' },
   'lesson.option.showImagesHint': {
     vi: 'Tắt để tự nhớ nghĩa không nhìn ảnh — ảnh vẫn hiện lại sau khi trả lời.',

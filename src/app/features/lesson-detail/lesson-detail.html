@@ -300,6 +300,14 @@
                     <span class="hint"><app-t key="lesson.option.harder" block /></span>
                   </span>
                 </label>
+              } @else if (isConversationLesson() && hasLineGrammar()) {
+                <label class="checkbox">
+                  <input type="checkbox" [checked]="showHint()" (change)="toggleShowHint($event)" />
+                  <span>
+                    <strong>{{ t('translate.option.grammarHint') }}</strong>
+                    <span class="hint"><app-t key="translate.option.grammarHintHint" block /></span>
+                  </span>
+                </label>
               } @else {
                 <label
                   class="checkbox"
@@ -428,6 +436,12 @@
                 <span>{{ t('lesson.showImages') }}</span>
               </label>
             }
+            @if (isConversationLesson() && hasLineGrammar()) {
+              <label class="checkbox filter-check">
+                <input type="checkbox" [checked]="showLineGrammar()" (change)="toggleShowLineGrammar($event)" />
+                <span>{{ t('lesson.showGrammar') }}</span>
+              </label>
+            }
           </div>
 
           @if (isConversationLesson()) {
@@ -450,6 +464,21 @@
                       }
                       <p class="line-jp jp">{{ line.japanese }}</p>
                       <p class="line-vi">{{ line.vietnamese }}</p>
+                      @if (showLineGrammar() && line.grammar; as grammar) {
+                        <ul class="line-grammar" [attr.aria-label]="t('translate.grammarInSentence')">
+                          @for (item of grammar; track $index) {
+                            <li>
+                              @if (item.lesson) {
+                                <a class="badge line-grammar-lesson" [routerLink]="grammarLessonPath(item.lesson)">
+                                  {{ t('translate.lessonBadge', { lesson: item.lesson }) }}
+                                </a>
+                              }
+                              <strong class="jp">{{ item.point }}</strong>
+                              <span class="line-grammar-note">{{ item.note }}</span>
+                            </li>
+                          }
+                        </ul>
+                      }
                     </div>
                     <div class="line-actions">
                       <span class="line-actions-label">{{ t('lesson.line.practiceLabel') }}</span>
