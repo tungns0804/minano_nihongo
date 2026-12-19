@@ -46,6 +46,7 @@ import { PracticeScreen } from '../../core/screens/practice-screen';
 import { LessonStore } from '../../core/lessons/lesson-store';
 import { VocabAudioPlayer } from '../../core/audio/vocab-audio-player';
 import { ImagePreference } from '../../core/images/image-preference';
+import { LineGrammarPreference } from '../../core/lessons/line-grammar-preference';
 import { vocabImageOf } from '../../core/images/vocab-images';
 import { normalizeSearch } from '../../core/lessons/lesson-search';
 import { meaningfulDescription } from '../../core/lessons/lesson-title';
@@ -496,11 +497,12 @@ export class LessonDetail extends PracticeScreen {
 
   /** Bài hội thoại có câu nào ghi ngữ pháp không — có thì mới hiện hai công tắc ngữ pháp. */
   readonly hasLineGrammar = computed(() => this.lines().some((line) => (line.grammar?.length ?? 0) > 0));
-  /** Hiện các mẫu ngữ pháp dưới từng câu trong danh sách. Mặc định tắt: đọc câu trước, tự nghĩ. */
-  readonly showLineGrammar = signal(false);
+  private readonly lineGrammarPreference = inject(LineGrammarPreference);
+  /** Hiện các mẫu ngữ pháp dưới từng câu trong danh sách — xem `LineGrammarPreference`. */
+  readonly showLineGrammar = this.lineGrammarPreference.show;
 
   toggleShowLineGrammar(event: Event): void {
-    this.showLineGrammar.set((event.target as HTMLInputElement).checked);
+    this.lineGrammarPreference.set((event.target as HTMLInputElement).checked);
   }
 
   /** Trang bài ngữ pháp 皆の日本語 dạy mẫu này. */

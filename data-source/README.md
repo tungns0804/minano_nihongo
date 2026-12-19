@@ -233,7 +233,7 @@ A|来月は仕事が少し暇になるので、…一緒に行きませんか。
   cho lời thoại. Ngăn bằng `|` vì cả hai thứ tiếng đều đầy dấu phẩy.
 - **Ngữ pháp của câu (tuỳ chọn):** mỗi mẫu một dòng `>BÀI|MẪU|GIẢI THÍCH`, đặt ngay dưới
   câu. `BÀI` là số bài 皆の日本語 dạy mẫu đó (1–50), để trống khi mẫu không có trong giáo
-  trình. Bài có ngữ pháp thì danh sách câu có thêm công tắc **Hiện ngữ pháp**, khung thiết
+  trình. Bài có ngữ pháp thì danh sách câu có thêm công tắc **Hiện ngữ pháp** (bật sẵn, app nhớ lựa chọn), khung thiết
   lập có **Gợi ý mẫu ngữ pháp phải dùng**, và sau mỗi câu trả lời hiện khung **Ngữ pháp
   trong câu**. Dòng `>` đứng trước mọi câu, ngay dưới một câu bị loại (trùng, lỗi), hay
   sai số cột là lỗi — gắn vào câu khác là gắn nhầm.
